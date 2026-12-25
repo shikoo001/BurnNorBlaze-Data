@@ -1,0 +1,951 @@
+[
+  {
+    "TemplateId": 101202,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 101202,
+      "field_1": 1012,
+      "field_2": 2,
+      "field_4": [
+        1,
+        2
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120301,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120301,
+      "field_1": 1012,
+      "field_2": 3,
+      "field_4": [
+        3,
+        4
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120302,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120302,
+      "field_1": 1012,
+      "field_2": 3,
+      "field_3": [
+        4
+      ],
+      "field_4": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120303,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120303,
+      "field_1": 1012,
+      "field_2": 3,
+      "field_3": [
+        2
+      ],
+      "field_4": [
+        2,
+        3,
+        4
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120401,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120401,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_4": [
+        4,
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120402,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120402,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_4": [
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120403,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120403,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_4": [
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120404,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120404,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_4": [
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120405,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120405,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_3": [
+        5
+      ],
+      "field_4": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10120406,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120406,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_3": [
+        5
+      ],
+      "field_4": [
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101205,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 101205,
+      "field_1": 1012,
+      "field_2": 5,
+      "field_4": [
+        6,
+        7
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 101206,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 101206,
+      "field_1": 1012,
+      "field_2": 6,
+      "field_4": [
+        8
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101207,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 101207,
+      "field_1": 1012,
+      "field_2": 7,
+      "field_4": "\t",
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101301,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101301,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_4": [
+        2
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130201,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130201,
+      "field_1": 1013,
+      "field_2": 2,
+      "field_4": [
+        3,
+        4
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130202,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130202,
+      "field_1": 1013,
+      "field_2": 2,
+      "field_3": [
+        3
+      ],
+      "field_4": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130301,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130301,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_4": [
+        4,
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130302,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130302,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_4": [
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130303,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130303,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_4": [
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130304,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130304,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_4": [
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130305,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130305,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_3": [
+        4
+      ],
+      "field_4": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130306,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130306,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_3": [
+        4
+      ],
+      "field_4": [
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10130401,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130401,
+      "field_1": 1013,
+      "field_2": 4,
+      "field_4": [
+        6,
+        7
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 101305,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101305,
+      "field_1": 1013,
+      "field_2": 5,
+      "field_4": [
+        8
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101306,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101306,
+      "field_1": 1013,
+      "field_2": 6,
+      "field_4": [
+        1
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101307,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101307,
+      "field_1": 1013,
+      "field_2": 7,
+      "field_4": "\t",
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101308,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101308,
+      "field_1": 1013,
+      "field_2": 8,
+      "field_4": "\n",
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101309,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101309,
+      "field_1": 1013,
+      "field_2": 9,
+      "field_4": [
+        11
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101310,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101310,
+      "field_1": 1013,
+      "field_2": 10,
+      "field_4": [
+        12
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101311,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101311,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_3": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "field_4": [
+        1
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101401,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101401,
+      "field_1": 1014,
+      "field_2": 1,
+      "field_4": [
+        1
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101402,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101402,
+      "field_1": 1014,
+      "field_2": 2,
+      "field_4": [
+        2
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101403,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101403,
+      "field_1": 1014,
+      "field_2": 3,
+      "field_4": [
+        3
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101404,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101404,
+      "field_1": 1014,
+      "field_2": 4,
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101502,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101502,
+      "field_1": 1015,
+      "field_2": 2,
+      "field_4": [
+        1,
+        2
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150301,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150301,
+      "field_1": 1015,
+      "field_2": 3,
+      "field_4": [
+        3,
+        4
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150302,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150302,
+      "field_1": 1015,
+      "field_2": 3,
+      "field_3": [
+        4
+      ],
+      "field_4": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150401,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150401,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_4": [
+        4,
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150402,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150402,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_4": [
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150403,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150403,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_4": [
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150404,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150404,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_4": [
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150405,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150405,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_3": [
+        5
+      ],
+      "field_4": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10150406,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150406,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_3": [
+        5
+      ],
+      "field_4": [
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101505,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101505,
+      "field_1": 1015,
+      "field_2": 5,
+      "field_4": [
+        6,
+        7
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 101506,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101506,
+      "field_1": 1015,
+      "field_2": 6,
+      "field_4": [
+        8
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 101602,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101602,
+      "field_1": 1016,
+      "field_2": 2,
+      "field_4": [
+        1,
+        2
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160301,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160301,
+      "field_1": 1016,
+      "field_2": 3,
+      "field_4": [
+        3,
+        4
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160302,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160302,
+      "field_1": 1016,
+      "field_2": 3,
+      "field_3": [
+        4
+      ],
+      "field_4": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160401,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160401,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_4": [
+        4,
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160402,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160402,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_4": [
+        5
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160403,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160403,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_4": [
+        4,
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160404,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160404,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_4": [
+        5,
+        6
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160405,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160405,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_3": [
+        5
+      ],
+      "field_4": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160406,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160406,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_3": [
+        5
+      ],
+      "field_4": [
+        5,
+        6,
+        7
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "TemplateId": 10160501,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160501,
+      "field_1": 1016,
+      "field_2": 5,
+      "field_4": [
+        6,
+        7
+      ],
+      "field_5": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "TemplateId": 101606,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101606,
+      "field_1": 1016,
+      "field_2": 6,
+      "field_4": [
+        8
+      ],
+      "field_5": [
+        1
+      ]
+    }
+  }
+]

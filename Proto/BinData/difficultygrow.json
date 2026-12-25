@@ -1,0 +1,429 @@
+[
+  {
+    "Id": 1,
+    "DiffGroup": 1,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1
+    }
+  },
+  {
+    "Id": 2,
+    "DiffGroup": 2,
+    "MonsterType": 0,
+    "MonsterType2": 100,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 2,
+      "field_3": 100,
+      "field_10": 27011
+    }
+  },
+  {
+    "Id": 3,
+    "DiffGroup": 2,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 2,
+      "field_10": 54021
+    }
+  },
+  {
+    "Id": 4,
+    "DiffGroup": 2,
+    "MonsterType": 0,
+    "MonsterType2": 600,
+    "BinData": {
+      "field_0": 4,
+      "field_1": 2,
+      "field_3": 600,
+      "field_10": 118846
+    }
+  },
+  {
+    "Id": 5,
+    "DiffGroup": 2,
+    "MonsterType": 0,
+    "MonsterType2": 700,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 2,
+      "field_3": 700,
+      "field_10": 118846
+    }
+  },
+  {
+    "Id": 6,
+    "DiffGroup": 2,
+    "MonsterType": 0,
+    "MonsterType2": 800,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 2,
+      "field_3": 800,
+      "field_10": 118846
+    }
+  },
+  {
+    "Id": 7,
+    "DiffGroup": 3,
+    "MonsterType": 0,
+    "MonsterType2": 100,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 3,
+      "field_3": 100,
+      "field_10": 63176
+    }
+  },
+  {
+    "Id": 8,
+    "DiffGroup": 3,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 3,
+      "field_10": 126351
+    }
+  },
+  {
+    "Id": 9,
+    "DiffGroup": 3,
+    "MonsterType": 0,
+    "MonsterType2": 600,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 3,
+      "field_3": 600,
+      "field_10": 290607
+    }
+  },
+  {
+    "Id": 10,
+    "DiffGroup": 3,
+    "MonsterType": 0,
+    "MonsterType2": 700,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 3,
+      "field_3": 700,
+      "field_10": 290607
+    }
+  },
+  {
+    "Id": 11,
+    "DiffGroup": 3,
+    "MonsterType": 0,
+    "MonsterType2": 800,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 3,
+      "field_3": 800,
+      "field_10": 290607
+    }
+  },
+  {
+    "Id": 12,
+    "DiffGroup": 4,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 4
+    }
+  },
+  {
+    "Id": 13,
+    "DiffGroup": 4,
+    "MonsterType": 0,
+    "MonsterType2": 600,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 4,
+      "field_3": 600
+    }
+  },
+  {
+    "Id": 14,
+    "DiffGroup": 4,
+    "MonsterType": 0,
+    "MonsterType2": 700,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 4,
+      "field_3": 700
+    }
+  },
+  {
+    "Id": 15,
+    "DiffGroup": 4,
+    "MonsterType": 0,
+    "MonsterType2": 800,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 4,
+      "field_3": 800
+    }
+  },
+  {
+    "Id": 16,
+    "DiffGroup": 5,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 5,
+      "field_10": 305137
+    }
+  },
+  {
+    "Id": 17,
+    "DiffGroup": 10,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 10
+    }
+  },
+  {
+    "Id": 18,
+    "DiffGroup": 10,
+    "MonsterType": 0,
+    "MonsterType2": 400,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 10,
+      "field_3": 400,
+      "field_10": 40000
+    }
+  },
+  {
+    "Id": 19,
+    "DiffGroup": 10,
+    "MonsterType": 0,
+    "MonsterType2": 800,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 10,
+      "field_3": 800,
+      "field_10": 4500
+    }
+  },
+  {
+    "Id": 20,
+    "DiffGroup": 11,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 11
+    }
+  },
+  {
+    "Id": 21,
+    "DiffGroup": 11,
+    "MonsterType": 0,
+    "MonsterType2": 200,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 11,
+      "field_3": 200,
+      "field_10": 15000
+    }
+  },
+  {
+    "Id": 22,
+    "DiffGroup": 11,
+    "MonsterType": 0,
+    "MonsterType2": 300,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 11,
+      "field_3": 300,
+      "field_10": 15000
+    }
+  },
+  {
+    "Id": 23,
+    "DiffGroup": 12,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 12
+    }
+  },
+  {
+    "Id": 24,
+    "DiffGroup": 12,
+    "MonsterType": 0,
+    "MonsterType2": 200,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 12,
+      "field_3": 200,
+      "field_10": 15000
+    }
+  },
+  {
+    "Id": 25,
+    "DiffGroup": 12,
+    "MonsterType": 0,
+    "MonsterType2": 400,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 12,
+      "field_3": 400
+    }
+  },
+  {
+    "Id": 26,
+    "DiffGroup": 13,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 13
+    }
+  },
+  {
+    "Id": 27,
+    "DiffGroup": 13,
+    "MonsterType": 0,
+    "MonsterType2": 200,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 13,
+      "field_3": 200,
+      "field_10": 22000
+    }
+  },
+  {
+    "Id": 28,
+    "DiffGroup": 13,
+    "MonsterType": 0,
+    "MonsterType2": 300,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 13,
+      "field_3": 300,
+      "field_10": 22000
+    }
+  },
+  {
+    "Id": 29,
+    "DiffGroup": 14,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 14
+    }
+  },
+  {
+    "Id": 30,
+    "DiffGroup": 14,
+    "MonsterType": 0,
+    "MonsterType2": 200,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 14,
+      "field_3": 200,
+      "field_10": 34000
+    }
+  },
+  {
+    "Id": 31,
+    "DiffGroup": 14,
+    "MonsterType": 0,
+    "MonsterType2": 600,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 14,
+      "field_3": 600,
+      "field_10": 10625
+    }
+  },
+  {
+    "Id": 32,
+    "DiffGroup": 15,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 15
+    }
+  },
+  {
+    "Id": 33,
+    "DiffGroup": 15,
+    "MonsterType": 0,
+    "MonsterType2": 200,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 15,
+      "field_3": 200,
+      "field_10": 15400
+    }
+  },
+  {
+    "Id": 34,
+    "DiffGroup": 15,
+    "MonsterType": 0,
+    "MonsterType2": 600,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 15,
+      "field_3": 600,
+      "field_10": 15400
+    }
+  },
+  {
+    "Id": 35,
+    "DiffGroup": 16,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 16,
+      "field_10": 19200
+    }
+  },
+  {
+    "Id": 36,
+    "DiffGroup": 17,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 17,
+      "field_10": 35000
+    }
+  },
+  {
+    "Id": 37,
+    "DiffGroup": 999,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 999
+    }
+  },
+  {
+    "Id": 38,
+    "DiffGroup": 9999,
+    "MonsterType": 0,
+    "MonsterType2": 0,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 9999
+    }
+  }
+]

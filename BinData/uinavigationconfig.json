@@ -1,0 +1,493 @@
+[
+  {
+    "JumpKey": "Quest_NowQuest",
+    "BinData": {
+      "field_0": "Quest_NowQuest",
+      "field_2": "QuestView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Quest_CanAcceptQuest",
+    "BinData": {
+      "field_0": "Quest_CanAcceptQuest",
+      "field_2": "QuestView,1",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "EquipView",
+    "BinData": {
+      "field_0": "EquipView",
+      "field_2": [],
+      "field_3": "RoleEquipView",
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Equip_Preset",
+    "BinData": {
+      "field_0": "Equip_Preset",
+      "field_2": [],
+      "field_3": "RoleEquipView",
+      "field_4": "BtnEquipPreset",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Equip_Weapons",
+    "BinData": {
+      "field_0": "Equip_Weapons",
+      "field_2": [],
+      "field_3": "RoleEquipView",
+      "field_4": "TogEquip,0",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Skill_Fixed",
+    "BinData": {
+      "field_0": "Skill_Fixed",
+      "field_2": [],
+      "field_3": "RoleSkillView",
+      "field_4": "PnlFixedSkill",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Skill_Selected",
+    "BinData": {
+      "field_0": "Skill_Selected",
+      "field_2": [],
+      "field_3": "RoleSkillView",
+      "field_4": "PnlOptionalSkills",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Mail_Star",
+    "BinData": {
+      "field_0": "Mail_Star",
+      "field_2": "MailMainView,1",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Setting_AudioSetting",
+    "BinData": {
+      "field_0": "Setting_AudioSetting",
+      "field_2": "SettingMainView,0",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Skill_Main",
+    "BinData": {
+      "field_0": "Skill_Main",
+      "field_2": [],
+      "field_3": "RoleSkillView",
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "TalentTreeView",
+    "BinData": {
+      "field_0": "TalentTreeView",
+      "field_2": [],
+      "field_3": "TalentTreeView",
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "InventoryView",
+    "BinData": {
+      "field_0": "InventoryView",
+      "field_1": 1,
+      "field_2": "InventoryView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "FashionFittingView",
+    "BinData": {
+      "field_0": "FashionFittingView",
+      "field_2": [],
+      "field_3": "FashionFittingView",
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "LevelMapView",
+    "BinData": {
+      "field_0": "LevelMapView",
+      "field_2": "LevelMapView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": [
+        "MarkId",
+        "LevelId"
+      ]
+    }
+  },
+  {
+    "JumpKey": "TeamUpPopupView",
+    "BinData": {
+      "field_0": "TeamUpPopupView",
+      "field_1": 1,
+      "field_2": "TeamUpPopupView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "FriendChatView",
+    "BinData": {
+      "field_0": "FriendChatView",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": "FriendChatView",
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "FriendBookView",
+    "BinData": {
+      "field_0": "FriendBookView",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": "FriendBookView",
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "EmoteView",
+    "BinData": {
+      "field_0": "EmoteView",
+      "field_1": 1,
+      "field_2": "EmoteView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "LifeMainView",
+    "BinData": {
+      "field_0": "LifeMainView",
+      "field_2": "LifeMainView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "RoleSwitchView",
+    "BinData": {
+      "field_0": "RoleSwitchView",
+      "field_2": "RoleSwitchView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "PlayerDetailedInfoView",
+    "BinData": {
+      "field_0": "PlayerDetailedInfoView",
+      "field_2": "PlayerDetailedInfoView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "MailMainView",
+    "BinData": {
+      "field_0": "MailMainView",
+      "field_2": "MailMainView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Recruit",
+    "BinData": {
+      "field_0": "Recruit",
+      "field_2": "RecruitBoardView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Setting_GraphicsSetting",
+    "BinData": {
+      "field_0": "Setting_GraphicsSetting",
+      "field_2": "SettingMainView,1",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Setting_KeyBindingsSetting",
+    "BinData": {
+      "field_0": "Setting_KeyBindingsSetting",
+      "field_2": "SettingMainView,2",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Setting_GamePlaySetting",
+    "BinData": {
+      "field_0": "Setting_GamePlaySetting",
+      "field_2": "SettingMainView,4",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Setting_LanguageSetting",
+    "BinData": {
+      "field_0": "Setting_LanguageSetting",
+      "field_2": "SettingMainView,3",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Setting_OthersSetting",
+    "BinData": {
+      "field_0": "Setting_OthersSetting",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "InventoryView_Roulette",
+    "BinData": {
+      "field_0": "InventoryView_Roulette",
+      "field_1": 1,
+      "field_2": "InventoryView",
+      "field_3": [],
+      "field_4": "BtnPromptDark",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "EmoteView_Roulette",
+    "BinData": {
+      "field_0": "EmoteView_Roulette",
+      "field_1": 1,
+      "field_2": "EmoteView",
+      "field_3": [],
+      "field_4": "BtnPromptDark",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "LevelSyncView",
+    "BinData": {
+      "field_0": "LevelSyncView",
+      "field_2": "LevelSyncView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "TowerClimbEntryView",
+    "BinData": {
+      "field_0": "TowerClimbEntryView",
+      "field_1": 1,
+      "field_2": "TowerClimbEntryView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "AccountPrivacyView",
+    "BinData": {
+      "field_0": "AccountPrivacyView",
+      "field_2": "AccountPrivacyView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "SeasonView",
+    "BinData": {
+      "field_0": "SeasonView",
+      "field_2": "SeasonView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "TeamPopupView",
+    "BinData": {
+      "field_0": "TeamPopupView",
+      "field_1": 1,
+      "field_2": "TeamPopupView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Life_Craft",
+    "BinData": {
+      "field_0": "Life_Craft",
+      "field_2": "LifeMainView,2",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Life_Track",
+    "BinData": {
+      "field_0": "Life_Track",
+      "field_2": "LifeMainView,3",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "GuideWikiMain",
+    "BinData": {
+      "field_0": "GuideWikiMain",
+      "field_1": 1,
+      "field_2": "GuideWikiMain",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "ActivityMainView",
+    "BinData": {
+      "field_0": "ActivityMainView",
+      "field_2": "ActivityMainView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": [
+        "ActivityId"
+      ]
+    }
+  },
+  {
+    "JumpKey": "DamageStatisticsView",
+    "BinData": {
+      "field_0": "DamageStatisticsView",
+      "field_1": 1,
+      "field_2": "DamageStatisticsView",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Life_Order",
+    "BinData": {
+      "field_0": "Life_Order",
+      "field_2": "LifeMainView,0",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "Skill_Ember",
+    "BinData": {
+      "field_0": "Skill_Ember",
+      "field_2": [],
+      "field_3": "RoleSkillView",
+      "field_4": "TogEntry,2",
+      "field_5": [],
+      "field_6": []
+    }
+  },
+  {
+    "JumpKey": "BattlePassShop",
+    "BinData": {
+      "field_0": "BattlePassShop",
+      "field_2": [],
+      "field_3": "SeasonScheduleView",
+      "field_4": "BtnLabelLight",
+      "field_5": [],
+      "field_6": []
+    }
+  }
+]

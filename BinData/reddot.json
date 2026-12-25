@@ -1,0 +1,370 @@
+[
+  {
+    "Name": "Test",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "Test",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "LoginAgainTest",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "LoginAgainTest",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "NextDayTest",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "NextDayTest",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "BattleViewTalent",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "BattleViewTalent",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "BattleViewRoleEquip",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "BattleViewRoleEquip",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "BattleViewRoleSkill",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "BattleViewRoleSkill",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "RedDotMainPanelUiMenu",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "RedDotMainPanelUiMenu",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "MailTable",
+    "RelativeName": "RedDotMainPanelUiMenu",
+    "BinData": {
+      "field_0": "MailTable",
+      "field_1": "RedDotMainPanelUiMenu"
+    }
+  },
+  {
+    "Name": "BottomMenuRoleEquip",
+    "RelativeName": "BattleViewRoleEquip",
+    "BinData": {
+      "field_0": "BottomMenuRoleEquip",
+      "field_1": "BattleViewRoleEquip"
+    }
+  },
+  {
+    "Name": "BottomMenuTalent",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "BottomMenuTalent",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "BottomMenuSkill",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "BottomMenuSkill",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "RoleEquipSlot",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "RoleEquipSlot",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "ShopCategoryTab",
+    "RelativeName": "ShopTab",
+    "BinData": {
+      "field_0": "ShopCategoryTab",
+      "field_1": "ShopTab"
+    }
+  },
+  {
+    "Name": "ShopTab",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "ShopTab",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "BottomMenuInventory",
+    "RelativeName": "MainMenuCommonUse",
+    "BinData": {
+      "field_0": "BottomMenuInventory",
+      "field_1": "MainMenuCommonUse"
+    }
+  },
+  {
+    "Name": "InventoryNewAddition",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "InventoryNewAddition",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "TeamApplicantList",
+    "RelativeName": "TeamTab",
+    "BinData": {
+      "field_0": "TeamApplicantList",
+      "field_1": "TeamTab"
+    }
+  },
+  {
+    "Name": "TeamTab",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "TeamTab",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "MainMenuFirstAggregate",
+    "RelativeName": "RedDotMainPanelUiMenu",
+    "BinData": {
+      "field_0": "MainMenuFirstAggregate",
+      "field_1": "RedDotMainPanelUiMenu"
+    }
+  },
+  {
+    "Name": "MainMenuTowerClimb",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "MainMenuTowerClimb",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "TowerClimbTaskTab",
+    "RelativeName": "TowerClimbEntryReward",
+    "BinData": {
+      "field_0": "TowerClimbTaskTab",
+      "field_1": "TowerClimbEntryReward"
+    }
+  },
+  {
+    "Name": "TowerClimbEntryReward",
+    "RelativeName": "RedDotMenuTowerClimb",
+    "BinData": {
+      "field_0": "TowerClimbEntryReward",
+      "field_1": "RedDotMenuTowerClimb"
+    }
+  },
+  {
+    "Name": "PlayerProfileNewUnlock",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "PlayerProfileNewUnlock",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "PlayerProfileHeadIcon",
+    "RelativeName": "PlayerProfileNewUnlock",
+    "BinData": {
+      "field_0": "PlayerProfileHeadIcon",
+      "field_1": "PlayerProfileNewUnlock"
+    }
+  },
+  {
+    "Name": "PlayerProfileBusinessCard",
+    "RelativeName": "PlayerProfileNewUnlock",
+    "BinData": {
+      "field_0": "PlayerProfileBusinessCard",
+      "field_1": "PlayerProfileNewUnlock"
+    }
+  },
+  {
+    "Name": "PlayerProfileTitle",
+    "RelativeName": "PlayerProfileNewUnlock",
+    "BinData": {
+      "field_0": "PlayerProfileTitle",
+      "field_1": "PlayerProfileNewUnlock"
+    }
+  },
+  {
+    "Name": "PlayerProfileScene",
+    "RelativeName": "PlayerProfileNewUnlock",
+    "BinData": {
+      "field_0": "PlayerProfileScene",
+      "field_1": "PlayerProfileNewUnlock"
+    }
+  },
+  {
+    "Name": "PlayerProfileSceneRole",
+    "RelativeName": "PlayerProfileScene",
+    "BinData": {
+      "field_0": "PlayerProfileSceneRole",
+      "field_1": "PlayerProfileScene"
+    }
+  },
+  {
+    "Name": "PlayerProfileSceneEnvironment",
+    "RelativeName": "PlayerProfileScene",
+    "BinData": {
+      "field_0": "PlayerProfileSceneEnvironment",
+      "field_1": "PlayerProfileScene"
+    }
+  },
+  {
+    "Name": "PlayerProfileSceneAction",
+    "RelativeName": "PlayerProfileScene",
+    "BinData": {
+      "field_0": "PlayerProfileSceneAction",
+      "field_1": "PlayerProfileScene"
+    }
+  },
+  {
+    "Name": "LifeOrder",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "LifeOrder",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "GuideWiki",
+    "RelativeName": "RedDotMainPanelUiMenu",
+    "BinData": {
+      "field_0": "GuideWiki",
+      "field_1": "RedDotMainPanelUiMenu"
+    }
+  },
+  {
+    "Name": "GuideWikiCategory",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "GuideWikiCategory",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "GuideWikiEntry",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "GuideWikiEntry",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "QuestRunning",
+    "RelativeName": "MainMenuFirstAggregate",
+    "BinData": {
+      "field_0": "QuestRunning",
+      "field_1": "MainMenuFirstAggregate"
+    }
+  },
+  {
+    "Name": "QuestRunningEntry",
+    "RelativeName": "",
+    "BinData": {
+      "field_0": "QuestRunningEntry",
+      "field_1": []
+    }
+  },
+  {
+    "Name": "EquipOperationEntry",
+    "RelativeName": "BottomMenuRoleEquip",
+    "BinData": {
+      "field_0": "EquipOperationEntry",
+      "field_1": "BottomMenuRoleEquip"
+    }
+  },
+  {
+    "Name": "EquipOperationUpgrade",
+    "RelativeName": "EquipOperationEntry",
+    "BinData": {
+      "field_0": "EquipOperationUpgrade",
+      "field_1": "EquipOperationEntry"
+    }
+  },
+  {
+    "Name": "EquipOperationSocket",
+    "RelativeName": "EquipOperationEntry",
+    "BinData": {
+      "field_0": "EquipOperationSocket",
+      "field_1": "EquipOperationEntry"
+    }
+  },
+  {
+    "Name": "EquipOperationEnchant",
+    "RelativeName": "EquipOperationEntry",
+    "BinData": {
+      "field_0": "EquipOperationEnchant",
+      "field_1": "EquipOperationEntry"
+    }
+  },
+  {
+    "Name": "EquipOperationAspect",
+    "RelativeName": "EquipOperationEntry",
+    "BinData": {
+      "field_0": "EquipOperationAspect",
+      "field_1": "EquipOperationEntry"
+    }
+  },
+  {
+    "Name": "EquipOperationUpgradeSlot",
+    "RelativeName": "EquipOperationUpgrade",
+    "BinData": {
+      "field_0": "EquipOperationUpgradeSlot",
+      "field_1": "EquipOperationUpgrade"
+    }
+  },
+  {
+    "Name": "EquipOperationSocketSlot",
+    "RelativeName": "EquipOperationSocket",
+    "BinData": {
+      "field_0": "EquipOperationSocketSlot",
+      "field_1": "EquipOperationSocket"
+    }
+  },
+  {
+    "Name": "EquipOperationEnchantSlot",
+    "RelativeName": "EquipOperationEnchant",
+    "BinData": {
+      "field_0": "EquipOperationEnchantSlot",
+      "field_1": "EquipOperationEnchant"
+    }
+  },
+  {
+    "Name": "EquipOperationAspectSlot",
+    "RelativeName": "EquipOperationAspect",
+    "BinData": {
+      "field_0": "EquipOperationAspectSlot",
+      "field_1": "EquipOperationAspect"
+    }
+  },
+  {
+    "Name": "SeasonBattlePassEntry",
+    "RelativeName": "RedDotMainPanelUiMenu",
+    "BinData": {
+      "field_0": "SeasonBattlePassEntry",
+      "field_1": "RedDotMainPanelUiMenu"
+    }
+  }
+]

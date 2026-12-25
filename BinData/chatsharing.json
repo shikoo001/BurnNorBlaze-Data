@@ -1,0 +1,115 @@
+[
+  {
+    "ShareType": 0,
+    "BinData": {
+      "field_1": [
+        0,
+        1,
+        3,
+        6,
+        5
+      ],
+      "field_2": [],
+      "field_3": 1,
+      "field_4": "Share_Title_Item",
+      "field_5": [],
+      "field_6": "Share_Desc_Template_Item",
+      "field_7": "Share_Summary_Item"
+    }
+  },
+  {
+    "ShareType": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [
+        0,
+        1,
+        3,
+        6,
+        5
+      ],
+      "field_2": [],
+      "field_3": 1,
+      "field_4": "Share_Title_Damage",
+      "field_5": [],
+      "field_6": "Share_Desc_Template_Damage",
+      "field_7": "Share_Summary_Damage"
+    }
+  },
+  {
+    "ShareType": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [
+        0,
+        1,
+        3,
+        6,
+        5
+      ],
+      "field_2": [],
+      "field_3": 1,
+      "field_4": "Share_Title_MarkPoint",
+      "field_5": [],
+      "field_6": "Share_Desc_Template_MarkPoint",
+      "field_7": "Share_Summary_MarkPoint"
+    }
+  },
+  {
+    "ShareType": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": [
+        0,
+        1,
+        3,
+        6,
+        5
+      ],
+      "field_2": [],
+      "field_3": 1,
+      "field_4": "Share_Title_CustomMapMark",
+      "field_5": [],
+      "field_6": "Share_Desc_Template_CustomMapMark",
+      "field_7": "Share_Summary_CustomMapMark"
+    }
+  },
+  {
+    "ShareType": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": [
+        0,
+        1,
+        3,
+        6,
+        5
+      ],
+      "field_2": [],
+      "field_3": 1,
+      "field_4": "Share_Title_PlayerPosition",
+      "field_5": [],
+      "field_6": "Share_Desc_Template_PlayerPosition",
+      "field_7": "Share_Summary_PlayerPosition"
+    }
+  },
+  {
+    "ShareType": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": [
+        0,
+        1,
+        3,
+        6,
+        5
+      ],
+      "field_2": [],
+      "field_3": 1,
+      "field_4": "Share_Title_Recruit",
+      "field_5": [],
+      "field_6": "Share_Desc_Template_Recruit",
+      "field_7": "Share_Summary_Recruit"
+    }
+  }
+]

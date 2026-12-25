@@ -1,0 +1,2445 @@
+[
+  {
+    "LevelPlayId": 513000087,
+    "BinData": {
+      "field_0": 513000087,
+      "field_1": "[{\"Name\":\"流程进度记录变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01中控台A交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01中控台A交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01中控台B交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01中控台B交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_烈拳爆徒生成控制标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_烈拳爆徒登场控制标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_烈拳爆徒表演控制标记\"},{\"Name\":\"存档01_阅读物01交互控制标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_阅读物01控制标记\"},{\"Name\":\"存档01_阅读物02交互控制标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000089,
+    "BinData": {
+      "field_0": 513000089,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000091,
+    "BinData": {
+      "field_0": 513000091,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000093,
+    "BinData": {
+      "field_0": 513000093,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000334,
+    "BinData": {
+      "field_0": 513000334,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000094,
+    "BinData": {
+      "field_0": 513000094,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档03流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档0203爆徒行为加载判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档0203爆徒行为控制加载判断变量\"},{\"Name\":\"存档04流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档06流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"卡尔科移动控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"卡尔科移动完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档07流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000216,
+    "BinData": {
+      "field_0": 513000216,
+      "field_1": "[{\"Name\":\"流程完成判断参数\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000218,
+    "BinData": {
+      "field_0": 513000218,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000220,
+    "BinData": {
+      "field_0": 513000220,
+      "field_1": "[{\"Name\":\"流程分流控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000222,
+    "BinData": {
+      "field_0": 513000222,
+      "field_1": "[{\"Name\":\"烈拳爆徒登场完毕\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000224,
+    "BinData": {
+      "field_0": 513000224,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000226,
+    "BinData": {
+      "field_0": 513000226,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000228,
+    "BinData": {
+      "field_0": 513000228,
+      "field_1": "[{\"Name\":\"卡尔科交流开关变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"卡尔科交流完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000230,
+    "BinData": {
+      "field_0": 513000230,
+      "field_1": "[{\"Name\":\"卡尔科交流开关变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"卡尔科交流完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000232,
+    "BinData": {
+      "field_0": 513000232,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000236,
+    "BinData": {
+      "field_0": 513000236,
+      "field_1": "[{\"Name\":\"卡尔科交流开关变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"卡尔科交流完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"篝火交互开关变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"篝火交互完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 544000001,
+    "BinData": {
+      "field_0": 544000001,
+      "field_1": "[{\"Name\":\"流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"敌人清除标识变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"占领圈内玩家数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"玩家数量\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 544000020,
+    "BinData": {
+      "field_0": 544000020,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000000,
+    "BinData": {
+      "field_0": 544000000,
+      "field_1": "[{\"Name\":\"流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"C号兵营敌人清除标识变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 544004000,
+    "BinData": {
+      "field_0": 544004000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544004001,
+    "BinData": {
+      "field_0": 544004001,
+      "field_1": "[{\"Name\":\"大锤对话轮播\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 544004024,
+    "BinData": {
+      "field_0": 544004024,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544004028,
+    "BinData": {
+      "field_0": 544004028,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000017,
+    "BinData": {
+      "field_0": 544000017,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000019,
+    "BinData": {
+      "field_0": 544000019,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000012,
+    "BinData": {
+      "field_0": 544000012,
+      "field_1": "[{\"Name\":\"废船完成\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 544000002,
+    "BinData": {
+      "field_0": 544000002,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000008,
+    "BinData": {
+      "field_0": 544000008,
+      "field_1": "[{\"Name\":\"桥梁据点1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"战斗结束\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 544000010,
+    "BinData": {
+      "field_0": 544000010,
+      "field_1": "[{\"Name\":\"桥梁据点2\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 544000014,
+    "BinData": {
+      "field_0": 544000014,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000016,
+    "BinData": {
+      "field_0": 544000016,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544000013,
+    "BinData": {
+      "field_0": 544000013,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544004005,
+    "BinData": {
+      "field_0": 544004005,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000068,
+    "BinData": {
+      "field_0": 501000068,
+      "field_1": "[{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000070,
+    "BinData": {
+      "field_0": 501000070,
+      "field_1": "[{\"Name\":\"机制开关\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 114000000,
+    "BinData": {
+      "field_0": 114000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 114000001,
+    "BinData": {
+      "field_0": 114000001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 114000002,
+    "BinData": {
+      "field_0": 114000002,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 114000007,
+    "BinData": {
+      "field_0": 114000007,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 114000008,
+    "BinData": {
+      "field_0": 114000008,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000002,
+    "BinData": {
+      "field_0": 527000002,
+      "field_1": "[{\"Name\":\"炸弹投掷数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"炸弹投掷数量\"},{\"Name\":\"警报器数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"警报器数量\"},{\"Name\":\"击败典狱长\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"击败典狱长\"},{\"Name\":\"击败爆烈大哥\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"击败爆烈大哥\"},{\"Name\":\"副本ID\",\"Type\":\"Int\",\"Value\":40100108,\"Access\":1,\"OldName\":\"副本ID\",\"IsIgnoreOnRollBack\":true}]"
+    }
+  },
+  {
+    "LevelPlayId": 527000020,
+    "BinData": {
+      "field_0": 527000020,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000022,
+    "BinData": {
+      "field_0": 527000022,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000008,
+    "BinData": {
+      "field_0": 527000008,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000010,
+    "BinData": {
+      "field_0": 527000010,
+      "field_1": "[{\"Name\":\"IsVideoPlayer\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"IsVideoPlayer\",\"IsIgnoreOnRollBack\":true}]"
+    }
+  },
+  {
+    "LevelPlayId": 527000012,
+    "BinData": {
+      "field_0": 527000012,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000005,
+    "BinData": {
+      "field_0": 527000005,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000000,
+    "BinData": {
+      "field_0": 527000000,
+      "field_1": "[{\"Name\":\"破坏供能装置\",\"Type\":\"Int\",\"Value\":0,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 527000001,
+    "BinData": {
+      "field_0": 527000001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000041,
+    "BinData": {
+      "field_0": 507000041,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000043,
+    "BinData": {
+      "field_0": 507000043,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000024,
+    "BinData": {
+      "field_0": 507000024,
+      "field_1": "[{\"Name\":\"巴斯蒂洛阶段数\",\"Type\":\"Int\",\"Value\":1,\"Access\":1,\"OldName\":\"巴斯蒂洛阶段数\"},{\"Name\":\"炸弹指挥塔状态判断变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":0,\"OldName\":\"炸弹指挥塔状态判断变量\",\"IsIgnoreOnRollBack\":true}]"
+    }
+  },
+  {
+    "LevelPlayId": 507000040,
+    "BinData": {
+      "field_0": 507000040,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000049,
+    "BinData": {
+      "field_0": 507000049,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000051,
+    "BinData": {
+      "field_0": 507000051,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000014,
+    "BinData": {
+      "field_0": 507000014,
+      "field_1": "[{\"Name\":\"1\",\"Type\":\"Int\",\"Value\":180,\"Access\":1},{\"Name\":\"2\",\"Type\":\"Int\",\"Value\":200,\"Access\":1},{\"Name\":\"3\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"追踪UI显示\",\"Type\":\"Int\",\"Value\":1,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000088,
+    "BinData": {
+      "field_0": 501000088,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"关卡流程计数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡流程计数\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000090,
+    "BinData": {
+      "field_0": 501000090,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000092,
+    "BinData": {
+      "field_0": 501000092,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000094,
+    "BinData": {
+      "field_0": 501000094,
+      "field_1": "[{\"Name\":\"防御成功次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"闪避成功\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000096,
+    "BinData": {
+      "field_0": 501000096,
+      "field_1": "[{\"Name\":\"释放时间点\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000098,
+    "BinData": {
+      "field_0": 501000098,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000100,
+    "BinData": {
+      "field_0": 501000100,
+      "field_1": "[{\"Name\":\"成功让敌人瘫痪\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"敌人的破招次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"破招教学时停引导\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000102,
+    "BinData": {
+      "field_0": 501000102,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000104,
+    "BinData": {
+      "field_0": 501000104,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"关卡流程计数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡流程计数\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000106,
+    "BinData": {
+      "field_0": 501000106,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000108,
+    "BinData": {
+      "field_0": 501000108,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000110,
+    "BinData": {
+      "field_0": 501000110,
+      "field_1": "[{\"Name\":\"闪避成功\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"防御成功次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000112,
+    "BinData": {
+      "field_0": 501000112,
+      "field_1": "[{\"Name\":\"弹药填充完毕\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000118,
+    "BinData": {
+      "field_0": 501000118,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000114,
+    "BinData": {
+      "field_0": 501000114,
+      "field_1": "[{\"Name\":\"成功让敌人瘫痪\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"敌人的破招次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"破招教学时停引导\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000116,
+    "BinData": {
+      "field_0": 501000116,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000120,
+    "BinData": {
+      "field_0": 501000120,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"关卡流程计数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡流程计数\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000122,
+    "BinData": {
+      "field_0": 501000122,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000124,
+    "BinData": {
+      "field_0": 501000124,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000126,
+    "BinData": {
+      "field_0": 501000126,
+      "field_1": "[{\"Name\":\"防御成功次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"闪避成功\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000128,
+    "BinData": {
+      "field_0": 501000128,
+      "field_1": "[{\"Name\":\"获取能量结晶\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"爆发时机\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"爆发隐喻\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000130,
+    "BinData": {
+      "field_0": 501000130,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000132,
+    "BinData": {
+      "field_0": 501000132,
+      "field_1": "[{\"Name\":\"敌人的破招次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"敌人破招次数\"},{\"Name\":\"成功让敌人瘫痪\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招教学时停引导\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000134,
+    "BinData": {
+      "field_0": 501000134,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000136,
+    "BinData": {
+      "field_0": 501000136,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"关卡流程计数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000138,
+    "BinData": {
+      "field_0": 501000138,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000140,
+    "BinData": {
+      "field_0": 501000140,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000142,
+    "BinData": {
+      "field_0": 501000142,
+      "field_1": "[{\"Name\":\"防御成功次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"闪避成功\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000144,
+    "BinData": {
+      "field_0": 501000144,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000146,
+    "BinData": {
+      "field_0": 501000146,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000148,
+    "BinData": {
+      "field_0": 501000148,
+      "field_1": "[{\"Name\":\"成功让敌人瘫痪\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"敌人的破招次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招教学时停引导\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000150,
+    "BinData": {
+      "field_0": 501000150,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 540000000,
+    "BinData": {
+      "field_0": 540000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 540000001,
+    "BinData": {
+      "field_0": 540000001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 540000005,
+    "BinData": {
+      "field_0": 540000005,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 540000008,
+    "BinData": {
+      "field_0": 540000008,
+      "field_1": "[{\"Name\":\"JumpOver\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 540004000,
+    "BinData": {
+      "field_0": 540004000,
+      "field_1": "[{\"Name\":\"InSnow\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"HasFire\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Always\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"NearFire\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Door1\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"FireHole\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 540004001,
+    "BinData": {
+      "field_0": 540004001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 540000007,
+    "BinData": {
+      "field_0": 540000007,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 506000001,
+    "BinData": {
+      "field_0": 506000001,
+      "field_1": "[{\"Name\":\"行为树触发判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 506000003,
+    "BinData": {
+      "field_0": 506000003,
+      "field_1": "[{\"Name\":\"行为树触发判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 506000009,
+    "BinData": {
+      "field_0": 506000009,
+      "field_1": "[{\"Name\":\"行为树触发判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 506000011,
+    "BinData": {
+      "field_0": 506000011,
+      "field_1": "[{\"Name\":\"行为树触发判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 506000013,
+    "BinData": {
+      "field_0": 506000013,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 138001000,
+    "BinData": {
+      "field_0": 138001000,
+      "field_1": "[{\"Name\":\"炸弹投掷数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"炸弹投掷数量\"},{\"Name\":\"警报器数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"警报器数量\"},{\"Name\":\"击败典狱长\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"击败典狱长\"},{\"Name\":\"击败爆烈大哥\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"击败爆烈大哥\"},{\"Name\":\"副本ID\",\"Type\":\"Int\",\"Value\":8888,\"Access\":1,\"OldName\":\"副本ID\",\"IsIgnoreOnRollBack\":true}]"
+    }
+  },
+  {
+    "LevelPlayId": 138001001,
+    "BinData": {
+      "field_0": 138001001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 138001002,
+    "BinData": {
+      "field_0": 138001002,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 138001003,
+    "BinData": {
+      "field_0": 138001003,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 138001004,
+    "BinData": {
+      "field_0": 138001004,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000066,
+    "BinData": {
+      "field_0": 501000066,
+      "field_1": "[{\"Name\":\"玩家是否移动\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000067,
+    "BinData": {
+      "field_0": 501000067,
+      "field_1": "[{\"Name\":\"当前玩法序列\",\"Type\":\"Int\",\"Value\":0,\"Access\":0},{\"Name\":\"当前流程内容\",\"Type\":\"Int\",\"Value\":0,\"Access\":0},{\"Name\":\"流程变化开关\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":0},{\"Name\":\"玩法开启机关\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000071,
+    "BinData": {
+      "field_0": 501000071,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 531000002,
+    "BinData": {
+      "field_0": 531000002,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 523000032,
+    "BinData": {
+      "field_0": 523000032,
+      "field_1": "[{\"Name\":\"Var\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0,\"OldName\":\"Var\"},{\"Name\":\"Gate02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Tutorial02Done\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Tutorial03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Gate03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Bubble01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"GroundD1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Bubble02wave3\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Guider\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"guide \"},{\"Name\":\"Cut\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"view1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"killenemy\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"LunaOngoing\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"IsTalked\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"LunaEnd\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000042,
+    "BinData": {
+      "field_0": 523000042,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000044,
+    "BinData": {
+      "field_0": 523000044,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000046,
+    "BinData": {
+      "field_0": 523000046,
+      "field_1": "[{\"Name\":\"LimitJoining\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Join\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000048,
+    "BinData": {
+      "field_0": 523000048,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 523000000,
+    "BinData": {
+      "field_0": 523000000,
+      "field_1": "[{\"Name\":\"BTLevelWild\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"BTLevelEntity\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"BTInteractTimes\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"BTChild\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"BTBTChild\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000017,
+    "BinData": {
+      "field_0": 523000017,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 523000021,
+    "BinData": {
+      "field_0": 523000021,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 523000022,
+    "BinData": {
+      "field_0": 523000022,
+      "field_1": "[{\"Name\":\"Mfalse\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000023,
+    "BinData": {
+      "field_0": 523000023,
+      "field_1": "[{\"Name\":\"IsCompleted\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000030,
+    "BinData": {
+      "field_0": 523000030,
+      "field_1": "[{\"Name\":\"reset\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000052,
+    "BinData": {
+      "field_0": 523000052,
+      "field_1": "[{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"PlayD2\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"reset\"},{\"Name\":\"Skill01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value2\"},{\"Name\":\"Skill02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 523000056,
+    "BinData": {
+      "field_0": 523000056,
+      "field_1": "[{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 506000000,
+    "BinData": {
+      "field_0": 506000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000098,
+    "BinData": {
+      "field_0": 513000098,
+      "field_1": "[{\"Name\":\"麦克斯1阶段轰炸占用开关\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词开启变量\",\"Type\":\"Int\",\"Value\":1,\"Access\":1,\"OldName\":\"麦克斯台词开启变量\"},{\"Name\":\"A号营地流程完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"A号营地流程完成判断变量\"},{\"Name\":\"B号营地流程完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"B号营地流程完成判断变量\"},{\"Name\":\"C号营地流程完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"C号营地流程完成判断变量\"},{\"Name\":\"讨伐麦克斯完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"讨伐麦克斯完成判断变量\"},{\"Name\":\"地下区域流程完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"地下区域流程完成判断变量\"},{\"Name\":\"巴斯蒂洛阶段数\",\"Type\":\"Int\",\"Value\":1,\"Access\":1,\"OldName\":\"巴斯蒂洛阶段数\"},{\"Name\":\"进入导弹发射区流程完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"进入导弹发射区流程完成判断变量\"},{\"Name\":\"投兵区域据点支线流程完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"投兵区域据点支线流程完成判断变量\"},{\"Name\":\"前往大爆炎号流程控制完成判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"前往大爆炎号流程控制完成判断变量\"},{\"Name\":\"麦克斯平台切换判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"平台切换判断变量\"},{\"Name\":\"A号兵营敌人清除标识变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"B号兵营敌人清除标识变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"C号兵营敌人清除标识变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"B号兵营敌人清除标识变量1\"},{\"Name\":\"Max出场动画\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Max出场动画\",\"IsIgnoreOnRollBack\":true},{\"Name\":\"副本ID\",\"Type\":\"Int\",\"Value\":20100203,\"Access\":1,\"OldName\":\"副本ID\",\"IsIgnoreOnRollBack\":true}]"
+    }
+  },
+  {
+    "LevelPlayId": 527000018,
+    "BinData": {
+      "field_0": 527000018,
+      "field_1": "[{\"Name\":\"D区地下流程后半\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"D区地下流程\"},{\"Name\":\"导弹发射流程\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"大爆炎号流程\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"投兵区据点\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"D区地表流程1\"},{\"Name\":\"巴斯蒂洛阶段计数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"巴斯蒂洛阶段\"},{\"Name\":\"副本ID\",\"Type\":\"Int\",\"Value\":20100303,\"Access\":1,\"OldName\":\"副本ID\",\"IsIgnoreOnRollBack\":true},{\"Name\":\"D区地下流程前半\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"D区第一段火焰管道完成\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000116,
+    "BinData": {
+      "field_0": 513000116,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000124,
+    "BinData": {
+      "field_0": 513000124,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000100,
+    "BinData": {
+      "field_0": 513000100,
+      "field_1": "[{\"Name\":\"流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"A号兵营敌人清除标识变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"大锤对话轮播\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000154,
+    "BinData": {
+      "field_0": 513000154,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000156,
+    "BinData": {
+      "field_0": 513000156,
+      "field_1": "[{\"Name\":\"流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"超级导弹剧情议论控制变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000180,
+    "BinData": {
+      "field_0": 513000180,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000172,
+    "BinData": {
+      "field_0": 513000172,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000102,
+    "BinData": {
+      "field_0": 513000102,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"轰炸权重变量A\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000106,
+    "BinData": {
+      "field_0": 513000106,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000110,
+    "BinData": {
+      "field_0": 513000110,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"轰炸循环切换变量\",\"Type\":\"Int\",\"Value\":1,\"Access\":1,\"OldName\":\"轰炸循环切换变量\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000112,
+    "BinData": {
+      "field_0": 513000112,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000118,
+    "BinData": {
+      "field_0": 513000118,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000120,
+    "BinData": {
+      "field_0": 513000120,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000126,
+    "BinData": {
+      "field_0": 513000126,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000128,
+    "BinData": {
+      "field_0": 513000128,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"轰炸占用判断标识本地\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000132,
+    "BinData": {
+      "field_0": 513000132,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000134,
+    "BinData": {
+      "field_0": 513000134,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000136,
+    "BinData": {
+      "field_0": 513000136,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000142,
+    "BinData": {
+      "field_0": 513000142,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000144,
+    "BinData": {
+      "field_0": 513000144,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000150,
+    "BinData": {
+      "field_0": 513000150,
+      "field_1": "[{\"Name\":\"轰炸路径控制变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"循环终止判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"麦克斯台词随机变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"本地轰炸占用判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000152,
+    "BinData": {
+      "field_0": 513000152,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000162,
+    "BinData": {
+      "field_0": 513000162,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000168,
+    "BinData": {
+      "field_0": 513000168,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000170,
+    "BinData": {
+      "field_0": 513000170,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000174,
+    "BinData": {
+      "field_0": 513000174,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000176,
+    "BinData": {
+      "field_0": 513000176,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000178,
+    "BinData": {
+      "field_0": 513000178,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000182,
+    "BinData": {
+      "field_0": 513000182,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000186,
+    "BinData": {
+      "field_0": 513000186,
+      "field_1": "[{\"Name\":\"投兵区域据点清楚判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000188,
+    "BinData": {
+      "field_0": 513000188,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000190,
+    "BinData": {
+      "field_0": 513000190,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000194,
+    "BinData": {
+      "field_0": 513000194,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000200,
+    "BinData": {
+      "field_0": 513000200,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000204,
+    "BinData": {
+      "field_0": 513000204,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000206,
+    "BinData": {
+      "field_0": 513000206,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000208,
+    "BinData": {
+      "field_0": 513000208,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000212,
+    "BinData": {
+      "field_0": 513000212,
+      "field_1": "[{\"Name\":\"A号大炮交互判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"A号大炮交互判断\"},{\"Name\":\"B号大炮交互判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"A号大炮交互判断变量\"},{\"Name\":\"C号大炮交互判断变量\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000035,
+    "BinData": {
+      "field_0": 513000035,
+      "field_1": "[{\"Name\":\"流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"流程进度变量\",\"IsSave\":false}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000214,
+    "BinData": {
+      "field_0": 513000214,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 510000075,
+    "BinData": {
+      "field_0": 510000075,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 510000087,
+    "BinData": {
+      "field_0": 510000087,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 510000089,
+    "BinData": {
+      "field_0": 510000089,
+      "field_1": "[{\"Name\":\"Endless\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 100000004,
+    "BinData": {
+      "field_0": 100000004,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 554000000,
+    "BinData": {
+      "field_0": 554000000,
+      "field_1": "[{\"Name\":\"第一波怪是否死亡\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0,\"OldName\":\"Value1\"},{\"Name\":\"第二波怪是否死亡\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0,\"OldName\":\"第二波怪是否死亡\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 554000001,
+    "BinData": {
+      "field_0": 554000001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000000,
+    "BinData": {
+      "field_0": 501000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000010,
+    "BinData": {
+      "field_0": 501000010,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000027,
+    "BinData": {
+      "field_0": 501000027,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000029,
+    "BinData": {
+      "field_0": 501000029,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000031,
+    "BinData": {
+      "field_0": 501000031,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000035,
+    "BinData": {
+      "field_0": 501000035,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000033,
+    "BinData": {
+      "field_0": 501000033,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000041,
+    "BinData": {
+      "field_0": 501000041,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000043,
+    "BinData": {
+      "field_0": 501000043,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 510000085,
+    "BinData": {
+      "field_0": 510000085,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000073,
+    "BinData": {
+      "field_0": 501000073,
+      "field_1": "[{\"Name\":\"是否使用破招技\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0},{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000075,
+    "BinData": {
+      "field_0": 501000075,
+      "field_1": "[{\"Name\":\"是否使用破招技\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0},{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"是否使用破招技1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0},{\"Name\":\"是否使用破招技2\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000077,
+    "BinData": {
+      "field_0": 501000077,
+      "field_1": "[{\"Name\":\"是否使用破招技\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0},{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"是否使用重击\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 501000078,
+    "BinData": {
+      "field_0": 501000078,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000080,
+    "BinData": {
+      "field_0": 501000080,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 501000084,
+    "BinData": {
+      "field_0": 501000084,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 531000000,
+    "BinData": {
+      "field_0": 531000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 138000000,
+    "BinData": {
+      "field_0": 138000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 119000000,
+    "BinData": {
+      "field_0": 119000000,
+      "field_1": "[{\"Name\":\"Done\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"Value2\",\"Type\":\"String\",\"Value\":\"\",\"Access\":1},{\"Name\":\"Value3\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0},{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 119000001,
+    "BinData": {
+      "field_0": 119000001,
+      "field_1": "[{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 119000003,
+    "BinData": {
+      "field_0": 119000003,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 116000000,
+    "BinData": {
+      "field_0": 116000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 552004000,
+    "BinData": {
+      "field_0": 552004000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 553000000,
+    "BinData": {
+      "field_0": 553000000,
+      "field_1": "[{\"Name\":\"第一波怪是否全部死亡\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0,\"OldName\":\"第一波怪是否全部死亡\"},{\"Name\":\"第二波怪是否全部死亡\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":0,\"OldName\":\"第二波怪是否全部死亡\"},{\"Name\":\"Value1\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 507000030,
+    "BinData": {
+      "field_0": 507000030,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000032,
+    "BinData": {
+      "field_0": 507000032,
+      "field_1": "[{\"Name\":\"small_event_1\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Event_1\"},{\"Name\":\"small_event_2\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"small_event_3\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 507000045,
+    "BinData": {
+      "field_0": 507000045,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 507000047,
+    "BinData": {
+      "field_0": 507000047,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 514000000,
+    "BinData": {
+      "field_0": 514000000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000024,
+    "BinData": {
+      "field_0": 527000024,
+      "field_1": "[{\"Name\":\"稀世强者击杀数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"监听MAX讨伐开始\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"\"},{\"Name\":\"监听典狱长讨伐开始\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"监听屠夫讨伐开始\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"监听P40讨伐开始\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"LS初见判断\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"LS初见判断\",\"IsIgnoreOnRollBack\":true},{\"Name\":\"监听P40转阶段开始\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"当前存活玩家数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"战斗次数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"战斗次数\",\"IsIgnoreOnRollBack\":true}]"
+    }
+  },
+  {
+    "LevelPlayId": 527000026,
+    "BinData": {
+      "field_0": 527000026,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000028,
+    "BinData": {
+      "field_0": 527000028,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000030,
+    "BinData": {
+      "field_0": 527000030,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000032,
+    "BinData": {
+      "field_0": 527000032,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544004030,
+    "BinData": {
+      "field_0": 544004030,
+      "field_1": "[{\"Name\":\"幸存玩家\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000020,
+    "BinData": {
+      "field_0": 519000020,
+      "field_1": "[{\"Name\":\"BOSS出生点\",\"Type\":\"Int\",\"Value\":0,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000098,
+    "BinData": {
+      "field_0": 519000098,
+      "field_1": "[{\"Name\":\"怪物波数\",\"Type\":\"Int\",\"Value\":1,\"Access\":0},{\"Name\":\"怪物分布\",\"Type\":\"Int\",\"Value\":0,\"Access\":0},{\"Name\":\"测余数\",\"Type\":\"Int\",\"Value\":0,\"Access\":0}]"
+    }
+  },
+  {
+    "LevelPlayId": 531000001,
+    "BinData": {
+      "field_0": 531000001,
+      "field_1": "[{\"Name\":\"PlayerCount1\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"PlayerCount1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000238,
+    "BinData": {
+      "field_0": 513000238,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_过程触发控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_过程触发完成判断标记A\"},{\"Name\":\"存档01_过程触发完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_过程触发完成判断标记B\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02_女神交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档02_女神交互判断标记\"},{\"Name\":\"存档02_女神交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档03流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档03_女神交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档03_女神交互控制判断标记1\"},{\"Name\":\"存档03_女神交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档02_女神交互完成判断标记1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000248,
+    "BinData": {
+      "field_0": 513000248,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000250,
+    "BinData": {
+      "field_0": 513000250,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000252,
+    "BinData": {
+      "field_0": 513000252,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000240,
+    "BinData": {
+      "field_0": 513000240,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"安全屋残影触发控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"安全屋残影触发控制判断标记\"},{\"Name\":\"安全屋残影触发完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"安全屋残影触发控制判断标记\"},{\"Name\":\"安全屋残影拾取交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"安全屋残影触发控制判断标记\"},{\"Name\":\"安全屋残影拾取交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"安全屋残影触发中标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"潜望镜_注视点控制判断标记\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"卡尔科交互触发控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"卡尔科触发控制判断标记\"},{\"Name\":\"卡尔科交互触发完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"卡尔科触发完成判断标记\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000254,
+    "BinData": {
+      "field_0": 513000254,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000260,
+    "BinData": {
+      "field_0": 513000260,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000256,
+    "BinData": {
+      "field_0": 513000256,
+      "field_1": "[{\"Name\":\"交互基数变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000258,
+    "BinData": {
+      "field_0": 513000258,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000246,
+    "BinData": {
+      "field_0": 513000246,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档03流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档06流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档07流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档08流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档0流程完成判断标识\"},{\"Name\":\"存档01入口残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档01入口残影交互控制判断标记\"},{\"Name\":\"存档01拐角残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01拐角残影交互控制判断标记\"},{\"Name\":\"存档01电梯残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档01电梯残影交互控制判断标记\"},{\"Name\":\"存档02矿洞残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档02矿洞残影交互控制判断标记\"},{\"Name\":\"存档02深坑残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02闸门残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档02闸门残影交互控制判断标记\"},{\"Name\":\"存档03物流残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档03物流残影交互控制判断标记\"},{\"Name\":\"存档03焰气管道交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档03焰气管道交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04交互统控判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档04_交互统控判断标记\"},{\"Name\":\"存档04蓝控A交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档04蓝中控交互控制判断标记\"},{\"Name\":\"存档04蓝控B交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04蓝控B交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04拉杆交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档04人偶交互控制判断标记\"},{\"Name\":\"存档04拉杆交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04蓝控残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04角落残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04钥匙残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04蓝钥获取交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04蓝钥获取交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04密码解锁完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05飞门残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05卷帘门A交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05卷帘门A交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05阅读物交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档05阅读物交互完成判断标记\"},{\"Name\":\"存档06黄控A交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档05黄控A交互控制判断标记\"},{\"Name\":\"存档06黄控B交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档06黄控B交互完成判断标记\"},{\"Name\":\"存档06黄控B交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档06强风残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档06强风残影交互控制判断标记\"},{\"Name\":\"存档06黄钥残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档06黄钥残影交互控制判断标记\"},{\"Name\":\"存档06交互统控判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档06黄钥获取交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档06黄钥获取交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档08请柬获取交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档08请柬获取交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档09请柬获取交互完成判断标记\"},{\"Name\":\"存档03物流残影交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档05飞门残影交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000268,
+    "BinData": {
+      "field_0": 513000268,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000270,
+    "BinData": {
+      "field_0": 513000270,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000272,
+    "BinData": {
+      "field_0": 513000272,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000274,
+    "BinData": {
+      "field_0": 513000274,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000276,
+    "BinData": {
+      "field_0": 513000276,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000278,
+    "BinData": {
+      "field_0": 513000278,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000280,
+    "BinData": {
+      "field_0": 513000280,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000282,
+    "BinData": {
+      "field_0": 513000282,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000284,
+    "BinData": {
+      "field_0": 513000284,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000286,
+    "BinData": {
+      "field_0": 513000286,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000288,
+    "BinData": {
+      "field_0": 513000288,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000290,
+    "BinData": {
+      "field_0": 513000290,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000292,
+    "BinData": {
+      "field_0": 513000292,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000294,
+    "BinData": {
+      "field_0": 513000294,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000296,
+    "BinData": {
+      "field_0": 513000296,
+      "field_1": "[{\"Name\":\"存档04密码1层输入判断标记\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04密码2层输入判断标记\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"存档04密码2层输入判断标记1\"},{\"Name\":\"存档04密码3层输入判断标记\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"存档04密码3层输入判断标记1\"},{\"Name\":\"存档04密码检测流程通知判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"密码检测流程通知判断标记\"},{\"Name\":\"存档04蓝控1层交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04蓝控2层交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档04蓝控3层交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000298,
+    "BinData": {
+      "field_0": 513000298,
+      "field_1": "[{\"Name\":\"存档05空道残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档05空道残影交互控制判断标记\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000300,
+    "BinData": {
+      "field_0": 513000300,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000302,
+    "BinData": {
+      "field_0": 513000302,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000304,
+    "BinData": {
+      "field_0": 513000304,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000306,
+    "BinData": {
+      "field_0": 513000306,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000308,
+    "BinData": {
+      "field_0": 513000308,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000310,
+    "BinData": {
+      "field_0": 513000310,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000312,
+    "BinData": {
+      "field_0": 513000312,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000314,
+    "BinData": {
+      "field_0": 513000314,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000262,
+    "BinData": {
+      "field_0": 513000262,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":false},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01入口残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档01入口残影交互控制判断标记\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000316,
+    "BinData": {
+      "field_0": 513000316,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000318,
+    "BinData": {
+      "field_0": 513000318,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000320,
+    "BinData": {
+      "field_0": 513000320,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000328,
+    "BinData": {
+      "field_0": 513000328,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"任务流程进度变量\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01女神呼唤交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01女神呼呼交互控制判断标记\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000330,
+    "BinData": {
+      "field_0": 513000330,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000332,
+    "BinData": {
+      "field_0": 513000332,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000336,
+    "BinData": {
+      "field_0": 513000336,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01入口残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档01入口残影交互控制判断标记\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000342,
+    "BinData": {
+      "field_0": 513000342,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000348,
+    "BinData": {
+      "field_0": 513000348,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000346,
+    "BinData": {
+      "field_0": 513000346,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000264,
+    "BinData": {
+      "field_0": 513000264,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000266,
+    "BinData": {
+      "field_0": 513000266,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01入口残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1,\"OldName\":\"存档01入口残影交互控制判断标记\"},{\"Name\":\"存档01入口残影交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档012号残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档012号残影交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档012号残影交互完成判断标记1\"},{\"Name\":\"存档013号残影交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档012号残影交互控制判断标记1\"},{\"Name\":\"存档013号残影交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档012号残影交互完成判断标记\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000338,
+    "BinData": {
+      "field_0": 513000338,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000324,
+    "BinData": {
+      "field_0": 513000324,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_女神交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_女神交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02_女神交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02_女神交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000340,
+    "BinData": {
+      "field_0": 513000340,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000322,
+    "BinData": {
+      "field_0": 513000322,
+      "field_1": "[{\"Name\":\"任务流程进度变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"任务流程进度变量\",\"IsSave\":true},{\"Name\":\"存档01流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_女神交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档02_女神交互控制判断标记\"},{\"Name\":\"存档01_女神交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02_女神交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02_女神交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_化身交互控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_无化身交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_无名化身交互完成判断标记\"},{\"Name\":\"存档01_罔化身交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_罔理化身交互完成判断标记\"},{\"Name\":\"存档01_薇化身交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_塔化身交互完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档01_化身结束控制判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"存档01_化身结束交互完成判断标记\"},{\"Name\":\"存档01_化身结束完成判断标记\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"存档02流程完成判断标识\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 513000326,
+    "BinData": {
+      "field_0": 513000326,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 513000349,
+    "BinData": {
+      "field_0": 513000349,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000071,
+    "BinData": {
+      "field_0": 519000071,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000011,
+    "BinData": {
+      "field_0": 519000011,
+      "field_1": "[{\"Name\":\"关卡进度\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"倒计时\",\"Type\":\"Int\",\"Value\":600,\"Access\":1},{\"Name\":\"隐藏开关\",\"Type\":\"Int\",\"Value\":1,\"Access\":1},{\"Name\":\"BOSS位置随机\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"精英怪击杀数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"BOSS减伤删除进度\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"BOSS减伤删除上限\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"当前副本Id\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"低级副本Id\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"高级副本Id\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"1\",\"Type\":\"Int\",\"Value\":500,\"Access\":1},{\"Name\":\"2\",\"Type\":\"Int\",\"Value\":500,\"Access\":1},{\"Name\":\"3\",\"Type\":\"Int\",\"Value\":0,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000036,
+    "BinData": {
+      "field_0": 519000036,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000038,
+    "BinData": {
+      "field_0": 519000038,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000040,
+    "BinData": {
+      "field_0": 519000040,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000049,
+    "BinData": {
+      "field_0": 519000049,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000022,
+    "BinData": {
+      "field_0": 519000022,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000024,
+    "BinData": {
+      "field_0": 519000024,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000026,
+    "BinData": {
+      "field_0": 519000026,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000028,
+    "BinData": {
+      "field_0": 519000028,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000030,
+    "BinData": {
+      "field_0": 519000030,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000032,
+    "BinData": {
+      "field_0": 519000032,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000048,
+    "BinData": {
+      "field_0": 519000048,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000051,
+    "BinData": {
+      "field_0": 519000051,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000053,
+    "BinData": {
+      "field_0": 519000053,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000055,
+    "BinData": {
+      "field_0": 519000055,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000069,
+    "BinData": {
+      "field_0": 519000069,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000015,
+    "BinData": {
+      "field_0": 519000015,
+      "field_1": "[{\"Name\":\"关卡进度\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"关卡难度\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"倒计时\",\"Type\":\"Int\",\"Value\":700,\"Access\":1},{\"Name\":\"隐藏开关\",\"Type\":\"Int\",\"Value\":1,\"Access\":1},{\"Name\":\"BOSS位置随机\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"精英怪击杀数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"BOSS减伤删除进度\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"BOSS减伤删除上限\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"1\",\"Type\":\"Int\",\"Value\":800,\"Access\":1},{\"Name\":\"2\",\"Type\":\"Int\",\"Value\":800,\"Access\":1},{\"Name\":\"3\",\"Type\":\"Int\",\"Value\":0,\"Access\":1}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000087,
+    "BinData": {
+      "field_0": 519000087,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000089,
+    "BinData": {
+      "field_0": 519000089,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000091,
+    "BinData": {
+      "field_0": 519000091,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000093,
+    "BinData": {
+      "field_0": 519000093,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000059,
+    "BinData": {
+      "field_0": 519000059,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000067,
+    "BinData": {
+      "field_0": 519000067,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000075,
+    "BinData": {
+      "field_0": 519000075,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000077,
+    "BinData": {
+      "field_0": 519000077,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000079,
+    "BinData": {
+      "field_0": 519000079,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000081,
+    "BinData": {
+      "field_0": 519000081,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000083,
+    "BinData": {
+      "field_0": 519000083,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000085,
+    "BinData": {
+      "field_0": 519000085,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000095,
+    "BinData": {
+      "field_0": 519000095,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000061,
+    "BinData": {
+      "field_0": 519000061,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000063,
+    "BinData": {
+      "field_0": 519000063,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000065,
+    "BinData": {
+      "field_0": 519000065,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000073,
+    "BinData": {
+      "field_0": 519000073,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000105,
+    "BinData": {
+      "field_0": 519000105,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"临时教学\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000107,
+    "BinData": {
+      "field_0": 519000107,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"临时教学\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"清除CD开关\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"恢复数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000109,
+    "BinData": {
+      "field_0": 519000109,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"临时教学\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000111,
+    "BinData": {
+      "field_0": 519000111,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"临时教学\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"终止循环\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000112,
+    "BinData": {
+      "field_0": 519000112,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000114,
+    "BinData": {
+      "field_0": 519000114,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000116,
+    "BinData": {
+      "field_0": 519000116,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000118,
+    "BinData": {
+      "field_0": 519000118,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000119,
+    "BinData": {
+      "field_0": 519000119,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"追击成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定\"},{\"Name\":\"追击倒计时\",\"Type\":\"Int\",\"Value\":10,\"Access\":1,\"OldName\":\"追击倒计时\"},{\"Name\":\"追击按键恢复\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招失败判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"破招成功判定1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000121,
+    "BinData": {
+      "field_0": 519000121,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"恢复数量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"恢复数量\"},{\"Name\":\"倒计时\",\"Type\":\"Int\",\"Value\":15,\"Access\":1,\"OldName\":\"倒计时\"},{\"Name\":\"追击成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定\"},{\"Name\":\"追击倒计时\",\"Type\":\"Int\",\"Value\":10,\"Access\":1,\"OldName\":\"追击倒计时\"},{\"Name\":\"追击按键恢复\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招失败判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"破招成功判定1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000123,
+    "BinData": {
+      "field_0": 519000123,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"无限清除CD\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"无限清除CD\"},{\"Name\":\"追击成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定\"},{\"Name\":\"追击倒计时\",\"Type\":\"Int\",\"Value\":10,\"Access\":1,\"OldName\":\"追击倒计时\"},{\"Name\":\"追击按键恢复\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定1\"},{\"Name\":\"破招失败判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"破招成功判定1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000125,
+    "BinData": {
+      "field_0": 519000125,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"罔理切回双刀判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"无限选择状态\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"追击成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定\"},{\"Name\":\"追击倒计时\",\"Type\":\"Int\",\"Value\":10,\"Access\":1,\"OldName\":\"追击倒计时\"},{\"Name\":\"追击按键恢复\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招失败判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"破招成功判定1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519004000,
+    "BinData": {
+      "field_0": 519004000,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"无限清除CD\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"无限清除CD\"},{\"Name\":\"追击成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定\"},{\"Name\":\"追击倒计时\",\"Type\":\"Int\",\"Value\":10,\"Access\":1,\"OldName\":\"追击倒计时\"},{\"Name\":\"破招成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追击成功判定1\"},{\"Name\":\"破招失败判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"破招成功判定1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000127,
+    "BinData": {
+      "field_0": 519000127,
+      "field_1": "[{\"Name\":\"0ForbidDash\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidJump\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidNAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidHAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidFAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk01\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk02\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk03\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidSAtk04\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"0ForbidUAtk\",\"Type\":\"Boolean\",\"Value\":true,\"Access\":1},{\"Name\":\"0ForbidMAtk\",\"Type\":\"Boolean\",\"Value\":false,\"Access\":1},{\"Name\":\"破招成功判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"破招失败判定\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"破招成功判定1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000131,
+    "BinData": {
+      "field_0": 519000131,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 519000019,
+    "BinData": {
+      "field_0": 519000019,
+      "field_1": "[{\"Name\":\"远程地面激光小怪\",\"Type\":\"Int\",\"Value\":0,\"Access\":1},{\"Name\":\"Buff\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000129,
+    "BinData": {
+      "field_0": 519000129,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 527000033,
+    "BinData": {
+      "field_0": 527000033,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 544004012,
+    "BinData": {
+      "field_0": 544004012,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 553000001,
+    "BinData": {
+      "field_0": 553000001,
+      "field_1": "[{\"Name\":\"PlayerPos\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"PlayerPos\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000000,
+    "BinData": {
+      "field_0": 519000000,
+      "field_1": "[{\"Name\":\"关卡流程变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":0},{\"Name\":\"野外流程所需分数\",\"Type\":\"Int\",\"Value\":140,\"Access\":0},{\"Name\":\"野外流程分数上限\",\"Type\":\"Int\",\"Value\":150,\"Access\":0},{\"Name\":\"野外流程阶段\",\"Type\":\"Int\",\"Value\":0,\"Access\":0},{\"Name\":\"宝箱变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000134,
+    "BinData": {
+      "field_0": 519000134,
+      "field_1": "[{\"Name\":\"追踪选择\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追踪选择\"},{\"Name\":\"追踪间隔\",\"Type\":\"Int\",\"Value\":200,\"Access\":1,\"OldName\":\"追踪间隔\"},{\"Name\":\"追踪计数\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"追踪计数\"},{\"Name\":\"野外流程阶段\",\"Type\":\"Int\",\"Value\":0,\"Access\":0},{\"Name\":\"宝箱变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519000132,
+    "BinData": {
+      "field_0": 519000132,
+      "field_1": "[{\"Name\":\"第1列\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"第一列\"},{\"Name\":\"第2列\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"第一列1\"},{\"Name\":\"第3列\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"第2列1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519004003,
+    "BinData": {
+      "field_0": 519004003,
+      "field_1": "[{\"Name\":\"主语\",\"Type\":\"String\",\"Value\":\"我\",\"Access\":1,\"OldName\":\"主语\"},{\"Name\":\"地点\",\"Type\":\"String\",\"Value\":\"在工位\",\"Access\":1,\"OldName\":\"地点\"},{\"Name\":\"心情\",\"Type\":\"String\",\"Value\":\"愉快地\",\"Access\":1,\"OldName\":\"心情\"},{\"Name\":\"动作\",\"Type\":\"String\",\"Value\":\"玩游戏\",\"Access\":1,\"OldName\":\"动作\"},{\"Name\":\"计数器\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 519004001,
+    "BinData": {
+      "field_0": 519004001,
+      "field_1": "[{\"Name\":\"副本结束\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"},{\"Name\":\"副本Id\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 506004000,
+    "BinData": {
+      "field_0": 506004000,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 506004003,
+    "BinData": {
+      "field_0": 506004003,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000052,
+    "BinData": {
+      "field_0": 526000052,
+      "field_1": "[{\"Name\":\"副本ID变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡判断1\"},{\"Name\":\"关卡判断2\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 526000054,
+    "BinData": {
+      "field_0": 526000054,
+      "field_1": "[{\"Name\":\"副本ID变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡判断1\"},{\"Name\":\"关卡判断2\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 526000000,
+    "BinData": {
+      "field_0": 526000000,
+      "field_1": "[{\"Name\":\"副本ID变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡判断1\"},{\"Name\":\"关卡判断2\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 526000001,
+    "BinData": {
+      "field_0": 526000001,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000003,
+    "BinData": {
+      "field_0": 526000003,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000005,
+    "BinData": {
+      "field_0": 526000005,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000007,
+    "BinData": {
+      "field_0": 526000007,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000009,
+    "BinData": {
+      "field_0": 526000009,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000011,
+    "BinData": {
+      "field_0": 526000011,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000013,
+    "BinData": {
+      "field_0": 526000013,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000015,
+    "BinData": {
+      "field_0": 526000015,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000017,
+    "BinData": {
+      "field_0": 526000017,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000019,
+    "BinData": {
+      "field_0": 526000019,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000021,
+    "BinData": {
+      "field_0": 526000021,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000023,
+    "BinData": {
+      "field_0": 526000023,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000025,
+    "BinData": {
+      "field_0": 526000025,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000027,
+    "BinData": {
+      "field_0": 526000027,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000029,
+    "BinData": {
+      "field_0": 526000029,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000043,
+    "BinData": {
+      "field_0": 526000043,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000045,
+    "BinData": {
+      "field_0": 526000045,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000047,
+    "BinData": {
+      "field_0": 526000047,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000049,
+    "BinData": {
+      "field_0": 526000049,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000051,
+    "BinData": {
+      "field_0": 526000051,
+      "field_1": "[]"
+    }
+  },
+  {
+    "LevelPlayId": 526000058,
+    "BinData": {
+      "field_0": 526000058,
+      "field_1": "[{\"Name\":\"副本ID变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡判断1\"},{\"Name\":\"关卡判断2\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  },
+  {
+    "LevelPlayId": 526000060,
+    "BinData": {
+      "field_0": 526000060,
+      "field_1": "[{\"Name\":\"副本ID变量\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"关卡判断1\"},{\"Name\":\"关卡判断2\",\"Type\":\"Int\",\"Value\":0,\"Access\":1,\"OldName\":\"Value1\"}]"
+    }
+  }
+]

@@ -1,0 +1,949 @@
+[
+  {
+    "ClothId": 6001200102,
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232806,
+      "field_1": 60012001,
+      "field_2": 1012,
+      "field_3": 1,
+      "field_4": 101202,
+      "field_5": 1012000102,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200103,
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232807,
+      "field_1": 60012001,
+      "field_2": 1012,
+      "field_3": 1,
+      "field_4": 10120301,
+      "field_5": 1012000103,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200104,
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232808,
+      "field_1": 60012001,
+      "field_2": 1012,
+      "field_3": 1,
+      "field_4": 10120404,
+      "field_5": 1012000104,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200105,
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232809,
+      "field_1": 60012001,
+      "field_2": 1012,
+      "field_3": 1,
+      "field_4": 101205,
+      "field_5": 1012000105,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200106,
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232810,
+      "field_1": 60012001,
+      "field_2": 1012,
+      "field_3": 1,
+      "field_4": 101206,
+      "field_5": 1012000106,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200107,
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232811,
+      "field_1": 60012001,
+      "field_2": 1012,
+      "field_3": 1,
+      "field_4": 101207,
+      "field_5": 1012000107,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200202,
+    "SuitId": 60012002,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232906,
+      "field_1": 60012002,
+      "field_2": 1012,
+      "field_4": 101202,
+      "field_5": 1012000202,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200203,
+    "SuitId": 60012002,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706232907,
+      "field_1": 60012002,
+      "field_2": 1012,
+      "field_4": 10120301,
+      "field_5": 1012000203,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200302,
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706233006,
+      "field_1": 60012003,
+      "field_2": 1012,
+      "field_4": 101202,
+      "field_5": 1012000302,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200303,
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706233007,
+      "field_1": 60012003,
+      "field_2": 1012,
+      "field_4": 10120301,
+      "field_5": 1012000303,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200304,
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706233008,
+      "field_1": 60012003,
+      "field_2": 1012,
+      "field_4": 10120402,
+      "field_5": 1012000304,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200305,
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706233009,
+      "field_1": 60012003,
+      "field_2": 1012,
+      "field_4": 101205,
+      "field_5": 1012000305,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200306,
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706233010,
+      "field_1": 60012003,
+      "field_2": 1012,
+      "field_4": 101206,
+      "field_5": 1012000306,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001200307,
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1706233011,
+      "field_1": 60012003,
+      "field_2": 1012,
+      "field_4": 101207,
+      "field_5": 1012000307,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300001,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332705,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 101301,
+      "field_5": 1013000001,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300002,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332706,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130201,
+      "field_5": 1013000002,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300003,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332707,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130301,
+      "field_5": 1013000003,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300004,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332708,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130401,
+      "field_5": 1013000004,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300005,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332709,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 101305,
+      "field_5": 1013000005,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300006,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332710,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 101306,
+      "field_5": 1013000006,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300007,
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332711,
+      "field_1": 60013000,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 101307,
+      "field_5": 1013100001,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101300001,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806332705,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_4": 101307,
+      "field_5": 1013100001,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101300002,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806332706,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_4": 101308,
+      "field_5": 1013100002,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300101,
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332805,
+      "field_1": 60013001,
+      "field_2": 1013,
+      "field_4": 101301,
+      "field_5": 1013000101,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300102,
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332806,
+      "field_1": 60013001,
+      "field_2": 1013,
+      "field_4": 10130201,
+      "field_5": 1013000102,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300103,
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332807,
+      "field_1": 60013001,
+      "field_2": 1013,
+      "field_4": 10130301,
+      "field_5": 1013000103,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300104,
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332808,
+      "field_1": 60013001,
+      "field_2": 1013,
+      "field_4": 10130401,
+      "field_5": 1013000104,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300105,
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332809,
+      "field_1": 60013001,
+      "field_2": 1013,
+      "field_4": 101305,
+      "field_5": 1013000105,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300108,
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332812,
+      "field_1": 60013001,
+      "field_2": 1013,
+      "field_4": 101308,
+      "field_5": 1013100002,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399901,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432605,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130201,
+      "field_5": 1013199901,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399902,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432606,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130201,
+      "field_5": 1013199902,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399903,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432607,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130305,
+      "field_5": 1013199903,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399904,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432608,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130301,
+      "field_5": 1013199904,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399905,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432609,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130303,
+      "field_5": 1013199905,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399906,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432610,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130306,
+      "field_5": 1013199906,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399907,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432611,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130302,
+      "field_5": 1013199907,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399908,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432612,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130304,
+      "field_5": 1013199908,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399909,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432613,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130202,
+      "field_5": 1013199909,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101399910,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806432614,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_3": 1,
+      "field_4": 10130401,
+      "field_5": 1013199910,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300202,
+    "SuitId": 60013002,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332906,
+      "field_1": 60013002,
+      "field_2": 1013,
+      "field_4": 10130201,
+      "field_5": 1013199901,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300203,
+    "SuitId": 60013002,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332907,
+      "field_1": 60013002,
+      "field_2": 1013,
+      "field_4": 10130303,
+      "field_5": 1013199905,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001300204,
+    "SuitId": 60013002,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1706332908,
+      "field_1": 60013002,
+      "field_2": 1013,
+      "field_4": 10130401,
+      "field_5": 1013199910,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6101300003,
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1806332707,
+      "field_1": 60013999,
+      "field_2": 1013,
+      "field_4": 101311,
+      "field_5": 1013100003,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400101,
+    "SuitId": 60014001,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432805,
+      "field_1": 60014001,
+      "field_2": 1014,
+      "field_3": 1,
+      "field_4": 101401,
+      "field_5": 1014000101,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400102,
+    "SuitId": 60014001,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432806,
+      "field_1": 60014001,
+      "field_2": 1014,
+      "field_3": 1,
+      "field_4": 101402,
+      "field_5": 1014000102,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400103,
+    "SuitId": 60014001,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432807,
+      "field_1": 60014001,
+      "field_2": 1014,
+      "field_3": 1,
+      "field_4": 101403,
+      "field_5": 1014000103,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400104,
+    "SuitId": 60014001,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432808,
+      "field_1": 60014001,
+      "field_2": 1014,
+      "field_3": 1,
+      "field_4": 101404,
+      "field_5": 1014000104,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400201,
+    "SuitId": 60014002,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432905,
+      "field_1": 60014002,
+      "field_2": 1014,
+      "field_4": 101401,
+      "field_5": 1014000201,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400202,
+    "SuitId": 60014002,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432906,
+      "field_1": 60014002,
+      "field_2": 1014,
+      "field_4": 101402,
+      "field_5": 1014000202,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400203,
+    "SuitId": 60014002,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432907,
+      "field_1": 60014002,
+      "field_2": 1014,
+      "field_4": 101403,
+      "field_5": 1014000203,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001400204,
+    "SuitId": 60014002,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1706432908,
+      "field_1": 60014002,
+      "field_2": 1014,
+      "field_4": 101404,
+      "field_5": 1014000204,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500102,
+    "SuitId": 60015001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532806,
+      "field_1": 60015001,
+      "field_2": 1015,
+      "field_3": 1,
+      "field_4": 101502,
+      "field_5": 1015000102,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500103,
+    "SuitId": 60015001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532807,
+      "field_1": 60015001,
+      "field_2": 1015,
+      "field_3": 1,
+      "field_4": 10150301,
+      "field_5": 1015000103,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500104,
+    "SuitId": 60015001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532808,
+      "field_1": 60015001,
+      "field_2": 1015,
+      "field_3": 1,
+      "field_4": 10150401,
+      "field_5": 1015000104,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500105,
+    "SuitId": 60015001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532809,
+      "field_1": 60015001,
+      "field_2": 1015,
+      "field_3": 1,
+      "field_4": 101505,
+      "field_5": 1015000105,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500106,
+    "SuitId": 60015001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532810,
+      "field_1": 60015001,
+      "field_2": 1015,
+      "field_3": 1,
+      "field_4": 101506,
+      "field_5": 1015000106,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500202,
+    "SuitId": 60015002,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532906,
+      "field_1": 60015002,
+      "field_2": 1015,
+      "field_4": 101502,
+      "field_5": 1015000202,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500203,
+    "SuitId": 60015002,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532907,
+      "field_1": 60015002,
+      "field_2": 1015,
+      "field_4": 10150301,
+      "field_5": 1015000203,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500204,
+    "SuitId": 60015002,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532908,
+      "field_1": 60015002,
+      "field_2": 1015,
+      "field_4": 10150406,
+      "field_5": 1015000204,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001500206,
+    "SuitId": 60015002,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1706532910,
+      "field_1": 60015002,
+      "field_2": 1015,
+      "field_4": 101506,
+      "field_5": 1015000206,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600102,
+    "SuitId": 60016001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632806,
+      "field_1": 60016001,
+      "field_2": 1016,
+      "field_3": 1,
+      "field_4": 101602,
+      "field_5": 1016000102,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600103,
+    "SuitId": 60016001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632807,
+      "field_1": 60016001,
+      "field_2": 1016,
+      "field_3": 1,
+      "field_4": 10160301,
+      "field_5": 1016000103,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600104,
+    "SuitId": 60016001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632808,
+      "field_1": 60016001,
+      "field_2": 1016,
+      "field_3": 1,
+      "field_4": 10160401,
+      "field_5": 1016000104,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600105,
+    "SuitId": 60016001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632809,
+      "field_1": 60016001,
+      "field_2": 1016,
+      "field_3": 1,
+      "field_4": 10160501,
+      "field_5": 1016000105,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600106,
+    "SuitId": 60016001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632810,
+      "field_1": 60016001,
+      "field_2": 1016,
+      "field_3": 1,
+      "field_4": 101606,
+      "field_5": 1016000106,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600202,
+    "SuitId": 60016002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632906,
+      "field_1": 60016002,
+      "field_2": 1016,
+      "field_4": 101602,
+      "field_5": 1016000202,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600203,
+    "SuitId": 60016002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632907,
+      "field_1": 60016002,
+      "field_2": 1016,
+      "field_4": 10160301,
+      "field_5": 1016000203,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600204,
+    "SuitId": 60016002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632908,
+      "field_1": 60016002,
+      "field_2": 1016,
+      "field_4": 10160401,
+      "field_5": 1016000204,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600205,
+    "SuitId": 60016002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632909,
+      "field_1": 60016002,
+      "field_2": 1016,
+      "field_4": 10160501,
+      "field_5": 1016000205,
+      "field_6": []
+    }
+  },
+  {
+    "ClothId": 6001600206,
+    "SuitId": 60016002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1706632910,
+      "field_1": 60016002,
+      "field_2": 1016,
+      "field_4": 101606,
+      "field_5": 1016000206,
+      "field_6": []
+    }
+  }
+]

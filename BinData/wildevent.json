@@ -1,0 +1,517 @@
+[
+  {
+    "Id": 519000000,
+    "BinData": {
+      "field_0": 519000000,
+      "field_1": "Test_GDY",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000029,
+    "BinData": {
+      "field_0": 514000029,
+      "field_1": "测试用",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_5": [
+        1001,
+        1002
+      ],
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000000,
+    "BinData": {
+      "field_0": 507000000,
+      "field_1": "阶段1_事件",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000001,
+    "BinData": {
+      "field_0": 507000001,
+      "field_1": "阶段1_转阶段事件",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000003,
+    "BinData": {
+      "field_0": 507000003,
+      "field_1": "阶段2_事件",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000005,
+    "BinData": {
+      "field_0": 507000005,
+      "field_1": "阶段2_最终事件",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 523000000,
+    "BinData": {
+      "field_0": 523000000,
+      "field_1": "野外事件行为树00（变量测试）",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000006,
+    "BinData": {
+      "field_0": 507000006,
+      "field_1": "海岛A区公共事件-陀螺",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 2001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000008,
+    "BinData": {
+      "field_0": 507000008,
+      "field_1": "海岛A区公共事件-机械手",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 2001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 507000010,
+    "BinData": {
+      "field_0": 507000010,
+      "field_1": "海岛A区公共事件-海滩",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 2001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 523000009,
+    "BinData": {
+      "field_0": 523000009,
+      "field_1": "野外事件行为树01（测试文字显示）",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000054,
+    "BinData": {
+      "field_0": 514000054,
+      "field_1": "公共事件测试",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": "01:00:00",
+      "field_7": 360,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 519000008,
+    "BinData": {
+      "field_0": 519000008,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 519000007,
+    "BinData": {
+      "field_0": 519000007,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 519000003,
+    "BinData": {
+      "field_0": 519000003,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 519000005,
+    "BinData": {
+      "field_0": 519000005,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 519000010,
+    "BinData": {
+      "field_0": 519000010,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 519000012,
+    "BinData": {
+      "field_0": 519000012,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 519000014,
+    "BinData": {
+      "field_0": 519000014,
+      "field_1": "废弃事件，占位用避免报错",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 513000017,
+    "BinData": {
+      "field_0": 513000017,
+      "field_1": "激活条件功能测试",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000057,
+    "BinData": {
+      "field_0": 514000057,
+      "field_1": "大型事件测试",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 2001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000059,
+    "BinData": {
+      "field_0": 514000059,
+      "field_1": "小型事件测试",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000060,
+    "BinData": {
+      "field_0": 514000060,
+      "field_1": "Level_Event_Test_Bigevent",
+      "field_2": "Level_Event_Test_Desc_Bigevent",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": "01:00:00",
+      "field_7": 360,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 514000064,
+    "BinData": {
+      "field_0": 514000064,
+      "field_1": "事件优先级测试-大型",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000066,
+    "BinData": {
+      "field_0": 514000066,
+      "field_1": "事件优先级测试-普通",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 523000010,
+    "BinData": {
+      "field_0": 523000010,
+      "field_1": "序章希尔德战场",
+      "field_2": "Level_Event_Test_Desc",
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000067,
+    "BinData": {
+      "field_0": 514000067,
+      "field_1": "Island_Event1_Name",
+      "field_2": "Island_Event1_Desc",
+      "field_3": 2000,
+      "field_4": 1001,
+      "field_6": "01:05:00",
+      "field_7": 2400,
+      "field_8": 2000,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 514000071,
+    "BinData": {
+      "field_0": 514000071,
+      "field_1": "Island_Event2_Name",
+      "field_2": "Island_Event2_Desc",
+      "field_3": 2000,
+      "field_4": 1001,
+      "field_6": "01:15:00",
+      "field_7": 1200,
+      "field_8": 2000,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 514000085,
+    "BinData": {
+      "field_0": 514000085,
+      "field_1": "Island_Event4_Name",
+      "field_2": "Island_Event4_Desc",
+      "field_3": 2001,
+      "field_4": 1001,
+      "field_6": "01:21:00",
+      "field_7": 2400,
+      "field_8": 2001
+    }
+  },
+  {
+    "Id": 514000073,
+    "BinData": {
+      "field_0": 514000073,
+      "field_1": "Island_Event3_Name",
+      "field_2": "Island_Event3_Desc",
+      "field_3": 2020,
+      "field_4": 1001,
+      "field_6": "01:00:00",
+      "field_7": 1200,
+      "field_8": 2020,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 514000075,
+    "BinData": {
+      "field_0": 514000075,
+      "field_1": "Island_Event5_Name",
+      "field_2": "Island_Event5_Desc",
+      "field_3": 2021,
+      "field_4": 1001,
+      "field_6": "01:07:00",
+      "field_7": 1200,
+      "field_8": 2021,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 514000077,
+    "BinData": {
+      "field_0": 514000077,
+      "field_1": "Island_Event6_Name",
+      "field_2": "Island_Event6_Desc",
+      "field_3": 2020,
+      "field_4": 1001,
+      "field_6": "01:14:00",
+      "field_7": 1200,
+      "field_8": 2020,
+      "field_14": 3,
+      "field_15": [],
+      "field_17": []
+    }
+  },
+  {
+    "Id": 531000000,
+    "BinData": {
+      "field_0": 531000000,
+      "field_1": "序章牛头Boss",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_5": [
+        1003,
+        1004
+      ],
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000079,
+    "BinData": {
+      "field_0": 514000079,
+      "field_1": "B区-精英战斗-1",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000081,
+    "BinData": {
+      "field_0": 514000081,
+      "field_1": "B区-精英战斗-2",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 514000083,
+    "BinData": {
+      "field_0": 514000083,
+      "field_1": "B区-精英战斗-3",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 513000018,
+    "BinData": {
+      "field_0": 513000018,
+      "field_1": "BBB主线_任务04_能源运输阀",
+      "field_2": "Level_Event_Test_Desc",
+      "field_6": []
+    }
+  },
+  {
+    "Id": 513000020,
+    "BinData": {
+      "field_0": 513000020,
+      "field_1": "BBB主线_任务04_充能开关A",
+      "field_2": "Level_Event_Test_Desc",
+      "field_6": []
+    }
+  },
+  {
+    "Id": 513000022,
+    "BinData": {
+      "field_0": 513000022,
+      "field_1": "BBB主线_任务04_充能开关B",
+      "field_2": "Level_Event_Test_Desc",
+      "field_6": []
+    }
+  },
+  {
+    "Id": 540000000,
+    "BinData": {
+      "field_0": 540000000,
+      "field_1": "陀螺怪事件",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_5": [
+        1003,
+        1004
+      ],
+      "field_6": []
+    }
+  },
+  {
+    "Id": 540000003,
+    "BinData": {
+      "field_0": 540000003,
+      "field_1": "阻止仪式事件",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_5": [
+        1003,
+        1004
+      ],
+      "field_6": []
+    }
+  },
+  {
+    "Id": 506000000,
+    "BinData": {
+      "field_0": 506000000,
+      "field_1": "悬赏 - 铁幕重锤百夫长",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  },
+  {
+    "Id": 506000003,
+    "BinData": {
+      "field_0": 506000003,
+      "field_1": "悬赏 -精英骑枪怪",
+      "field_2": "Level_Event_Test_Desc",
+      "field_3": 1001,
+      "field_4": 1001,
+      "field_6": []
+    }
+  }
+]

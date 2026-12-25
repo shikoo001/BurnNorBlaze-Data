@@ -1,0 +1,106 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "进入指定关卡",
+      "field_2": "#enter_level"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "全装备",
+      "field_2": "#add_all_equipment"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "添加角色",
+      "field_2": "#add_role"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "#set_role_level",
+      "field_1": "设置角色等级",
+      "field_2": "#set_role_level"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "自杀",
+      "field_2": "KillCurrentRole#"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "传送玩家到位置",
+      "field_2": "TeleportPlayer#"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "完成副本",
+      "field_2": "#finish_dungeon"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "一击必杀",
+      "field_2": "OneHitKill#"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "地图全部解锁",
+      "field_2": "#unlock_map"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "传送点全部解锁",
+      "field_2": "#unlock_teleport"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "加道具",
+      "field_2": "#add_item"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "传送到最近记录坠落点",
+      "field_2": "TeleportToReborn#"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "切换角色",
+      "field_2": "#switch_role"
+    }
+  }
+]

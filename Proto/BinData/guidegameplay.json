@@ -1,0 +1,559 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [
+        "moveforward&1|moveright&-1|moveforward&-1|moveright&1"
+      ],
+      "field_2": [
+        "GuideText_1"
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [
+        "dash"
+      ],
+      "field_2": [
+        "GuideText_2"
+      ]
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": [
+        "natk"
+      ],
+      "field_2": [
+        "GuideText_6"
+      ]
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": [
+        "def"
+      ],
+      "field_2": [
+        "GuideText_14"
+      ]
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": [
+        "natk"
+      ],
+      "field_2": [
+        "GuideText_19"
+      ]
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": [
+        "qatk"
+      ],
+      "field_2": [
+        "GuideText_21"
+      ]
+    }
+  },
+  {
+    "Id": 10003,
+    "BinData": {
+      "field_0": 10003,
+      "field_1": [
+        "natk",
+        "qatk+eatk"
+      ],
+      "field_2": [
+        "GuideText_29_1",
+        "GuideText_29_2"
+      ]
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": [],
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_28"
+      ]
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_29"
+      ]
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": [
+        "eatk"
+      ],
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_32"
+      ]
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": [
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_33"
+      ]
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": [
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_34"
+      ]
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": [
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_35"
+      ]
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": [
+        8,
+        2087085412,
+        1802789230,
+        0
+      ],
+      "field_1": [
+        "def|natk"
+      ],
+      "field_2": [
+        "GuideText_36"
+      ]
+    }
+  },
+  {
+    "Id": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": [
+        "def|natk"
+      ],
+      "field_2": [
+        "GuideText_37"
+      ]
+    }
+  },
+  {
+    "Id": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": [
+        "natk",
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_39_1",
+        "GuideText_39_2"
+      ]
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": [
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_41"
+      ]
+    }
+  },
+  {
+    "Id": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": [
+        "def"
+      ],
+      "field_2": [
+        "GuideText_42"
+      ]
+    }
+  },
+  {
+    "Id": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": [
+        "natk"
+      ],
+      "field_2": [
+        "GuideText_45"
+      ]
+    }
+  },
+  {
+    "Id": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": [
+        "natk",
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_47_1",
+        "GuideText_47_2"
+      ]
+    }
+  },
+  {
+    "Id": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_50"
+      ]
+    }
+  },
+  {
+    "Id": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": [
+        "ratk"
+      ],
+      "field_2": [
+        "GuideText_51"
+      ]
+    }
+  },
+  {
+    "Id": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": [
+        "natk",
+        "natk"
+      ],
+      "field_2": [
+        "GuideText_53_1",
+        "GuideText_53_2"
+      ]
+    }
+  },
+  {
+    "Id": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": [
+        "jump",
+        "jump+jump"
+      ],
+      "field_2": [
+        "GuideText_54_1",
+        "GuideText_54_2"
+      ]
+    }
+  },
+  {
+    "Id": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": [
+        "def"
+      ],
+      "field_2": [
+        "GuideText_55"
+      ]
+    }
+  },
+  {
+    "Id": 69,
+    "BinData": {
+      "field_0": 69,
+      "field_1": [
+        "jump",
+        "jump+jump"
+      ],
+      "field_2": [
+        "GuideText_69_1",
+        "GuideText_69_2"
+      ]
+    }
+  },
+  {
+    "Id": 70,
+    "BinData": {
+      "field_0": 70,
+      "field_1": [
+        "natk"
+      ],
+      "field_2": [
+        "GuideText_70"
+      ]
+    }
+  },
+  {
+    "Id": 71,
+    "BinData": {
+      "field_0": 71,
+      "field_1": [
+        "dash"
+      ],
+      "field_2": [
+        "GuideText_71"
+      ]
+    }
+  },
+  {
+    "Id": 72,
+    "BinData": {
+      "field_0": 72,
+      "field_1": [
+        "matk"
+      ],
+      "field_2": [
+        "GuideText_72"
+      ]
+    }
+  },
+  {
+    "Id": 73,
+    "BinData": {
+      "field_0": 73,
+      "field_1": [
+        "moveforward&1|moveright&-1|moveforward&-1|moveright&1"
+      ],
+      "field_2": [
+        "GuideText_73"
+      ]
+    }
+  },
+  {
+    "Id": 74,
+    "BinData": {
+      "field_0": 74,
+      "field_1": [
+        "jump",
+        "jump",
+        "jump"
+      ],
+      "field_2": [
+        "GuideText_74_1",
+        "GuideText_74_2",
+        "GuideText_74_3"
+      ]
+    }
+  },
+  {
+    "Id": 75,
+    "BinData": {
+      "field_0": 75,
+      "field_1": [
+        "jump+dash"
+      ],
+      "field_2": [
+        "GuideText_75"
+      ]
+    }
+  },
+  {
+    "Id": 76,
+    "BinData": {
+      "field_0": 76,
+      "field_1": [
+        "dash"
+      ],
+      "field_2": [
+        "GuideText_76"
+      ]
+    }
+  },
+  {
+    "Id": 128,
+    "BinData": {
+      "field_0": 128,
+      "field_1": [
+        "def"
+      ],
+      "field_2": [
+        "GuideText_128"
+      ]
+    }
+  },
+  {
+    "Id": 139,
+    "BinData": {
+      "field_0": 139,
+      "field_1": [
+        "qatk"
+      ],
+      "field_2": [
+        "GuideText_139"
+      ]
+    }
+  },
+  {
+    "Id": 142,
+    "BinData": {
+      "field_0": 142,
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_142"
+      ]
+    }
+  },
+  {
+    "Id": 143,
+    "BinData": {
+      "field_0": 143,
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_143"
+      ]
+    }
+  },
+  {
+    "Id": 144,
+    "BinData": {
+      "field_0": 144,
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_144"
+      ]
+    }
+  },
+  {
+    "Id": 145,
+    "BinData": {
+      "field_0": 145,
+      "field_1": [
+        "eatk"
+      ],
+      "field_2": [
+        "GuideText_145"
+      ]
+    }
+  },
+  {
+    "Id": 169,
+    "BinData": {
+      "field_0": 169,
+      "field_1": [
+        "jump"
+      ],
+      "field_2": [
+        "GuideText_169"
+      ]
+    }
+  },
+  {
+    "Id": 218,
+    "BinData": {
+      "field_0": 218,
+      "field_1": [
+        "qatk"
+      ],
+      "field_2": [
+        "GuideText_218"
+      ]
+    }
+  },
+  {
+    "Id": 220,
+    "BinData": {
+      "field_0": 220,
+      "field_2": [
+        "GuideText_GuideFocus_220"
+      ]
+    }
+  },
+  {
+    "Id": 181002,
+    "BinData": {
+      "field_0": 181002,
+      "field_2": [
+        "GuideText_HateGuide_GamePlay_Halo"
+      ]
+    }
+  },
+  {
+    "Id": 182001,
+    "BinData": {
+      "field_0": 182001,
+      "field_1": [
+        "qatk"
+      ],
+      "field_2": [
+        "GuideText_HateGuide_GamePlay_ChaseA"
+      ]
+    }
+  },
+  {
+    "Id": 183001,
+    "BinData": {
+      "field_0": 183001,
+      "field_1": [
+        "qatk"
+      ],
+      "field_2": [
+        "GuideText_HateGuide_GamePlay_ChaseB"
+      ]
+    }
+  }
+]

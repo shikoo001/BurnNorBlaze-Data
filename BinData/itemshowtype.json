@@ -1,0 +1,394 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "ItemShowType_1_Name"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "ItemShowType_2_Name"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "ItemShowType_3_Name"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "ItemShowType_4_Name",
+      "field_1": "ItemShowType_4_Name"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "ItemShowType_5_Name"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "ItemShowType_6_Name"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "ItemShowType_7_Name"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "ItemShowType_8_Name"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "ItemShowType_9_Name"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "ItemShowType_10_Name"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "ItemShowType_11_Name"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "ItemShowType_12_Name"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "ItemShowType_13_Name"
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "ItemShowType_14_Name"
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "ItemShowType_15_Name"
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": "ItemShowType_16_Name"
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "ItemShowType_17_Name"
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": "ItemShowType_18_Name"
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": "ItemShowType_19_Name"
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "ItemShowType_20_Name"
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "ItemShowType_21_Name"
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": "ItemShowType_22_Name"
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": "ItemShowType_23_Name"
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": "ItemShowType_24_Name"
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": "ItemShowType_25_Name"
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": "ItemShowType_26_Name"
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": "ItemShowType_27_Name"
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ItemShowType_28_Name"
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": "ItemShowType_29_Name"
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": "ItemShowType_30_Name"
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": "ItemShowType_31_Name"
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": "ItemShowType_32_Name"
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": "ItemShowType_33_Name"
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": "ItemShowType_34_Name"
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": "ItemShowType_35_Name"
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": "ItemShowType_36_Name"
+    }
+  },
+  {
+    "Id": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": "ItemShowType_37_Name"
+    }
+  },
+  {
+    "Id": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": "ItemShowType_38_Name"
+    }
+  },
+  {
+    "Id": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": "ItemShowType_39_Name"
+    }
+  },
+  {
+    "Id": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": "ItemShowType_40_Name"
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": "ItemShowType_41_Name"
+    }
+  },
+  {
+    "Id": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": "ItemShowType_42_Name"
+    }
+  },
+  {
+    "Id": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": "ItemShowType_43_Name"
+    }
+  },
+  {
+    "Id": 44,
+    "BinData": {
+      "field_0": 44,
+      "field_1": "ItemShowType_44_Name"
+    }
+  },
+  {
+    "Id": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": "ItemShowType_45_Name"
+    }
+  },
+  {
+    "Id": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": "ItemShowType_46_Name"
+    }
+  },
+  {
+    "Id": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": "PhantomItem_60000020_TypeDescription"
+    }
+  },
+  {
+    "Id": 48,
+    "BinData": {
+      "field_0": 48,
+      "field_1": "ItemShowType_48_Name"
+    }
+  },
+  {
+    "Id": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": "ItemShowType_49_Name"
+    }
+  },
+  {
+    "Id": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": "ItemShowType_50_Name"
+    }
+  },
+  {
+    "Id": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": "ItemShowType_51_Name"
+    }
+  },
+  {
+    "Id": 52,
+    "BinData": {
+      "field_0": 52,
+      "field_1": "ItemShowType_52_Name"
+    }
+  },
+  {
+    "Id": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": "ItemShowType_53_Name"
+    }
+  },
+  {
+    "Id": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": "ItemShowType_54_Name"
+    }
+  },
+  {
+    "Id": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": "ItemShowType_55_Name"
+    }
+  },
+  {
+    "Id": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": "ItemShowType_56_Name"
+    }
+  }
+]

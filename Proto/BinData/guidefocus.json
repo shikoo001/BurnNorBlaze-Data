@@ -1,0 +1,3015 @@
+[
+  {
+    "Id": 3,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": [],
+      "field_1": [],
+      "field_2": "玩家耐力条",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色耐力条"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_3_Down",
+      "field_9": [
+        0,
+        -110
+      ],
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 4,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": "qatk",
+      "field_1": [],
+      "field_2": "追击技能Q",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技1"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_4_Top",
+      "field_8": "GuideText_4_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "qatk",
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 5,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 5,
+      "field_1": [],
+      "field_2": "追击技能Q",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技1"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_5_Top",
+      "field_8": "GuideText_5_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "qatk",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 7,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": [],
+      "field_1": [],
+      "field_2": "无名冰花量表累计（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_无名机制量表1"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_7_Down",
+      "field_9": [
+        0,
+        -80
+      ],
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 8,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": [],
+      "field_1": [],
+      "field_2": "无名剑心量表累计（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_无名机制量表2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_8_Down",
+      "field_9": [
+        0,
+        -80
+      ],
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 9,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 9,
+      "field_1": [],
+      "field_2": "薇薇利亚能量量表累计（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_薇薇利亚机制量表1"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_9_Top",
+      "field_8": "GuideText_9_Down",
+      "field_9": [
+        0,
+        -90
+      ],
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 10,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 10,
+      "field_1": [],
+      "field_2": "大只佬特色量表累计（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_塔罗斯机制量表1"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_10_Down",
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 11,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 11,
+      "field_1": [],
+      "field_2": "全角色技能1",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_选装技1"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_11_Down",
+      "field_10": "satk01",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 12,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 12,
+      "field_1": [],
+      "field_2": "全角色技能2",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_选装技2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_12_Down",
+      "field_10": "satk02",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 13,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 13,
+      "field_1": [],
+      "field_2": "无名E技能（聚焦时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技5"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_13_Top",
+      "field_8": "GuideText_13_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "eatk",
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 15,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 15,
+      "field_1": [],
+      "field_2": "玩家耐力条",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色耐力条"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_15_Down",
+      "field_9": [
+        42,
+        -85
+      ],
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 16,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": "GuideText_16_Down",
+      "field_1": [],
+      "field_2": "角色闪避",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色闪避"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_16_Top",
+      "field_8": "GuideText_16_Down",
+      "field_10": "dash",
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 17,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 17,
+      "field_1": [],
+      "field_2": "怪物韧性条",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_Boss失衡条"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_17_Down",
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 18,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 18,
+      "field_1": [],
+      "field_2": "怪物破招次数条",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_Boss破招标记"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_18_Down",
+      "field_10": [],
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 22,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 22,
+      "field_1": [],
+      "field_2": "无名T技能",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技3"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_22_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "fatk03",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 23,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 23,
+      "field_1": [],
+      "field_2": "大只佬T技能",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技3"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_23_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "fatk03",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 24,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 24,
+      "field_1": [],
+      "field_2": "薇薇利亚T技能",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技3"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_24_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "fatk03",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 25,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 25,
+      "field_1": [],
+      "field_2": "罔理T技能",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技3"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_25_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "fatk03",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 10000,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 10000,
+      "field_1": [],
+      "field_2": "玩家技能1",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技1"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_10000_Top",
+      "field_8": "GuideText_10000_Down",
+      "field_10": "satk01",
+      "field_11": [
+        "satk01"
+      ],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 10001,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 10001,
+      "field_1": [],
+      "field_2": "玩家血条",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色血条"
+      ],
+      "field_6": "U",
+      "field_7": "GuideText_10001_Top",
+      "field_8": "GuideText_10001_Down",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 30,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 30,
+      "field_1": [],
+      "field_2": "薇薇利亚能量结晶量表累计（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_薇薇利亚机制量表2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_30_Down",
+      "field_9": [
+        0,
+        -90
+      ],
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 38,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": [],
+      "field_1": [],
+      "field_2": "大只佬强化E教学（聚焦时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技5"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_38_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "eatk",
+      "field_11": [
+        "eatk"
+      ],
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 40,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 40,
+      "field_1": [],
+      "field_2": "大只佬长按E技能教学（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技5"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_40_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "eatk",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 43,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 43,
+      "field_1": [],
+      "field_2": "大只佬右键填装教学（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色防御"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_43_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "def",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 44,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 44,
+      "field_1": [],
+      "field_2": "大只佬右键填装教学（聚焦时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色防御"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_44_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "def",
+      "field_11": [
+        "def"
+      ],
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 46,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 46,
+      "field_1": [],
+      "field_2": "大只佬全弹E技能教学（聚焦时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技5"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_46_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "eatk",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 49,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 49,
+      "field_1": [],
+      "field_2": "罔理量表累计（聚焦不时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_罔理机制量表1"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_49_Down",
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 52,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 52,
+      "field_1": [],
+      "field_2": "罔理接飞镖（聚焦时停）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_角色普攻"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_52_Down",
+      "field_9": [
+        0,
+        -105
+      ],
+      "field_10": "natk",
+      "field_11": [
+        "natk"
+      ],
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 61,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 61,
+      "field_1": [],
+      "field_2": "精英怪韧性条",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_精英怪失衡条"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_61_Down",
+      "field_10": [],
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 77,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 77,
+      "field_1": [],
+      "field_2": "打开导航菜单",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "主界面_导航菜单"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_77",
+      "field_10": [],
+      "field_11": [
+        "功能菜单"
+      ],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 78,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 78,
+      "field_1": [],
+      "field_2": "导航菜单_展开角色列表",
+      "field_3": "MainMenuView",
+      "field_5": [
+        "导航菜单_角色选项"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_78",
+      "field_10": [],
+      "field_12": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 79,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 79,
+      "field_1": [],
+      "field_2": "导航菜单_点击技能界面入口",
+      "field_3": "MainMenuView",
+      "field_5": [
+        "导航菜单_角色_技能选项"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_79",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 80,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 80,
+      "field_1": [],
+      "field_2": "导航菜单_点击天赋界面入口",
+      "field_3": "MainMenuView",
+      "field_5": [
+        "导航菜单_角色_天赋选项"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_80",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 81,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 81,
+      "field_1": "RoleSkillView",
+      "field_2": "技能界面_点击残火技能分页",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "技能界面_残火技能分页"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_81",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 82,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 82,
+      "field_1": "RoleSkillView",
+      "field_2": "技能界面_点击升级技能",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "自选技能分页_技能详情_强化按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_82",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 83,
+    "DynamicTabName": "TalentTreeView",
+    "BinData": {
+      "field_0": 83,
+      "field_1": "TalentTreeView",
+      "field_2": "天赋界面_点击进入天赋培养",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "天赋界面_首页_进入天赋培养按钮"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_83",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 84,
+    "DynamicTabName": "TalentTreeView",
+    "BinData": {
+      "field_0": 84,
+      "field_1": "TalentTreeView",
+      "field_2": "天赋界面_点击输出职责起点天赋",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "天赋界面_天赋培养页面_输出职责起点天赋"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_84",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 85,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 85,
+      "field_1": "RoleSkillView",
+      "field_2": "残火界面_查看残火同步率",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "技能界面_残火技能页面_当前同步率"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_85",
+      "field_9": [
+        -100,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 86,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 86,
+      "field_1": "RoleSkillView",
+      "field_2": "残火界面_点击蓝色残火技能",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "技能界面_残火技能页面_蓝色残火技能_1_4"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_86",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 87,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 87,
+      "field_1": "RoleSkillView",
+      "field_2": "残火界面_查看残火技能详情",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "技能界面_残火技能页面_残火技能详情"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_87",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 88,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 88,
+      "field_1": "RoleSkillView",
+      "field_2": "告知玩家如何退出详情查看状态",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "残火界面_技能详情查看状态_退出查看状态按钮"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_88",
+      "field_9": [
+        -300,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 89,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 89,
+      "field_1": "RoleSkillView",
+      "field_2": "引导玩家装配蓝色残火技",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "技能界面_残火技能页面_蓝色残火技能_1_4",
+        "技能界面_残火技能页面_残火槽ID_1"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_89",
+      "field_10": [],
+      "field_14": 1,
+      "field_15": 0,
+      "field_19": [
+        1,
+        2
+      ],
+      "field_20": 2
+    }
+  },
+  {
+    "Id": 90,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 90,
+      "field_1": "RoleSkillView",
+      "field_2": "引导玩家装配紫色残火技",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "技能界面_残火技能页面_紫色残火技能_1_2",
+        "技能界面_残火技能页面_残火槽ID_6"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_90",
+      "field_10": [],
+      "field_14": 1,
+      "field_15": 0,
+      "field_19": [
+        1,
+        2
+      ],
+      "field_20": 2
+    }
+  },
+  {
+    "Id": 91,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 91,
+      "field_1": "RoleSkillView",
+      "field_2": "告知玩家紫色残火技的生效目标",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "残火界面_紫色残火技可绑定列表"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_91",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 92,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 92,
+      "field_1": "RoleSkillView",
+      "field_2": "告知玩家残火槽的可用费用总和",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "技能界面_残火技能页面_残火技能费用上限"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_92",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 93,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 93,
+      "field_1": "RoleSkillView",
+      "field_2": "引导玩家查看紫色残火技的费用",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "技能界面_残火技能页面_角色2_紫色残火技能1"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_93",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 94,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 94,
+      "field_1": [],
+      "field_2": "自动定位并引导玩家点击主城传送点",
+      "field_3": "LevelMapView",
+      "field_5": [
+        "地图界面_主城传送点_2_3010009"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_94",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 95,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 95,
+      "field_1": [],
+      "field_2": "自动定位并引导玩家点击安全屋传送点",
+      "field_3": "LevelMapView",
+      "field_5": [
+        "地图界面_安全屋传送点_2_3010015"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_95",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 96,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 96,
+      "field_1": [],
+      "field_2": "引导玩家点击传送按钮",
+      "field_3": "LevelMapMarkTipsView",
+      "field_4": [
+        "地图界面_传送点_传送按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_96",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 98,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 98,
+      "field_1": "RoleSkillView",
+      "field_2": "引导玩家装配技能",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "装配技能分页_玩家未装配的技能",
+        "装配技能分页_装配技能槽位3"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_98",
+      "field_10": [],
+      "field_14": 1,
+      "field_15": 0,
+      "field_19": [
+        1,
+        2
+      ],
+      "field_20": 2
+    }
+  },
+  {
+    "Id": 99,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 99,
+      "field_1": "RoleSkillView",
+      "field_2": "引导玩家点装配技能分页",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "技能界面_装配技能分页"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_99",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 100,
+    "DynamicTabName": "RoleEquipView",
+    "BinData": {
+      "field_0": 100,
+      "field_1": "RoleEquipView",
+      "field_2": "该区域显示玩家穿戴装备情况",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "装备界面_装备信息总览"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_100",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 101,
+    "DynamicTabName": "RoleEquipView",
+    "BinData": {
+      "field_0": 101,
+      "field_1": "RoleEquipView",
+      "field_2": "该区域显示玩家平均装备等级",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "装备界面_平均装等"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_101",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 102,
+    "DynamicTabName": "RoleEquipView",
+    "BinData": {
+      "field_0": 102,
+      "field_1": "RoleEquipView",
+      "field_2": "该区域显示玩家当前角色属性",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "装备界面_属性信息"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_102",
+      "field_10": [],
+      "field_14": 1,
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 103,
+    "DynamicTabName": "RoleEquipView",
+    "BinData": {
+      "field_0": 103,
+      "field_1": "RoleEquipView",
+      "field_2": "点击此处替换角色武器",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "装备界面_武器装备栏_1"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_103",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 104,
+    "DynamicTabName": "RoleEquipView",
+    "BinData": {
+      "field_0": "MainMenuPanelView",
+      "field_1": "RoleEquipView",
+      "field_2": "点击替换武器",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "装备界面_替换列表栏_1"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_104",
+      "field_10": [],
+      "field_12": 1,
+      "field_14": 1,
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 106,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 106,
+      "field_1": [],
+      "field_2": "（生活职业订单指引）点击订单卡片",
+      "field_3": "LifeSubmitOrderView",
+      "field_4": [
+        "生活职业_订单栏_1"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_106",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 111,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 111,
+      "field_1": [],
+      "field_2": "（生活职业合成指引）点击合成材料栏",
+      "field_3": "LifeMainView",
+      "field_5": [
+        "生活职业_合成选项_材料栏_140"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_111",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 112,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": "LifeMainView",
+      "field_1": [],
+      "field_2": "（生活职业合成指引）点击合成按钮",
+      "field_3": "LifeMainView",
+      "field_5": [
+        "生活职业_合成选项_合成按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_112",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 113,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 113,
+      "field_1": [],
+      "field_2": "（生活职业订单提交指引）点击前往提交按钮",
+      "field_3": "LifeMainView",
+      "field_5": [
+        "生活职业_订单选项_订单_1_前往提交按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_113",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 114,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 114,
+      "field_1": [],
+      "field_2": "无名E技能量表介绍",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_无名武器"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_114",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 115,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 115,
+      "field_1": [],
+      "field_2": "无名R技能量表介绍",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_无名能量"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_115",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 116,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 116,
+      "field_1": [],
+      "field_2": "通用R技能引导",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_无名能量"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_116",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 117,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 117,
+      "field_1": [],
+      "field_2": "薇薇获取能量说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_薇薇利亚能量"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_117",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 118,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 118,
+      "field_1": [],
+      "field_2": "薇薇使魔能量转化为角色能量说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_薇薇利亚自机能量"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_118",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 119,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 119,
+      "field_1": [],
+      "field_2": "薇薇E技能消耗能量说明",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技5"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_119",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 120,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 120,
+      "field_1": [],
+      "field_2": "薇薇R技能切换目标",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_120",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 121,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 121,
+      "field_1": [],
+      "field_2": "薇薇R技能治疗目标",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_121",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 122,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 122,
+      "field_1": [],
+      "field_2": "罔理E技能教学",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_HUD罔理机双刀量表"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_122",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 123,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 123,
+      "field_1": [],
+      "field_2": "罔理获取双刀能量说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_HUD罔理手里剑量表"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_123",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 124,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 124,
+      "field_1": [],
+      "field_2": "罔理双刀切换手里剑形态",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_124",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 125,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 125,
+      "field_1": [],
+      "field_2": "罔理手里剑能量倒计时说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_HUD罔理量表"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_125",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 126,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 126,
+      "field_1": [],
+      "field_2": "塔罗斯派生段数说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_塔罗斯连段"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_126",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 127,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 127,
+      "field_1": [],
+      "field_2": "塔罗斯充能段数决定能量炮伤害说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_塔罗斯能量"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_127",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 129,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 129,
+      "field_1": [],
+      "field_2": "（锻造首次进入界面引导）点击装备列表",
+      "field_3": "LifeNpcView",
+      "field_5": [
+        "锻造界面_装备选择列表_121"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_129",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 130,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 130,
+      "field_1": [],
+      "field_2": "（锻造首次进入界面引导）点击属性列表",
+      "field_3": "LifeNpcView",
+      "field_4": [
+        "锻造界面_锻造属性目标"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_130",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 131,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 131,
+      "field_1": [],
+      "field_2": "（锻造首次进入界面引导）点击材料列表",
+      "field_3": "LifeNpcView",
+      "field_4": [
+        "锻造界面_材料列表"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_131",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 132,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 132,
+      "field_1": [],
+      "field_2": "（锻造首次进入界面引导）点击锻造按钮",
+      "field_3": "LifeNpcView",
+      "field_4": [
+        "锻造界面_开始锻造按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_132",
+      "field_10": [],
+      "field_16": 1
+    }
+  },
+  {
+    "Id": 135,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 135,
+      "field_1": [],
+      "field_2": "（锻造玩法技能引导）点击技能按钮",
+      "field_3": "LifeNpcView",
+      "field_5": [
+        "锻造界面_技能选择"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_135",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 136,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 136,
+      "field_1": [],
+      "field_2": "（锻造玩法技能引导）点击技能列表",
+      "field_3": "LifeQteBuffExtendView",
+      "field_4": [
+        "锻造界面_技能列表"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_136",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 137,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 137,
+      "field_1": [],
+      "field_2": "（锻造玩法技能引导）点击装配按钮",
+      "field_3": "LifeQteBuffExtendView",
+      "field_5": [
+        "锻造界面_技能装配按钮_0"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_137",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 138,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 138,
+      "field_1": [],
+      "field_2": "塔罗斯能量条通过实体炮技能填充说明",
+      "field_3": "MainBattleView",
+      "field_4": [
+        "T_塔罗斯能量"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_138",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 140,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 140,
+      "field_1": [],
+      "field_2": "塔罗斯R技能（玩法键位引导）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_140",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 141,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 141,
+      "field_1": [],
+      "field_2": "快捷键喝药（聚焦引导）",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_使用道具"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_141",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 146,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 146,
+      "field_1": [],
+      "field_2": "（首次进入背包）背包类型栏介绍",
+      "field_3": "InventoryView",
+      "field_4": [
+        "背包系统_背包类型栏"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_146",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 147,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 147,
+      "field_1": [],
+      "field_2": "（首次进入背包）背包功能栏",
+      "field_3": "InventoryView",
+      "field_4": [
+        "背包系统_背包功能栏"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_147",
+      "field_9": [
+        -200,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 148,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 148,
+      "field_1": [],
+      "field_2": "（首次进入背包）消耗品轮盘选项",
+      "field_3": "InventoryView",
+      "field_4": [
+        "背包系统_消耗品轮盘选项"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_148",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 149,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 149,
+      "field_1": [],
+      "field_2": "（首次进入背包）背包界面+快捷轮盘弹窗",
+      "field_3": "InventoryView",
+      "field_4": [
+        "背包系统_背包界面+快捷轮盘弹窗"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_149",
+      "field_9": [
+        0,
+        -100
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 150,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 150,
+      "field_1": [],
+      "field_2": "（首次进入任务）任务选择栏",
+      "field_3": "QuestView",
+      "field_4": [
+        "任务系统_任务选择栏"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_150",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 151,
+    "DynamicTabName": "QuestShowPageView",
+    "BinData": {
+      "field_0": 151,
+      "field_1": "QuestShowPageView",
+      "field_2": "（首次进入任务）任务追踪任务按钮",
+      "field_3": "QuestView",
+      "field_4": [
+        "任务系统_追踪任务按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_151",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 152,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 152,
+      "field_1": [],
+      "field_2": "（首次进入声望）任务选项卡",
+      "field_3": "ReputationMainView",
+      "field_4": [
+        "声望系统_任务选项卡"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_152",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 153,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 153,
+      "field_1": [],
+      "field_2": "（首次进入声望）接取任务数量提示",
+      "field_3": "ReputationMainView",
+      "field_4": [
+        "声望系统_接取任务数量提示"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_153",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 154,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 154,
+      "field_1": [],
+      "field_2": "（首次进入声望）声望阵营面板",
+      "field_3": "ReputationMainView",
+      "field_4": [
+        "声望系统_声望阵营面板"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_154",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 155,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 155,
+      "field_1": [],
+      "field_2": "（首次进入声望）声望阵营详情按钮",
+      "field_3": "ReputationMainView",
+      "field_4": [
+        "声望系统_声望阵营详情按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_155",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 156,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 156,
+      "field_1": [],
+      "field_2": "仓库界面_主界面",
+      "field_3": "AccountInventoryView",
+      "field_4": [
+        "仓库界面_主界面"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_156",
+      "field_9": [
+        -200,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 157,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 157,
+      "field_1": [],
+      "field_2": "仓库界面_仓库功能栏",
+      "field_3": "AccountInventoryView",
+      "field_4": [
+        "仓库界面_仓库功能栏"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_157",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 158,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 158,
+      "field_1": [],
+      "field_2": "仓库界面_兵装库入口按钮",
+      "field_3": "AccountInventoryView",
+      "field_4": [
+        "仓库界面_兵装库入口按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_158",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 159,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 159,
+      "field_1": [],
+      "field_2": "仓库界面_兵装库界面",
+      "field_3": "AccountInventoryView",
+      "field_4": [
+        "仓库界面_兵装库界面"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_159",
+      "field_9": [
+        100,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 160,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 160,
+      "field_1": [],
+      "field_2": "仓库界面_兵装库筛选功能栏",
+      "field_3": "AccountInventoryView",
+      "field_4": [
+        "仓库界面_兵装库筛选功能栏"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_160",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 161,
+    "DynamicTabName": "RoleSkillView",
+    "BinData": {
+      "field_0": 161,
+      "field_1": "RoleSkillView",
+      "field_2": "技能界面_点击自选技能2",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "装配技能分页_四号装配技_1_1"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_161",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 162,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 162,
+      "field_1": [],
+      "field_2": "地图界面_点击世界地图入口",
+      "field_3": "LevelMapView",
+      "field_4": [
+        "地图界面_世界地图入口"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_162",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 163,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 163,
+      "field_1": [],
+      "field_2": "世界地图界面_点击B.B.B基地",
+      "field_3": "WorldMapView",
+      "field_5": [
+        "世界地图界面_世界地图_1"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_163",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 164,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 164,
+      "field_1": [],
+      "field_2": "世界地图界面_点击恩培利安",
+      "field_3": "WorldMapView",
+      "field_5": [
+        "世界地图界面_世界地图_2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_164",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 170,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 170,
+      "field_1": [],
+      "field_2": "通用R技能引导",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_固定技2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_170",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 171,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 171,
+      "field_1": [],
+      "field_2": "（主线药剂合成指引）点击主菜单",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "主界面_导航菜单"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_171",
+      "field_10": [],
+      "field_11": [
+        "功能菜单"
+      ],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 172,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": [],
+      "field_1": [],
+      "field_2": "（主线药剂合成指引）打开休闲",
+      "field_3": "MainMenuView",
+      "field_5": [
+        "导航菜单_休闲选项"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_172",
+      "field_10": [],
+      "field_12": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 173,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 173,
+      "field_1": [],
+      "field_2": "（主线药剂合成指引）打开生活职业",
+      "field_3": "MainMenuView",
+      "field_5": [
+        "导航菜单_休闲_生活职业"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_173",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 174,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 174,
+      "field_1": [],
+      "field_2": "（主线药剂合成指引）点击合成",
+      "field_3": "LifeMainView",
+      "field_5": [
+        "生活职业_合成选项"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_174",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 175,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 175,
+      "field_1": [],
+      "field_2": "（主线药剂合成指引）点击合成材料栏",
+      "field_3": "LifeMainView",
+      "field_5": [
+        "生活职业_合成选项_材料栏_69"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_175",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 176,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 176,
+      "field_1": [],
+      "field_2": "（主线药剂合成指引）点击合成按钮",
+      "field_3": "LifeMainView",
+      "field_5": [
+        "生活职业_合成选项_合成按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_176",
+      "field_9": [
+        200,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 179,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 179,
+      "field_1": [],
+      "field_2": "通用解锁角色",
+      "field_3": "RoleSwitchView",
+      "field_5": [
+        "角色切换_当前角色"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_179",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 180,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 180,
+      "field_1": [],
+      "field_2": "解锁角色_无名",
+      "field_3": "RoleSwitchView",
+      "field_5": [
+        "角色切换_1016"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_180",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 181,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 181,
+      "field_1": [],
+      "field_2": "解锁角色_薇薇",
+      "field_3": "RoleSwitchView",
+      "field_5": [
+        "角色切换_1015"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_181",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 182,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 182,
+      "field_1": [],
+      "field_2": "解锁角色_塔罗斯",
+      "field_3": "RoleSwitchView",
+      "field_5": [
+        "角色切换_1014"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_182",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 183,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 183,
+      "field_1": [],
+      "field_2": "解锁角色_罔理",
+      "field_3": "RoleSwitchView",
+      "field_5": [
+        "角色切换_1012"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_183",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 184,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 184,
+      "field_1": [],
+      "field_2": "解锁角色_解锁按钮",
+      "field_3": "RoleSwitchView",
+      "field_4": [
+        "角色切换_开始燃烧"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_184",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 196,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 196,
+      "field_1": [],
+      "field_2": "装备养成教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_5": [
+        "装备养成_升级页签"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_196",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 197,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 197,
+      "field_1": [],
+      "field_2": "装备养成教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_5": [
+        "装备强化界面_装备列表_1"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_197",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 198,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 198,
+      "field_1": [],
+      "field_2": "装备养成教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_4": [
+        "装备升级消耗材料"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_198",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 199,
+    "DynamicTabName": "RoleEquipUpgradeView",
+    "BinData": {
+      "field_0": 199,
+      "field_1": "RoleEquipUpgradeView",
+      "field_2": "装备养成教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_5": [
+        "装备强化界面_装备升级按钮"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_199",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 200,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 200,
+      "field_1": [],
+      "field_2": "装备养成教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_4": [
+        "装备养成_其他页签整合"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_200",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 201,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 201,
+      "field_1": [],
+      "field_2": "装备威能教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_5": [
+        "装备养成_威能页签"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_201",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 202,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 202,
+      "field_1": [],
+      "field_2": "装备威能教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_5": [
+        "装备强化界面_装备列表_1"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_202",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 203,
+    "DynamicTabName": "RoleEquipAspectView",
+    "BinData": {
+      "field_0": 203,
+      "field_1": "RoleEquipAspectView",
+      "field_2": "装备威能教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_5": [
+        "装备强化界面_威能列表_1"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_203",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 204,
+    "DynamicTabName": "RoleEquipAspectView",
+    "BinData": {
+      "field_0": 204,
+      "field_1": "RoleEquipAspectView",
+      "field_2": "装备威能教学（聚焦引导）",
+      "field_3": "RoleEquipOperationView",
+      "field_4": [
+        "装备养成默认按钮"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_204",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 205,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 205,
+      "field_1": [],
+      "field_2": "天赋界面_预设流派弹窗介绍",
+      "field_3": "TalentBuildPopupView",
+      "field_4": [
+        "天赋界面_预设流派弹窗"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_205",
+      "field_9": [
+        0,
+        -188
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 206,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 206,
+      "field_1": [],
+      "field_2": "天赋界面_确认预设流派",
+      "field_3": "TalentBuildPopupView",
+      "field_5": [
+        "天赋界面_预设流派弹窗_确认按钮"
+      ],
+      "field_6": "D",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_206",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 207,
+    "DynamicTabName": "TalentTreeView",
+    "BinData": {
+      "field_0": 207,
+      "field_1": "TalentTreeView",
+      "field_2": "天赋界面_预设流派入口介绍",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "天赋界面_预设流派区域"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_207",
+      "field_9": [
+        -100,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 208,
+    "DynamicTabName": "TalentTreeView",
+    "BinData": {
+      "field_0": 208,
+      "field_1": "TalentTreeView",
+      "field_2": "天赋界面_点击推荐加点按钮",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "天赋界面_推荐加点按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_208",
+      "field_9": [
+        100,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 209,
+    "DynamicTabName": "TalentTreeView",
+    "BinData": {
+      "field_0": 209,
+      "field_1": "TalentTreeView",
+      "field_2": "天赋界面_引导玩家激活起始天赋",
+      "field_3": "MainMenuPanelView",
+      "field_5": [
+        "天赋界面_动态起始节点"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_209",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 210,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 210,
+      "field_1": [],
+      "field_2": "爬塔玩法_引导玩家点击关卡入口",
+      "field_3": "TowerClimbEntryView",
+      "field_4": [
+        "爬塔玩法_关卡入口模块"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_210",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 211,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 211,
+      "field_1": [],
+      "field_2": "爬塔玩法_引导切换角色",
+      "field_3": "TowerClimbEntryView",
+      "field_4": [
+        "爬塔玩法_角色切换模块"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_211",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 212,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 212,
+      "field_1": [],
+      "field_2": "爬塔玩法_引导查看玩法奖励",
+      "field_3": "TowerClimbEntryView",
+      "field_4": [
+        "爬塔玩法_玩法奖励模块"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_212",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 215,
+    "DynamicTabName": "RoleEquipView",
+    "BinData": {
+      "field_0": 215,
+      "field_1": "RoleEquipView",
+      "field_2": "装备强化教学_引导玩家点击装备强化",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "装备替换界面_装备强化按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_213",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 216,
+    "DynamicTabName": "RoleEquipAspectView",
+    "BinData": {
+      "field_0": 216,
+      "field_1": "RoleEquipAspectView",
+      "field_2": "装备威能教学_引导玩家查看威能",
+      "field_3": "RoleEquipOperationView",
+      "field_4": [
+        "装备强化界面_威能效果描述"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_216",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 217,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 217,
+      "field_1": [],
+      "field_2": "（解锁悬赏后首次进入）任务选项卡",
+      "field_3": "ReputationMainView",
+      "field_5": [
+        "声望系统_悬赏任务页签"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_217",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 219,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 219,
+      "field_1": [],
+      "field_2": "引导使用超限技能",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "HUD界面_超限技能按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_219",
+      "field_10": []
+    }
+  },
+  {
+    "Id": 221,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 221,
+      "field_1": [],
+      "field_2": "角色延烧_最高等级角色展示",
+      "field_3": "LevelSyncView",
+      "field_4": [
+        "角色延烧_主角色"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_221",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 222,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 222,
+      "field_1": [],
+      "field_2": "角色延烧_拥有角色展示",
+      "field_3": "LevelSyncView",
+      "field_4": [
+        "角色延烧_角色列表"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_222",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 223,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 223,
+      "field_1": [],
+      "field_2": "角色延烧_槽位展示",
+      "field_3": "LevelSyncView",
+      "field_4": [
+        "角色延烧_首个槽位"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_223",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 224,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 224,
+      "field_1": [],
+      "field_2": "角色延烧_放入角色",
+      "field_3": "LevelSyncView",
+      "field_5": [
+        "角色延烧_角色列表_1"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_224",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 225,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 225,
+      "field_1": [],
+      "field_2": "角色延烧_点击延烧",
+      "field_3": "LevelSyncView",
+      "field_5": [
+        "角色延烧_延烧按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_225",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 226,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 226,
+      "field_1": [],
+      "field_2": "角色延烧_共享等级展示",
+      "field_3": "LevelSyncView",
+      "field_4": [
+        "角色延烧_首个槽位"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_226",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 236,
+    "DynamicTabName": "SeasonScheduleView",
+    "BinData": {
+      "field_0": 236,
+      "field_1": "SeasonScheduleView",
+      "field_2": "BP_等级介绍",
+      "field_3": "SeasonView",
+      "field_4": [
+        "BP_BP等级介绍"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_227",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 237,
+    "DynamicTabName": "SeasonScheduleView",
+    "BinData": {
+      "field_0": 237,
+      "field_1": "SeasonScheduleView",
+      "field_2": "BP_兑换商店介绍",
+      "field_3": "SeasonView",
+      "field_4": [
+        "BP_兑换商店介绍"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_228",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 238,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 238,
+      "field_1": [],
+      "field_2": "BP_BP任务按钮",
+      "field_3": "SeasonView",
+      "field_5": [
+        "BP-BP任务按钮"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_229",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 239,
+    "DynamicTabName": "SeasonTaskView",
+    "BinData": {
+      "field_0": 239,
+      "field_1": "SeasonTaskView",
+      "field_2": "BP_BP任务界面介绍",
+      "field_3": "SeasonView",
+      "field_4": [
+        "BP-BP任务界面介绍"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_230",
+      "field_9": [
+        0,
+        -100
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 240,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 240,
+      "field_1": [],
+      "field_2": "新角色BP装备奖励领取_任务分页按钮",
+      "field_3": "SeasonView",
+      "field_5": [
+        "BP-BP任务按钮"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_231",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 241,
+    "DynamicTabName": "SeasonTaskView",
+    "BinData": {
+      "field_0": 241,
+      "field_1": "SeasonTaskView",
+      "field_2": "新角色BP装备奖励领取_点击领取按钮",
+      "field_3": "SeasonView",
+      "field_4": [
+        "新角色BP装备奖励领取_点击领取按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_232",
+      "field_10": [],
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 174001,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 174001,
+      "field_1": [],
+      "field_2": "地图探索-打开地图",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "HUD界面_小地图"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_174001",
+      "field_10": [],
+      "field_13": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 174002,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 174002,
+      "field_1": [],
+      "field_2": "地图探索-查看探索度",
+      "field_3": "LevelMapView",
+      "field_4": [
+        "地图界面_探索度"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_174002",
+      "field_10": [],
+      "field_13": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 174003,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 174003,
+      "field_1": [],
+      "field_2": "地图探索-点击宝箱选项",
+      "field_3": "LevelMapView",
+      "field_5": [
+        "地图界面_探索度_宝箱选项"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_174003",
+      "field_10": [],
+      "field_13": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 174004,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 174004,
+      "field_1": [],
+      "field_2": "地图探索-点击追踪按钮",
+      "field_3": "LevelMapMarkPopupView",
+      "field_5": [
+        "地图界面_标记详情_追踪按钮"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_174004",
+      "field_10": [],
+      "field_13": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 174005,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 174005,
+      "field_1": [],
+      "field_2": "地图探索-关闭地图",
+      "field_3": "LevelMapView",
+      "field_4": [
+        "地图界面_关闭按钮"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_174005",
+      "field_10": [],
+      "field_13": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 179001,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 179001,
+      "field_1": [],
+      "field_2": "全角色技能3",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_选装技3"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_11_Down",
+      "field_10": "satk03",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 180001,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 180001,
+      "field_1": [],
+      "field_2": "全角色技能4",
+      "field_3": "MainBattleView",
+      "field_5": [
+        "T_选装技4"
+      ],
+      "field_6": "L",
+      "field_7": [],
+      "field_8": "GuideText_12_Down",
+      "field_10": "satk04",
+      "field_15": 0
+    }
+  },
+  {
+    "Id": 152001,
+    "DynamicTabName": "",
+    "BinData": {
+      "field_0": 152001,
+      "field_1": [],
+      "field_2": "天赋界面_选择预设流派",
+      "field_3": "TalentBuildPopupView",
+      "field_5": [
+        "天赋界面_预设流派弹窗_流派_2"
+      ],
+      "field_6": "U",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_152001",
+      "field_10": [],
+      "field_13": 1,
+      "field_14": 1
+    }
+  },
+  {
+    "Id": 184001,
+    "DynamicTabName": "TalentTreeView",
+    "BinData": {
+      "field_0": 184001,
+      "field_1": "TalentTreeView",
+      "field_2": "天赋界面_预设流派入口",
+      "field_3": "MainMenuPanelView",
+      "field_4": [
+        "天赋界面_预设流派入口"
+      ],
+      "field_6": "R",
+      "field_7": [],
+      "field_8": "GuideText_GuideFocus_184001",
+      "field_9": [
+        0,
+        0
+      ],
+      "field_10": [],
+      "field_14": 1
+    }
+  }
+]

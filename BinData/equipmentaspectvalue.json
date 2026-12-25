@@ -1,0 +1,47 @@
+[
+  {
+    "Level": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [],
+      "field_2": 100,
+      "field_3": 10000
+    }
+  },
+  {
+    "Level": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [],
+      "field_2": 200,
+      "field_3": 10000
+    }
+  },
+  {
+    "Level": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": [],
+      "field_2": 400,
+      "field_3": 10000
+    }
+  },
+  {
+    "Level": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": [],
+      "field_2": 800,
+      "field_3": 10000
+    }
+  },
+  {
+    "Level": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": [],
+      "field_2": 1600,
+      "field_3": 10000
+    }
+  }
+]

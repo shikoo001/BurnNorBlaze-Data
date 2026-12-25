@@ -1,0 +1,310 @@
+[
+  {
+    "Id": "DownloadStateNone",
+    "Content": "无"
+  },
+  {
+    "Id": "DownloadStateHttpError",
+    "Content": "HTTP连接错误"
+  },
+  {
+    "Id": "DownloadStateFileRenameError",
+    "Content": "无法重命名文件"
+  },
+  {
+    "Id": "DownloadStateValidateError",
+    "Content": "文件校验错误"
+  },
+  {
+    "Id": "DownloadStateOpenToWriteError",
+    "Content": "无法写入文件"
+  },
+  {
+    "Id": "DownloadStateNotEnoughSpace",
+    "Content": "空间不足"
+  },
+  {
+    "Id": "DownloadStateDownloadCanceled",
+    "Content": "下载被取消"
+  },
+  {
+    "Id": "DownloadStateSuccess",
+    "Content": "下载成功"
+  },
+  {
+    "Id": "HotFixTipsTitle",
+    "Content": "更新信息"
+  },
+  {
+    "Id": "HotFixQuit",
+    "Content": "退出"
+  },
+  {
+    "Id": "HotFixRetry",
+    "Content": "重试"
+  },
+  {
+    "Id": "HotFixContinue",
+    "Content": "继续"
+  },
+  {
+    "Id": "HotFixCancel",
+    "Content": "取消"
+  },
+  {
+    "Id": "PatchDownload",
+    "Content": "下载中: {0} / {1}"
+  },
+  {
+    "Id": "PatchDownID",
+    "Content": "补丁包: {0}"
+  },
+  {
+    "Id": "PatchDownSpeed",
+    "Content": "下载速度: {0}"
+  },
+  {
+    "Id": "PatchClearTitle",
+    "Content": "游戏资源修复"
+  },
+  {
+    "Id": "PatchClear",
+    "Content": "是否清除并重新下载游戏资源？"
+  },
+  {
+    "Id": "PatchClearButton",
+    "Content": "游戏资源修复"
+  },
+  {
+    "Id": "ConfirmText",
+    "Content": "确认"
+  },
+  {
+    "Id": "MobileDriverOutOfVersion",
+    "Content": "手机驱动版本需要升级。"
+  },
+  {
+    "Id": "GetRemoteConfigFailed",
+    "Content": "无法获取远端配置。"
+  },
+  {
+    "Id": "GetRemoteVersionFailed",
+    "Content": "无法获取远端配置版本。"
+  },
+  {
+    "Id": "StartHotFix",
+    "Content": "开始热更……"
+  },
+  {
+    "Id": "GetRemoteVersion",
+    "Content": "正在获取远端资源版本……"
+  },
+  {
+    "Id": "UpdateRecordFailed",
+    "Content": "无法更新本地资源版本数据库。"
+  },
+  {
+    "Id": "ConfigValueError",
+    "Content": "配置数据错误。"
+  },
+  {
+    "Id": "CDNNotRefreshed",
+    "Content": "CDN数据未刷新。"
+  },
+  {
+    "Id": "NewVersionDetailDesc",
+    "Content": "转到外部下载"
+  },
+  {
+    "Id": "NewVersionDetailDownloadGetReward",
+    "Content": "发现新的程序版本，应用程序即将关闭。点击转到外部下载，获取石头！"
+  },
+  {
+    "Id": "DownloadIndexFileFailed",
+    "Content": "下载索引文件失败。"
+  },
+  {
+    "Id": "ResolveIndexFile",
+    "Content": "解析索引文件"
+  },
+  {
+    "Id": "ResolveIndexFileFailed",
+    "Content": "解析索引文件时发生错误。"
+  },
+  {
+    "Id": "MountPak",
+    "Content": "将挂载新的PAK。"
+  },
+  {
+    "Id": "CheckIntegrity",
+    "Content": "检查文件完整性 ({0})"
+  },
+  {
+    "Id": "CheckAppUpdate",
+    "Content": "检查游戏版本更新"
+  },
+  {
+    "Id": "CheckResourceVersion",
+    "Content": "检查资源版本"
+  },
+  {
+    "Id": "HotFixRestartToCompleteHotFix",
+    "Content": "更新完成，请重新启动游戏。"
+  },
+  {
+    "Id": "UserProtocolTitle",
+    "Content": "用户协议及隐私政策"
+  },
+  {
+    "Id": "UserProtocolContent",
+    "Content": "为了保障您的个人权益，在使用本游戏前，请先阅读并同意游戏协议。\n\n游戏协议"
+  },
+  {
+    "Id": "GetRemoteVersionConfigFailed",
+    "Content": "获取远程版本配置失败"
+  },
+  {
+    "Id": "CheckResourceFiles",
+    "Content": "检查资源文件"
+  },
+  {
+    "Id": "ValidateResourceFailed",
+    "Content": "验证资源失败"
+  },
+  {
+    "Id": "DoesSavedDirHaveEnoughSpace",
+    "Content": "存储空间不足"
+  },
+  {
+    "Id": "DownloadResourcePatchFailed",
+    "Content": "下载资源补丁失败"
+  },
+  {
+    "Id": "GetResourceInfoFailed",
+    "Content": "获取资源信息失败"
+  },
+  {
+    "Id": "DownloadContinue",
+    "Content": "继续下载"
+  },
+  {
+    "Id": "Notice_Btn_Text",
+    "Content": "我已阅读并同意"
+  },
+  {
+    "Id": "EnterGameFailed",
+    "Content": "进入游戏失败"
+  },
+  {
+    "Id": "AgreeAndContinue",
+    "Content": "同意"
+  },
+  {
+    "Id": "QuitGameDialogTitle",
+    "Content": "退出游戏"
+  },
+  {
+    "Id": "QuitGameDialogContent",
+    "Content": "是否退出游戏？"
+  },
+  {
+    "Id": "DialogBtnYes",
+    "Content": "确定"
+  },
+  {
+    "Id": "AgeTipsContent",
+    "Content": "1.本游戏是一款多人动作类游戏，适用于年满16周岁及以上的用户，建议未成年人在家长监护下使用游戏产品。\n2.游戏内提供了丰富多彩的剧情，精美的游戏画面，优质的游戏配音演出，以及大世界探索与多人合作玩法。\n3.根据国家相关要求，本游戏中有用户实名认证系统，未通过实名认证的用户不可进入游戏；认证为未成年的用户除周五、周六、周日以及法定节假日每日20时至21时外其他时间均不可进入游戏。且认证为未成年的用户将接受以下管理：未满8周岁的用户不得进行充值；8周岁以上但未满16周岁的未成年人用户，单次充值金额不得超过50元人民币，每月充值金额累计不得超过200元人民币；16周岁以上的未成年人用户，单次充值金额不得超过100元人民币，每月充值金额累计不得超过400元人民币。\n4.游戏基于架空的故事背景和世界观进行创作，与真实历史和现实世界均无任何关联。"
+  },
+  {
+    "Id": "AgeTipsTitle",
+    "Content": "适龄提示"
+  },
+  {
+    "Id": "DialogNeedUpdateApp",
+    "Content": "需要更新App，点击确定将退出游戏"
+  },
+  {
+    "Id": "DialogNeedRestartLauncher",
+    "Content": "启动器资源已更新，需要重启游戏"
+  },
+  {
+    "Id": "DialogNeedRestartResource",
+    "Content": "游戏资源已更新，需要重启游戏"
+  },
+  {
+    "Id": "ClearPatchConfirmTitle",
+    "Content": "清理补丁"
+  },
+  {
+    "Id": "ClearPatchConfirmContent",
+    "Content": "清理补丁会删除已下载的更新内容，并重新开始登录与热更新流程。\n确定要清理吗？"
+  },
+  {
+    "Id": "ClearPatchConfirmYes",
+    "Content": "确定清理"
+  },
+  {
+    "Id": "RemoteConfigOutOfDate",
+    "Content": "远程入口配置过期!"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDate",
+    "Content": "远程配置文件已过时!"
+  },
+  {
+    "Id": "RemoteConfigUrlOutOfDateContent",
+    "Content": "检测到远程入口配置已过期，已回退使用 CDN 上最新的一份继续启动。\n本地时间戳：{0}\n\n过期节点：\n{1}"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDateContent",
+    "Content": "检测到远程配置文件已过时，已回退使用最新的一份继续热更。\n最新时间戳：{0}\n\n过时配置：\n{1}"
+  },
+  {
+    "Id": "PrePlacedSequenceActorTitle",
+    "Content": "Sequence Actor 配置错误"
+  },
+  {
+    "Id": "PrePlacedSequenceActorContent",
+    "Content": "子关卡 {0} 中检测到预置的 LevelSequenceActor，已自动销毁。\n请改为通过 PlaySequenceAsync 触发，不要在地图里放 LevelSequenceActor。\n\n违规 Actor:\n{1}"
+  },
+  {
+    "Id": "CompilingShader",
+    "Content": "正在编译着色器：{0}"
+  },
+  {
+    "Id": "SplashHealthTip",
+    "Content": "健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\n审批文号：ISBN 出版单位：\n著作权人：广州库洛科技有限公司"
+  },
+  {
+    "Id": "SplashWarningTitle",
+    "Content": "警告：请在游戏前阅读"
+  },
+  {
+    "Id": "SplashWarningContent",
+    "Content": "当接触到特定光像图案或频闪闪光刺激时，有极少部分人（如癫痫症患者，甚至部分未确诊人员）会出现“光\n敏性癫痫”症状，包括眩晕、面色发紫、眼部或面部抽搐、口吐白沫、意识混乱或失去意识、全身强直等。如\n果您、您的家人或您的其他家庭成员曾经有过类似症状，请在游戏前听从医生的专业意见。若您在游戏过程中\n出现上述症状，请立即停止游戏并尽快就医，并在继续游戏前听从医生的专业意见。"
+  },
+  {
+    "Id": "ShaderResourceLoading",
+    "Content": "着色器资源加载：{0}"
+  },
+  {
+    "Id": "ServerMaintenance",
+    "Content": "服务器维护中"
+  },
+  {
+    "Id": "ConnectServerFailed",
+    "Content": "连接服务器失败，请检查网络或稍后重试"
+  },
+  {
+    "Id": "WatermarkDeclaration",
+    "Content": "删档内测版本，不代表游戏最终品质"
+  },
+  {
+    "Id": "DownloadStateFailed",
+    "Content": "下载失败"
+  },
+  {
+    "Id": "DownloadStateHttpError404",
+    "Content": "HTTP错误(404)寻址失败"
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "Id": 11,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 1005,
+      "field_2": "6酱2级",
+      "field_3": "角色6酱的等级为2",
+      "field_4": [],
+      "field_5": 1000071,
+      "field_6": 20,
+      "field_7": []
+    }
+  },
+  {
+    "Id": 12,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": "角色6酱的等级为3",
+      "field_1": 1005,
+      "field_2": "6酱3级",
+      "field_3": "角色6酱的等级为3",
+      "field_4": [],
+      "field_5": 1000071,
+      "field_6": 40,
+      "field_7": []
+    }
+  },
+  {
+    "Id": 13,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 1005,
+      "field_2": "6酱4级",
+      "field_3": "角色6酱的等级为4",
+      "field_4": [],
+      "field_5": 1000071,
+      "field_6": 60,
+      "field_7": []
+    }
+  },
+  {
+    "Id": 14,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 1005,
+      "field_2": "6酱5级",
+      "field_3": "角色6酱的等级为5",
+      "field_4": [],
+      "field_5": 1000071,
+      "field_6": 80,
+      "field_7": []
+    }
+  },
+  {
+    "Id": 15,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 1005,
+      "field_2": "6酱6级",
+      "field_3": "角色6酱的等级为6",
+      "field_4": [],
+      "field_5": 1000071,
+      "field_6": 100,
+      "field_7": []
+    }
+  },
+  {
+    "Id": 16,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 1005,
+      "field_2": "6酱7级",
+      "field_3": "角色6酱的等级为7",
+      "field_4": [],
+      "field_5": 1000071,
+      "field_6": 120,
+      "field_7": []
+    }
+  },
+  {
+    "Id": 21,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 1016,
+      "field_2": "解锁无名",
+      "field_3": "解锁无名",
+      "field_4": "Skill_Ember_Progress_1016_1",
+      "field_5": 1114,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1016_1"
+    }
+  },
+  {
+    "Id": 22,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 1016,
+      "field_2": "角色无名的等级为20",
+      "field_3": "角色无名的等级为20",
+      "field_4": "Skill_Ember_Progress_1016_2",
+      "field_5": 1014,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1016_2"
+    }
+  },
+  {
+    "Id": 23,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 1016,
+      "field_2": "无名通关：地下副本_普通",
+      "field_3": "无名通关：地下副本_普通",
+      "field_4": "Skill_Ember_Progress_1016_3",
+      "field_5": 1049,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1016_3"
+    }
+  },
+  {
+    "Id": 24,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 1016,
+      "field_2": "无名通关：麦克斯讨伐战_普通",
+      "field_3": "无名通关：麦克斯讨伐战_普通",
+      "field_4": "Skill_Ember_Progress_1016_4",
+      "field_5": 1052,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1016_4"
+    }
+  },
+  {
+    "Id": 25,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 1016,
+      "field_2": "无名通关：巴斯蒂洛讨伐战_普通",
+      "field_3": "无名通关：巴斯蒂洛讨伐战_普通",
+      "field_4": 40,
+      "field_5": 1055,
+      "field_6": 40,
+      "field_7": "Skill_Ember_Progress_1016_5"
+    }
+  },
+  {
+    "Id": 31,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 1014,
+      "field_2": "解锁塔罗斯",
+      "field_3": "解锁塔罗斯",
+      "field_4": "Skill_Ember_Progress_1014_1",
+      "field_5": 1113,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1014_1"
+    }
+  },
+  {
+    "Id": 32,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 1014,
+      "field_2": "角色塔罗斯的等级为20",
+      "field_3": "角色塔罗斯的等级为20",
+      "field_4": "Skill_Ember_Progress_1014_2",
+      "field_5": 1013,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1014_2"
+    }
+  },
+  {
+    "Id": 33,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 1014,
+      "field_2": "塔罗斯通关：地下副本_普通",
+      "field_3": "塔罗斯通关：地下副本_普通",
+      "field_4": "Skill_Ember_Progress_1014_3",
+      "field_5": 1029,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1014_3"
+    }
+  },
+  {
+    "Id": 34,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 1014,
+      "field_2": "塔罗斯通关：麦克斯讨伐战_普通",
+      "field_3": "塔罗斯通关：麦克斯讨伐战_普通",
+      "field_4": "Skill_Ember_Progress_1014_4",
+      "field_5": 1032,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1014_4"
+    }
+  },
+  {
+    "Id": 35,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 1014,
+      "field_2": "塔罗斯通关：巴斯蒂洛讨伐战_普通",
+      "field_3": "塔罗斯通关：巴斯蒂洛讨伐战_普通",
+      "field_4": 40,
+      "field_5": 1035,
+      "field_6": 40,
+      "field_7": "Skill_Ember_Progress_1014_5"
+    }
+  },
+  {
+    "Id": 41,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 1012,
+      "field_2": "解锁罔理",
+      "field_3": "解锁罔理",
+      "field_4": "Skill_Ember_Progress_1012_1",
+      "field_5": 1112,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1012_1"
+    }
+  },
+  {
+    "Id": 42,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 1012,
+      "field_2": "角色罔理的等级为20",
+      "field_3": "角色罔理的等级为20",
+      "field_4": "Skill_Ember_Progress_1012_2",
+      "field_5": 1012,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1012_2"
+    }
+  },
+  {
+    "Id": 43,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 1012,
+      "field_2": "罔理通关：地下副本_普通",
+      "field_3": "罔理通关：地下副本_普通",
+      "field_4": "Skill_Ember_Progress_1012_3",
+      "field_5": 1019,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1012_3"
+    }
+  },
+  {
+    "Id": 44,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 1012,
+      "field_2": "罔理通关：麦克斯讨伐战_普通",
+      "field_3": "罔理通关：麦克斯讨伐战_普通",
+      "field_4": "Skill_Ember_Progress_1012_4",
+      "field_5": 1022,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1012_4"
+    }
+  },
+  {
+    "Id": 45,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 1012,
+      "field_2": "罔理通关：巴斯蒂洛讨伐战_普通",
+      "field_3": "罔理通关：巴斯蒂洛讨伐战_普通",
+      "field_4": 40,
+      "field_5": 1025,
+      "field_6": 40,
+      "field_7": "Skill_Ember_Progress_1012_5"
+    }
+  },
+  {
+    "Id": 51,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 1015,
+      "field_2": "解锁薇薇利亚",
+      "field_3": "解锁薇薇利亚",
+      "field_4": "Skill_Ember_Progress_1015_1",
+      "field_5": 1111,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1015_1"
+    }
+  },
+  {
+    "Id": 52,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 1015,
+      "field_2": "角色薇薇利亚的等级为20",
+      "field_3": "角色薇薇利亚的等级为20",
+      "field_4": "Skill_Ember_Progress_1015_2",
+      "field_5": 1000072,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1015_2"
+    }
+  },
+  {
+    "Id": 53,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 1015,
+      "field_2": "薇薇利亚通关：地下副本_普通",
+      "field_3": "薇薇利亚通关：地下副本_普通",
+      "field_4": "Skill_Ember_Progress_1015_3",
+      "field_5": 1039,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1015_3"
+    }
+  },
+  {
+    "Id": 54,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 1015,
+      "field_2": "薇薇利亚通关：麦克斯讨伐战_普通",
+      "field_3": "薇薇利亚通关：麦克斯讨伐战_普通",
+      "field_4": "Skill_Ember_Progress_1015_4",
+      "field_5": 1042,
+      "field_6": 20,
+      "field_7": "Skill_Ember_Progress_1015_4"
+    }
+  },
+  {
+    "Id": 55,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 1015,
+      "field_2": "薇薇利亚通关：巴斯蒂洛讨伐战_普通",
+      "field_3": "薇薇利亚通关：巴斯蒂洛讨伐战_普通",
+      "field_4": 40,
+      "field_5": 1045,
+      "field_6": 40,
+      "field_7": "Skill_Ember_Progress_1015_5"
+    }
+  }
+]

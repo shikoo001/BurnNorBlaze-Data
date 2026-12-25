@@ -1,0 +1,263 @@
+[
+  {
+    "LanguageType": 0,
+    "LanguageCode": "zh-Hans",
+    "IsShow": 1,
+    "BinData": {
+      "field_1": "zh-Hans",
+      "field_3": 1,
+      "field_4": "zh",
+      "field_5": 1,
+      "field_6": "简体中文"
+    }
+  },
+  {
+    "LanguageType": 1,
+    "LanguageCode": "en",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "en",
+      "field_2": 0,
+      "field_3": [],
+      "field_4": "en",
+      "field_5": 3,
+      "field_6": "English"
+    }
+  },
+  {
+    "LanguageType": 2,
+    "LanguageCode": "ja",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "ja",
+      "field_2": 0,
+      "field_3": [],
+      "field_4": "ja",
+      "field_5": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        230,
+        151,
+        165,
+        230,
+        156,
+        172,
+        232,
+        170,
+        158,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "field_6": "日本語"
+    }
+  },
+  {
+    "LanguageType": 3,
+    "LanguageCode": "ko",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "ko",
+      "field_2": 0,
+      "field_3": 5,
+      "field_4": "ko",
+      "field_5": 5,
+      "field_6": "한국어"
+    }
+  },
+  {
+    "LanguageType": 4,
+    "LanguageCode": "ru",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": "Русский",
+      "field_1": "ru",
+      "field_2": 0,
+      "field_3": [
+        14,
+        -2083413808,
+        -2116976175,
+        -1194280240
+      ],
+      "field_4": "en",
+      "field_5": [],
+      "field_6": "Русский"
+    }
+  },
+  {
+    "LanguageType": 5,
+    "LanguageCode": "zh-Hant",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "zh-Hant",
+      "field_2": 0,
+      "field_3": [],
+      "field_4": "zh",
+      "field_5": 2,
+      "field_6": "繁體中文"
+    }
+  },
+  {
+    "LanguageType": 6,
+    "LanguageCode": "de",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "de",
+      "field_2": 0,
+      "field_3": [
+        6,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        68,
+        101,
+        117,
+        116,
+        115,
+        99,
+        104,
+        0,
+        2,
+        0,
+        0,
+        0,
+        101,
+        110,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "field_4": "en",
+      "field_5": 7,
+      "field_6": "Deutsch"
+    }
+  },
+  {
+    "LanguageType": 7,
+    "LanguageCode": "es",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "es",
+      "field_2": 0,
+      "field_3": 9,
+      "field_4": "en",
+      "field_5": [
+        0,
+        32,
+        7,
+        8,
+        1634759493,
+        1819259331,
+        0,
+        2,
+        28261
+      ],
+      "field_6": "Español"
+    }
+  },
+  {
+    "LanguageType": 8,
+    "LanguageCode": "pt",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "pt",
+      "field_2": 0,
+      "field_3": 10,
+      "field_4": "en",
+      "field_5": [],
+      "field_6": "Português"
+    }
+  },
+  {
+    "LanguageType": 9,
+    "LanguageCode": "id",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "id",
+      "field_2": 0,
+      "field_3": 15,
+      "field_4": "en",
+      "field_5": [],
+      "field_6": "Indonesia"
+    }
+  },
+  {
+    "LanguageType": 10,
+    "LanguageCode": "fr",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "fr",
+      "field_2": 0,
+      "field_3": 7,
+      "field_4": "en",
+      "field_5": 6,
+      "field_6": "Français"
+    }
+  },
+  {
+    "LanguageType": 11,
+    "LanguageCode": "vi",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "vi",
+      "field_2": 0,
+      "field_3": "Việt Nam",
+      "field_4": "en",
+      "field_5": [],
+      "field_6": "Việt Nam"
+    }
+  },
+  {
+    "LanguageType": 12,
+    "LanguageCode": "th",
+    "IsShow": 0,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "th",
+      "field_2": 0,
+      "field_3": 13,
+      "field_4": "en",
+      "field_5": 13,
+      "field_6": "Thaïland"
+    }
+  }
+]

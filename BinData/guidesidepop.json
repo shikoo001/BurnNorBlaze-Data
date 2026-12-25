@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 10002,
+    "BinData": {
+      "field_0": 10002,
+      "field_1": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/Skill/R1013/SP_R1013Active10.SP_R1013Active10",
+      "field_2": "GuideText_28_Title",
+      "field_3": "GuideText_28_Dec",
+      "field_4": 97,
+      "field_5": "ui键盘t手柄y",
+      "field_6": 10
+    }
+  },
+  {
+    "Id": 10005,
+    "BinData": {
+      "field_0": 10005,
+      "field_1": [],
+      "field_2": [],
+      "field_3": [],
+      "field_5": []
+    }
+  }
+]

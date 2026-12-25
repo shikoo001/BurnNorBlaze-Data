@@ -1,0 +1,109 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Shop_Primary_Name_1",
+      "field_2": [
+        16,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Shop_Primary_Name_2",
+      "field_2": [
+        16,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Shop_Primary_Name_3",
+      "field_2": [
+        16,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [
+        16,
+        24,
+        32,
+        48
+      ],
+      "field_1": "Shop_Primary_Name_4",
+      "field_2": [
+        16,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "Shop_Primary_Name_11",
+      "field_2": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "Shop_Primary_Name_12",
+      "field_2": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "Shop_Primary_Name_21",
+      "field_2": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": "Shop_Primary_Name_31",
+      "field_2": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": "Shop_Primary_Name_41",
+      "field_2": [
+        12
+      ]
+    }
+  }
+]

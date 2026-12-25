@@ -1,0 +1,212 @@
+[
+  {
+    "NpcState": "NPCState.NoAddBuff",
+    "BinData": {
+      "field_0": "NPCState.NoAddBuff",
+      "field_1": "无法施加Buff"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoHurtAnim",
+    "BinData": {
+      "field_0": "NPCState.NoHurtAnim",
+      "field_1": "无法播放受击动画"
+    }
+  },
+  {
+    "NpcState": "NPCState.InDodge",
+    "BinData": {
+      "field_0": "NPCState.InDodge",
+      "field_1": "处于闪避状态"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoDamage",
+    "BinData": {
+      "field_0": "NPCState.NoDamage",
+      "field_1": "免疫伤害"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoHurtFx",
+    "BinData": {
+      "field_0": "NPCState.NoHurtFx",
+      "field_1": "不播受击特效"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoHitBackX",
+    "BinData": {
+      "field_0": "NPCState.NoHitBackX",
+      "field_1": "免疫x击退"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoHitBackZ",
+    "BinData": {
+      "field_0": "NPCState.NoHitBackZ",
+      "field_1": "免疫z击退"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoTimeDilation",
+    "BinData": {
+      "field_0": "NPCState.NoTimeDilation",
+      "field_1": "免疫时间膨胀"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoPawnCollision",
+    "BinData": {
+      "field_0": "NPCState.NoPawnCollision",
+      "field_1": "忽略Pawn碰撞"
+    }
+  },
+  {
+    "NpcState": "NPCState.Stealth",
+    "BinData": {
+      "field_0": "NPCState.Stealth",
+      "field_1": "隐身"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoForceMove",
+    "BinData": {
+      "field_0": "NPCState.NoForceMove",
+      "field_1": "免疫ForceMove"
+    }
+  },
+  {
+    "NpcState": "NPCState.BlockLock",
+    "BinData": {
+      "field_0": "NPCState.BlockLock",
+      "field_1": "屏蔽锁定"
+    }
+  },
+  {
+    "NpcState": "NPCState.BlockLockFromApplier",
+    "BinData": {
+      "field_0": "NPCState.BlockLockFromApplier",
+      "field_1": "屏蔽施加者的锁定"
+    }
+  },
+  {
+    "NpcState": "NPCState.Invincible",
+    "BinData": {
+      "field_0": "NPCState.Invincible",
+      "field_1": "无敌"
+    }
+  },
+  {
+    "NpcState": "NPCState.Shield",
+    "BinData": {
+      "field_0": "NPCState.Shield",
+      "field_1": "护盾"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoDetectBoxAttackTimedilation",
+    "BinData": {
+      "field_0": "NPCState.NoDetectBoxAttackTimedilation",
+      "field_1": "Buff携带者被命中时，攻击方免疫攻击方的攻击盒中的攻击钝帧"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoDetectBoxBeenHurtTimedilation",
+    "BinData": {
+      "field_0": "NPCState.NoDetectBoxBeenHurtTimedilation",
+      "field_1": "Buff携带者被命中时，受击方免疫攻击方的攻击盒中的受击钝帧"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoDetectBoxCamera",
+    "BinData": {
+      "field_0": "NPCState.NoDetectBoxCamera",
+      "field_1": "Buff携带者被命中时，受击方免疫攻击方的攻击盒中命中震屏"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoDamageAttacker",
+    "BinData": {
+      "field_0": "NPCState.NoDamageAttacker",
+      "field_1": "攻击者伤害无效"
+    }
+  },
+  {
+    "NpcState": "NPCState.InvalidDamageText",
+    "BinData": {
+      "field_0": "NPCState.InvalidDamageText",
+      "field_1": "受击者伤害为0时显示无效飘字"
+    }
+  },
+  {
+    "NpcState": "NPCState.CanGrapple",
+    "BinData": {
+      "field_0": "NPCState.CanGrapple",
+      "field_1": "可角力"
+    }
+  },
+  {
+    "NpcState": "NPCState.CatchingState",
+    "BinData": {
+      "field_0": "NPCState.CatchingState",
+      "field_1": "抓取者状态"
+    }
+  },
+  {
+    "NpcState": "NPCState.BeCaughtState",
+    "BinData": {
+      "field_0": "NPCState.BeCaughtState",
+      "field_1": "被抓取者状态"
+    }
+  },
+  {
+    "NpcState": "NPCState.ForbiddenUseSkill",
+    "BinData": {
+      "field_0": "NPCState.ForbiddenUseSkill",
+      "field_1": "不可使用技能"
+    }
+  },
+  {
+    "NpcState": "NPCState.NoExtrusion",
+    "BinData": {
+      "field_0": "NPCState.NoExtrusion",
+      "field_1": "不可推挤"
+    }
+  },
+  {
+    "NpcState": "NPCState.BreakPeriod",
+    "BinData": {
+      "field_0": "NPCState.BreakPeriod",
+      "field_1": "可破招状态"
+    }
+  },
+  {
+    "NpcState": "NPCState.Special",
+    "BinData": {
+      "field_0": "NPCState.Special",
+      "field_1": "特殊状态"
+    }
+  },
+  {
+    "NpcState": "NPCState.EnergyDisable",
+    "BinData": {
+      "field_0": "NPCState.EnergyDisable",
+      "field_1": "耐力禁用"
+    }
+  },
+  {
+    "NpcState": "NPCState.ForbiddenSummon",
+    "BinData": {
+      "field_0": "NPCState.ForbiddenSummon",
+      "field_1": "禁止召唤,隐藏当前召唤物且无法召唤"
+    }
+  },
+  {
+    "NpcState": "NPCState.DriveAir",
+    "BinData": {
+      "field_0": "NPCState.DriveAir",
+      "field_1": "驭空（业务层）"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "TaskId": 101,
+    "BinData": {
+      "field_0": 101,
+      "field_1": "DailyActivityTask_101_TaskName",
+      "field_2": 81,
+      "field_4": 100,
+      "field_6": [
+        "2"
+      ]
+    }
+  },
+  {
+    "TaskId": 102,
+    "BinData": {
+      "field_0": 102,
+      "field_1": "DailyActivityTask_102_TaskName",
+      "field_2": 82,
+      "field_3": 1,
+      "field_4": 50,
+      "field_6": [
+        "6"
+      ],
+      "field_8": 1
+    }
+  },
+  {
+    "TaskId": 103,
+    "BinData": {
+      "field_0": 103,
+      "field_1": "DailyActivityTask_103_TaskName",
+      "field_2": 83,
+      "field_3": 1,
+      "field_4": 50,
+      "field_5": 1,
+      "field_6": [
+        "1"
+      ],
+      "field_8": 1
+    }
+  },
+  {
+    "TaskId": 104,
+    "BinData": {
+      "field_0": 104,
+      "field_1": "DailyActivityTask_104_TaskName",
+      "field_2": 84,
+      "field_3": 1,
+      "field_4": 50,
+      "field_5": 1,
+      "field_6": [
+        "1"
+      ],
+      "field_8": 1
+    }
+  },
+  {
+    "TaskId": 105,
+    "BinData": {
+      "field_0": 105,
+      "field_1": "DailyActivityTask_105_TaskName",
+      "field_2": 85,
+      "field_3": 1,
+      "field_4": 50,
+      "field_6": [
+        "1"
+      ],
+      "field_8": 1
+    }
+  }
+]

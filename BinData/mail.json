@@ -1,0 +1,236 @@
+[
+  {
+    "MailId": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": 1,
+      "field_5": 86100005,
+      "field_6": 1,
+      "field_7": 2,
+      "field_8": 3,
+      "field_9": [
+        8,
+        24
+      ],
+      "field_10": 86400,
+      "field_11": 86400
+    }
+  },
+  {
+    "MailId": 1002,
+    "BinData": {
+      "field_0": 1002,
+      "field_5": 86100005,
+      "field_6": 4,
+      "field_7": 5,
+      "field_8": 6
+    }
+  },
+  {
+    "MailId": 1003,
+    "BinData": {
+      "field_0": 1003,
+      "field_5": 86100005,
+      "field_6": 7,
+      "field_7": 8,
+      "field_8": 9,
+      "field_9": [
+        12,
+        20,
+        36
+      ],
+      "field_10": 86400,
+      "field_11": 86400
+    }
+  },
+  {
+    "MailId": 1004,
+    "BinData": {
+      "field_0": 1004,
+      "field_5": 86100005,
+      "field_6": 10,
+      "field_7": 11,
+      "field_8": 12
+    }
+  },
+  {
+    "MailId": 1005,
+    "BinData": {
+      "field_0": 1005,
+      "field_5": 86100005,
+      "field_6": 13,
+      "field_7": 14,
+      "field_8": 15
+    }
+  },
+  {
+    "MailId": 1006,
+    "BinData": {
+      "field_0": 1006,
+      "field_5": 86100005,
+      "field_6": [
+        20,
+        36,
+        -24,
+        500,
+        2,
+        -12,
+        100,
+        1,
+        786440,
+        262152,
+        8,
+        1
+      ],
+      "field_7": 17,
+      "field_8": 18,
+      "field_9": [
+        12,
+        20,
+        36
+      ]
+    }
+  },
+  {
+    "MailId": 1007,
+    "BinData": {
+      "field_0": 1007,
+      "field_5": 86100005,
+      "field_6": 19,
+      "field_7": [
+        20,
+        36,
+        -24,
+        500,
+        2,
+        -12,
+        100,
+        1,
+        786440,
+        262152,
+        8,
+        1
+      ],
+      "field_8": 21,
+      "field_9": [
+        12,
+        20,
+        36
+      ]
+    }
+  },
+  {
+    "MailId": 1008,
+    "BinData": {
+      "field_0": 1008,
+      "field_5": 86100005,
+      "field_6": 22,
+      "field_7": 23,
+      "field_8": 24
+    }
+  },
+  {
+    "MailId": 1009,
+    "BinData": {
+      "field_0": 1009,
+      "field_5": 86100005,
+      "field_6": 25,
+      "field_7": 26,
+      "field_8": 27,
+      "field_9": [
+        12,
+        20,
+        36
+      ]
+    }
+  },
+  {
+    "MailId": 1010,
+    "BinData": {
+      "field_0": 1010,
+      "field_5": 86100005,
+      "field_6": 28,
+      "field_7": 29,
+      "field_8": 30
+    }
+  },
+  {
+    "MailId": 2001,
+    "BinData": {
+      "field_0": 2001,
+      "field_1": 1,
+      "field_5": 86100005,
+      "field_6": 31,
+      "field_7": 32,
+      "field_8": 33
+    }
+  },
+  {
+    "MailId": 2002,
+    "BinData": {
+      "field_0": 2002,
+      "field_1": 1,
+      "field_5": 86100005,
+      "field_6": 34,
+      "field_7": 35,
+      "field_8": 36
+    }
+  },
+  {
+    "MailId": 2003,
+    "BinData": {
+      "field_0": 2003,
+      "field_1": 1,
+      "field_5": 86100005,
+      "field_6": 37,
+      "field_7": 38,
+      "field_8": 39
+    }
+  },
+  {
+    "MailId": 2004,
+    "BinData": {
+      "field_0": 2004,
+      "field_1": 1,
+      "field_5": 86100005,
+      "field_6": 40,
+      "field_7": 41,
+      "field_8": 42
+    }
+  },
+  {
+    "MailId": 2005,
+    "BinData": {
+      "field_0": 2005,
+      "field_1": 1,
+      "field_5": 86100005,
+      "field_6": 43,
+      "field_7": 44,
+      "field_8": 45
+    }
+  },
+  {
+    "MailId": 2006,
+    "BinData": {
+      "field_0": 2006,
+      "field_2": 3,
+      "field_5": 86100005,
+      "field_6": 46,
+      "field_7": 47,
+      "field_8": 48
+    }
+  },
+  {
+    "MailId": 2007,
+    "BinData": {
+      "field_0": 2007,
+      "field_2": 3,
+      "field_5": 86100005,
+      "field_6": 49,
+      "field_7": 50,
+      "field_8": 51,
+      "field_10": 86400,
+      "field_11": 86400
+    }
+  }
+]

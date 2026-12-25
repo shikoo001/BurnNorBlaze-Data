@@ -1,0 +1,72 @@
+[
+  {
+    "TipsId": "FunctionDisable",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "FunctionDisable",
+      "field_1": [],
+      "field_2": "GenericPrompt_FunctionDisable_TipsText",
+      "field_3": []
+    }
+  },
+  {
+    "TipsId": "FormationMemberNotEnough",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "FormationMemberNotEnough",
+      "field_1": [],
+      "field_2": "GenericPrompt_FormationMemberNotEnough_TipsText",
+      "field_3": []
+    }
+  },
+  {
+    "TipsId": "TutorialPageNeedReadAll",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "TutorialPageNeedReadAll",
+      "field_1": [],
+      "field_2": "GenericPrompt_TutorialPagesNeedReadAll_TipsText",
+      "field_3": []
+    }
+  },
+  {
+    "TipsId": "Already_Matching_Tips",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "Already_Matching_Tips",
+      "field_1": [],
+      "field_2": "Text_Already_Matching_Tips",
+      "field_3": []
+    }
+  },
+  {
+    "TipsId": "Only_Single_Player_Tips",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "Only_Single_Player_Tips",
+      "field_1": [],
+      "field_2": "Text_Only_Single_Player_Tips",
+      "field_3": []
+    }
+  },
+  {
+    "TipsId": "Reached_Track_Point_Tips",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "Reached_Track_Point_Tips",
+      "field_1": [],
+      "field_2": "Text_Reached_Track_Point_Tips",
+      "field_3": []
+    }
+  },
+  {
+    "TipsId": "Track_Unsupported_Explore_Tips",
+    "TypeId": 9,
+    "BinData": {
+      "field_0": "Track_Unsupported_Explore_Tips",
+      "field_1": [],
+      "field_2": "Text_Track_Unsupported_Explore_Tips",
+      "field_3": []
+    }
+  }
+]

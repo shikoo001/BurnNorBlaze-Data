@@ -1,0 +1,1207 @@
+[
+  {
+    "IncrementId": 10120001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120001,
+      "field_1": 1012,
+      "field_2": 1012000102,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000102.SP_1012000102",
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000101.SP_1012000101"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120002,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120002,
+      "field_1": 1012,
+      "field_2": 1012000103,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000103_A.SP_1012000103_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120003,
+      "field_1": 1012,
+      "field_2": 1012000103,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000103_B.SP_1012000103_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120004,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120004,
+      "field_1": 1012,
+      "field_2": 1012000104,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000104.SP_1012000104"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120005,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120005,
+      "field_1": 1012,
+      "field_2": 1012000105,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000105_A.SP_1012000105_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120006,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120006,
+      "field_1": 1012,
+      "field_2": 1012000105,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000105_B.SP_1012000105_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120007,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120007,
+      "field_1": 1012,
+      "field_2": 1012000106,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000106.SP_1012000106"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120008,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120008,
+      "field_1": 1012,
+      "field_2": 1012000107,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000107_1.SP_1012000107_1",
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000107_2.SP_1012000107_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120009,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120009,
+      "field_1": 1012,
+      "field_2": 1012000202,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012000202.SP_1012000202",
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000101.SP_1012000101"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120010,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120010,
+      "field_1": 1012,
+      "field_2": 1012000203,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012000203_A.SP_1012000203_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120011,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120011,
+      "field_1": 1012,
+      "field_2": 1012000203,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012000203_B.SP_1012000203_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120012,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120012,
+      "field_1": 1012,
+      "field_2": 1012200203,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000101.SP_1012000101",
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012000202.SP_1012000202",
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012200203_A.SP_1012200203_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120013,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120013,
+      "field_1": 1012,
+      "field_2": 1012200203,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/001/SP_1012000101.SP_1012000101",
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012000202.SP_1012000202",
+        "/Game/Aki/Data/Suit/1012/00_Suit/002/SP_1012200203_B.SP_1012200203_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120014,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120014,
+      "field_1": 1012,
+      "field_2": 1012000302,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000302.SP_1012000302",
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000301.SP_1012000301"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120015,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120015,
+      "field_1": 1012,
+      "field_2": 1012000303,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000303_A.SP_1012000303_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120016,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120016,
+      "field_1": 1012,
+      "field_2": 1012000303,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000303_B.SP_1012000303_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120017,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120017,
+      "field_1": 1012,
+      "field_2": 1012000304,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000304.SP_1012000304"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120018,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120018,
+      "field_1": 1012,
+      "field_2": 1012000305,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000305_A.SP_1012000305_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120019,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120019,
+      "field_1": 1012,
+      "field_2": 1012000305,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000305_B.SP_1012000305_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120020,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120020,
+      "field_1": 1012,
+      "field_2": 1012000306,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000306.SP_1012000306"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10120021,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120021,
+      "field_1": 1012,
+      "field_2": 1012000307,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000307_1.SP_1012000307_1",
+        "/Game/Aki/Data/Suit/1012/00_Suit/003/SP_1012000307_2.SP_1012000307_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130001,
+      "field_1": 1013,
+      "field_2": 1013000001,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300001.SP_101300001"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130002,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130002,
+      "field_1": 1013,
+      "field_2": 1013000002,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300002.SP_101300002"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130003,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130003,
+      "field_1": 1013,
+      "field_2": 1013000002,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300002.SP_101300002"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130004,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130004,
+      "field_1": 1013,
+      "field_2": 1013000003,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300003.SP_101300003"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130005,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130005,
+      "field_1": 1013,
+      "field_2": 1013000004,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300004.SP_101300004"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130006,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130006,
+      "field_1": 1013,
+      "field_2": 1013000004,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300004.SP_101300004"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130007,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130007,
+      "field_1": 1013,
+      "field_2": 1013000005,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300005_1.SP_101300005_1",
+        "/Game/Aki/Data/Suit/1013/SP_101300005_2.SP_101300005_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130008,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130008,
+      "field_1": 1013,
+      "field_2": 1013000006,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300006.SP_101300006"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130009,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130009,
+      "field_1": 1013,
+      "field_2": 1013100001,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_201300001.SP_201300001"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130010,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130010,
+      "field_1": 1013,
+      "field_2": 1013100002,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_201300002.SP_201300002"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130012,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130012,
+      "field_1": 1013,
+      "field_2": 1013000205,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300105.SP_101300105"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130013,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130013,
+      "field_1": 1013,
+      "field_2": 1013000303,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300005.SP_101300005"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130014,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130014,
+      "field_1": 1013,
+      "field_2": 1013000405,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300005.SP_101300005"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130015,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130015,
+      "field_1": 1013,
+      "field_2": 1013199901,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399901_B.SP_101399901_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130016,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130016,
+      "field_1": 1013,
+      "field_2": 1013199901,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399901_A.SP_101399901_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130017,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130017,
+      "field_1": 1013,
+      "field_2": 1013199902,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399902_A.SP_101399902_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130018,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130018,
+      "field_1": 1013,
+      "field_2": 1013199902,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399902_B.SP_101399902_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130019,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130019,
+      "field_1": 1013,
+      "field_2": 1013199903,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399903_A.SP_101399903_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130020,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130020,
+      "field_1": 1013,
+      "field_2": 1013199904,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399904_A.SP_101399904_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130021,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130021,
+      "field_1": 1013,
+      "field_2": 1013199905,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399905_A.SP_101399905_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130022,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130022,
+      "field_1": 1013,
+      "field_2": 1013199906,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399906_A.SP_101399906_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130023,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130023,
+      "field_1": 1013,
+      "field_2": 1013199907,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399907_A.SP_101399907_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130024,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130024,
+      "field_1": 1013,
+      "field_2": 1013199908,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399908_A.SP_101399908_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130025,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130025,
+      "field_1": 1013,
+      "field_2": 1013199909,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399909_A.SP_101399909_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130026,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130026,
+      "field_1": 1013,
+      "field_2": 1013199910,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399910_B.SP_101399910_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130027,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130027,
+      "field_1": 1013,
+      "field_2": 1013199910,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101399910_A.SP_101399910_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130028,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130028,
+      "field_1": 1013,
+      "field_2": 1013000101,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300101.SP_101300101"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130029,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130029,
+      "field_1": 1013,
+      "field_2": 1013000102,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300102.SP_101300102"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130030,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130030,
+      "field_1": 1013,
+      "field_2": 1013000102,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300102.SP_101300102"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130031,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130031,
+      "field_1": 1013,
+      "field_2": 1013000103,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300103.SP_101300103"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130032,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130032,
+      "field_1": 1013,
+      "field_2": 1013000104,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300104.SP_101300104"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130033,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130033,
+      "field_1": 1013,
+      "field_2": 1013000104,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300104.SP_101300104"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130034,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130034,
+      "field_1": 1013,
+      "field_2": 1013000105,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300105_1.SP_101300105_1",
+        "/Game/Aki/Data/Suit/1013/SP_101300105_2.SP_101300105_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130035,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130035,
+      "field_1": 1013,
+      "field_2": 1013000106,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_101300106.SP_101300106"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10130036,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 10130036,
+      "field_1": 1013,
+      "field_2": 1013100003,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1013/SP_201300003.SP_201300003"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140001,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140001,
+      "field_1": 1014,
+      "field_2": 1014000101,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/001/SP_1014000101.SP_1014000101"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140002,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140002,
+      "field_1": 1014,
+      "field_2": 1014000102,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/001/SP_1014000102.SP_1014000102"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140003,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140003,
+      "field_1": 1014,
+      "field_2": 1014000103,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/001/SP_1014000103.SP_1014000103"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140004,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140004,
+      "field_1": 1014,
+      "field_2": 1014000104,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/001/SP_1014000104_1.SP_1014000104_1",
+        "/Game/Aki/Data/Suit/1014/00_Suit/001/SP_1014000104_2.SP_1014000104_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140005,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140005,
+      "field_1": 1014,
+      "field_2": 1014000201,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/002/SP_1014000201.SP_1014000201"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140006,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140006,
+      "field_1": 1014,
+      "field_2": 1014000202,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/002/SP_1014000202.SP_1014000202"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140007,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140007,
+      "field_1": 1014,
+      "field_2": 1014000203,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/002/SP_1014000203.SP_1014000203"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10140008,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 10140008,
+      "field_1": 1014,
+      "field_2": 1014000204,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1014/00_Suit/002/SP_1014000204_1.SP_1014000204_1",
+        "/Game/Aki/Data/Suit/1014/00_Suit/002/SP_1014000204_2.SP_1014000204_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150001,
+      "field_1": 1015,
+      "field_2": 1015000102,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000102.SP_1015000102",
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000101.SP_1015000101"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150002,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150002,
+      "field_1": 1015,
+      "field_2": 1015000103,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000103_A.SP_1015000103_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150003,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150003,
+      "field_1": 1015,
+      "field_2": 1015000103,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000103_B.SP_1015000103_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150004,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150004,
+      "field_1": 1015,
+      "field_2": 1015000104,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000104.SP_1015000104"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150005,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150005,
+      "field_1": 1015,
+      "field_2": 1015000105,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000105_A.SP_1015000105_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150006,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150006,
+      "field_1": 1015,
+      "field_2": 1015000105,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000105_B.SP_1015000105_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150007,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150007,
+      "field_1": 1015,
+      "field_2": 1015000106,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000106_1.SP_1015000106_1",
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000106_2.SP_1015000106_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150008,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150008,
+      "field_1": 1015,
+      "field_2": 1015200103,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015200103.SP_1015200103",
+        "/Game/Aki/Data/Suit/1015/00_Suit/001/SP_1015000104.SP_1015000104"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150009,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150009,
+      "field_1": 1015,
+      "field_2": 1015000202,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000202.SP_1015000202",
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000201.SP_1015000201"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150010,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150010,
+      "field_1": 1015,
+      "field_2": 1015000203,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000203_A.SP_1015000203_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150011,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150011,
+      "field_1": 1015,
+      "field_2": 1015000203,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000203_B.SP_1015000203_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150012,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150012,
+      "field_1": 1015,
+      "field_2": 1015000204,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000204.SP_1015000204"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10150013,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 10150013,
+      "field_1": 1015,
+      "field_2": 1015000206,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000206_1.SP_1015000206_1",
+        "/Game/Aki/Data/Suit/1015/00_Suit/002/SP_1015000206_2.SP_1015000206_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160001,
+      "field_1": 1016,
+      "field_2": 1016000102,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000102.SP_1016000102",
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000101.SP_1016000101"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160002,
+      "field_1": 1016,
+      "field_2": 1016000103,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000103_A.SP_1016000103_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160003,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160003,
+      "field_1": 1016,
+      "field_2": 1016000103,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000103_B.SP_1016000103_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160004,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160004,
+      "field_1": 1016,
+      "field_2": 1016000104,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000104.SP_1016000104"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160005,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160005,
+      "field_1": 1016,
+      "field_2": 1016000105,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000105_A.SP_1016000105_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160006,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160006,
+      "field_1": 1016,
+      "field_2": 1016000105,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000105_B.SP_1016000105_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160007,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160007,
+      "field_1": 1016,
+      "field_2": 1016000106,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000106_1.SP_1016000106_1",
+        "/Game/Aki/Data/Suit/1016/00_Suit/001/SP_1016000106_2.SP_1016000106_2"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160008,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160008,
+      "field_1": 1016,
+      "field_2": 1016000202,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000202.SP_1016000202",
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000201.SP_1016000201"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160009,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160009,
+      "field_1": 1016,
+      "field_2": 1016000203,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000203_A.SP_1016000203_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160010,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160010,
+      "field_1": 1016,
+      "field_2": 1016000203,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000203_B.SP_1016000203_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160011,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160011,
+      "field_1": 1016,
+      "field_2": 1016000204,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000204.SP_1016000204"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160012,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160012,
+      "field_1": 1016,
+      "field_2": 1016000205,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000205_A.SP_1016000205_A"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160013,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160013,
+      "field_1": 1016,
+      "field_2": 1016000205,
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000205_B.SP_1016000205_B"
+      ]
+    }
+  },
+  {
+    "IncrementId": 10160014,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 10160014,
+      "field_1": 1016,
+      "field_2": 1016000206,
+      "field_3": 1,
+      "field_4": [
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000206_1.SP_1016000206_1",
+        "/Game/Aki/Data/Suit/1016/00_Suit/002/SP_1016000206_2.SP_1016000206_2"
+      ]
+    }
+  }
+]

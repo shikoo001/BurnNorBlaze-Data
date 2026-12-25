@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 0,
+    "BinData": {}
+  },
+  {
+    "Id": 46,
+    "BinData": {
+      "field_0": 46
+    }
+  },
+  {
+    "Id": 47,
+    "BinData": {
+      "field_0": 47
+    }
+  },
+  {
+    "Id": 48,
+    "BinData": {
+      "field_0": 48
+    }
+  }
+]

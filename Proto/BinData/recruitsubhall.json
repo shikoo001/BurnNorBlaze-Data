@@ -1,0 +1,101 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "InstanceDungeon_20100203_LevelName",
+      "field_2": "0",
+      "field_5": 20100203,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "InstanceDungeon_20100204_LevelName",
+      "field_2": "0",
+      "field_5": 20100204,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "InstanceDungeon_20100205_LevelName",
+      "field_2": "0",
+      "field_5": 20100205,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "0",
+      "field_1": "InstanceDungeon_20100303_LevelName",
+      "field_2": "0",
+      "field_5": 20100303,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "InstanceDungeon_20100304_LevelName",
+      "field_2": "0",
+      "field_5": 20100304,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "InstanceDungeon_20100305_LevelName",
+      "field_2": "0",
+      "field_5": 20100305,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "InstanceDungeon_40100108_LevelName",
+      "field_2": "0",
+      "field_5": 40100108,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "InstanceDungeon_40100208_LevelName",
+      "field_2": "0",
+      "field_5": 40100208,
+      "field_7": 4,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "InstanceDungeon_40100308_LevelName",
+      "field_2": "0",
+      "field_5": 40100308,
+      "field_7": 4,
+      "field_10": 1
+    }
+  }
+]

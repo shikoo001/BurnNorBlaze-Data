@@ -1,0 +1,277 @@
+[
+  {
+    "Id": 10001,
+    "BinData": {
+      "field_0": 10001,
+      "field_1": "Npc_Name_10001",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10002,
+    "BinData": {
+      "field_0": 10002,
+      "field_1": "Npc_Name_10002",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10003,
+    "BinData": {
+      "field_0": 10003,
+      "field_1": "Npc_Name_10003",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10004,
+    "BinData": {
+      "field_0": 10004,
+      "field_1": "Npc_Name_10004",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10008,
+    "BinData": {
+      "field_0": 10008,
+      "field_1": "Npc_Name_10008",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 900101,
+    "BinData": {
+      "field_0": 900101,
+      "field_1": "Npc_Name_900101",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 900102,
+    "BinData": {
+      "field_0": 900102,
+      "field_1": "Npc_Name_900102",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 900103,
+    "BinData": {
+      "field_0": 900103,
+      "field_1": "Npc_Name_900103",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 900104,
+    "BinData": {
+      "field_0": 900104,
+      "field_1": "Npc_Name_900104",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10012,
+    "BinData": {
+      "field_0": 10012,
+      "field_1": "Npc_Name_10012",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10013,
+    "BinData": {
+      "field_0": 10013,
+      "field_1": "Npc_Name_10013",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10014,
+    "BinData": {
+      "field_0": 10014,
+      "field_1": "Npc_Name_10014",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10015,
+    "BinData": {
+      "field_0": 10015,
+      "field_1": "Npc_Name_10015",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10016,
+    "BinData": {
+      "field_0": 10016,
+      "field_1": "Npc_Name_10016",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10017,
+    "BinData": {
+      "field_0": 10017,
+      "field_1": "Npc_Name_10017",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10018,
+    "BinData": {
+      "field_0": 10018,
+      "field_1": "Npc_Name_10018",
+      "field_2": [],
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10023,
+    "BinData": {
+      "field_0": 10023,
+      "field_1": "Npc_Name_10023",
+      "field_2": "Npc_SecondName_10023",
+      "field_3": [],
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10024,
+    "BinData": {
+      "field_0": 10024,
+      "field_1": "Npc_Name_10022",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC001.SP_WorldNPC001",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007002,
+    "BinData": {
+      "field_0": 4007002,
+      "field_1": "Npc_Name_4007002",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC005.SP_WorldNPC005",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007003,
+    "BinData": {
+      "field_0": 4007003,
+      "field_1": "Npc_Name_4007003",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC006.SP_WorldNPC006",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007004,
+    "BinData": {
+      "field_0": 4007004,
+      "field_1": "Npc_Name_4007004",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC004.SP_WorldNPC004",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007005,
+    "BinData": {
+      "field_0": 4007005,
+      "field_1": "Npc_Name_4007005",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC002.SP_WorldNPC002",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007006,
+    "BinData": {
+      "field_0": 4007006,
+      "field_1": "Npc_Name_4007006",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC008.SP_WorldNPC008",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007007,
+    "BinData": {
+      "field_0": 4007007,
+      "field_1": "Npc_Name_4007007",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC007.SP_WorldNPC007",
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 4007008,
+    "BinData": {
+      "field_0": 4007008,
+      "field_1": "Npc_Name_4007008",
+      "field_2": [],
+      "field_3": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC003.SP_WorldNPC003",
+      "field_4": [],
+      "field_5": []
+    }
+  }
+]

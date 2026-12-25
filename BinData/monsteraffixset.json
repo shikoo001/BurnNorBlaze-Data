@@ -1,0 +1,152 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "霸体",
+      "field_2": 5001,
+      "field_3": 100,
+      "field_4": 111000067
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "20%攻",
+      "field_2": 5001,
+      "field_3": 100,
+      "field_4": 111000068
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "50%血",
+      "field_2": 5001,
+      "field_3": 100,
+      "field_4": 111000069
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "满爆",
+      "field_1": "满爆",
+      "field_2": 5005,
+      "field_3": 100,
+      "field_4": 111000047
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "千倍爆伤",
+      "field_2": 5005,
+      "field_3": 100,
+      "field_4": 111000048
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "追踪怪",
+      "field_2": 5006,
+      "field_3": 100,
+      "field_4": 111000097
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "无限血",
+      "field_2": 5007,
+      "field_3": 100,
+      "field_4": -879901873
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "一击必杀",
+      "field_2": 5008,
+      "field_3": 100,
+      "field_4": -879901874
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "常规",
+      "field_2": 5009,
+      "field_3": 100,
+      "field_4": -879901872
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "停止AI",
+      "field_2": 5010,
+      "field_3": 100,
+      "field_4": -879901871
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "出场残血",
+      "field_2": 5011,
+      "field_3": 100,
+      "field_4": 111000122
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "免疫击退",
+      "field_2": 5012,
+      "field_3": 100,
+      "field_4": 111000133
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "教学关炮塔",
+      "field_2": 5013,
+      "field_3": 100,
+      "field_4": -879901868
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "大手出生BUFF",
+      "field_2": 5014,
+      "field_3": 100,
+      "field_4": 118002024
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "红名怪",
+      "field_2": 5015,
+      "field_3": 100,
+      "field_4": 111000170
+    }
+  }
+]

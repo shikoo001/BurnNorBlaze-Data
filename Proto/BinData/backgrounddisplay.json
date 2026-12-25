@@ -1,0 +1,51 @@
+[
+  {
+    "Id": 86300001,
+    "Quality": 5,
+    "AccessId": 86300001,
+    "BinData": {
+      "field_0": 86300001,
+      "field_1": 5,
+      "field_2": 86300001,
+      "field_3": "域场景（默认）",
+      "field_4": "4",
+      "field_5": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_Player/UI_UIMap_GoddessField",
+      "field_6": "/Game/Aki/UI/UIResources/UiPlayer/Image/T_PlayerView_UI.T_PlayerView_UI",
+      "field_7": "ItemInfo_86300001_Name",
+      "field_8": "ItemInfo_86300001_Name",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 86300002,
+    "Quality": 5,
+    "AccessId": 86300002,
+    "BinData": {
+      "field_0": 86300002,
+      "field_1": 5,
+      "field_2": 86300002,
+      "field_3": "主城场景",
+      "field_4": "4",
+      "field_5": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_Player/UI_UIMap_MainCity",
+      "field_6": "/Game/Aki/UI/UIResources/UiPlayer/Image/T_PlayerView02_UI.T_PlayerView02_UI",
+      "field_7": "ItemInfo_86300002_Name",
+      "field_8": "ItemInfo_86300002_Name"
+    }
+  },
+  {
+    "Id": 86300003,
+    "Quality": 5,
+    "AccessId": 86300003,
+    "BinData": {
+      "field_0": 86300003,
+      "field_1": 5,
+      "field_2": 86300003,
+      "field_3": "海岛场景",
+      "field_4": "4",
+      "field_5": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_Player/UI_UIMap_Island",
+      "field_6": "/Game/Aki/UI/UIResources/UiPlayer/Image/T_PlayerView03_UI.T_PlayerView03_UI",
+      "field_7": "ItemInfo_86300003_Name",
+      "field_8": "ItemInfo_86300003_Name"
+    }
+  }
+]

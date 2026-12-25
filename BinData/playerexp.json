@@ -1,0 +1,370 @@
+[
+  {
+    "PlayerLevel": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 400,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_1_Name",
+      "field_6": 1,
+      "field_7": "efece1",
+      "field_8": "Division_Desc_1",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": 500,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_1_Name",
+      "field_6": 2,
+      "field_7": "efece1",
+      "field_8": "Division_Desc_2",
+      "field_9": [
+        "Division_Reward_1",
+        "Division_Reward_2"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 3,
+    "BinData": {
+      "field_0": [],
+      "field_1": 600,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_1_Name",
+      "field_6": 3,
+      "field_7": "efece1",
+      "field_8": "Division_Desc_3",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 4,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1100,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_2_Name",
+      "field_6": 1,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_4",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 5,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1200,
+      "field_3": 5,
+      "field_4": 1058,
+      "field_5": "Division_2_Name",
+      "field_6": 2,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_5",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 6,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1300,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_2_Name",
+      "field_6": 3,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_6",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 7,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1400,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_3_Name",
+      "field_6": 1,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_1",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 8,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1500,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_3_Name",
+      "field_6": 2,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_2",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 1600,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_3_Name",
+      "field_6": 3,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_3",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 1600,
+      "field_3": 5,
+      "field_4": 1058,
+      "field_5": "Division_4_Name",
+      "field_6": 1,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_4",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 1650,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_4_Name",
+      "field_6": 2,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_5",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 12,
+    "BinData": {
+      "field_0": [
+        "Division_Reward_1"
+      ],
+      "field_1": 1650,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_4_Name",
+      "field_6": 3,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_6",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 1700,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_5_Name",
+      "field_6": 1,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_1",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 1700,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_5_Name",
+      "field_6": 2,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_2",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 1700,
+      "field_3": 5,
+      "field_4": 1058,
+      "field_5": "Division_5_Name",
+      "field_6": 3,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_3",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 16,
+    "BinData": {
+      "field_0": [
+        17,
+        1769367876,
+        1852795251,
+        2003128927
+      ],
+      "field_1": 1750,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_6_Name",
+      "field_6": 1,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_4",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 1750,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_6_Name",
+      "field_6": 2,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_5",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 1800,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_6_Name",
+      "field_6": 3,
+      "field_7": "ca6dff",
+      "field_8": "Division_Desc_6",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 1800,
+      "field_3": 2,
+      "field_4": 1058,
+      "field_5": "Division_7_Name",
+      "field_6": 1,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_1",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  },
+  {
+    "PlayerLevel": 20,
+    "BinData": {
+      "field_0": "Division_Reward_1",
+      "field_1": 99999,
+      "field_3": 5,
+      "field_4": 1058,
+      "field_5": "Division_7_Name",
+      "field_6": 2,
+      "field_7": "ffe65a",
+      "field_8": "Division_Desc_2",
+      "field_9": [
+        "Division_Reward_1"
+      ],
+      "field_10": 6,
+      "field_11": []
+    }
+  }
+]

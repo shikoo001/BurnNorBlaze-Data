@@ -1,0 +1,47 @@
+[
+  {
+    "ExchangeId": 1,
+    "ItemId": 5,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [],
+      "field_2": 1,
+      "field_4": 6,
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "ExchangeId": 2,
+    "ItemId": 5,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [],
+      "field_2": 60,
+      "field_4": 90000000,
+      "field_5": [
+        1
+      ]
+    }
+  },
+  {
+    "ExchangeId": 3,
+    "ItemId": 5,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 5,
+      "field_2": 60,
+      "field_3": 6,
+      "field_4": 3,
+      "field_5": [
+        60,
+        60,
+        60,
+        120,
+        120,
+        180
+      ]
+    }
+  }
+]

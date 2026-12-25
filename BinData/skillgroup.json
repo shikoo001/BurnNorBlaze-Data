@@ -1,0 +1,178 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Skill_Interface_1",
+      "field_2": [],
+      "field_3": [],
+      "field_4": 100,
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Skill_Interface_2",
+      "field_2": [],
+      "field_3": [],
+      "field_4": 101,
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Skill_Interface_3",
+      "field_2": [],
+      "field_3": [],
+      "field_4": 102,
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Skill_Interface_4",
+      "field_2": [],
+      "field_3": [],
+      "field_4": 103,
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 101,
+    "BinData": {
+      "field_0": 101,
+      "field_1": "Skill_Interface_101",
+      "field_2": "Skill_GroupDesc_101",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill.SP_RoleSkillIconSkill",
+      "field_4": 100,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 102,
+    "BinData": {
+      "field_0": 102,
+      "field_1": "Skill_Interface_102",
+      "field_2": "Skill_GroupDesc_102",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill02.SP_RoleSkillIconSkill02",
+      "field_4": 101,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 103,
+    "BinData": {
+      "field_0": 103,
+      "field_1": "Skill_Interface_103",
+      "field_2": "Skill_GroupDesc_103",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill03.SP_RoleSkillIconSkill03",
+      "field_4": 102,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 201,
+    "BinData": {
+      "field_0": 201,
+      "field_1": "Skill_Interface_201",
+      "field_2": "Skill_GroupDesc_201",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill.SP_RoleSkillIconSkill",
+      "field_4": 100,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 202,
+    "BinData": {
+      "field_0": 202,
+      "field_1": "Skill_Interface_202",
+      "field_2": "Skill_GroupDesc_202",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill02.SP_RoleSkillIconSkill02",
+      "field_4": 101,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 203,
+    "BinData": {
+      "field_0": 203,
+      "field_1": "Skill_Interface_203",
+      "field_2": "Skill_GroupDesc_203",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill03.SP_RoleSkillIconSkill03",
+      "field_4": 102,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 301,
+    "BinData": {
+      "field_0": 301,
+      "field_1": "Skill_Interface_301",
+      "field_2": "Skill_GroupDesc_301",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill.SP_RoleSkillIconSkill",
+      "field_4": 100,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 302,
+    "BinData": {
+      "field_0": 302,
+      "field_1": "Skill_Interface_302",
+      "field_2": "Skill_GroupDesc_302",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill02.SP_RoleSkillIconSkill02",
+      "field_4": 101,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 303,
+    "BinData": {
+      "field_0": 303,
+      "field_1": "Skill_Interface_303",
+      "field_2": "Skill_GroupDesc_303",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill03.SP_RoleSkillIconSkill03",
+      "field_4": 102,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 401,
+    "BinData": {
+      "field_0": 401,
+      "field_1": "Skill_Interface_401",
+      "field_2": "Skill_GroupDesc_401",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill.SP_RoleSkillIconSkill",
+      "field_4": 100,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 402,
+    "BinData": {
+      "field_0": 402,
+      "field_1": "Skill_Interface_402",
+      "field_2": "Skill_GroupDesc_402",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill02.SP_RoleSkillIconSkill02",
+      "field_4": 101,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 403,
+    "BinData": {
+      "field_0": 403,
+      "field_1": "Skill_Interface_403",
+      "field_2": "Skill_GroupDesc_403",
+      "field_3": "/Game/Aki/UI/UIResources/UiRoleSkill/Atlas/SP_RoleSkillIconSkill03.SP_RoleSkillIconSkill03",
+      "field_4": 102,
+      "field_5": 2
+    }
+  }
+]

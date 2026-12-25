@@ -1,0 +1,206 @@
+[
+  {
+    "SkillId": 10160107,
+    "BinData": {
+      "field_0": 10160107
+    }
+  },
+  {
+    "SkillId": 10160111,
+    "BinData": {
+      "field_0": 10160111,
+      "field_1": [
+        "技能Tag.通用Tag.蓄力.蓄力完成"
+      ]
+    }
+  },
+  {
+    "SkillId": 10160114,
+    "BinData": {
+      "field_0": 10160114,
+      "field_1": [
+        "技能Tag.通用Tag.蓄力.蓄力完成"
+      ]
+    }
+  },
+  {
+    "SkillId": 10160304,
+    "BinData": {
+      "field_0": 10160304
+    }
+  },
+  {
+    "SkillId": 10160305,
+    "BinData": {
+      "field_0": 10160305
+    }
+  },
+  {
+    "SkillId": 10160309,
+    "BinData": {
+      "field_0": 10160309
+    }
+  },
+  {
+    "SkillId": 10160116,
+    "BinData": {
+      "field_0": 10160116,
+      "field_1": [
+        "技能Tag.通用Tag.反击.闪避反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10140204,
+    "BinData": {
+      "field_0": 10140204
+    }
+  },
+  {
+    "SkillId": 10141205,
+    "BinData": {
+      "field_0": 10141205
+    }
+  },
+  {
+    "SkillId": 10140206,
+    "BinData": {
+      "field_0": 10140206
+    }
+  },
+  {
+    "SkillId": 10140207,
+    "BinData": {
+      "field_0": 10140207
+    }
+  },
+  {
+    "SkillId": 10141207,
+    "BinData": {
+      "field_0": 10141207
+    }
+  },
+  {
+    "SkillId": 10146207,
+    "BinData": {
+      "field_0": 10146207,
+      "field_1": [
+        "技能Tag.通用Tag.反击.防御反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10147207,
+    "BinData": {
+      "field_0": 10147207,
+      "field_1": [
+        "技能Tag.通用Tag.反击.防御反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10140209,
+    "BinData": {
+      "field_0": 10140209,
+      "field_1": [
+        "技能Tag.通用Tag.蓄力"
+      ]
+    }
+  },
+  {
+    "SkillId": 10142209,
+    "BinData": {
+      "field_0": 10142209,
+      "field_1": [
+        "技能Tag.通用Tag.蓄力"
+      ]
+    }
+  },
+  {
+    "SkillId": 10141210,
+    "BinData": {
+      "field_0": 10141210
+    }
+  },
+  {
+    "SkillId": 10142210,
+    "BinData": {
+      "field_0": 10142210
+    }
+  },
+  {
+    "SkillId": 10143210,
+    "BinData": {
+      "field_0": 10143210,
+      "field_1": [
+        "技能Tag.通用Tag.蓄力.蓄力完成"
+      ]
+    }
+  },
+  {
+    "SkillId": 10120139,
+    "BinData": {
+      "field_0": 10120139
+    }
+  },
+  {
+    "SkillId": 10120150,
+    "BinData": {
+      "field_0": 10120150
+    }
+  },
+  {
+    "SkillId": 10120106,
+    "BinData": {
+      "field_0": 10120106,
+      "field_1": [
+        "技能Tag.通用Tag.反击.闪避反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 1015070103,
+    "BinData": {
+      "field_0": 1015070103,
+      "field_1": [
+        "技能Tag.通用Tag.反击.闪避反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10140005,
+    "BinData": {
+      "field_0": 10140005,
+      "field_1": [
+        "技能Tag.通用Tag.反击.角力反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10140400,
+    "BinData": {
+      "field_0": 10140400,
+      "field_1": [
+        "技能Tag.通用Tag.反击.防御反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10141400,
+    "BinData": {
+      "field_0": 10141400,
+      "field_1": [
+        "技能Tag.通用Tag.反击.防御反击"
+      ]
+    }
+  },
+  {
+    "SkillId": 10140113,
+    "BinData": {
+      "field_0": 10140113,
+      "field_1": [
+        "技能Tag.通用Tag.反击.防御反击"
+      ]
+    }
+  }
+]

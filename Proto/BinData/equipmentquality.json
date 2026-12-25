@@ -1,0 +1,82 @@
+[
+  {
+    "Quality": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "EquipQuality_1_Name",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipWhiteR.SP_ItemEquipWhiteR",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipWhiteR.SP_ItemEquipWhiteR",
+      "field_4": "75736b",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_ItemEquipWhite_UI.T_ItemEquipWhite_UI",
+      "field_6": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_RewardOther_UI.T_RewardOther_UI",
+      "field_7": "/Game/Aki/UI/UIResources/UiShop/Atlas/SP_ShopItemWhite.SP_ShopItemWhite",
+      "field_8": "/Game/Aki/UI/UIResources/UiShop/Image/T_ItemEquipWhite_UI.T_ItemEquipWhite_UI",
+      "field_9": "ccc6b8",
+      "field_10": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipWhiteR.SP_ItemEquipWhiteR"
+    }
+  },
+  {
+    "Quality": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "EquipQuality_2_Name",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipGreenR.SP_ItemEquipGreenR",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipGreenR.SP_ItemEquipGreenR",
+      "field_4": "74AA4D",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_ItemEquipGreen_UI.T_ItemEquipGreen_UI",
+      "field_6": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_RewardOther_UI.T_RewardOther_UI",
+      "field_7": "/Game/Aki/UI/UIResources/UiShop/Atlas/SP_ShopItemGreen.SP_ShopItemGreen",
+      "field_8": "/Game/Aki/UI/UIResources/UiShop/Image/T_ItemEquipGreen_UI.T_ItemEquipGreen_UI",
+      "field_9": "80bd57",
+      "field_10": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipGreenR.SP_ItemEquipGreenR"
+    }
+  },
+  {
+    "Quality": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "EquipQuality_3_Name",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipBlueR.SP_ItemEquipBlueR",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipBlueR.SP_ItemEquipBlueR",
+      "field_4": "48a1d3",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_ItemEquipBlue_UI.T_ItemEquipBlue_UI",
+      "field_6": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_RewardOther_UI.T_RewardOther_UI",
+      "field_7": "/Game/Aki/UI/UIResources/UiShop/Atlas/SP_ShopItemBlue.SP_ShopItemBlue",
+      "field_8": "/Game/Aki/UI/UIResources/UiShop/Image/T_ItemEquipBule_UI.T_ItemEquipBule_UI",
+      "field_9": "43b1e0",
+      "field_10": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipBlueR.SP_ItemEquipBlueR"
+    }
+  },
+  {
+    "Quality": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": "EquipQuality_4_Name",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipPurpleR.SP_ItemEquipPurpleR",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipPurpleR.SP_ItemEquipPurpleR",
+      "field_4": "b46fcb",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_ItemEquipPurple_UI.T_ItemEquipPurple_UI",
+      "field_6": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_RewardPurple_UI.T_RewardPurple_UI",
+      "field_7": "/Game/Aki/UI/UIResources/UiShop/Atlas/SP_ShopItemPurple.SP_ShopItemPurple",
+      "field_8": "/Game/Aki/UI/UIResources/UiShop/Image/T_ItemEquipPurple_UI.T_ItemEquipPurple_UI",
+      "field_9": "c067e0",
+      "field_10": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipPurpleR.SP_ItemEquipPurpleR"
+    }
+  },
+  {
+    "Quality": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "EquipQuality_5_Name",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipGoldR.SP_ItemEquipGoldR",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipGoldR.SP_ItemEquipGoldR",
+      "field_4": "e1af38",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_ItemEquipGold_UI.T_ItemEquipGold_UI",
+      "field_6": "/Game/Aki/UI/UIResources/Common/Image/Com/Item/T_RewardGold_UI.T_RewardGold_UI",
+      "field_7": "/Game/Aki/UI/UIResources/UiShop/Atlas/SP_ShopItemOrange.SP_ShopItemOrange",
+      "field_8": "/Game/Aki/UI/UIResources/UiShop/Image/T_ItemEquipGold_UI.T_ItemEquipGold_UI",
+      "field_9": "e56829",
+      "field_10": "/Game/Aki/UI/UIResources/Common/Atlas/Item/SP_ItemEquipGoldR.SP_ItemEquipGoldR"
+    }
+  }
+]

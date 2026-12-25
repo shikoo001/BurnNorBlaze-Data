@@ -1,0 +1,64 @@
+[
+  {
+    "Id": 1,
+    "ActivityTimeId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1,
+      "field_2": [
+        1
+      ],
+      "field_4": "/Game/Aki/UI/UIResources/UiActivity/Image/LevelMilestone/T_UI_Activity_Bg1.T_UI_Activity_Bg1",
+      "field_5": "/Game/Aki/UI/UIResources/UiActivity/Image/T_UI_Act_Nav03.T_UI_Act_Nav03",
+      "field_6": "/Game/Aki/UI/UIResources/UiActivity/Image/T_UI_Act_Nav03_Select.T_UI_Act_Nav03_Select",
+      "field_7": "SystemActivity_LevelMilestone_Title",
+      "field_8": "/Game/Aki/UI/UIResources/UiMenu/Image/T_UI_Menu_Banner_2.T_UI_Menu_Banner_2",
+      "field_9": "/Game/Aki/UI/UIResources/UiMenu/Image/T_UI_Menu_Banner_Float_2.T_UI_Menu_Banner_Float_2",
+      "field_10": 2,
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 2,
+    "ActivityTimeId": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 2,
+      "field_2": [
+        2,
+        3,
+        4
+      ],
+      "field_4": "/Game/Aki/UI/UIResources/UiActivity/Image/CheckIn/T_UI_Activity_CheckInBg.T_UI_Activity_CheckInBg",
+      "field_5": "/Game/Aki/UI/UIResources/UiActivity/Image/T_UI_Act_Nav01.T_UI_Act_Nav01",
+      "field_6": "/Game/Aki/UI/UIResources/UiActivity/Image/T_UI_Act_Nav01_Select.T_UI_Act_Nav01_Select",
+      "field_7": "SystemActivity_SignIn_Title",
+      "field_8": "/Game/Aki/UI/UIResources/UiMenu/Image/T_UI_Menu_Banner_3.T_UI_Menu_Banner_3",
+      "field_9": "/Game/Aki/UI/UIResources/UiMenu/Image/T_UI_Menu_Banner_Float_3.T_UI_Menu_Banner_Float_3",
+      "field_10": 1,
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 3,
+    "ActivityTimeId": 1,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1,
+      "field_2": [
+        9,
+        10,
+        11
+      ],
+      "field_3": 2,
+      "field_4": "/Game/Aki/UI/UIResources/UiActivity/Image/BeginnerGoals/T_UI_Activity_Bg0.T_UI_Activity_Bg0",
+      "field_5": "/Game/Aki/UI/UIResources/UiActivity/Image/T_UI_Act_Nav02.T_UI_Act_Nav02",
+      "field_6": "/Game/Aki/UI/UIResources/UiActivity/Image/T_UI_Act_Nav02_Select.T_UI_Act_Nav02_Select",
+      "field_7": "SystemActivity_NoviceGoal_Title",
+      "field_8": "/Game/Aki/UI/UIResources/UiMenu/Image/T_UI_Menu_Banner_1.T_UI_Menu_Banner_1",
+      "field_9": "/Game/Aki/UI/UIResources/UiMenu/Image/T_UI_Menu_Banner_Float_1.T_UI_Menu_Banner_Float_1",
+      "field_10": 3,
+      "field_12": 3
+    }
+  }
+]

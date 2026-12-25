@@ -1,0 +1,153 @@
+[
+  {
+    "Id": 0,
+    "BinData": {
+      "field_2": 1500,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": 1000,
+      "field_2": 5000,
+      "field_3": 50
+    }
+  },
+  {
+    "Id": 1002,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": 1000,
+      "field_2": 5000,
+      "field_3": 75
+    }
+  },
+  {
+    "Id": 1003,
+    "BinData": {
+      "field_0": 1003,
+      "field_1": 1000,
+      "field_2": 5000,
+      "field_3": 50
+    }
+  },
+  {
+    "Id": 1004,
+    "BinData": {
+      "field_0": 1004,
+      "field_1": 4000,
+      "field_2": 8000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 10041,
+    "BinData": {
+      "field_0": 10041,
+      "field_1": 4000,
+      "field_2": 8000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 10042,
+    "BinData": {
+      "field_0": 10042,
+      "field_1": 4000,
+      "field_2": 8000,
+      "field_3": 20
+    }
+  },
+  {
+    "Id": 1005,
+    "BinData": {
+      "field_0": 1005,
+      "field_1": 4000,
+      "field_2": 8000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 1006,
+    "BinData": {
+      "field_0": 1006,
+      "field_1": 4000,
+      "field_2": 8000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 1007,
+    "BinData": {
+      "field_0": 1007,
+      "field_1": 4000,
+      "field_2": 8000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 2001,
+    "BinData": {
+      "field_0": 2001,
+      "field_1": 500,
+      "field_2": 6000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 2002,
+    "BinData": {
+      "field_0": 2002,
+      "field_1": 500,
+      "field_2": 6000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 2004,
+    "BinData": {
+      "field_0": 2004,
+      "field_1": 6000,
+      "field_2": 6000,
+      "field_3": 75
+    }
+  },
+  {
+    "Id": 2005,
+    "BinData": {
+      "field_0": 2005,
+      "field_1": 6000,
+      "field_2": 6000,
+      "field_3": 75
+    }
+  },
+  {
+    "Id": 2006,
+    "BinData": {
+      "field_0": 2006,
+      "field_1": 30000,
+      "field_2": 45000,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 2007,
+    "BinData": {
+      "field_0": 2007,
+      "field_1": 1000,
+      "field_2": 3000,
+      "field_3": 50
+    }
+  },
+  {
+    "Id": 2008,
+    "BinData": {
+      "field_0": 2008,
+      "field_1": 4000,
+      "field_2": 5000,
+      "field_3": 100
+    }
+  }
+]

@@ -1,0 +1,1945 @@
+[
+  {
+    "MarkId": 3010001,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 507001383,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 3010001,
+      "field_1": 30100111,
+      "field_3": 507001383,
+      "field_4": 2,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title1",
+      "field_14": "Map_Text_23",
+      "field_15": "Teleport_General_Desc1",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010002,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 507001384,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 3010002,
+      "field_1": 30100111,
+      "field_3": 507001384,
+      "field_4": 2,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title1",
+      "field_14": "Map_Text_23",
+      "field_15": "Teleport_General_Desc1",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010015,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 514001546,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 3010015,
+      "field_1": 30100112,
+      "field_3": 514001546,
+      "field_4": 2,
+      "field_5": -1,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title1",
+      "field_14": "Map_Text_23",
+      "field_15": "Teleport_General_Desc1",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_25": [
+        1342439937,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "MarkId": 3010017,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 514002875,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 3010017,
+      "field_1": 30100112,
+      "field_3": 514002875,
+      "field_4": 2,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title1",
+      "field_14": "Map_Text_23",
+      "field_15": "Teleport_General_Desc1",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_25": [
+        1342439937,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "MarkId": 900401,
+    "LevelId": 9004,
+    "WorldMapId": 1,
+    "EntityConfigId": 510001122,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 900401,
+      "field_1": 9004,
+      "field_3": 510001122,
+      "field_4": 2,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title1",
+      "field_14": "Map_Text_23",
+      "field_15": "Teleport_General_Desc1",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010009,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 513000615,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 3010009,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 513000615,
+      "field_4": 2,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title2",
+      "field_14": "Map_Text_22",
+      "field_15": "Teleport_General_Desc2",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_25": [
+        1342439937,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "MarkId": 99900001,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 3,
+    "BinData": {
+      "field_0": 99900001,
+      "field_4": 3,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_9": [
+        1,
+        3
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": [],
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_18": 700,
+      "field_19": [],
+      "field_21": [],
+      "field_22": [],
+      "field_25": [
+        262657,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010010,
+    "LevelId": 10100101,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 4,
+    "BinData": {
+      "field_0": 3010010,
+      "field_1": 10100101,
+      "field_4": 4,
+      "field_8": 212,
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Dungeon_513000580_Title",
+      "field_14": [],
+      "field_15": "Dungeon_513000580_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconDungeon.SP_MapIconDungeon",
+      "field_25": [
+        1208222209,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010011,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 4,
+    "BinData": {
+      "field_0": 3010011,
+      "field_1": 30100112,
+      "field_4": 4,
+      "field_8": 220,
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Dungeon_513000587_Title",
+      "field_14": [],
+      "field_15": "Dungeon_513000587_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconDungeon.SP_MapIconDungeon",
+      "field_25": [
+        1208222209,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ],
+      "field_28": [
+        10004201
+      ]
+    }
+  },
+  {
+    "MarkId": 3010013,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 4,
+    "BinData": {
+      "field_0": 3010013,
+      "field_1": 30100112,
+      "field_4": 4,
+      "field_8": 236,
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Dungeon_513000584_Title",
+      "field_14": [],
+      "field_15": "Dungeon_513000584_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconDungeon.SP_MapIconDungeon",
+      "field_25": [
+        1208222209,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ],
+      "field_28": [
+        20005311
+      ],
+      "field_29": [
+        2,
+        3,
+        41000005
+      ]
+    }
+  },
+  {
+    "MarkId": 99900002,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 9,
+    "BinData": {
+      "field_0": 99900002,
+      "field_4": 9,
+      "field_6": [
+        0
+      ],
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": [],
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_18": 700,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconEventStatus.SP_MapIconEventStatus",
+      "field_25": [
+        1342439937,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "MarkId": 3010014,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 507002218,
+    "MarkType": 2,
+    "BinData": {
+      "field_0": 3010014,
+      "field_1": 30100111,
+      "field_3": 507002218,
+      "field_4": 2,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_General_Title1",
+      "field_14": "Map_Text_23",
+      "field_15": "Teleport_General_Desc1",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 900,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconWarpGateNor.SP_MapIconWarpGateNor",
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010016,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 506000261,
+    "MarkType": 4,
+    "BinData": {
+      "field_0": 3010016,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 506000261,
+      "field_4": 4,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_9": [
+        1,
+        3
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "Map_506000261_Title",
+      "field_14": [],
+      "field_15": "Map_506000261_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconDungeon.SP_MapIconDungeon",
+      "field_23": 460,
+      "field_24": 2416,
+      "field_25": [
+        1208222209,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 99900003,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 10,
+    "BinData": {
+      "field_0": 99900003,
+      "field_4": 10,
+      "field_6": [
+        -2,
+        -1,
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        3,
+        -2,
+        -1,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": [],
+      "field_14": [],
+      "field_15": "Map_Text_15",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": [],
+      "field_25": [
+        262657,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010001,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010001,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        220,
+        8,
+        0,
+        0,
+        99,
+        133,
+        0,
+        0,
+        208,
+        204
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_1",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010002,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010002,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        203,
+        5,
+        0,
+        0,
+        237,
+        179,
+        0,
+        0,
+        190,
+        155
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_2",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010003,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010003,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        18,
+        3,
+        0,
+        0,
+        89,
+        118,
+        0,
+        0,
+        50,
+        230
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_3",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010004,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010004,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        67,
+        0,
+        0,
+        0,
+        93,
+        203,
+        0,
+        0,
+        216,
+        182
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_4",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010005,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010005,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        75,
+        0,
+        0,
+        0,
+        21,
+        204,
+        0,
+        0,
+        9,
+        183
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_5",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010006,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010006,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        62,
+        0,
+        0,
+        0,
+        231,
+        204,
+        0,
+        0,
+        203,
+        182
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_6",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010007,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010007,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        57,
+        0,
+        0,
+        0,
+        107,
+        205,
+        0,
+        0,
+        147,
+        182
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_7",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010008,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010008,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        56,
+        0,
+        0,
+        0,
+        208,
+        205,
+        0,
+        0,
+        112,
+        182
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_8",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010009,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010009,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        46,
+        0,
+        0,
+        0,
+        180,
+        205,
+        0,
+        0,
+        219,
+        181
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_9",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010010,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010010,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        58,
+        0,
+        0,
+        0,
+        78,
+        206,
+        0,
+        0,
+        198,
+        181
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_10",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010011,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010011,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        58,
+        0,
+        0,
+        0,
+        136,
+        205,
+        0,
+        0,
+        106,
+        181
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_11",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 4010012,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 11,
+    "BinData": {
+      "field_0": 4010012,
+      "field_1": 30100111,
+      "field_4": 11,
+      "field_8": [
+        56,
+        0,
+        0,
+        0,
+        237,
+        204,
+        0,
+        0,
+        142,
+        181
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Teleport_Collection_12",
+      "field_14": [],
+      "field_15": "Teleport_Collection_Desc",
+      "field_16": [],
+      "field_18": 500,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_25": [
+        1191444993,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 99900004,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 13,
+    "BinData": {
+      "field_0": 99900004,
+      "field_1": 30100111,
+      "field_4": 13,
+      "field_8": [
+        209,
+        14,
+        0,
+        0,
+        1,
+        242,
+        255,
+        255
+      ],
+      "field_10": [
+        1
+      ],
+      "field_11": 1,
+      "field_12": "0",
+      "field_13": "Level_30100111_LevelName",
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_18": 500,
+      "field_21": [],
+      "field_22": [],
+      "field_25": [
+        2
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 99900005,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 13,
+    "BinData": {
+      "field_0": 99900005,
+      "field_4": 13,
+      "field_8": [
+        85,
+        175,
+        254,
+        255,
+        162,
+        191,
+        255,
+        255
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": [],
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_18": 500,
+      "field_21": [],
+      "field_22": [],
+      "field_27": [
+        1
+      ]
+    }
+  },
+  {
+    "MarkId": 3010020,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 541000002,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010020,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 541000002,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_519001992",
+      "field_14": [],
+      "field_15": "FuncNpc_519001992_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC002.SP_WorldNPC002",
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010021,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 519001993,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010021,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 519001993,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_519001993",
+      "field_14": [],
+      "field_15": "FuncNpc_519001993_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC001.SP_WorldNPC001",
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010022,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 519001994,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010022,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 519001994,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_3010022",
+      "field_14": [],
+      "field_15": "FuncNpc_3010022_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC008.SP_WorldNPC008",
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010023,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 519001989,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010023,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 519001989,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_3010023",
+      "field_14": [],
+      "field_15": "FuncNpc_3010023_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC005.SP_WorldNPC005",
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010024,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 519001990,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010024,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 519001990,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_3010024",
+      "field_14": [],
+      "field_15": "FuncNpc_3010024_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC004.SP_WorldNPC004",
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010025,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 506000202,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010025,
+      "field_1": 30100112,
+      "field_3": 506000202,
+      "field_4": 14,
+      "field_5": -1,
+      "field_6": [
+        -1,
+        0
+      ],
+      "field_8": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_3010025",
+      "field_14": [],
+      "field_15": "FuncNpc_3010025_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC004.SP_WorldNPC004",
+      "field_24": 2000061,
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010026,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 15,
+    "BinData": {
+      "field_0": 3010026,
+      "field_1": 30100112,
+      "field_4": 15,
+      "field_5": -1,
+      "field_6": [
+        -1,
+        0
+      ],
+      "field_8": [
+        209,
+        70,
+        0,
+        0,
+        68,
+        30,
+        255,
+        255,
+        22,
+        167
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Map_Text_13",
+      "field_14": [],
+      "field_15": "Map_Text_14",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapCaveIcon.SP_MapCaveIcon",
+      "field_25": [
+        16898
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010027,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 15,
+    "BinData": {
+      "field_0": 3010027,
+      "field_1": 30100112,
+      "field_4": 15,
+      "field_5": -1,
+      "field_6": [
+        -1,
+        0
+      ],
+      "field_8": [
+        131,
+        38,
+        0,
+        0,
+        109,
+        89,
+        254,
+        255,
+        167,
+        156
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Map_Text_16",
+      "field_14": [],
+      "field_15": "Map_Text_17",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapCaveIcon.SP_MapCaveIcon",
+      "field_25": [
+        16898
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010028,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 519001991,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010028,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 519001991,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1,
+        3
+      ],
+      "field_12": "0",
+      "field_13": "FuncNpc_3010028",
+      "field_14": [],
+      "field_15": "FuncNpc_3010028_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 300,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiWorld/Atlas/NPCIcon/SP_WorldNPC006.SP_WorldNPC006",
+      "field_25": [
+        1275331073,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 99900006,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 5,
+    "BinData": {
+      "field_0": 99900006,
+      "field_4": 5,
+      "field_6": [
+        0
+      ],
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Map_Text_5",
+      "field_14": [],
+      "field_15": "Map_Text_9",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_21": [],
+      "field_22": [],
+      "field_25": [
+        262657,
+        0,
+        0
+      ],
+      "field_29": [
+        50000001,
+        31
+      ]
+    }
+  },
+  {
+    "MarkId": 99900007,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 13,
+    "BinData": {
+      "field_0": 99900007,
+      "field_1": 30100111,
+      "field_4": 13,
+      "field_8": [
+        85,
+        175,
+        254,
+        255,
+        162,
+        191,
+        255,
+        255
+      ],
+      "field_10": [
+        1
+      ],
+      "field_11": 1,
+      "field_12": "0",
+      "field_13": "Level_30100112_LevelName",
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 500,
+      "field_21": [],
+      "field_22": [],
+      "field_25": [
+        2
+      ],
+      "field_27": [
+        3
+      ]
+    }
+  },
+  {
+    "MarkId": 99900008,
+    "LevelId": 30100111,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 13,
+    "BinData": {
+      "field_0": 99900008,
+      "field_1": 30100111,
+      "field_4": 13,
+      "field_8": 92,
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": [],
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_18": 500,
+      "field_21": [],
+      "field_22": [],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 99900009,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 6,
+    "BinData": {
+      "field_0": 99900009,
+      "field_4": 6,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Map_Text_6",
+      "field_14": [],
+      "field_15": "Map_Text_8",
+      "field_16": [],
+      "field_18": 700,
+      "field_19": 50,
+      "field_20": 50,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComTreasureChestIcon.SP_ComTreasureChestIcon",
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 99900010,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 6,
+    "BinData": {
+      "field_0": 99900010,
+      "field_4": 6,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Map_Text_7",
+      "field_14": [],
+      "field_15": "Map_Text_10",
+      "field_16": [],
+      "field_18": 700,
+      "field_19": 50,
+      "field_20": 50,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComHighTreasureChestIcon.SP_ComHighTreasureChestIcon",
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 99900011,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 0,
+    "MarkType": 13,
+    "BinData": {
+      "field_0": 99900011,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_4": 13,
+      "field_8": 128,
+      "field_10": [
+        1
+      ],
+      "field_11": 1,
+      "field_12": "0",
+      "field_13": "Level_10100101_LevelName",
+      "field_14": [],
+      "field_15": [],
+      "field_16": [],
+      "field_18": 500,
+      "field_21": [],
+      "field_22": [],
+      "field_25": [
+        2
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 99900012,
+    "LevelId": 8,
+    "WorldMapId": 1,
+    "EntityConfigId": 0,
+    "MarkType": 16,
+    "BinData": {
+      "field_0": 99900012,
+      "field_4": 16,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Map_Text_24",
+      "field_14": [],
+      "field_15": "Map_Text_25",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": 700,
+      "field_19": -1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapRareDropIcon.SP_MapRareDropIcon",
+      "field_25": [
+        4850177,
+        1194262528
+      ],
+      "field_27": [
+        0
+      ]
+    }
+  },
+  {
+    "MarkId": 3010029,
+    "LevelId": 10100101,
+    "WorldMapId": 2,
+    "EntityConfigId": 519001996,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010029,
+      "field_1": 10100101,
+      "field_2": 2,
+      "field_3": 519001996,
+      "field_4": 14,
+      "field_6": [
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Entity_4cce444df93854054d9b3b7890df2edb65165536282b88fc534e68c0314e82d3",
+      "field_14": [],
+      "field_15": "FuncNpc_3010029_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_18": [
+        1
+      ],
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconDungeon.SP_MapIconDungeon",
+      "field_24": 2000062,
+      "field_25": [
+        1208222209,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "MarkId": 3010030,
+    "LevelId": 30100112,
+    "WorldMapId": 1,
+    "EntityConfigId": 506000201,
+    "MarkType": 14,
+    "BinData": {
+      "field_0": 3010030,
+      "field_1": 30100112,
+      "field_3": 506000201,
+      "field_4": 14,
+      "field_5": -1,
+      "field_6": [
+        -1,
+        0
+      ],
+      "field_7": 0,
+      "field_8": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "field_10": [
+        1
+      ],
+      "field_12": "0",
+      "field_13": "Npc_Name_10024",
+      "field_14": [],
+      "field_15": "FuncNpc_3010030_Desc",
+      "field_16": [],
+      "field_17": 1,
+      "field_21": [],
+      "field_22": "/Game/Aki/UI/UIResources/UiMap/Atlas/SP_MapIconTask1.SP_MapIconTask1",
+      "field_24": 2000060,
+      "field_25": [
+        1141113345,
+        788529152,
+        1701667143
+      ],
+      "field_27": [
+        1,
+        2
+      ]
+    }
+  }
+]

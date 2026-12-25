@@ -1,0 +1,52 @@
+[
+  {
+    "Type": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "MenuOthers_Shop",
+      "field_2": [],
+      "field_3": "MenuOthersDesc_Shop",
+      "field_4": []
+    }
+  },
+  {
+    "Type": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": "MenuOthers_BattlePass",
+      "field_2": "SeasonView",
+      "field_3": "MenuOthersDesc_BattlePass",
+      "field_4": "SeasonBattlePassEntry"
+    }
+  },
+  {
+    "Type": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": "MenuOthers_Activity",
+      "field_2": [],
+      "field_3": "MenuOthersDesc_Activity",
+      "field_4": "ActivityEntry"
+    }
+  },
+  {
+    "Type": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "MenuOthers_Mail",
+      "field_2": "MailMainView",
+      "field_3": "MenuOthersDesc_Mail",
+      "field_4": "MainMenuMail"
+    }
+  },
+  {
+    "Type": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "MenuOthers_GuideBook",
+      "field_2": "GuideWikiMain",
+      "field_3": "MenuOthersDesc_GuideBook",
+      "field_4": "GuideWiki"
+    }
+  }
+]

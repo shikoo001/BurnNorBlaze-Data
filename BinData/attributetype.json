@@ -1,0 +1,2032 @@
+[
+  {
+    "Id": 0,
+    "Name": "None",
+    "BinData": {
+      "field_1": "None",
+      "field_2": [],
+      "field_3": [],
+      "field_11": []
+    }
+  },
+  {
+    "Id": 1,
+    "Name": "Lv",
+    "BinData": {
+      "field_0": [],
+      "field_1": "Lv",
+      "field_2": "Text_Lv",
+      "field_3": "Desc_Lv",
+      "field_9": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 2,
+    "Name": "MaxHealth",
+    "BinData": {
+      "field_0": [],
+      "field_1": "MaxHealth",
+      "field_2": "Text_MaxHealth",
+      "field_3": "Desc_MaxHealth",
+      "field_5": 1,
+      "field_6": 1,
+      "field_9": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 3,
+    "Name": "Health",
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Health",
+      "field_2": "Text_Health",
+      "field_3": "Desc_Health",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_HP_Properties.SP_HP_Properties"
+    }
+  },
+  {
+    "Id": 4,
+    "Name": "HealthRecovery",
+    "BinData": {
+      "field_0": [],
+      "field_1": "HealthRecovery",
+      "field_2": "Text_HealthRecovery",
+      "field_3": "Desc_HealthRecovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 9,
+    "Name": "MaxCustomEnergy",
+    "BinData": {
+      "field_0": 9,
+      "field_1": "MaxCustomEnergy",
+      "field_2": "Text_MaxCustomEnergy",
+      "field_3": "Desc_MaxCustomEnergy",
+      "field_6": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 10,
+    "Name": "CustomEnergy",
+    "BinData": {
+      "field_0": 10,
+      "field_1": "CustomEnergy",
+      "field_2": "Text_CustomEnergy",
+      "field_3": "Desc_CustomEnergy",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 11,
+    "Name": "CustomEnergyRecovery",
+    "BinData": {
+      "field_0": 11,
+      "field_1": "CustomEnergyRecovery",
+      "field_2": "Text_CustomEnergyRecovery",
+      "field_3": "Desc_CustomEnergyRecovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 12,
+    "Name": "MaxCustomEnergy1",
+    "BinData": {
+      "field_0": "Desc_MaxCustomEnergy1",
+      "field_1": "MaxCustomEnergy1",
+      "field_2": "Text_MaxCustomEnergy1",
+      "field_3": "Desc_MaxCustomEnergy1",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 13,
+    "Name": "CustomEnergy1",
+    "BinData": {
+      "field_0": 13,
+      "field_1": "CustomEnergy1",
+      "field_2": "Text_CustomEnergy1",
+      "field_3": "Desc_CustomEnergy1",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 14,
+    "Name": "CustomEnergy1Recovery",
+    "BinData": {
+      "field_0": 14,
+      "field_1": "CustomEnergy1Recovery",
+      "field_2": "Text_CustomEnergy1Recovery",
+      "field_3": "Desc_CustomEnergy1Recovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 15,
+    "Name": "MaxCustomEnergy2",
+    "BinData": {
+      "field_0": 15,
+      "field_1": "MaxCustomEnergy2",
+      "field_2": "Text_MaxCustomEnergy2",
+      "field_3": "Desc_MaxCustomEnergy2",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 16,
+    "Name": "CustomEnergy2",
+    "BinData": {
+      "field_0": 16,
+      "field_1": "CustomEnergy2",
+      "field_2": "Text_CustomEnergy2",
+      "field_3": "Desc_CustomEnergy2",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 17,
+    "Name": "CustomEnergy2Recovery",
+    "BinData": {
+      "field_0": 17,
+      "field_1": "CustomEnergy2Recovery",
+      "field_2": "Text_CustomEnergy2Recovery",
+      "field_3": "Desc_CustomEnergy2Recovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 18,
+    "Name": "MaxCustomEnergy3",
+    "BinData": {
+      "field_0": 18,
+      "field_1": "MaxCustomEnergy3",
+      "field_2": "Text_MaxCustomEnergy3",
+      "field_3": "Desc_MaxCustomEnergy3",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 19,
+    "Name": "CustomEnergy3",
+    "BinData": {
+      "field_0": 19,
+      "field_1": "CustomEnergy3",
+      "field_2": "Text_CustomEnergy3",
+      "field_3": "Desc_CustomEnergy3",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 20,
+    "Name": "CustomEnergy3Recovery",
+    "BinData": {
+      "field_0": 20,
+      "field_1": "CustomEnergy3Recovery",
+      "field_2": "Text_CustomEnergy3Recovery",
+      "field_3": "Desc_CustomEnergy3Recovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 21,
+    "Name": "MaxCustomEnergy4",
+    "BinData": {
+      "field_0": 21,
+      "field_1": "MaxCustomEnergy4",
+      "field_2": "Text_MaxCustomEnergy4",
+      "field_3": "Desc_MaxCustomEnergy4",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 22,
+    "Name": "CustomEnergy4",
+    "BinData": {
+      "field_0": 22,
+      "field_1": "CustomEnergy4",
+      "field_2": "Text_CustomEnergy4",
+      "field_3": "Desc_CustomEnergy4",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 23,
+    "Name": "CustomEnergy4Recovery",
+    "BinData": {
+      "field_0": 23,
+      "field_1": "CustomEnergy4Recovery",
+      "field_2": "Text_CustomEnergy4Recovery",
+      "field_3": "Desc_CustomEnergy4Recovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 24,
+    "Name": "MaxSkillEnergy",
+    "BinData": {
+      "field_0": 24,
+      "field_1": "MaxSkillEnergy",
+      "field_2": "Text_MaxSkillEnergy",
+      "field_3": "Desc_MaxSkillEnergy",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 25,
+    "Name": "SkillEnergy",
+    "BinData": {
+      "field_0": 25,
+      "field_1": "SkillEnergy",
+      "field_2": "Text_SkillEnergy",
+      "field_3": "Desc_SkillEnergy",
+      "field_4": 1,
+      "field_7": [],
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 26,
+    "Name": "SkillEnergyRecovery",
+    "BinData": {
+      "field_0": 26,
+      "field_1": "SkillEnergyRecovery",
+      "field_2": "Text_SkillEnergyRecovery",
+      "field_3": "Desc_SkillEnergyRecovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 27,
+    "Name": "MaxUltimateEnergy",
+    "BinData": {
+      "field_0": 27,
+      "field_1": "MaxUltimateEnergy",
+      "field_2": "Text_MaxUltimateEnergy",
+      "field_3": "Desc_MaxUltimateEnergy",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 28,
+    "Name": "UltimateEnergy",
+    "BinData": {
+      "field_0": 28,
+      "field_1": "UltimateEnergy",
+      "field_2": "Text_UltimateEnergy",
+      "field_3": "Desc_UltimateEnergy",
+      "field_4": 1,
+      "field_7": [],
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 29,
+    "Name": "UltimateEnergyRecovery",
+    "BinData": {
+      "field_0": 29,
+      "field_1": "UltimateEnergyRecovery",
+      "field_2": "Text_UltimateEnergyRecovery",
+      "field_3": "Desc_UltimateEnergyRecovery",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 30,
+    "Name": "MaxPoise",
+    "BinData": {
+      "field_0": 30,
+      "field_1": "MaxPoise",
+      "field_2": "Text_MaxPoise",
+      "field_3": "Desc_MaxPoise",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 31,
+    "Name": "Poise",
+    "BinData": {
+      "field_0": 31,
+      "field_1": "Poise",
+      "field_2": "Text_Poise",
+      "field_3": "Desc_Poise",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 32,
+    "Name": "PoiseRecovery",
+    "BinData": {
+      "field_0": 32,
+      "field_1": "PoiseRecovery",
+      "field_2": "Text_PoiseRecovery",
+      "field_3": "Desc_PoiseRecovery",
+      "field_11": []
+    }
+  },
+  {
+    "Id": 33,
+    "Name": "PoiseRecoveryWaitTime",
+    "BinData": {
+      "field_0": 33,
+      "field_1": "PoiseRecoveryWaitTime",
+      "field_2": "Text_PoiseRecoveryWaitTime",
+      "field_3": "Desc_PoiseRecoveryWaitTime",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 34,
+    "Name": "QiEfficiency",
+    "BinData": {
+      "field_0": 34,
+      "field_1": "QiEfficiency",
+      "field_2": "Text_QiEfficiency",
+      "field_3": "Desc_QiEfficiency",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 35,
+    "Name": "Attack",
+    "BinData": {
+      "field_0": 35,
+      "field_1": "Attack",
+      "field_2": "Text_Attack",
+      "field_3": "Desc_Attack",
+      "field_5": 10,
+      "field_6": 2,
+      "field_9": 0,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_Attack_Properties.SP_Attack_Properties"
+    }
+  },
+  {
+    "Id": 36,
+    "Name": "Defense",
+    "BinData": {
+      "field_0": 36,
+      "field_1": "Defense",
+      "field_2": "Text_Defense",
+      "field_3": "Desc_Defense",
+      "field_5": [
+        152,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        97,
+        0,
+        0,
+        0,
+        47,
+        71,
+        97,
+        109,
+        101,
+        47,
+        65,
+        107,
+        105,
+        47,
+        85,
+        73,
+        47,
+        85,
+        73,
+        82,
+        101,
+        115,
+        111,
+        117,
+        114,
+        99,
+        101,
+        115,
+        47,
+        85,
+        105,
+        82,
+        111,
+        108,
+        101,
+        47,
+        65,
+        116,
+        108,
+        97,
+        115,
+        47,
+        66,
+        97,
+        115,
+        105,
+        99,
+        80,
+        114,
+        111,
+        112,
+        101,
+        114,
+        116,
+        105,
+        101,
+        115,
+        47,
+        83,
+        80,
+        95,
+        68,
+        101,
+        102,
+        101,
+        110,
+        115,
+        101,
+        95,
+        80,
+        114,
+        111,
+        112,
+        101,
+        114,
+        116,
+        105,
+        101,
+        115,
+        46,
+        83,
+        80,
+        95,
+        68,
+        101,
+        102,
+        101,
+        110,
+        115,
+        101,
+        95,
+        80,
+        114,
+        111,
+        112,
+        101,
+        114,
+        116,
+        105,
+        101,
+        115,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        68,
+        101,
+        115,
+        99,
+        95,
+        68,
+        101,
+        102,
+        101,
+        110,
+        115,
+        101,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      "field_6": 3,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_Defense_Properties.SP_Defense_Properties"
+    }
+  },
+  {
+    "Id": 37,
+    "Name": "MaxSprintEnergy",
+    "BinData": {
+      "field_0": 37,
+      "field_1": "MaxSprintEnergy",
+      "field_2": "Text_MaxSprintEnergy",
+      "field_3": "Desc_MaxSprintEnergy",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 38,
+    "Name": "SprintEnergy",
+    "BinData": {
+      "field_0": 38,
+      "field_1": "SprintEnergy",
+      "field_2": "Text_SprintEnergy",
+      "field_3": "Desc_SprintEnergy",
+      "field_7": 2,
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 39,
+    "Name": "SprintEnergyRecovery",
+    "BinData": {
+      "field_0": 39,
+      "field_1": "SprintEnergyRecovery",
+      "field_2": "Text_SprintEnergyRecovery",
+      "field_3": "Desc_SprintEnergyRecovery",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 40,
+    "Name": "CriticalHitChance",
+    "BinData": {
+      "field_0": 40,
+      "field_1": "CriticalHitChance",
+      "field_2": "Text_CriticalHitChance",
+      "field_3": "Desc_CriticalHitChance",
+      "field_6": 2,
+      "field_8": 1,
+      "field_9": 0,
+      "field_10": 10000,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_CriticalHit_Properties.SP_CriticalHit_Properties"
+    }
+  },
+  {
+    "Id": 41,
+    "Name": "CriticalDamageBonus",
+    "BinData": {
+      "field_0": 41,
+      "field_1": "CriticalDamageBonus",
+      "field_2": "Text_CriticalDamageBonus",
+      "field_3": "Desc_CriticalDamageBonus",
+      "field_5": 4000,
+      "field_6": 2,
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_CriticalDamage_Properties.SP_CriticalDamage_Properties"
+    }
+  },
+  {
+    "Id": 43,
+    "Name": "MaxPursueEnergy",
+    "BinData": {
+      "field_0": 43,
+      "field_1": "MaxPursueEnergy",
+      "field_2": "Text_MaxPursueEnergy",
+      "field_3": "Desc_MaxPursueEnergy",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 44,
+    "Name": "PursueEnergy",
+    "BinData": {
+      "field_0": 44,
+      "field_1": "PursueEnergy",
+      "field_2": "Text_PursueEnergy",
+      "field_3": "Desc_PursueEnergy",
+      "field_7": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 45,
+    "Name": "PursueEnergyRecovery",
+    "BinData": {
+      "field_0": 45,
+      "field_1": "PursueEnergyRecovery",
+      "field_2": "Text_PursueEnergyRecovery",
+      "field_3": "Desc_PursueEnergyRecovery",
+      "field_11": []
+    }
+  },
+  {
+    "Id": 46,
+    "Name": "Strength",
+    "BinData": {
+      "field_0": 46,
+      "field_1": "Strength",
+      "field_2": "Text_Strength",
+      "field_3": "Desc_Strength",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 47,
+    "Name": "Dexterity",
+    "BinData": {
+      "field_0": 47,
+      "field_1": "Dexterity",
+      "field_2": "Text_Dexterity",
+      "field_3": "Desc_Dexterity",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 48,
+    "Name": "Intelligence",
+    "BinData": {
+      "field_0": 48,
+      "field_1": "Intelligence",
+      "field_2": "Text_Intelligence",
+      "field_3": "Desc_Intelligence",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 49,
+    "Name": "AllResistance",
+    "BinData": {
+      "field_0": 49,
+      "field_1": "AllResistance",
+      "field_2": "Text_AllResistance",
+      "field_3": "Desc_AllResistance",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 50,
+    "Name": "CommonEleRes",
+    "BinData": {
+      "field_0": 50,
+      "field_1": "CommonEleRes",
+      "field_2": "Text_CommonEleRes",
+      "field_3": "Desc_CommonEleRes",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 51,
+    "Name": "IceEleRes",
+    "BinData": {
+      "field_0": 51,
+      "field_1": "IceEleRes",
+      "field_2": "Text_IceEleRes",
+      "field_3": "Desc_IceEleRes",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 52,
+    "Name": "FireEleRes",
+    "BinData": {
+      "field_0": "FireEleRes",
+      "field_1": "FireEleRes",
+      "field_2": "Text_FireEleRes",
+      "field_3": "Desc_FireEleRes",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 53,
+    "Name": "ThunderEleRes",
+    "BinData": {
+      "field_0": 53,
+      "field_1": "ThunderEleRes",
+      "field_2": "Text_ThunderEleRes",
+      "field_3": "Desc_ThunderEleRes",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 54,
+    "Name": "LightEleRes",
+    "BinData": {
+      "field_0": 54,
+      "field_1": "LightEleRes",
+      "field_2": "Text_LightEleRes",
+      "field_3": "Desc_LightEleRes",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 55,
+    "Name": "DarkEleRes",
+    "BinData": {
+      "field_0": 55,
+      "field_1": "DarkEleRes",
+      "field_2": "Text_DarkEleRes",
+      "field_3": "Desc_DarkEleRes",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 56,
+    "Name": "MaxCommonEle",
+    "BinData": {
+      "field_0": 56,
+      "field_1": "MaxCommonEle",
+      "field_2": "Text_MaxCommonEle",
+      "field_3": "Desc_MaxCommonEle",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 57,
+    "Name": "MaxIceEle",
+    "BinData": {
+      "field_0": 57,
+      "field_1": "MaxIceEle",
+      "field_2": "Text_MaxIceEle",
+      "field_3": "Desc_MaxIceEle",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 58,
+    "Name": "MaxFireEle",
+    "BinData": {
+      "field_0": 58,
+      "field_1": "MaxFireEle",
+      "field_2": "Text_MaxFireEle",
+      "field_3": "Desc_MaxFireEle",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 59,
+    "Name": "MaxThunderEle",
+    "BinData": {
+      "field_0": 59,
+      "field_1": "MaxThunderEle",
+      "field_2": "Text_MaxThunderEle",
+      "field_3": "Desc_MaxThunderEle",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 60,
+    "Name": "MaxLightEle",
+    "BinData": {
+      "field_0": "MaxLightEle",
+      "field_1": "MaxLightEle",
+      "field_2": "Text_MaxLightEle",
+      "field_3": "Desc_MaxLightEle",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 61,
+    "Name": "MaxDarkEle",
+    "BinData": {
+      "field_0": 61,
+      "field_1": "MaxDarkEle",
+      "field_2": "Text_MaxDarkEle",
+      "field_3": "Desc_MaxDarkEle",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 62,
+    "Name": "CommonEleRate",
+    "BinData": {
+      "field_0": 62,
+      "field_1": "CommonEleRate",
+      "field_2": "Text_CommonEleRate",
+      "field_3": "Desc_CommonEleRate",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 63,
+    "Name": "IceEleRate",
+    "BinData": {
+      "field_0": 63,
+      "field_1": "IceEleRate",
+      "field_2": "Text_IceEleRate",
+      "field_3": "Desc_IceEleRate",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 64,
+    "Name": "FireEleRate",
+    "BinData": {
+      "field_0": 64,
+      "field_1": "FireEleRate",
+      "field_2": "Text_FireEleRate",
+      "field_3": "Desc_FireEleRate",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 65,
+    "Name": "ThunderEleRate",
+    "BinData": {
+      "field_0": 65,
+      "field_1": "ThunderEleRate",
+      "field_2": "Text_ThunderEleRate",
+      "field_3": "Desc_ThunderEleRate",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 66,
+    "Name": "LightEleRate",
+    "BinData": {
+      "field_0": 66,
+      "field_1": "LightEleRate",
+      "field_2": "Text_LightEleRate",
+      "field_3": "Desc_LightEleRate",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 67,
+    "Name": "DarkEleRate",
+    "BinData": {
+      "field_0": 67,
+      "field_1": "DarkEleRate",
+      "field_2": "Text_DarkEleRate",
+      "field_3": "Desc_DarkEleRate",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 68,
+    "Name": "CommonIncDamage",
+    "BinData": {
+      "field_0": "CommonIncDamage",
+      "field_1": "CommonIncDamage",
+      "field_2": "Text_CommonIncDamage",
+      "field_3": "Desc_CommonIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 69,
+    "Name": "NAtkIncDamage",
+    "BinData": {
+      "field_0": 69,
+      "field_1": "NAtkIncDamage",
+      "field_2": "Text_NAtkIncDamage",
+      "field_3": "Desc_NAtkIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 70,
+    "Name": "HAtkIncDamage",
+    "BinData": {
+      "field_0": 70,
+      "field_1": "HAtkIncDamage",
+      "field_2": "Text_HAtkIncDamage",
+      "field_3": "Desc_HAtkIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 71,
+    "Name": "EAtkIncDamage",
+    "BinData": {
+      "field_0": 71,
+      "field_1": "EAtkIncDamage",
+      "field_2": "Text_EAtkIncDamage",
+      "field_3": "Desc_EAtkIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 72,
+    "Name": "RAtkIncDamage",
+    "BinData": {
+      "field_0": 72,
+      "field_1": "RAtkIncDamage",
+      "field_2": "Text_RAtkIncDamage",
+      "field_3": "Desc_RAtkIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 73,
+    "Name": "SkillIncDamage",
+    "BinData": {
+      "field_0": 73,
+      "field_1": "SkillIncDamage",
+      "field_2": "Text_SkillIncDamage",
+      "field_3": "Desc_SkillIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 74,
+    "Name": "CommonEleDamage",
+    "BinData": {
+      "field_0": 74,
+      "field_1": "CommonEleDamage",
+      "field_2": "Text_CommonEleDamage",
+      "field_3": "Desc_CommonEleDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 75,
+    "Name": "IceIncDamage",
+    "BinData": {
+      "field_0": 75,
+      "field_1": "IceIncDamage",
+      "field_2": "Text_IceIncDamage",
+      "field_3": "Desc_IceIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 76,
+    "Name": "FireIncDamage",
+    "BinData": {
+      "field_0": 76,
+      "field_1": "FireIncDamage",
+      "field_2": "Text_FireIncDamage",
+      "field_3": "Desc_FireIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 77,
+    "Name": "ThunderIncDamage",
+    "BinData": {
+      "field_0": 77,
+      "field_1": "ThunderIncDamage",
+      "field_2": "Text_ThunderIncDamage",
+      "field_3": "Desc_ThunderIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 78,
+    "Name": "LightIncDamage",
+    "BinData": {
+      "field_0": 78,
+      "field_1": "LightIncDamage",
+      "field_2": "Text_LightIncDamage",
+      "field_3": "Desc_LightIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 79,
+    "Name": "DarkIncDamage",
+    "BinData": {
+      "field_0": 79,
+      "field_1": "DarkIncDamage",
+      "field_2": "Text_DarkIncDamage",
+      "field_3": "Desc_DarkIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 80,
+    "Name": "PhyIncDamage",
+    "BinData": {
+      "field_0": 80,
+      "field_1": "PhyIncDamage",
+      "field_2": "Text_PhyIncDamage",
+      "field_3": "Desc_PhyIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 81,
+    "Name": "MagicIncDamage",
+    "BinData": {
+      "field_0": 81,
+      "field_1": "MagicIncDamage",
+      "field_2": "Text_MagicIncDamage",
+      "field_3": "Desc_MagicIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 82,
+    "Name": "FreezeIncDamage",
+    "BinData": {
+      "field_0": 82,
+      "field_1": "FreezeIncDamage",
+      "field_2": "Text_FreezeIncDamage",
+      "field_3": "Desc_FreezeIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 83,
+    "Name": "BurnIncDamage",
+    "BinData": {
+      "field_0": 83,
+      "field_1": "BurnIncDamage",
+      "field_2": "Text_BurnIncDamage",
+      "field_3": "Desc_BurnIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 84,
+    "Name": "ElectroIncDamage",
+    "BinData": {
+      "field_0": 84,
+      "field_1": "ElectroIncDamage",
+      "field_2": "Text_ElectroIncDamage",
+      "field_3": "Desc_ElectroIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 85,
+    "Name": "HolyIncDamage",
+    "BinData": {
+      "field_0": 85,
+      "field_1": "HolyIncDamage",
+      "field_2": "Text_HolyIncDamage",
+      "field_3": "Desc_HolyIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 86,
+    "Name": "DarkenIncDamage",
+    "BinData": {
+      "field_0": 86,
+      "field_1": "DarkenIncDamage",
+      "field_2": "Text_DarkenIncDamage",
+      "field_3": "Desc_DarkenIncDamage",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 87,
+    "Name": "CommonDecDamage",
+    "BinData": {
+      "field_0": 87,
+      "field_1": "CommonDecDamage",
+      "field_2": "Text_CommonDecDamage",
+      "field_3": "Desc_CommonDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 88,
+    "Name": "PhyDecDamage",
+    "BinData": {
+      "field_0": 88,
+      "field_1": "PhyDecDamage",
+      "field_2": "Text_PhyDecDamage",
+      "field_3": "Desc_PhyDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 89,
+    "Name": "MagicDecDamage",
+    "BinData": {
+      "field_0": 89,
+      "field_1": "MagicDecDamage",
+      "field_2": "Text_MagicDecDamage",
+      "field_3": "Desc_MagicDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 90,
+    "Name": "FreezeDecDamage",
+    "BinData": {
+      "field_0": 90,
+      "field_1": "FreezeDecDamage",
+      "field_2": "Text_FreezeDecDamage",
+      "field_3": "Desc_FreezeDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 91,
+    "Name": "BurnDecDamage",
+    "BinData": {
+      "field_0": 91,
+      "field_1": "BurnDecDamage",
+      "field_2": "Text_BurnDecDamage",
+      "field_3": "Desc_BurnDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 92,
+    "Name": "ElectroDecDamage",
+    "BinData": {
+      "field_0": 92,
+      "field_1": "ElectroDecDamage",
+      "field_2": "Text_ElectroDecDamage",
+      "field_3": "Desc_ElectroDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 93,
+    "Name": "HolyDecDamage",
+    "BinData": {
+      "field_0": 93,
+      "field_1": "HolyDecDamage",
+      "field_2": "Text_HolyDecDamage",
+      "field_3": "Desc_HolyDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 94,
+    "Name": "DarkenDecDamage",
+    "BinData": {
+      "field_0": 94,
+      "field_1": "DarkenDecDamage",
+      "field_2": "Text_DarkenDecDamage",
+      "field_3": "Desc_DarkenDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 95,
+    "Name": "MagicDefense",
+    "BinData": {
+      "field_0": 95,
+      "field_1": "MagicDefense",
+      "field_2": "Text_MagicDefense",
+      "field_3": "Desc_MagicDefense",
+      "field_5": [
+        64,
+        0,
+        0,
+        0,
+        95,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        68,
+        101,
+        115,
+        99,
+        95,
+        77,
+        97,
+        103,
+        105,
+        99,
+        68,
+        101,
+        102,
+        101,
+        110,
+        115,
+        101,
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0
+      ],
+      "field_6": 3,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 96,
+    "Name": "MaxAnger",
+    "BinData": {
+      "field_0": 96,
+      "field_1": "MaxAnger",
+      "field_2": "Text_MaxAnger",
+      "field_3": "Desc_MaxAnger",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 97,
+    "Name": "Anger",
+    "BinData": {
+      "field_0": 97,
+      "field_1": "Anger",
+      "field_2": "Text_Anger",
+      "field_3": "Desc_Anger",
+      "field_7": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 98,
+    "Name": "AngerRecovery",
+    "BinData": {
+      "field_0": 98,
+      "field_1": "AngerRecovery",
+      "field_2": "Text_AngerRecovery",
+      "field_3": "Desc_AngerRecovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 99,
+    "Name": "MaxPotential",
+    "BinData": {
+      "field_0": 99,
+      "field_1": "MaxPotential",
+      "field_2": "Text_MaxPotential",
+      "field_3": "Desc_MaxPotential",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 100,
+    "Name": "Potential",
+    "BinData": {
+      "field_0": 100,
+      "field_1": "Potential",
+      "field_2": "Text_Potential",
+      "field_3": "Desc_Potential",
+      "field_7": 2,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 2
+    }
+  },
+  {
+    "Id": 101,
+    "Name": "PotentialRecovery",
+    "BinData": {
+      "field_0": 101,
+      "field_1": "PotentialRecovery",
+      "field_2": "Text_PotentialRecovery",
+      "field_3": "Desc_PotentialRecovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 102,
+    "Name": "MaxMagic",
+    "BinData": {
+      "field_0": 102,
+      "field_1": "MaxMagic",
+      "field_2": "Text_MaxMagic",
+      "field_3": "Desc_MaxMagic",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 103,
+    "Name": "Magic",
+    "BinData": {
+      "field_0": 103,
+      "field_1": "Magic",
+      "field_2": "Text_Magic",
+      "field_3": "Desc_Magic",
+      "field_4": 1,
+      "field_7": [],
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 104,
+    "Name": "MagicRecovery",
+    "BinData": {
+      "field_0": 104,
+      "field_1": "MagicRecovery",
+      "field_2": "Text_MagicRecovery",
+      "field_3": "Desc_MagicRecovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 108,
+    "Name": "CharacterScale",
+    "BinData": {
+      "field_0": 108,
+      "field_1": "CharacterScale",
+      "field_2": "Text_CharacterScale",
+      "field_3": "Desc_CharacterScale",
+      "field_9": 8000,
+      "field_10": 15000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 109,
+    "Name": "IncHeal",
+    "BinData": {
+      "field_0": 109,
+      "field_1": "IncHeal",
+      "field_2": "Text_IncHeal",
+      "field_3": "Desc_IncHeal",
+      "field_9": -10000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 110,
+    "Name": "ReciveIncHeal",
+    "BinData": {
+      "field_0": 110,
+      "field_1": "ReciveIncHeal",
+      "field_2": "Text_ReciveIncHeal",
+      "field_3": "Desc_ReciveIncHeal",
+      "field_9": -10000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 111,
+    "Name": "DecHeal",
+    "BinData": {
+      "field_0": 111,
+      "field_1": "DecHeal",
+      "field_2": "Text_DecHeal",
+      "field_3": "Desc_DecHeal",
+      "field_9": 0,
+      "field_10": 10000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 112,
+    "Name": "CriticalValue",
+    "BinData": {
+      "field_0": 112,
+      "field_1": "CriticalValue",
+      "field_2": "Text_CriticalValue",
+      "field_3": "Desc_CriticalValue",
+      "field_5": 2,
+      "field_6": 2,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 113,
+    "Name": "AlmightyValue",
+    "BinData": {
+      "field_0": 113,
+      "field_1": "AlmightyValue",
+      "field_2": "Text_AlmightyValue",
+      "field_3": "Desc_AlmightyValue",
+      "field_5": 2,
+      "field_6": 2,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 114,
+    "Name": "AlmightyRate",
+    "BinData": {
+      "field_0": 114,
+      "field_1": "AlmightyRate",
+      "field_2": "Text_AlmightyRate",
+      "field_3": "Desc_AlmightyRate",
+      "field_6": 2,
+      "field_8": 1,
+      "field_9": 0,
+      "field_10": 10000,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_Around_Properties.SP_Around_Properties"
+    }
+  },
+  {
+    "Id": 115,
+    "Name": "FireballHp",
+    "BinData": {
+      "field_0": 115,
+      "field_1": "FireballHp",
+      "field_2": "Text_FireballHp",
+      "field_3": "Desc_FireballHp",
+      "field_11": []
+    }
+  },
+  {
+    "Id": 116,
+    "Name": "QuicknessRate",
+    "BinData": {
+      "field_0": 116,
+      "field_1": "QuicknessRate",
+      "field_2": "Text_QuicknessRate",
+      "field_3": "Desc_QuicknessRate",
+      "field_6": 2,
+      "field_8": 1,
+      "field_9": 0,
+      "field_10": 10000,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_Rapidly_Properties.SP_Rapidly_Properties",
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 117,
+    "Name": "QuicknessValue",
+    "BinData": {
+      "field_0": 117,
+      "field_1": "QuicknessValue",
+      "field_2": "Text_QQuicknessValue",
+      "field_3": "Desc_QuicknessValue",
+      "field_5": 2,
+      "field_6": 2,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 118,
+    "Name": "MasteryRate",
+    "BinData": {
+      "field_0": 118,
+      "field_1": "MasteryRate",
+      "field_2": "Text_MasteryRate",
+      "field_3": "Desc_MasteryRate",
+      "field_6": 2,
+      "field_8": 1,
+      "field_9": 0,
+      "field_10": 10000,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_Proficient_Properties.SP_Proficient_Properties"
+    }
+  },
+  {
+    "Id": 119,
+    "Name": "MasteryValue",
+    "BinData": {
+      "field_0": 119,
+      "field_1": "MasteryValue",
+      "field_2": "Text_MasteryValue",
+      "field_3": "Desc_MasteryValue",
+      "field_5": 2,
+      "field_6": 2,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 120,
+    "Name": "SprintEnergyRecoveryMultRate",
+    "BinData": {
+      "field_0": 120,
+      "field_1": "SprintEnergyRecoveryMultRate",
+      "field_2": "Text_SprintEnergyRecoveryMultRate",
+      "field_3": "Desc_SprintEnergyRecoveryMultRate",
+      "field_9": -10000,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 121,
+    "Name": "SprintEnergyCostMultRate",
+    "BinData": {
+      "field_0": 121,
+      "field_1": "SprintEnergyCostMultRate",
+      "field_2": "Text_SprintEnergyCostMultRate",
+      "field_3": "Desc_SprintEnergyCostMultRate",
+      "field_9": -10000,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 122,
+    "Name": "LifeShield",
+    "BinData": {
+      "field_0": 122,
+      "field_1": "LifeShield",
+      "field_2": "Text_LifeShield",
+      "field_3": "Desc_LifeShield",
+      "field_7": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 123,
+    "Name": "MaxLifeShield",
+    "BinData": {
+      "field_0": 123,
+      "field_1": "MaxLifeShield",
+      "field_2": "Text_MaxLifeShield",
+      "field_3": "Desc_MaxLifeShield",
+      "field_9": 1000000,
+      "field_10": 10000000,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 124,
+    "Name": "StatusEffect1",
+    "BinData": {
+      "field_0": 124,
+      "field_1": "StatusEffect1",
+      "field_2": "Text_StatusEffect1",
+      "field_3": "Desc_StatusEffect1",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 125,
+    "Name": "StatusEffect1Max",
+    "BinData": {
+      "field_0": 125,
+      "field_1": "StatusEffect1Max",
+      "field_2": "Text_StatusEffect1Max",
+      "field_3": "Desc_StatusEffect1Max",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 126,
+    "Name": "GuradSprintCostResist",
+    "BinData": {
+      "field_0": 126,
+      "field_1": "GuradSprintCostResist",
+      "field_2": "Text_GuradSprintCostResist",
+      "field_3": "Desc_GuradSprintCostResist",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 127,
+    "Name": "StatusEffectResistance",
+    "BinData": {
+      "field_0": 127,
+      "field_1": "StatusEffectResistance",
+      "field_2": "Text_StatusEffectResistance",
+      "field_3": "Desc_StatusEffectResistance",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 128,
+    "Name": "StatusEffect1Recovery",
+    "BinData": {
+      "field_0": 128,
+      "field_1": "StatusEffect1Recovery",
+      "field_2": "Text_StatusEffect1Recovery",
+      "field_3": "Desc_StatusEffect1Recovery",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 129,
+    "Name": "StatusEffect1HealRate",
+    "BinData": {
+      "field_0": 129,
+      "field_1": "StatusEffect1HealRate",
+      "field_2": "Text_StatusEffect1HealRate",
+      "field_3": "Desc_StatusEffect1HealRate",
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 132,
+    "Name": "ParalyzedValue",
+    "BinData": {
+      "field_0": 132,
+      "field_1": "ParalyzedValue",
+      "field_2": "Text_ParalyzedValue",
+      "field_3": "Desc_ParalyzedValue",
+      "field_7": 1,
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 133,
+    "Name": "MaxParalyzedValue",
+    "BinData": {
+      "field_0": 133,
+      "field_1": "MaxParalyzedValue",
+      "field_2": "Text_MaxParalyzedValue",
+      "field_3": "Desc_MaxParalyzedValue",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 134,
+    "Name": "ParalyzedValueResetTime",
+    "BinData": {
+      "field_0": 134,
+      "field_1": "ParalyzedValueResetTime",
+      "field_2": "Text_ParalyzedValueResetTime",
+      "field_3": "Desc_ParalyzedValueResetTime",
+      "field_9": 0,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 135,
+    "Name": "ParalyzedValueEfficiency",
+    "BinData": {
+      "field_0": 135,
+      "field_1": "ParalyzedValueEfficiency",
+      "field_2": "Text_ParalyzedValueEfficiency",
+      "field_3": "Desc_ParalyzedValueEfficiency",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": "/Game/Aki/UI/UIResources/UiRole/Atlas/BasicProperties/SP_AimDestruction_Properties.SP_AimDestruction_Properties"
+    }
+  },
+  {
+    "Id": 136,
+    "Name": "CastingMoveSpeed",
+    "BinData": {
+      "field_0": 136,
+      "field_1": "CastingMoveSpeed",
+      "field_2": "Text_CastingMoveSpeed",
+      "field_3": "Desc_CastingMoveSpeed",
+      "field_8": 1,
+      "field_10": 10000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 137,
+    "Name": "ChargeUpSpeed",
+    "BinData": {
+      "field_0": 137,
+      "field_1": "ChargeUpSpeed",
+      "field_2": "Text_ChargeUpSpeed",
+      "field_3": "Desc_ChargeUpSpeed",
+      "field_8": 1,
+      "field_10": 10000,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 138,
+    "Name": "UltimateEnergyBaseEfficiency",
+    "BinData": {
+      "field_0": 138,
+      "field_1": "UltimateEnergyBaseEfficiency",
+      "field_2": "Text_UltimateEnergyBaseEfficiency",
+      "field_3": "Desc_UltimateEnergyBaseEfficiency",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 139,
+    "Name": "UltimateEnergyExtraEfficiency",
+    "BinData": {
+      "field_0": 139,
+      "field_1": "UltimateEnergyExtraEfficiency",
+      "field_2": "Text_UltimateEnergyExtraEfficiency",
+      "field_3": "Desc_UltimateEnergyExtraEfficiency",
+      "field_8": 1,
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 140,
+    "Name": "ParalyzedIncDamage",
+    "BinData": {
+      "field_0": 140,
+      "field_1": "ParalyzedIncDamage",
+      "field_2": "Text_ParalyzedIncDamage",
+      "field_3": "Desc_ParalyzedIncDamage",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 141,
+    "Name": "AerialIncDamage",
+    "BinData": {
+      "field_0": 141,
+      "field_1": "AerialIncDamage",
+      "field_2": "Text_AerialIncDamage",
+      "field_3": "Desc_AerialIncDamage",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 142,
+    "Name": "BerserkDecDamage",
+    "BinData": {
+      "field_0": 142,
+      "field_1": "BerserkDecDamage",
+      "field_2": "Text_BerserkDecDamage",
+      "field_3": "Desc_BerserkDecDamage",
+      "field_8": 1,
+      "field_10": 7000,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 143,
+    "Name": "HatredMultiplier",
+    "BinData": {
+      "field_0": 143,
+      "field_1": "HatredMultiplier",
+      "field_2": "Text_HatredMultiplier",
+      "field_3": "Desc_HatredMultiplier",
+      "field_8": 1,
+      "field_11": []
+    }
+  },
+  {
+    "Id": 144,
+    "Name": "AtkParalyzedEfficiency",
+    "BinData": {
+      "field_0": 144,
+      "field_1": "AtkParalyzedEfficiency",
+      "field_2": "Text_AtkParalyzedEfficiency",
+      "field_3": "Desc_AtkParalyzedEfficiency",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 145,
+    "Name": "AlmightyParalyzedBaseRate",
+    "BinData": {
+      "field_0": 145,
+      "field_1": "AlmightyParalyzedBaseRate",
+      "field_2": "Text_AlmightyParalyzedBaseRate",
+      "field_3": "Desc_AlmightyParalyzedBaseRate",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 146,
+    "Name": "AlmightyParalyzedExtraRate",
+    "BinData": {
+      "field_0": 146,
+      "field_1": "AlmightyParalyzedExtraRate",
+      "field_2": "Text_AlmightyParalyzedExtraRate",
+      "field_3": "Desc_AlmightyParalyzedExtraRate",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 147,
+    "Name": "CustomEnergyRecoveryPercent",
+    "BinData": {
+      "field_0": 147,
+      "field_1": "CustomEnergyRecoveryPercent",
+      "field_2": "Text_CustomEnergyRecoveryPercent",
+      "field_3": "Desc_CustomEnergyRecoveryPercent",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 148,
+    "Name": "CustomEnergy1RecoveryPercent",
+    "BinData": {
+      "field_0": 148,
+      "field_1": "CustomEnergy1RecoveryPercent",
+      "field_2": "Text_CustomEnergy1RecoveryPercent",
+      "field_3": "Desc_CustomEnergy1RecoveryPercent",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 149,
+    "Name": "CustomEnergy2RecoveryPercent",
+    "BinData": {
+      "field_0": 149,
+      "field_1": "CustomEnergy2RecoveryPercent",
+      "field_2": "Text_CustomEnergy2RecoveryPercent",
+      "field_3": "Desc_CustomEnergy2RecoveryPercent",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 150,
+    "Name": "CustomEnergy3RecoveryPercent",
+    "BinData": {
+      "field_0": 150,
+      "field_1": "CustomEnergy3RecoveryPercent",
+      "field_2": "Text_CustomEnergy3RecoveryPercent",
+      "field_3": "Desc_CustomEnergy3RecoveryPercent",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 151,
+    "Name": "CustomEnergy4RecoveryPercent",
+    "BinData": {
+      "field_0": 151,
+      "field_1": "CustomEnergy4RecoveryPercent",
+      "field_2": "Text_CustomEnergy4RecoveryPercent",
+      "field_3": "Desc_CustomEnergy4RecoveryPercent",
+      "field_8": 1,
+      "field_11": [],
+      "field_12": 1
+    }
+  },
+  {
+    "Id": 152,
+    "Name": "BlockEnergyAttack",
+    "BinData": {
+      "field_0": 152,
+      "field_1": "BlockEnergyAttack",
+      "field_2": "Text_BlockEnergyAttack",
+      "field_3": "Desc_BlockEnergyAttack",
+      "field_9": 0,
+      "field_11": [],
+      "field_12": 1
+    }
+  }
+]

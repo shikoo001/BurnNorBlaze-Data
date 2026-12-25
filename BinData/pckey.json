@@ -1,0 +1,1135 @@
+[
+  {
+    "Id": 1,
+    "KeyName": "LeftMouseButton",
+    "BinData": {
+      "field_0": 1,
+      "field_1": "LeftMouseButton",
+      "field_2": "鼠标左键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_L.T_UI_InputGlyph_Dark_Mouse_L"
+    }
+  },
+  {
+    "Id": 2,
+    "KeyName": "RightMouseButton",
+    "BinData": {
+      "field_0": 2,
+      "field_1": "RightMouseButton",
+      "field_2": "鼠标右键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_R.T_UI_InputGlyph_Dark_Mouse_R"
+    }
+  },
+  {
+    "Id": 3,
+    "KeyName": "SpaceBar",
+    "BinData": {
+      "field_0": 3,
+      "field_1": "SpaceBar",
+      "field_2": "空格",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Space.T_UI_InputGlyph_Dark_Keyboard_Space"
+    }
+  },
+  {
+    "Id": 4,
+    "KeyName": "LeftShift",
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Shift.T_UI_InputGlyph_Dark_Keyboard_Shift",
+      "field_1": "LeftShift",
+      "field_2": "左Shift",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Shift.T_UI_InputGlyph_Dark_Keyboard_Shift"
+    }
+  },
+  {
+    "Id": 5,
+    "KeyName": "W",
+    "BinData": {
+      "field_0": 5,
+      "field_1": "W",
+      "field_2": "键盘W",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_W.T_UI_InputGlyph_Dark_Keyboard_W"
+    }
+  },
+  {
+    "Id": 6,
+    "KeyName": "S",
+    "BinData": {
+      "field_0": 6,
+      "field_1": "S",
+      "field_2": "键盘S",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_S.T_UI_InputGlyph_Dark_Keyboard_S"
+    }
+  },
+  {
+    "Id": 7,
+    "KeyName": "A",
+    "BinData": {
+      "field_0": 7,
+      "field_1": "A",
+      "field_2": "键盘A",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_A.T_UI_InputGlyph_Dark_Keyboard_A"
+    }
+  },
+  {
+    "Id": 8,
+    "KeyName": "D",
+    "BinData": {
+      "field_0": 8,
+      "field_1": "D",
+      "field_2": "键盘D",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_D.T_UI_InputGlyph_Dark_Keyboard_D"
+    }
+  },
+  {
+    "Id": 9,
+    "KeyName": "Q",
+    "BinData": {
+      "field_0": 9,
+      "field_1": "Q",
+      "field_2": "键盘Q",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Q.T_UI_InputGlyph_Dark_Keyboard_Q"
+    }
+  },
+  {
+    "Id": 10,
+    "KeyName": "E",
+    "BinData": {
+      "field_0": 10,
+      "field_1": "E",
+      "field_2": "键盘E",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_E.T_UI_InputGlyph_Dark_Keyboard_E"
+    }
+  },
+  {
+    "Id": 11,
+    "KeyName": "R",
+    "BinData": {
+      "field_0": 11,
+      "field_1": "R",
+      "field_2": "键盘R",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_R.T_UI_InputGlyph_Dark_Keyboard_R"
+    }
+  },
+  {
+    "Id": 12,
+    "KeyName": "T",
+    "BinData": {
+      "field_0": 12,
+      "field_1": "T",
+      "field_2": "键盘T",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_T.T_UI_InputGlyph_Dark_Keyboard_T"
+    }
+  },
+  {
+    "Id": 13,
+    "KeyName": "O",
+    "BinData": {
+      "field_0": 13,
+      "field_1": "O",
+      "field_2": "键盘O",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_O.T_UI_InputGlyph_Dark_Keyboard_O"
+    }
+  },
+  {
+    "Id": 14,
+    "KeyName": "P",
+    "BinData": {
+      "field_0": 14,
+      "field_1": "P",
+      "field_2": "键盘P",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_P.T_UI_InputGlyph_Dark_Keyboard_P"
+    }
+  },
+  {
+    "Id": 15,
+    "KeyName": "F",
+    "BinData": {
+      "field_0": 15,
+      "field_1": "F",
+      "field_2": "键盘F",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F.T_UI_InputGlyph_Dark_Keyboard_F"
+    }
+  },
+  {
+    "Id": 16,
+    "KeyName": "J",
+    "BinData": {
+      "field_0": 16,
+      "field_1": "J",
+      "field_2": "键盘J",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_J.T_UI_InputGlyph_Dark_Keyboard_J"
+    }
+  },
+  {
+    "Id": 17,
+    "KeyName": "V",
+    "BinData": {
+      "field_0": 17,
+      "field_1": "V",
+      "field_2": "键盘V",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_V.T_UI_InputGlyph_Dark_Keyboard_V"
+    }
+  },
+  {
+    "Id": 18,
+    "KeyName": "B",
+    "BinData": {
+      "field_0": 18,
+      "field_1": "B",
+      "field_2": "键盘B",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_B.T_UI_InputGlyph_Dark_Keyboard_B"
+    }
+  },
+  {
+    "Id": 19,
+    "KeyName": "M",
+    "BinData": {
+      "field_0": 19,
+      "field_1": "M",
+      "field_2": "键盘M",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_M.T_UI_InputGlyph_Dark_Keyboard_M"
+    }
+  },
+  {
+    "Id": 20,
+    "KeyName": "One",
+    "BinData": {
+      "field_0": 20,
+      "field_1": "One",
+      "field_2": "键盘1",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_1.T_UI_InputGlyph_Dark_Keyboard_1"
+    }
+  },
+  {
+    "Id": 21,
+    "KeyName": "Two",
+    "BinData": {
+      "field_0": 21,
+      "field_1": "Two",
+      "field_2": "键盘2",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_2.T_UI_InputGlyph_Dark_Keyboard_2"
+    }
+  },
+  {
+    "Id": 22,
+    "KeyName": "Three",
+    "BinData": {
+      "field_0": 22,
+      "field_1": "Three",
+      "field_2": "键盘3",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_3.T_UI_InputGlyph_Dark_Keyboard_3"
+    }
+  },
+  {
+    "Id": 23,
+    "KeyName": "MiddleMouseButton",
+    "BinData": {
+      "field_0": 23,
+      "field_1": "MiddleMouseButton",
+      "field_2": "鼠标中键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_M.T_UI_InputGlyph_Dark_Mouse_M"
+    }
+  },
+  {
+    "Id": 24,
+    "KeyName": "LeftAlt",
+    "BinData": {
+      "field_0": 24,
+      "field_1": "LeftAlt",
+      "field_2": "左Alt",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Alt.T_UI_InputGlyph_Dark_Keyboard_Alt"
+    }
+  },
+  {
+    "Id": 25,
+    "KeyName": "X",
+    "BinData": {
+      "field_0": 25,
+      "field_1": "X",
+      "field_2": "键盘X",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_X.T_UI_InputGlyph_Dark_Keyboard_X"
+    }
+  },
+  {
+    "Id": 26,
+    "KeyName": "Tilde",
+    "BinData": {
+      "field_0": 26,
+      "field_1": "Tilde",
+      "field_2": "键盘~",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyTilde_UI.T_IconPcBtn_KeyTilde_UI"
+    }
+  },
+  {
+    "Id": 27,
+    "KeyName": "G",
+    "BinData": {
+      "field_0": 27,
+      "field_1": "G",
+      "field_2": "键盘G",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_G.T_UI_InputGlyph_Dark_Keyboard_G"
+    }
+  },
+  {
+    "Id": 28,
+    "KeyName": "H",
+    "BinData": {
+      "field_0": 28,
+      "field_1": "H",
+      "field_2": "键盘H",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_H.T_UI_InputGlyph_Dark_Keyboard_H"
+    }
+  },
+  {
+    "Id": 29,
+    "KeyName": "Four",
+    "BinData": {
+      "field_0": 29,
+      "field_1": "Four",
+      "field_2": "键盘4",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_4.T_UI_InputGlyph_Dark_Keyboard_4"
+    }
+  },
+  {
+    "Id": 30,
+    "KeyName": "MouseWheelAxis",
+    "BinData": {
+      "field_0": 30,
+      "field_1": "MouseWheelAxis",
+      "field_2": "鼠标滚轮",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_Wheel.T_UI_InputGlyph_Dark_Mouse_Wheel"
+    }
+  },
+  {
+    "Id": 31,
+    "KeyName": "Tab",
+    "BinData": {
+      "field_0": 31,
+      "field_1": "Tab",
+      "field_2": "键盘Tab",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Tab.T_UI_InputGlyph_Dark_Keyboard_Tab"
+    }
+  },
+  {
+    "Id": 32,
+    "KeyName": "Zero",
+    "BinData": {
+      "field_0": 32,
+      "field_1": "Zero",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_0.T_UI_InputGlyph_Dark_Keyboard_0"
+    }
+  },
+  {
+    "Id": 33,
+    "KeyName": "Five",
+    "BinData": {
+      "field_0": 33,
+      "field_1": "Five",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_5.T_UI_InputGlyph_Dark_Keyboard_5"
+    }
+  },
+  {
+    "Id": 34,
+    "KeyName": "Six",
+    "BinData": {
+      "field_0": 34,
+      "field_1": "Six",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_6.T_UI_InputGlyph_Dark_Keyboard_6"
+    }
+  },
+  {
+    "Id": 35,
+    "KeyName": "Seven",
+    "BinData": {
+      "field_0": 35,
+      "field_1": "Seven",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_7.T_UI_InputGlyph_Dark_Keyboard_7"
+    }
+  },
+  {
+    "Id": 36,
+    "KeyName": "Eight",
+    "BinData": {
+      "field_0": 36,
+      "field_1": "Eight",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_8.T_UI_InputGlyph_Dark_Keyboard_8"
+    }
+  },
+  {
+    "Id": 37,
+    "KeyName": "Nine",
+    "BinData": {
+      "field_0": 37,
+      "field_1": "Nine",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_9.T_UI_InputGlyph_Dark_Keyboard_9"
+    }
+  },
+  {
+    "Id": 38,
+    "KeyName": "Add",
+    "BinData": {
+      "field_0": 38,
+      "field_1": "Add",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyAdd_UI.T_IconPcBtn_KeyAdd_UI"
+    }
+  },
+  {
+    "Id": 39,
+    "KeyName": "Apostrophe",
+    "BinData": {
+      "field_0": 39,
+      "field_1": "Apostrophe",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyApostrophe_UI.T_IconPcBtn_KeyApostrophe_UI"
+    }
+  },
+  {
+    "Id": 40,
+    "KeyName": "Backslash",
+    "BinData": {
+      "field_0": 40,
+      "field_1": "Backslash",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyBackslash_UI.T_IconPcBtn_KeyBackslash_UI"
+    }
+  },
+  {
+    "Id": 41,
+    "KeyName": "BackSpace",
+    "BinData": {
+      "field_0": 41,
+      "field_1": "BackSpace",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Backspace.T_UI_InputGlyph_Dark_Keyboard_Backspace"
+    }
+  },
+  {
+    "Id": 42,
+    "KeyName": "C",
+    "BinData": {
+      "field_0": 42,
+      "field_1": "C",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_C.T_UI_InputGlyph_Dark_Keyboard_C"
+    }
+  },
+  {
+    "Id": 43,
+    "KeyName": "CapsLock",
+    "BinData": {
+      "field_0": 43,
+      "field_1": "CapsLock",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Caps.T_UI_InputGlyph_Dark_Keyboard_Caps"
+    }
+  },
+  {
+    "Id": 44,
+    "KeyName": "Comma",
+    "BinData": {
+      "field_0": 44,
+      "field_1": "Comma",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyComma_UI.T_IconPcBtn_KeyComma_UI"
+    }
+  },
+  {
+    "Id": 45,
+    "KeyName": "Decimal",
+    "BinData": {
+      "field_0": 45,
+      "field_1": "Decimal",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyDecimal_UI.T_IconPcBtn_KeyDecimal_UI"
+    }
+  },
+  {
+    "Id": 46,
+    "KeyName": "Delete",
+    "BinData": {
+      "field_0": 46,
+      "field_1": "Delete",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Del.T_UI_InputGlyph_Dark_Keyboard_Del"
+    }
+  },
+  {
+    "Id": 47,
+    "KeyName": "Divide",
+    "BinData": {
+      "field_0": 47,
+      "field_1": "Divide",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyDivide_UI.T_IconPcBtn_KeyDivide_UI"
+    }
+  },
+  {
+    "Id": 48,
+    "KeyName": "Down",
+    "BinData": {
+      "field_0": 48,
+      "field_1": "Down",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_ArrowDown.T_UI_InputGlyph_Dark_Keyboard_ArrowDown"
+    }
+  },
+  {
+    "Id": 49,
+    "KeyName": "End",
+    "BinData": {
+      "field_0": 49,
+      "field_1": "End",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_End.T_UI_InputGlyph_Dark_Keyboard_End"
+    }
+  },
+  {
+    "Id": 50,
+    "KeyName": "Enter",
+    "BinData": {
+      "field_0": 50,
+      "field_1": "Enter",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Enter.T_UI_InputGlyph_Dark_Keyboard_Enter"
+    }
+  },
+  {
+    "Id": 51,
+    "KeyName": "Equals",
+    "BinData": {
+      "field_0": 51,
+      "field_1": "Equals",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyEquals_UI.T_IconPcBtn_KeyEquals_UI"
+    }
+  },
+  {
+    "Id": 52,
+    "KeyName": "Escape",
+    "BinData": {
+      "field_0": 52,
+      "field_1": "Escape",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Esc.T_UI_InputGlyph_Dark_Keyboard_Esc"
+    }
+  },
+  {
+    "Id": 53,
+    "KeyName": "F10",
+    "BinData": {
+      "field_0": 53,
+      "field_1": "F10",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F10.T_UI_InputGlyph_Dark_Keyboard_F10"
+    }
+  },
+  {
+    "Id": 54,
+    "KeyName": "F11",
+    "BinData": {
+      "field_0": 54,
+      "field_1": "F11",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F11.T_UI_InputGlyph_Dark_Keyboard_F11"
+    }
+  },
+  {
+    "Id": 55,
+    "KeyName": "F12",
+    "BinData": {
+      "field_0": 55,
+      "field_1": "F12",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F12.T_UI_InputGlyph_Dark_Keyboard_F12"
+    }
+  },
+  {
+    "Id": 56,
+    "KeyName": "F1",
+    "BinData": {
+      "field_0": 56,
+      "field_1": "F1",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F1.T_UI_InputGlyph_Dark_Keyboard_F1"
+    }
+  },
+  {
+    "Id": 57,
+    "KeyName": "F2",
+    "BinData": {
+      "field_0": 57,
+      "field_1": "F2",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F2.T_UI_InputGlyph_Dark_Keyboard_F2"
+    }
+  },
+  {
+    "Id": 58,
+    "KeyName": "F3",
+    "BinData": {
+      "field_0": 58,
+      "field_1": "F3",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F3.T_UI_InputGlyph_Dark_Keyboard_F3"
+    }
+  },
+  {
+    "Id": 59,
+    "KeyName": "F4",
+    "BinData": {
+      "field_0": 59,
+      "field_1": "F4",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F4.T_UI_InputGlyph_Dark_Keyboard_F4"
+    }
+  },
+  {
+    "Id": 60,
+    "KeyName": "F5",
+    "BinData": {
+      "field_0": 60,
+      "field_1": "F5",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F5.T_UI_InputGlyph_Dark_Keyboard_F5"
+    }
+  },
+  {
+    "Id": 61,
+    "KeyName": "F6",
+    "BinData": {
+      "field_0": 61,
+      "field_1": "F6",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F6.T_UI_InputGlyph_Dark_Keyboard_F6"
+    }
+  },
+  {
+    "Id": 62,
+    "KeyName": "F7",
+    "BinData": {
+      "field_0": 62,
+      "field_1": "F7",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F7.T_UI_InputGlyph_Dark_Keyboard_F7"
+    }
+  },
+  {
+    "Id": 63,
+    "KeyName": "F8",
+    "BinData": {
+      "field_0": 63,
+      "field_1": "F8",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F8.T_UI_InputGlyph_Dark_Keyboard_F8"
+    }
+  },
+  {
+    "Id": 64,
+    "KeyName": "F9",
+    "BinData": {
+      "field_0": 64,
+      "field_1": "F9",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_F9.T_UI_InputGlyph_Dark_Keyboard_F9"
+    }
+  },
+  {
+    "Id": 65,
+    "KeyName": "Hyphen",
+    "BinData": {
+      "field_0": 65,
+      "field_1": "Hyphen",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyHyphen_UI.T_IconPcBtn_KeyHyphen_UI"
+    }
+  },
+  {
+    "Id": 66,
+    "KeyName": "I",
+    "BinData": {
+      "field_0": 66,
+      "field_1": "I",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_I.T_UI_InputGlyph_Dark_Keyboard_I"
+    }
+  },
+  {
+    "Id": 67,
+    "KeyName": "Insert",
+    "BinData": {
+      "field_0": 67,
+      "field_1": "Insert",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyInsert_UI.T_IconPcBtn_KeyInsert_UI"
+    }
+  },
+  {
+    "Id": 68,
+    "KeyName": "K",
+    "BinData": {
+      "field_0": 68,
+      "field_1": "K",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_K.T_UI_InputGlyph_Dark_Keyboard_K"
+    }
+  },
+  {
+    "Id": 69,
+    "KeyName": "L",
+    "BinData": {
+      "field_0": 69,
+      "field_1": "L",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_L.T_UI_InputGlyph_Dark_Keyboard_L"
+    }
+  },
+  {
+    "Id": 70,
+    "KeyName": "Left",
+    "BinData": {
+      "field_0": 70,
+      "field_1": "Left",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_ArrowLeft.T_UI_InputGlyph_Dark_Keyboard_ArrowLeft"
+    }
+  },
+  {
+    "Id": 71,
+    "KeyName": "LeftBracket",
+    "BinData": {
+      "field_0": 71,
+      "field_1": "LeftBracket",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyLeftBracket_UI.T_IconPcBtn_KeyLeftBracket_UI"
+    }
+  },
+  {
+    "Id": 72,
+    "KeyName": "LeftControl",
+    "BinData": {
+      "field_0": 72,
+      "field_1": "LeftControl",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Ctrl.T_UI_InputGlyph_Dark_Keyboard_Ctrl"
+    }
+  },
+  {
+    "Id": 73,
+    "KeyName": "Multiply",
+    "BinData": {
+      "field_0": 73,
+      "field_1": "Multiply",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyMultiply_UI.T_IconPcBtn_KeyMultiply_UI"
+    }
+  },
+  {
+    "Id": 74,
+    "KeyName": "N",
+    "BinData": {
+      "field_0": 74,
+      "field_1": "N",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_N.T_UI_InputGlyph_Dark_Keyboard_N"
+    }
+  },
+  {
+    "Id": 75,
+    "KeyName": "NumPadEight",
+    "BinData": {
+      "field_0": 75,
+      "field_1": "NumPadEight",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadEight_UI.T_IconPcBtn_KeyNumPadEight_UI"
+    }
+  },
+  {
+    "Id": 76,
+    "KeyName": "NumPadFive",
+    "BinData": {
+      "field_0": 76,
+      "field_1": "NumPadFive",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadFive_UI.T_IconPcBtn_KeyNumPadFive_UI"
+    }
+  },
+  {
+    "Id": 77,
+    "KeyName": "NumPadFour",
+    "BinData": {
+      "field_0": 77,
+      "field_1": "NumPadFour",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadFour_UI.T_IconPcBtn_KeyNumPadFour_UI"
+    }
+  },
+  {
+    "Id": 78,
+    "KeyName": "NumPadNine",
+    "BinData": {
+      "field_0": 78,
+      "field_1": "NumPadNine",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadNine_UI.T_IconPcBtn_KeyNumPadNine_UI"
+    }
+  },
+  {
+    "Id": 79,
+    "KeyName": "NumPadOne",
+    "BinData": {
+      "field_0": 79,
+      "field_1": "NumPadOne",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadOne_UI.T_IconPcBtn_KeyNumPadOne_UI"
+    }
+  },
+  {
+    "Id": 80,
+    "KeyName": "NumPadSeven",
+    "BinData": {
+      "field_0": 80,
+      "field_1": "NumPadSeven",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadSeven_UI.T_IconPcBtn_KeyNumPadSeven_UI"
+    }
+  },
+  {
+    "Id": 81,
+    "KeyName": "NumPadSix",
+    "BinData": {
+      "field_0": 81,
+      "field_1": "NumPadSix",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadSix_UI.T_IconPcBtn_KeyNumPadSix_UI"
+    }
+  },
+  {
+    "Id": 82,
+    "KeyName": "NumPadThree",
+    "BinData": {
+      "field_0": 82,
+      "field_1": "NumPadThree",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadThree_UI.T_IconPcBtn_KeyNumPadThree_UI"
+    }
+  },
+  {
+    "Id": 83,
+    "KeyName": "NumPadTwo",
+    "BinData": {
+      "field_0": 83,
+      "field_1": "NumPadTwo",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadTwo_UI.T_IconPcBtn_KeyNumPadTwo_UI"
+    }
+  },
+  {
+    "Id": 84,
+    "KeyName": "NumPadZero",
+    "BinData": {
+      "field_0": 84,
+      "field_1": "NumPadZero",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyNumPadZero_UI.T_IconPcBtn_KeyNumPadZero_UI"
+    }
+  },
+  {
+    "Id": 85,
+    "KeyName": "PageDown",
+    "BinData": {
+      "field_0": 85,
+      "field_1": "PageDown",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_PgDn.T_UI_InputGlyph_Dark_Keyboard_PgDn"
+    }
+  },
+  {
+    "Id": 86,
+    "KeyName": "PageUp",
+    "BinData": {
+      "field_0": 86,
+      "field_1": "PageUp",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_PgUp.T_UI_InputGlyph_Dark_Keyboard_PgUp"
+    }
+  },
+  {
+    "Id": 87,
+    "KeyName": "Period",
+    "BinData": {
+      "field_0": 87,
+      "field_1": "Period",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyPeriod_UI.T_IconPcBtn_KeyPeriod_UI"
+    }
+  },
+  {
+    "Id": 88,
+    "KeyName": "Right",
+    "BinData": {
+      "field_0": 88,
+      "field_1": "Right",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_ArrowRight.T_UI_InputGlyph_Dark_Keyboard_ArrowRight"
+    }
+  },
+  {
+    "Id": 89,
+    "KeyName": "RightAlt",
+    "BinData": {
+      "field_0": 89,
+      "field_1": "RightAlt",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Alt.T_UI_InputGlyph_Dark_Keyboard_Alt"
+    }
+  },
+  {
+    "Id": 90,
+    "KeyName": "RightBracket",
+    "BinData": {
+      "field_0": 90,
+      "field_1": "RightBracket",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeyRightBracket_UI.T_IconPcBtn_KeyRightBracket_UI"
+    }
+  },
+  {
+    "Id": 91,
+    "KeyName": "RightCtrl",
+    "BinData": {
+      "field_0": 91,
+      "field_1": "RightCtrl",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Ctrl.T_UI_InputGlyph_Dark_Keyboard_Ctrl"
+    }
+  },
+  {
+    "Id": 92,
+    "KeyName": "RightShift",
+    "BinData": {
+      "field_0": 92,
+      "field_1": "RightShift",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Shift.T_UI_InputGlyph_Dark_Keyboard_Shift"
+    }
+  },
+  {
+    "Id": 93,
+    "KeyName": "Semicolon",
+    "BinData": {
+      "field_0": 93,
+      "field_1": "Semicolon",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeySemicolon_UI.T_IconPcBtn_KeySemicolon_UI"
+    }
+  },
+  {
+    "Id": 94,
+    "KeyName": "Slash",
+    "BinData": {
+      "field_0": 94,
+      "field_1": "Slash",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeySlash_UI.T_IconPcBtn_KeySlash_UI"
+    }
+  },
+  {
+    "Id": 95,
+    "KeyName": "Subtract",
+    "BinData": {
+      "field_0": 95,
+      "field_1": "Subtract",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/UiIconPcBtn/T_IconPcBtn_KeySubtract_UI.T_IconPcBtn_KeySubtract_UI"
+    }
+  },
+  {
+    "Id": 96,
+    "KeyName": "U",
+    "BinData": {
+      "field_0": 96,
+      "field_1": "U",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_U.T_UI_InputGlyph_Dark_Keyboard_U"
+    }
+  },
+  {
+    "Id": 97,
+    "KeyName": "Up",
+    "BinData": {
+      "field_0": 97,
+      "field_1": "Up",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_ArrowUp.T_UI_InputGlyph_Dark_Keyboard_ArrowUp"
+    }
+  },
+  {
+    "Id": 98,
+    "KeyName": "Y",
+    "BinData": {
+      "field_0": 98,
+      "field_1": "Y",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Y.T_UI_InputGlyph_Dark_Keyboard_Y"
+    }
+  },
+  {
+    "Id": 99,
+    "KeyName": "Z",
+    "BinData": {
+      "field_0": 99,
+      "field_1": "Z",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Keyboard_Z.T_UI_InputGlyph_Dark_Keyboard_Z"
+    }
+  },
+  {
+    "Id": 100,
+    "KeyName": "Mouse2D",
+    "BinData": {
+      "field_0": 100,
+      "field_1": "Mouse2D",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_M.T_UI_InputGlyph_Dark_Mouse_M"
+    }
+  },
+  {
+    "Id": 101,
+    "KeyName": "ThumbMouseButton",
+    "BinData": {
+      "field_0": 101,
+      "field_1": "ThumbMouseButton",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_M4.T_UI_InputGlyph_Dark_Mouse_M4"
+    }
+  },
+  {
+    "Id": 102,
+    "KeyName": "ThumbMouseButton2",
+    "BinData": {
+      "field_0": 102,
+      "field_1": "ThumbMouseButton2",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Mouse_M5.T_UI_InputGlyph_Dark_Mouse_M5"
+    }
+  },
+  {
+    "Id": 103,
+    "KeyName": "MouseX",
+    "BinData": {
+      "field_0": 103,
+      "field_1": "MouseX",
+      "field_2": "鼠标滚轮",
+      "field_3": [],
+      "field_4": []
+    }
+  }
+]

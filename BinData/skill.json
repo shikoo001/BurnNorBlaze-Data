@@ -1,0 +1,302 @@
+[
+  {
+    "Id": 100101,
+    "RoleId": 1001,
+    "BinData": {
+      "field_0": 100101,
+      "field_1": 1001,
+      "field_2": 1,
+      "field_3": "普攻"
+    }
+  },
+  {
+    "Id": 100102,
+    "RoleId": 1001,
+    "BinData": {
+      "field_0": 100102,
+      "field_1": 1001,
+      "field_2": 3,
+      "field_3": "技能1"
+    }
+  },
+  {
+    "Id": 100103,
+    "RoleId": 1001,
+    "BinData": {
+      "field_0": 100103,
+      "field_1": 1001,
+      "field_2": 2,
+      "field_3": "重攻击"
+    }
+  },
+  {
+    "Id": 100104,
+    "RoleId": 1001,
+    "BinData": {
+      "field_0": 100104,
+      "field_1": 1001,
+      "field_2": 9,
+      "field_3": "跳跃"
+    }
+  },
+  {
+    "Id": 100105,
+    "RoleId": 1001,
+    "BinData": {
+      "field_0": 100105,
+      "field_1": 1001,
+      "field_2": 9,
+      "field_3": "闪避"
+    }
+  },
+  {
+    "Id": 100201,
+    "RoleId": 1002,
+    "BinData": {
+      "field_0": 100201,
+      "field_1": 1002,
+      "field_2": 1,
+      "field_3": "普攻"
+    }
+  },
+  {
+    "Id": 100202,
+    "RoleId": 1002,
+    "BinData": {
+      "field_0": 100202,
+      "field_1": 1002,
+      "field_2": 3,
+      "field_3": "技能1"
+    }
+  },
+  {
+    "Id": 100203,
+    "RoleId": 1002,
+    "BinData": {
+      "field_0": 100203,
+      "field_1": 1002,
+      "field_2": 2,
+      "field_3": "重攻击"
+    }
+  },
+  {
+    "Id": 100204,
+    "RoleId": 1002,
+    "BinData": {
+      "field_0": 100204,
+      "field_1": 1002,
+      "field_2": 9,
+      "field_3": "跳跃"
+    }
+  },
+  {
+    "Id": 100205,
+    "RoleId": 1002,
+    "BinData": {
+      "field_0": 100205,
+      "field_1": 1002,
+      "field_2": 9,
+      "field_3": "闪避"
+    }
+  },
+  {
+    "Id": 100401,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100401,
+      "field_1": 1004,
+      "field_2": 1,
+      "field_3": "普攻"
+    }
+  },
+  {
+    "Id": 100402,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100402,
+      "field_1": 1004,
+      "field_2": 3,
+      "field_3": "技能1"
+    }
+  },
+  {
+    "Id": 100403,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100403,
+      "field_1": 1004,
+      "field_2": 2,
+      "field_3": "重攻击"
+    }
+  },
+  {
+    "Id": 100404,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100404,
+      "field_1": 1004,
+      "field_2": 9,
+      "field_3": "跳跃"
+    }
+  },
+  {
+    "Id": 100405,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100405,
+      "field_1": 1004,
+      "field_2": 9,
+      "field_3": "闪避"
+    }
+  },
+  {
+    "Id": 100501,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100501,
+      "field_1": 1005,
+      "field_2": 1,
+      "field_3": "普攻"
+    }
+  },
+  {
+    "Id": 100502,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100502,
+      "field_1": 1005,
+      "field_2": 3,
+      "field_3": "技能1"
+    }
+  },
+  {
+    "Id": 100503,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100503,
+      "field_1": 1005,
+      "field_2": 2,
+      "field_3": "重攻击"
+    }
+  },
+  {
+    "Id": 100504,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100504,
+      "field_1": 1005,
+      "field_2": 6,
+      "field_3": "跳跃"
+    }
+  },
+  {
+    "Id": 100505,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100505,
+      "field_1": 1005,
+      "field_2": 6,
+      "field_3": "闪避"
+    }
+  },
+  {
+    "Id": 100601,
+    "RoleId": 1006,
+    "BinData": {
+      "field_0": 100601,
+      "field_1": 1006,
+      "field_2": 1,
+      "field_3": "普攻"
+    }
+  },
+  {
+    "Id": 100602,
+    "RoleId": 1006,
+    "BinData": {
+      "field_0": 100602,
+      "field_1": 1006,
+      "field_2": 3,
+      "field_3": "技能1"
+    }
+  },
+  {
+    "Id": 100603,
+    "RoleId": 1006,
+    "BinData": {
+      "field_0": 100603,
+      "field_1": 1006,
+      "field_2": 2,
+      "field_3": "重攻击"
+    }
+  },
+  {
+    "Id": 100604,
+    "RoleId": 1006,
+    "BinData": {
+      "field_0": 100604,
+      "field_1": 1006,
+      "field_2": 9,
+      "field_3": "跳跃"
+    }
+  },
+  {
+    "Id": 100605,
+    "RoleId": 1006,
+    "BinData": {
+      "field_0": 100605,
+      "field_1": 1006,
+      "field_2": 9,
+      "field_3": "闪避"
+    }
+  },
+  {
+    "Id": 100801,
+    "RoleId": 1008,
+    "BinData": {
+      "field_0": 100801,
+      "field_1": 1008,
+      "field_2": 1,
+      "field_3": "普攻"
+    }
+  },
+  {
+    "Id": 100802,
+    "RoleId": 1008,
+    "BinData": {
+      "field_0": 100802,
+      "field_1": 1008,
+      "field_2": 3,
+      "field_3": "技能1"
+    }
+  },
+  {
+    "Id": 100803,
+    "RoleId": 1008,
+    "BinData": {
+      "field_0": 100803,
+      "field_1": 1008,
+      "field_2": 2,
+      "field_3": "重攻击"
+    }
+  },
+  {
+    "Id": 100804,
+    "RoleId": 1008,
+    "BinData": {
+      "field_0": 100804,
+      "field_1": 1008,
+      "field_2": 9,
+      "field_3": "跳跃"
+    }
+  },
+  {
+    "Id": 100805,
+    "RoleId": 1008,
+    "BinData": {
+      "field_0": 100805,
+      "field_1": 1008,
+      "field_2": 9,
+      "field_3": "闪避"
+    }
+  }
+]

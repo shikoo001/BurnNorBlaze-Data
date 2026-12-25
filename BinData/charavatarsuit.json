@@ -1,0 +1,157 @@
+[
+  {
+    "SuitId": 60012001,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 60012001,
+      "field_1": 1012,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60012999,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 60012999,
+      "field_1": 1012,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60012002,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 60012002,
+      "field_1": 1012,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60012003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 60012003,
+      "field_1": 1012,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60013000,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 60013000,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60013001,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 60013001,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60013002,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 60013002,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60013999,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 60013999,
+      "field_1": 1013,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60014001,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 60014001,
+      "field_1": 1014,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60014002,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 60014002,
+      "field_1": 1014,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60015001,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 60015001,
+      "field_1": 1015,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60015999,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 60015999,
+      "field_1": 1015,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60015002,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 60015002,
+      "field_1": 1015,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60016001,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 60016001,
+      "field_1": 1016,
+      "field_2": 1,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60016999,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 60016999,
+      "field_1": 1016,
+      "field_3": []
+    }
+  },
+  {
+    "SuitId": 60016002,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 60016002,
+      "field_1": 1016,
+      "field_2": 1,
+      "field_3": []
+    }
+  }
+]

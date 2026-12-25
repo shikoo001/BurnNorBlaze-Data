@@ -1,0 +1,158 @@
+[
+  {
+    "Id": 10100101,
+    "BinData": {
+      "field_0": 10100101,
+      "field_1": "10100101",
+      "field_2": "play_music_airship",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 30100111,
+    "BinData": {
+      "field_0": 30100111,
+      "field_1": "30100111",
+      "field_2": "bgm_30100111s",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 30100112,
+    "BinData": {
+      "field_0": 30100112,
+      "field_1": "30100112",
+      "field_2": "bgm_30100112s",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 30100113,
+    "BinData": {
+      "field_0": 30100113,
+      "field_1": "30100113",
+      "field_2": "bgm_30100113s",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 30100114,
+    "BinData": {
+      "field_0": 30100114,
+      "field_1": "30100114",
+      "field_2": "bgm_30100114s",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 9004,
+    "BinData": {
+      "field_0": 9004,
+      "field_1": "9004",
+      "field_2": "play_mus_cbt01_explore",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 20005203,
+    "BinData": {
+      "field_0": 20005203,
+      "field_1": "20005203",
+      "field_2": "play_music",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 20005202,
+    "BinData": {
+      "field_0": 20005202,
+      "field_1": "20005202",
+      "field_2": "play_music",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 20005201,
+    "BinData": {
+      "field_0": 20005201,
+      "field_1": "20005201",
+      "field_2": "play_mus_cbt01_boss",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 40100001,
+    "BinData": {
+      "field_0": 40100001,
+      "field_1": "40100001",
+      "field_2": "bgm_island001_a_01",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 30100101,
+    "BinData": {
+      "field_0": 30100101,
+      "field_1": "30100101",
+      "field_2": "bgm_island001_a_01",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  },
+  {
+    "Id": 10004201,
+    "BinData": {
+      "field_0": 10004201,
+      "field_1": "10004201",
+      "field_2": "play_mus_cbt01_boss",
+      "field_3": [],
+      "field_4": [],
+      "field_5": [],
+      "field_6": [],
+      "field_7": []
+    }
+  }
+]

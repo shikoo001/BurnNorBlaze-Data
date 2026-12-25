@@ -1,0 +1,2530 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": [],
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": [],
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": 3,
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": 4,
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": 4,
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": 4,
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 5,
+      "field_4": 1,
+      "field_8": 5,
+      "field_9": "Weapon",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": [],
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": [],
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": 3,
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": 4,
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": 4,
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": 4,
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 5,
+      "field_4": 2,
+      "field_8": 5,
+      "field_9": "Helmet",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": [],
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": [],
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": 3,
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": 4,
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": 4,
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": 4,
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 5,
+      "field_4": 3,
+      "field_8": 5,
+      "field_9": "Clothes",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": [],
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": [],
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": 3,
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": 4,
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": 4,
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": 4,
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 5,
+      "field_4": 4,
+      "field_8": 5,
+      "field_9": "Shoe",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": [],
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": [],
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": 3,
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": 4,
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": 4,
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": 4,
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 5,
+      "field_4": 8,
+      "field_8": 5,
+      "field_9": "Pants",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": [],
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": [],
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": 3,
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": 4,
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": 4,
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": 4,
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 5,
+      "field_4": 9,
+      "field_8": 5,
+      "field_9": "Gloves",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": [],
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 44,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": [],
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": 3,
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": 4,
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": 4,
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 48,
+    "BinData": {
+      "field_0": 48,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": 4,
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 5,
+      "field_4": 7,
+      "field_8": 5,
+      "field_9": "Accessory",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": [],
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": [],
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 52,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": 3,
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": 4,
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": 4,
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": 4,
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 5,
+      "field_4": 5,
+      "field_8": 5,
+      "field_9": "Necklace",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 57,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": [],
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV0.DA_FX_NS_DropItem_Equipment_Loop_LV0",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 58,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": [],
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV1.DA_FX_NS_DropItem_Equipment_Loop_LV1",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 59,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": 3,
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV2.DA_FX_NS_DropItem_Equipment_Loop_LV2",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 60,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": 4,
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV3.DA_FX_NS_DropItem_Landing_Max_LV3",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV3.DA_FX_NS_DropItem_Equipment_Loop_LV3",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 61,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": 4,
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV4.DA_FX_NS_DropItem_Landing_Max_LV4",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV4.DA_FX_NS_DropItem_Equipment_Loop_LV4",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 62,
+    "BinData": {
+      "field_0": 62,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": 4,
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV5.DA_FX_NS_DropItem_Landing_Max_LV5",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV5.DA_FX_NS_DropItem_Equipment_Loop_LV5",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 63,
+    "BinData": {
+      "field_0": 63,
+      "field_1": 5,
+      "field_4": 6,
+      "field_8": 5,
+      "field_9": "Ring",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_Max_LV6.DA_FX_NS_DropItem_Landing_Max_LV6",
+      "field_14": 0,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Equipment_Loop_LV6.DA_FX_NS_DropItem_Equipment_Loop_LV6",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 64,
+    "BinData": {
+      "field_0": 64,
+      "field_1": 3,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 65,
+    "BinData": {
+      "field_0": 65,
+      "field_1": 3,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 66,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 3,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 67,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 3,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV3_Loop.DA_FX_NS_DropItem_Flying_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV3_Loop.DA_FX_NS_DropItem_Material_LV3_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 68,
+    "BinData": {
+      "field_0": 68,
+      "field_1": 3,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 69,
+    "BinData": {
+      "field_0": 69,
+      "field_1": 3,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV5_Loop.DA_FX_NS_DropItem_Flying_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV5_Loop.DA_FX_NS_DropItem_Material_LV5_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 70,
+    "BinData": {
+      "field_0": 70,
+      "field_1": 3,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 71,
+    "BinData": {
+      "field_0": 71,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": [],
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV0_Loop.DA_FX_NS_DropItem_Rune_Attack_LV0_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 72,
+    "BinData": {
+      "field_0": 72,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": [],
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV0_Loop.DA_FX_NS_DropItem_Rune_Attack_LV0_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 73,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": 3,
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV0_Loop.DA_FX_NS_DropItem_Rune_Attack_LV0_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 74,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": 4,
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV3_Loop.DA_FX_NS_DropItem_Flying_Max_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV1_Loop.DA_FX_NS_DropItem_Rune_Attack_LV1_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 75,
+    "BinData": {
+      "field_0": 75,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": 4,
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV4_Loop.DA_FX_NS_DropItem_Flying_Max_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV1_Loop.DA_FX_NS_DropItem_Rune_Attack_LV1_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 76,
+    "BinData": {
+      "field_0": 76,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": 4,
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV5_Loop.DA_FX_NS_DropItem_Flying_Max_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV1_Loop.DA_FX_NS_DropItem_Rune_Attack_LV1_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 77,
+    "BinData": {
+      "field_0": 77,
+      "field_1": 8,
+      "field_3": 3,
+      "field_8": 5,
+      "field_9": "Consumable",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_Max_LV6_Loop.DA_FX_NS_DropItem_Flying_Max_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Rune_Attack_LV2_Loop.DA_FX_NS_DropItem_Rune_Attack_LV2_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 78,
+    "BinData": {
+      "field_0": 78,
+      "field_1": 1,
+      "field_7": [],
+      "field_9": "2",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/DA_FX_NS_DropItem_GoldCoins_Loop.DA_FX_NS_DropItem_GoldCoins_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 79,
+    "BinData": {
+      "field_0": 79,
+      "field_1": 12,
+      "field_7": 41000005,
+      "field_9": "41000005",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 85,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_CharacterShard_Loop.DA_FX_NS_DropItem_CharacterShard_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 80,
+    "BinData": {
+      "field_0": 80,
+      "field_1": 12,
+      "field_7": 41000006,
+      "field_9": "41000006",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 85,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_CharacterShard_Loop.DA_FX_NS_DropItem_CharacterShard_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 81,
+    "BinData": {
+      "field_0": 81,
+      "field_1": 12,
+      "field_7": 41000007,
+      "field_9": "41000007",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 85,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_CharacterShard_Loop.DA_FX_NS_DropItem_CharacterShard_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 82,
+    "BinData": {
+      "field_0": 82,
+      "field_1": 12,
+      "field_7": 41000008,
+      "field_9": "41000008",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 85,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_CharacterShard_Loop.DA_FX_NS_DropItem_CharacterShard_Loop",
+      "field_16": 30,
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 83,
+    "BinData": {
+      "field_0": 83,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 84,
+    "BinData": {
+      "field_0": 84,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 85,
+    "BinData": {
+      "field_0": 85,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": 3,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 86,
+    "BinData": {
+      "field_0": 86,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV3_Loop.DA_FX_NS_DropItem_Flying_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV3_Loop.DA_FX_NS_DropItem_Material_LV3_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 87,
+    "BinData": {
+      "field_0": 87,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 88,
+    "BinData": {
+      "field_0": 88,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV5_Loop.DA_FX_NS_DropItem_Flying_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV5_Loop.DA_FX_NS_DropItem_Material_LV5_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 89,
+    "BinData": {
+      "field_0": 89,
+      "field_1": 8,
+      "field_3": 1,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 90,
+    "BinData": {
+      "field_0": 90,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 91,
+    "BinData": {
+      "field_0": 91,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 92,
+    "BinData": {
+      "field_0": 92,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": 3,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 93,
+    "BinData": {
+      "field_0": 93,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV3_Loop.DA_FX_NS_DropItem_Flying_LV3_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV3.DA_FX_NS_DropItem_Landing_LV3",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV3_Loop.DA_FX_NS_DropItem_Material_LV3_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV3.DA_FX_NS_DropItem_PickUp_LV3",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 94,
+    "BinData": {
+      "field_0": 94,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 95,
+    "BinData": {
+      "field_0": 95,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV5_Loop.DA_FX_NS_DropItem_Flying_LV5_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV5.DA_FX_NS_DropItem_Landing_LV5",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV5_Loop.DA_FX_NS_DropItem_Material_LV5_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV5.DA_FX_NS_DropItem_PickUp_LV5",
+      "field_21": 0
+    }
+  },
+  {
+    "Id": 96,
+    "BinData": {
+      "field_0": 96,
+      "field_1": 8,
+      "field_3": 2,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 102,
+    "BinData": {
+      "field_0": 102,
+      "field_1": 4,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 103,
+    "BinData": {
+      "field_0": 103,
+      "field_1": 4,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 104,
+    "BinData": {
+      "field_0": 104,
+      "field_1": 4,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 105,
+    "BinData": {
+      "field_0": 105,
+      "field_1": 4,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 106,
+    "BinData": {
+      "field_0": 106,
+      "field_1": 4,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 107,
+    "BinData": {
+      "field_0": 107,
+      "field_1": 7,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 108,
+    "BinData": {
+      "field_0": 108,
+      "field_1": 7,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 109,
+    "BinData": {
+      "field_0": 109,
+      "field_1": 7,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 110,
+    "BinData": {
+      "field_0": 110,
+      "field_1": 7,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 111,
+    "BinData": {
+      "field_0": 111,
+      "field_1": 7,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 112,
+    "BinData": {
+      "field_0": 112,
+      "field_1": 10,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 113,
+    "BinData": {
+      "field_0": 113,
+      "field_1": 10,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 114,
+    "BinData": {
+      "field_0": 114,
+      "field_1": 10,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 115,
+    "BinData": {
+      "field_0": 115,
+      "field_1": 10,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 116,
+    "BinData": {
+      "field_0": 116,
+      "field_1": 10,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 117,
+    "BinData": {
+      "field_0": 117,
+      "field_1": 9,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 118,
+    "BinData": {
+      "field_0": 118,
+      "field_1": 9,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 119,
+    "BinData": {
+      "field_0": 119,
+      "field_1": 9,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 120,
+    "BinData": {
+      "field_0": 120,
+      "field_1": 9,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 121,
+    "BinData": {
+      "field_0": 121,
+      "field_1": 9,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 122,
+    "BinData": {
+      "field_0": 122,
+      "field_1": 11,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 123,
+    "BinData": {
+      "field_0": [
+        29696,
+        1632055040,
+        1093625197,
+        1160735083,
+        1667589734,
+        1631858548,
+        1933664628,
+        796157299,
+        1734437198,
+        794915425,
+        1835888451,
+        1143959151,
+        1232105330,
+        795698548,
+        827605571,
+        791828015,
+        1180647748,
+        1397645144,
+        1869759583,
+        1702119792,
+        1766874989,
+        1884646243,
+        827739231,
+        1598112814,
+        1314871366,
+        1917083475,
+        1950969967,
+        1348431205,
+        1433101161,
+        1447845744,
+        49,
+        33280,
+        1632055040,
+        1093625197,
+        1160735083,
+        1667589734,
+        1631858548,
+        1933664628,
+        796157299,
+        1734437198,
+        794915425,
+        1835888451,
+        1143959151,
+        1232105330,
+        795698548,
+        827605571,
+        791828015,
+        1180647748,
+        1397645144
+      ],
+      "field_1": 11,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 124,
+    "BinData": {
+      "field_0": [],
+      "field_1": 11,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 125,
+    "BinData": {
+      "field_0": 125,
+      "field_1": 11,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 126,
+    "BinData": {
+      "field_0": 126,
+      "field_1": 11,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 127,
+    "BinData": {
+      "field_0": 127,
+      "field_1": 8,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 128,
+    "BinData": {
+      "field_0": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_1": 8,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 129,
+    "BinData": {
+      "field_0": 129,
+      "field_1": 8,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 130,
+    "BinData": {
+      "field_0": 130,
+      "field_1": 8,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 131,
+    "BinData": {
+      "field_0": 131,
+      "field_1": 8,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  },
+  {
+    "Id": 132,
+    "BinData": {
+      "field_0": 132,
+      "field_1": 1,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV0_Loop.DA_FX_NS_DropItem_Flying_LV0_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV0.DA_FX_NS_DropItem_Landing_LV0",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV0_Loop.DA_FX_NS_DropItem_Material_LV0_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV0.DA_FX_NS_DropItem_PickUp_LV0"
+    }
+  },
+  {
+    "Id": 133,
+    "BinData": {
+      "field_0": 133,
+      "field_1": 1,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV1_Loop.DA_FX_NS_DropItem_Flying_LV1_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV1.DA_FX_NS_DropItem_Landing_LV1",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV1_Loop.DA_FX_NS_DropItem_Material_LV1_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV1.DA_FX_NS_DropItem_PickUp_LV1"
+    }
+  },
+  {
+    "Id": 134,
+    "BinData": {
+      "field_0": 134,
+      "field_1": 1,
+      "field_8": [],
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV2_Loop.DA_FX_NS_DropItem_Flying_LV2_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV2.DA_FX_NS_DropItem_Landing_LV2",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV2_Loop.DA_FX_NS_DropItem_Material_LV2_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV2.DA_FX_NS_DropItem_PickUp_LV2"
+    }
+  },
+  {
+    "Id": 135,
+    "BinData": {
+      "field_0": 135,
+      "field_1": 1,
+      "field_8": 4,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV4_Loop.DA_FX_NS_DropItem_Flying_LV4_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV4.DA_FX_NS_DropItem_Landing_LV4",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV4_Loop.DA_FX_NS_DropItem_Material_LV4_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV4.DA_FX_NS_DropItem_PickUp_LV4"
+    }
+  },
+  {
+    "Id": 136,
+    "BinData": {
+      "field_0": 136,
+      "field_1": 1,
+      "field_8": 5,
+      "field_9": "Material",
+      "field_10": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_11": [],
+      "field_12": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Flying_LV6_Loop.DA_FX_NS_DropItem_Flying_LV6_Loop",
+      "field_13": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Landing_LV6.DA_FX_NS_DropItem_Landing_LV6",
+      "field_14": 70,
+      "field_15": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_Material_LV6_Loop.DA_FX_NS_DropItem_Material_LV6_Loop",
+      "field_18": -1,
+      "field_19": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6",
+      "field_20": "/Game/Aki/Effect/DataAsset/Niagara/Common/DropItem/CBT1/V2/DA_FX_NS_DropItem_PickUp_LV6.DA_FX_NS_DropItem_PickUp_LV6"
+    }
+  }
+]

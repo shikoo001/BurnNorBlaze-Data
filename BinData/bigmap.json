@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_BigMap1",
+      "field_2": 1,
+      "field_4": []
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_BigMap2",
+      "field_2": 2,
+      "field_4": []
+    }
+  }
+]

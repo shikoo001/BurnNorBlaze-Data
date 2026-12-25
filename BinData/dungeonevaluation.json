@@ -1,0 +1,342 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_2": 1,
+      "field_3": "EvaluationName_1",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameMVP.SP_EndGameMVP",
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1,
+      "field_2": [],
+      "field_3": "EvaluationName_2",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameA1.SP_EndGameA1",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1,
+      "field_2": [],
+      "field_3": "EvaluationName_3",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameA2.SP_EndGameA2",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameA3.SP_EndGameA3",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": "EvaluationName_4",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameA3.SP_EndGameA3",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": "EvaluationName_5",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameB1.SP_EndGameB1",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": "EvaluationName_6",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameB2.SP_EndGameB2",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": "EvaluationName_7",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameB3.SP_EndGameB3",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 3,
+      "field_2": [],
+      "field_3": "EvaluationName_8",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameC1.SP_EndGameC1",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 3,
+      "field_2": [],
+      "field_3": "EvaluationName_9",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameC2.SP_EndGameC2",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 3,
+      "field_2": [],
+      "field_3": "EvaluationName_10",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameC3.SP_EndGameC3",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 105,
+      "field_2": [],
+      "field_3": "EvaluationName_11",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameD1.SP_EndGameD1",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 105,
+      "field_2": [],
+      "field_3": "EvaluationName_12",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameD2.SP_EndGameD2",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 105,
+      "field_2": [],
+      "field_3": "EvaluationName_13",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameD3.SP_EndGameD3",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 9,
+      "field_2": [],
+      "field_3": "EvaluationName_14",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameD1.SP_EndGameD1",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 9,
+      "field_2": [],
+      "field_3": "EvaluationName_15",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameD2.SP_EndGameD2",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 9,
+      "field_2": [],
+      "field_3": "EvaluationName_16",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameD3.SP_EndGameD3",
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 5,
+      "field_2": [],
+      "field_3": "EvaluationName_17",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameF1.SP_EndGameF1",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 5,
+      "field_2": [],
+      "field_3": "EvaluationName_18",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameF2.SP_EndGameF2",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 5,
+      "field_2": [],
+      "field_3": "EvaluationName_19",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameF3.SP_EndGameF3",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 6,
+      "field_2": [],
+      "field_3": "EvaluationName_20",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameE1.SP_EndGameE1",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 6,
+      "field_2": [],
+      "field_3": "EvaluationName_21",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameE2.SP_EndGameE2",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 6,
+      "field_2": [],
+      "field_3": "EvaluationName_22",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameE3.SP_EndGameE3",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 7,
+      "field_2": [],
+      "field_3": "EvaluationName_23",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameG1.SP_EndGameG1",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 7,
+      "field_2": [],
+      "field_3": "EvaluationName_24",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameG2.SP_EndGameG2",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 7,
+      "field_2": [],
+      "field_3": "EvaluationName_25",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameG3.SP_EndGameG3",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 101,
+      "field_2": [],
+      "field_3": "EvaluationName_26",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameH1.SP_EndGameH1",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 101,
+      "field_2": [],
+      "field_3": "EvaluationName_27",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameH2.SP_EndGameH2",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 101,
+      "field_2": [],
+      "field_3": "EvaluationName_28",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameH3.SP_EndGameH3",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 102,
+      "field_2": [],
+      "field_3": "EvaluationName_29",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameI1.SP_EndGameI1",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 102,
+      "field_2": [],
+      "field_3": "EvaluationName_30",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameI2.SP_EndGameI2",
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 102,
+      "field_2": [],
+      "field_3": "EvaluationName_31",
+      "field_4": "/Game/Aki/UI/UIResources/UiEndGame/Atlas/SP_EndGameI3.SP_EndGameI3",
+      "field_5": 3
+    }
+  }
+]

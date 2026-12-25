@@ -1,0 +1,72 @@
+[
+  {
+    "Id": 86100001,
+    "Quality": 5,
+    "AccessId": 86100001,
+    "BinData": {
+      "field_0": 86100001,
+      "field_1": 5,
+      "field_2": 86100001,
+      "field_3": "无名",
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1016_256_UI.T_Head1016_256_UI",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1016_256_UI.T_Head1016_256_UI",
+      "field_6": "ItemInfo_86100001_Name"
+    }
+  },
+  {
+    "Id": 86100002,
+    "Quality": 5,
+    "AccessId": 86100002,
+    "BinData": {
+      "field_0": 86100002,
+      "field_1": 5,
+      "field_2": 86100002,
+      "field_3": "塔罗斯",
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1014_256_UI.T_Head1014_256_UI",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1014_256_UI.T_Head1014_256_UI",
+      "field_6": "ItemInfo_86100002_Name"
+    }
+  },
+  {
+    "Id": 86100003,
+    "Quality": 5,
+    "AccessId": 86100003,
+    "BinData": {
+      "field_0": 86100003,
+      "field_1": 5,
+      "field_2": 86100003,
+      "field_3": "薇薇利亚",
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1015_256_UI.T_Head1015_256_UI",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1015_256_UI.T_Head1015_256_UI",
+      "field_6": "ItemInfo_86100003_Name"
+    }
+  },
+  {
+    "Id": 86100004,
+    "Quality": 5,
+    "AccessId": 86100004,
+    "BinData": {
+      "field_0": 86100004,
+      "field_1": 5,
+      "field_2": 86100004,
+      "field_3": "罔理",
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1012_256_UI.T_Head1012_256_UI",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1012_256_UI.T_Head1012_256_UI",
+      "field_6": "ItemInfo_86100004_Name"
+    }
+  },
+  {
+    "Id": 86100005,
+    "Quality": 5,
+    "AccessId": 86100005,
+    "BinData": {
+      "field_0": 86100005,
+      "field_1": 5,
+      "field_2": 86100005,
+      "field_3": "主角",
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head_Player_01_256_UI.T_Head_Player_01_256_UI",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head_Player_01_256_UI.T_Head_Player_01_256_UI",
+      "field_6": "ItemInfo_86100005_Name"
+    }
+  }
+]

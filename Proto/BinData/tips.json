@@ -1,0 +1,92 @@
+[
+  {
+    "Id": "BattleMarkerTips_Static_Location",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Static_Location",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "StaticMarkerText_0"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Static_Treat",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Static_Treat",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterMarkerText_1"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Static_Attack",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Static_Attack",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "StaticMarkerText_2"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Character_Location",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Character_Location",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterMarkerText_0"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Character_Treat",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Character_Treat",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterMarkerText_1"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Character_Attack",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Character_Attack",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterMarkerText_2"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Part_Location",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Part_Location",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterPartMarkerText_0"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Part_Treat",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Part_Treat",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterPartMarkerText_0"
+    }
+  },
+  {
+    "Id": "BattleMarkerTips_Part_Attack",
+    "ErrorCodeName": "",
+    "BinData": {
+      "field_0": "BattleMarkerTips_Part_Attack",
+      "field_1": [],
+      "field_2": "HUD",
+      "field_3": "CharacterPartMarkerText_0"
+    }
+  }
+]

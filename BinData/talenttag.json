@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "talent_tag_warrior"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "talent_tag_magician"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "talent_tag_assassin"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "talent_tag_damage_physical"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "talent_tag_damage_fire"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "talent_tag_damage_ice"
+    }
+  },
+  {
+    "Id": 101,
+    "BinData": {
+      "field_0": 101,
+      "field_1": "talent_tag_damage_melee"
+    }
+  },
+  {
+    "Id": 102,
+    "BinData": {
+      "field_0": 102,
+      "field_1": "talent_tag_damage_ranged"
+    }
+  }
+]

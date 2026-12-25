@@ -1,0 +1,502 @@
+[
+  {
+    "IncrementId": 10120002,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120002,
+      "field_1": 1012,
+      "field_2": 2,
+      "field_3": 2,
+      "field_4": "Costume_AvatarPart_1012_Part_2",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon02.SP_FashionIcon02",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706232806
+    }
+  },
+  {
+    "IncrementId": 10120003,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120003,
+      "field_1": 1012,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "Costume_AvatarPart_1012_Part_3",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon03.SP_FashionIcon03",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706232807
+    }
+  },
+  {
+    "IncrementId": 10120004,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120004,
+      "field_1": 1012,
+      "field_2": 4,
+      "field_3": [
+        1012,
+        10120004,
+        5,
+        1953459267
+      ],
+      "field_4": "Costume_AvatarPart_1012_Part_4",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon04.SP_FashionIcon04",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706232808
+    }
+  },
+  {
+    "IncrementId": 10120005,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120005,
+      "field_1": 1012,
+      "field_2": 5,
+      "field_3": 5,
+      "field_4": "Costume_AvatarPart_1012_Part_5",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon05.SP_FashionIcon05",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706232809
+    }
+  },
+  {
+    "IncrementId": 10120006,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120006,
+      "field_1": 1012,
+      "field_2": 6,
+      "field_3": 6,
+      "field_4": "Costume_AvatarPart_1012_Part_6",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon07.SP_FashionIcon07",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706232810
+    }
+  },
+  {
+    "IncrementId": 10120007,
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 10120007,
+      "field_1": 1012,
+      "field_2": 7,
+      "field_3": 7,
+      "field_4": "Costume_AvatarPart_1012_Part_7",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon06.SP_FashionIcon06",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Weapon",
+      "field_9": 1706232811
+    }
+  },
+  {
+    "IncrementId": 101301,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101301,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_3": 2,
+      "field_4": "Costume_AvatarPart_1013_Part_1",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon01.SP_FashionIcon01",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706332705
+    }
+  },
+  {
+    "IncrementId": 101302,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101302,
+      "field_1": 1013,
+      "field_2": 2,
+      "field_3": 3,
+      "field_4": "Costume_AvatarPart_1013_Part_2",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon02.SP_FashionIcon02",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706332706
+    }
+  },
+  {
+    "IncrementId": 101303,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101303,
+      "field_1": 1013,
+      "field_2": 3,
+      "field_3": [
+        1013,
+        101303,
+        5
+      ],
+      "field_4": "Costume_AvatarPart_1013_Part_3",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon03.SP_FashionIcon03",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706332707
+    }
+  },
+  {
+    "IncrementId": 101304,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101304,
+      "field_1": 1013,
+      "field_2": 4,
+      "field_3": 5,
+      "field_4": "Costume_AvatarPart_1013_Part_4",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon04.SP_FashionIcon04",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706332708
+    }
+  },
+  {
+    "IncrementId": 101305,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101305,
+      "field_1": 1013,
+      "field_2": 5,
+      "field_3": 6,
+      "field_4": "Costume_AvatarPart_1013_Part_5",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon05.SP_FashionIcon05",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Weapon",
+      "field_9": 1706332709
+    }
+  },
+  {
+    "IncrementId": 101306,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101306,
+      "field_1": 1013,
+      "field_2": 6,
+      "field_3": 1,
+      "field_4": "Costume_AvatarPart_1013_Part_6",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon06.SP_FashionIcon06",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706332710
+    }
+  },
+  {
+    "IncrementId": 101307,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101307,
+      "field_1": 1013,
+      "field_2": 7,
+      "field_3": 7,
+      "field_4": "Costume_AvatarPart_1013_Part_7",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon07.SP_FashionIcon07",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Decoration"
+    }
+  },
+  {
+    "IncrementId": 101308,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101308,
+      "field_1": 1013,
+      "field_2": 8,
+      "field_3": 8,
+      "field_4": "Costume_AvatarPart_1013_Part_8",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon07.SP_FashionIcon07",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Decoration"
+    }
+  },
+  {
+    "IncrementId": 101309,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101309,
+      "field_1": 1013,
+      "field_2": 9,
+      "field_3": 9,
+      "field_4": "Costume_AvatarPart_1013_Part_9",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon07.SP_FashionIcon07",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Decoration"
+    }
+  },
+  {
+    "IncrementId": 101310,
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 101310,
+      "field_1": 1013,
+      "field_2": 10,
+      "field_3": 10,
+      "field_4": "Costume_AvatarPart_1013_Part_10",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon07.SP_FashionIcon07",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Decoration"
+    }
+  },
+  {
+    "IncrementId": 101401,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101401,
+      "field_1": 1014,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "Costume_AvatarPart_1014_Part_1",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon01.SP_FashionIcon01",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706432805
+    }
+  },
+  {
+    "IncrementId": 101402,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101402,
+      "field_1": 1014,
+      "field_2": 2,
+      "field_3": 2,
+      "field_4": "Costume_AvatarPart_1014_Part_2",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon03.SP_FashionIcon03",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706432806
+    }
+  },
+  {
+    "IncrementId": 101403,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101403,
+      "field_1": 1014,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "Costume_AvatarPart_1014_Part_3",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon04.SP_FashionIcon04",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706432807
+    }
+  },
+  {
+    "IncrementId": 101404,
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 101404,
+      "field_1": 1014,
+      "field_2": 4,
+      "field_3": [
+        1014,
+        101404,
+        5,
+        1953459267
+      ],
+      "field_4": "Costume_AvatarPart_1014_Part_4",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon06.SP_FashionIcon06",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706432808
+    }
+  },
+  {
+    "IncrementId": 101502,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101502,
+      "field_1": 1015,
+      "field_2": 2,
+      "field_3": 2,
+      "field_4": "Costume_AvatarPart_1015_Part_2",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon02.SP_FashionIcon02",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706532806
+    }
+  },
+  {
+    "IncrementId": 101503,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101503,
+      "field_1": 1015,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "Costume_AvatarPart_1015_Part_3",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon03.SP_FashionIcon03",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706532807
+    }
+  },
+  {
+    "IncrementId": 101504,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101504,
+      "field_1": 1015,
+      "field_2": 4,
+      "field_3": [
+        1015,
+        101504,
+        5,
+        1953459267
+      ],
+      "field_4": "Costume_AvatarPart_1015_Part_4",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon04.SP_FashionIcon04",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706532808
+    }
+  },
+  {
+    "IncrementId": 101505,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101505,
+      "field_1": 1015,
+      "field_2": 5,
+      "field_3": 5,
+      "field_4": "Costume_AvatarPart_1015_Part_5",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon05.SP_FashionIcon05",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706532809
+    }
+  },
+  {
+    "IncrementId": 101506,
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 101506,
+      "field_1": 1015,
+      "field_2": 6,
+      "field_3": 6,
+      "field_4": "Costume_AvatarPart_1015_Part_6",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon06.SP_FashionIcon06",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706532810
+    }
+  },
+  {
+    "IncrementId": 101602,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101602,
+      "field_1": 1016,
+      "field_2": 2,
+      "field_3": 2,
+      "field_4": "Costume_AvatarPart_1016_Part_2",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon02.SP_FashionIcon02",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706632806
+    }
+  },
+  {
+    "IncrementId": 101603,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101603,
+      "field_1": 1016,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "Costume_AvatarPart_1016_Part_3",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon03.SP_FashionIcon03",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706632807
+    }
+  },
+  {
+    "IncrementId": 101604,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101604,
+      "field_1": 1016,
+      "field_2": 4,
+      "field_3": [
+        1016,
+        101604,
+        5,
+        1953459267
+      ],
+      "field_4": "Costume_AvatarPart_1016_Part_4",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon04.SP_FashionIcon04",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706632808
+    }
+  },
+  {
+    "IncrementId": 101605,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101605,
+      "field_1": 1016,
+      "field_2": 5,
+      "field_3": 5,
+      "field_4": "Costume_AvatarPart_1016_Part_5",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon05.SP_FashionIcon05",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Cloth",
+      "field_9": 1706632809
+    }
+  },
+  {
+    "IncrementId": 101606,
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 101606,
+      "field_1": 1016,
+      "field_2": 6,
+      "field_3": 6,
+      "field_4": "Costume_AvatarPart_1016_Part_6",
+      "field_5": "/Game/Aki/UI/UIResources/UiFashion/Atlas/SP_FashionIcon06.SP_FashionIcon06",
+      "field_6": "镜头配置",
+      "field_7": "默认动作",
+      "field_8": "Weapon",
+      "field_9": 1706632810
+    }
+  }
+]

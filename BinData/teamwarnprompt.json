@@ -1,0 +1,83 @@
+[
+  {
+    "Id": 1,
+    "Key": "重击警告",
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "重击警告",
+      "field_2": 1004,
+      "field_3": "小心重击"
+    }
+  },
+  {
+    "Id": 2,
+    "Key": "重击警告",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "重击警告",
+      "field_3": "小心"
+    }
+  },
+  {
+    "Id": 3,
+    "Key": "重击警告",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "重击警告",
+      "field_3": "快闪开"
+    }
+  },
+  {
+    "Id": 4,
+    "Key": "投射物警告",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": "注意子弹",
+      "field_1": "投射物警告",
+      "field_3": "注意子弹"
+    }
+  },
+  {
+    "Id": 5,
+    "Key": "弱点暴露",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "弱点暴露",
+      "field_3": "快进攻"
+    }
+  },
+  {
+    "Id": 6,
+    "Key": "弱点暴露",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "弱点暴露",
+      "field_3": "火力覆盖"
+    }
+  },
+  {
+    "Id": 7,
+    "Key": "弱点暴露",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "弱点暴露",
+      "field_3": "机会！！"
+    }
+  },
+  {
+    "Id": 8,
+    "Key": "弱点暴露",
+    "RoleId": 0,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "弱点暴露",
+      "field_3": "表演时间"
+    }
+  }
+]

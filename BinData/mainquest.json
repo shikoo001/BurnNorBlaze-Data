@@ -1,0 +1,237 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "序章",
+      "field_3": "MainQ0_Season0_Act1_Scene1/2/3",
+      "field_4": [
+        523000000,
+        540000000,
+        540000001,
+        540000005,
+        540000007
+      ],
+      "field_5": [
+        523000032,
+        523000042,
+        523000044,
+        523000046,
+        523000048
+      ],
+      "field_6": [
+        523000010,
+        531000000
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "域部分",
+      "field_3": "MainQ0_Season0_Act1_Scene4_CBT1_Dia",
+      "field_4": [
+        513000277
+      ],
+      "field_5": [
+        513000252
+      ]
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "主城01",
+      "field_3": "MainQ0_Season0_Act2_Scene1_Q1_CBT1_Dia",
+      "field_4": [
+        519000000
+      ]
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [],
+      "field_1": "主城02（与希尔德对话后）",
+      "field_3": []
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "救下卡尔科，到达安全屋，最后休息部分",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q1_CBT1_Dia",
+      "field_4": [
+        513000255
+      ],
+      "field_5": [
+        513000094,
+        513000216,
+        513000218,
+        513000222,
+        513000226,
+        513000228,
+        513000230,
+        513000236
+      ]
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "高台聊天，杀红名怪",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q2_CBT1_Dia",
+      "field_4": [
+        513000279
+      ],
+      "field_5": [
+        513000254,
+        513000260
+      ]
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "完成整个废弃工坊，回去安全屋",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q3_CBT1_Dia",
+      "field_4": [
+        513000281
+      ],
+      "field_5": [
+        513000246,
+        513000268,
+        513000276,
+        513000284,
+        513000290,
+        513000298
+      ]
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "安全屋聊天，完成爆裂洞窟【副本】，回到安全屋",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q4_CBT1_Dia",
+      "field_4": [
+        513000283
+      ],
+      "field_5": [
+        513000262
+      ]
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": [],
+      "field_3": "Dun1_Season0_CaveKaboom_Act1_Scene1_Dia"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "前往燃质井，攻占飞天大炮",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q5_CBT1_Dia",
+      "field_4": [
+        513000244
+      ],
+      "field_6": [
+        513000018,
+        513000020,
+        513000022
+      ]
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "麦克斯C区【副本】，回到安全屋",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q6_CBT1_Dia",
+      "field_4": [
+        513000285
+      ]
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": [],
+      "field_3": "Dun2_Season0_Max_Act1_Scene1_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "爆炸坑谈判，最终获得前往D区的目标",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q7_CBT1_Dia",
+      "field_4": [
+        513000287
+      ],
+      "field_5": [
+        513000266
+      ]
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "巴斯蒂洛D区【副本】",
+      "field_3": "Dun3_Season0_Bastielo_Act1_Scene1_CBT1_Dia",
+      "field_4": [
+        513000289
+      ]
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "主城后日谈，串一下爬塔，团本功能开启",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q9_CBT1_Dia",
+      "field_4": [
+        513000291
+      ]
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": "域交接火种",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q8_CBT1_Dia",
+      "field_4": [
+        513000293
+      ],
+      "field_5": [
+        513000324
+      ]
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "被拉回域，解锁第二个角色（中间插入）",
+      "field_3": "MainQ1_Season0_Act1_Scene1_Q10_CBT1_Dia",
+      "field_4": [
+        513000295
+      ],
+      "field_5": [
+        513000322
+      ]
+    }
+  }
+]

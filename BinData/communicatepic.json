@@ -1,0 +1,72 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent07_UI.T_ExpreContent07_UI"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent08_UI.T_ExpreContent08_UI"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent09_UI.T_ExpreContent09_UI"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent10_UI.T_ExpreContent10_UI",
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent10_UI.T_ExpreContent10_UI"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent11_UI.T_ExpreContent11_UI"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent12_UI.T_ExpreContent12_UI"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent13_UI.T_ExpreContent13_UI"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent14_UI.T_ExpreContent14_UI"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent15_UI.T_ExpreContent15_UI"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent16_UI.T_ExpreContent16_UI"
+    }
+  }
+]

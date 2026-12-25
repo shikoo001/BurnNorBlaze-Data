@@ -1,0 +1,344 @@
+[
+  {
+    "SkillRuneId": 100401,
+    "SkillId": 10040101,
+    "BinData": {
+      "field_0": 100401,
+      "field_1": 10040101,
+      "field_2": "普攻符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune01_UI.T_LiangziRune01_UI",
+      "field_4": "这是普攻技能的符文A的描述",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100402,
+    "SkillId": 10040101,
+    "BinData": {
+      "field_0": 100402,
+      "field_1": 10040101,
+      "field_2": "普攻符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune02_UI.T_LiangziRune02_UI",
+      "field_4": "这是普攻技能的符文B的描述",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100403,
+    "SkillId": 10040201,
+    "BinData": {
+      "field_0": 100403,
+      "field_1": 10040201,
+      "field_2": "重击符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune03_UI.T_LiangziRune03_UI",
+      "field_4": "释放时有50%的概率不消耗怒气",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100404,
+    "SkillId": 10040201,
+    "BinData": {
+      "field_0": 100404,
+      "field_1": 10040201,
+      "field_2": "重击符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune04_UI.T_LiangziRune04_UI",
+      "field_4": "伤害提升",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100405,
+    "SkillId": 10040301,
+    "BinData": {
+      "field_0": 100405,
+      "field_1": 10040301,
+      "field_2": "必杀符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune05_UI.T_LiangziRune05_UI",
+      "field_4": "这是必杀技能的符文1的描述",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100406,
+    "SkillId": 10040301,
+    "BinData": {
+      "field_0": 100406,
+      "field_1": 10040301,
+      "field_2": "必杀符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune06_UI.T_LiangziRune06_UI",
+      "field_4": "这是必杀技能的符文2的描述",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100407,
+    "SkillId": 10040401,
+    "BinData": {
+      "field_0": 100407,
+      "field_1": 10040401,
+      "field_2": "专精符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune07_UI.T_LiangziRune07_UI",
+      "field_4": "这是专精技能的符文1的描述",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100408,
+    "SkillId": 10040401,
+    "BinData": {
+      "field_0": 100408,
+      "field_1": 10040401,
+      "field_2": "专精符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune08_UI.T_LiangziRune08_UI",
+      "field_4": "这是专精技能的符文2的描述",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100409,
+    "SkillId": 10040501,
+    "BinData": {
+      "field_0": 100409,
+      "field_1": 10040501,
+      "field_2": "燕返符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune09_UI.T_LiangziRune09_UI",
+      "field_4": "技能充能数+1",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100410,
+    "SkillId": 10040501,
+    "BinData": {
+      "field_0": 100410,
+      "field_1": 10040501,
+      "field_2": "燕返符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune10_UI.T_LiangziRune10_UI",
+      "field_4": "技能释放期间无敌",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100411,
+    "SkillId": 10040502,
+    "BinData": {
+      "field_0": 100411,
+      "field_1": 10040502,
+      "field_2": "水月符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune11_UI.T_LiangziRune11_UI",
+      "field_4": "反击伤害提升",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044,
+        1004055
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100412,
+    "SkillId": 10040502,
+    "BinData": {
+      "field_0": 100412,
+      "field_1": 10040502,
+      "field_2": "水月符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune12_UI.T_LiangziRune12_UI",
+      "field_4": "触发成功减少6sCD",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044,
+        1004056
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100413,
+    "SkillId": 10040503,
+    "BinData": {
+      "field_0": 100413,
+      "field_1": 10040503,
+      "field_2": "一闪符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune13_UI.T_LiangziRune13_UI",
+      "field_4": "额外生成1冰花",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100414,
+    "SkillId": 10040503,
+    "BinData": {
+      "field_0": 100414,
+      "field_1": 10040503,
+      "field_2": "一闪符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune14_UI.T_LiangziRune14_UI",
+      "field_4": "技能CD降低至11s",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100415,
+    "SkillId": 10040504,
+    "BinData": {
+      "field_0": 100415,
+      "field_1": 10040504,
+      "field_2": "瞬击符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune15_UI.T_LiangziRune15_UI",
+      "field_4": "技能伤害提升",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100416,
+    "SkillId": 10040504,
+    "BinData": {
+      "field_0": 100416,
+      "field_1": 10040504,
+      "field_2": "瞬击符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune16_UI.T_LiangziRune16_UI",
+      "field_4": "技能CD降低至9s",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100417,
+    "SkillId": 10040505,
+    "BinData": {
+      "field_0": 100417,
+      "field_1": 10040505,
+      "field_2": "登龙符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune17_UI.T_LiangziRune17_UI",
+      "field_4": "技能伤害提升",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100418,
+    "SkillId": 10040505,
+    "BinData": {
+      "field_0": 100418,
+      "field_1": 10040505,
+      "field_2": "登龙符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune18_UI.T_LiangziRune18_UI",
+      "field_4": "使用后其余技能CD减少10s",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100419,
+    "SkillId": 10040506,
+    "BinData": {
+      "field_0": 100419,
+      "field_1": 10040506,
+      "field_2": "牛逼一刀符文A",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune19_UI.T_LiangziRune19_UI",
+      "field_4": "技能伤害提升",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  },
+  {
+    "SkillRuneId": 100420,
+    "SkillId": 10040506,
+    "BinData": {
+      "field_0": 100420,
+      "field_1": 10040506,
+      "field_2": "牛逼一刀符文B",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/UiSkillRune/T_LiangziRune20_UI.T_LiangziRune20_UI",
+      "field_4": "使用后生成5冰花",
+      "field_5": 40000006,
+      "field_6": 100,
+      "field_7": [
+        1000043,
+        1000044
+      ]
+    }
+  }
+]

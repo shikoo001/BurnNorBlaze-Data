@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": "EncyclopediaType_1_Title",
+      "field_2": [],
+      "field_3": 50
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": "EncyclopediaType_2_Title",
+      "field_2": [],
+      "field_3": 40
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": [],
+      "field_1": "EncyclopediaType_3_Title",
+      "field_2": [],
+      "field_3": 30
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [],
+      "field_1": "EncyclopediaType_4_Title",
+      "field_2": [],
+      "field_3": []
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": [],
+      "field_1": "EncyclopediaType_5_Title",
+      "field_2": [],
+      "field_3": 10
+    }
+  }
+]

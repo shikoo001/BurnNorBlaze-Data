@@ -1,0 +1,55 @@
+[
+  {
+    "ElementId": 0,
+    "BinData": {
+      "field_2": 111000060,
+      "field_3": 56,
+      "field_4": 62
+    }
+  },
+  {
+    "ElementId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_2": 111001113,
+      "field_3": 57,
+      "field_4": 63
+    }
+  },
+  {
+    "ElementId": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_2": 111000062,
+      "field_3": 58,
+      "field_4": 64
+    }
+  },
+  {
+    "ElementId": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_2": 111000063,
+      "field_3": 59,
+      "field_4": 65
+    }
+  },
+  {
+    "ElementId": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_2": 111000064,
+      "field_3": 60,
+      "field_4": 66
+    }
+  },
+  {
+    "ElementId": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_2": 111000065,
+      "field_3": 61,
+      "field_4": 67
+    }
+  }
+]

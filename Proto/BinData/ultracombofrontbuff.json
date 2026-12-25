@@ -1,0 +1,30 @@
+[
+  {
+    "DtSkillId": 10120802,
+    "BinData": {
+      "field_0": 10120802,
+      "field_1": 111000206
+    }
+  },
+  {
+    "DtSkillId": 10140802,
+    "BinData": {
+      "field_0": 10140802,
+      "field_1": 111000206
+    }
+  },
+  {
+    "DtSkillId": 1015080102,
+    "BinData": {
+      "field_0": 1015080102,
+      "field_1": 111000206
+    }
+  },
+  {
+    "DtSkillId": 10160802,
+    "BinData": {
+      "field_0": 10160802,
+      "field_1": 111000206
+    }
+  }
+]

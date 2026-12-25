@@ -1,0 +1,230 @@
+[
+  {
+    "Id": 1100,
+    "BinData": {
+      "field_0": 1100,
+      "field_1": "ui键盘f手柄a",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "Interact",
+      "field_8": [],
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2000,
+    "BinData": {
+      "field_0": 2000,
+      "field_1": "ui键盘a手柄lb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "MarkBookPrev",
+      "field_8": "TabGroup1",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2001,
+    "BinData": {
+      "field_0": 2001,
+      "field_1": "ui键盘e手柄rb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "MarkBookNext",
+      "field_8": "TabGroup1",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2002,
+    "BinData": {
+      "field_0": 2002,
+      "field_1": "ui键盘q手柄lb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "ClickButton",
+      "field_8": "tag5",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2003,
+    "BinData": {
+      "field_0": 2003,
+      "field_1": "ui键盘e手柄rb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "ClickButton",
+      "field_8": "tag6",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2009,
+    "BinData": {
+      "field_0": 2009,
+      "field_1": "ui键盘q手柄lb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "DraggablePrev",
+      "field_8": "tagDrag",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2010,
+    "BinData": {
+      "field_0": 2010,
+      "field_1": "ui键盘e手柄rb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "DraggableNext",
+      "field_8": "tagDrag",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2014,
+    "BinData": {
+      "field_0": 2014,
+      "field_1": "组合主键",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "ShowOnly",
+      "field_8": [],
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2015,
+    "BinData": {
+      "field_0": 2015,
+      "field_1": "ui键盘e手柄rb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "NavigationNext",
+      "field_8": "ItemGroup2",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2016,
+    "BinData": {
+      "field_0": 2016,
+      "field_1": "ui键盘q手柄lb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "MarkBookPrev",
+      "field_8": "TabGroup1",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2017,
+    "BinData": {
+      "field_0": 2017,
+      "field_1": "ui键盘e手柄rb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "MarkBookNext",
+      "field_8": "TabGroup1",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2018,
+    "BinData": {
+      "field_0": 2018,
+      "field_1": "ui键盘q手柄lb",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "NavigationNext",
+      "field_8": [],
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2202,
+    "BinData": {
+      "field_0": 2202,
+      "field_1": "ui键盘c手柄rt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "LongPressInside",
+      "field_8": "tag13",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2203,
+    "BinData": {
+      "field_0": 2203,
+      "field_1": "ui键盘c手柄rt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "ClickButton",
+      "field_8": "tag16",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2204,
+    "BinData": {
+      "field_0": 2204,
+      "field_1": "ui键盘z手柄lt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "LongPress",
+      "field_8": "tag13",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2205,
+    "BinData": {
+      "field_0": 2205,
+      "field_1": "ui键盘c手柄rt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "LongPress",
+      "field_8": "tag16",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2209,
+    "BinData": {
+      "field_0": 2209,
+      "field_1": "ui键盘c手柄rt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "NavigationNext",
+      "field_8": "DetailGroup",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2210,
+    "BinData": {
+      "field_0": 2210,
+      "field_1": "ui键盘z手柄lt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "MarkBookPrev",
+      "field_8": "TabGroup2",
+      "field_9": 2
+    }
+  },
+  {
+    "Id": 2211,
+    "BinData": {
+      "field_0": 2211,
+      "field_1": "ui键盘c手柄rt",
+      "field_2": [],
+      "field_4": [],
+      "field_5": "MarkBookNext",
+      "field_8": "TabGroup2",
+      "field_9": 2
+    }
+  }
+]

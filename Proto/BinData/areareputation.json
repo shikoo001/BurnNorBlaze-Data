@@ -1,0 +1,12 @@
+[
+  {
+    "Id": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": "Reputation_Area_1",
+      "field_2": 32,
+      "field_3": 31,
+      "field_4": "/Game/Aki/UI/UIResources/UiReputation/Image/T_Icon_Thug_Prestige_UI.T_Icon_Thug_Prestige_UI"
+    }
+  }
+]

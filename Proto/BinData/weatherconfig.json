@@ -1,0 +1,37 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Fair"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Clouds"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Rain"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "Fog",
+      "field_1": "Fog"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "Showers"
+    }
+  }
+]

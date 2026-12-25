@@ -1,0 +1,673 @@
+[
+  {
+    "Id": 1,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1014,
+      "field_2": 10140201,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 2,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1014,
+      "field_2": 10140202,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 3,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1014,
+      "field_2": 10140203,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 4,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 4,
+      "field_1": 1014,
+      "field_2": 10140204,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 5,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1014,
+      "field_2": 10140205,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 6,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1014,
+      "field_2": 10140206,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 7,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1014,
+      "field_2": 10140207,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 8,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 1014,
+      "field_2": 10140208,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 9,
+    "AspectGroupId": 1014,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 1014,
+      "field_2": 10140209,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 10,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 1012,
+      "field_2": 10120011,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 11,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 1012,
+      "field_2": 10120021,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 12,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 1012,
+      "field_2": 10120031,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 13,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 1012,
+      "field_2": 10120041,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 14,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 1012,
+      "field_2": 10120051,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 15,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 1012,
+      "field_2": 10120061,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 16,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 1012,
+      "field_2": 10120071,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 17,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 1012,
+      "field_2": 10120081,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 18,
+    "AspectGroupId": 1012,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 1012,
+      "field_2": 10120091,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 19,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 1015,
+      "field_2": 10150011,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 20,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 1015,
+      "field_2": 10150021,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 21,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 1015,
+      "field_2": 10150031,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 22,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 1015,
+      "field_2": 10150041,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 23,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 1015,
+      "field_2": 10150051,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 24,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 1015,
+      "field_2": 10150061,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 25,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 1015,
+      "field_2": 10150071,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 26,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 1015,
+      "field_2": 10150081,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 27,
+    "AspectGroupId": 1015,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 1015,
+      "field_2": 10150091,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 28,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 1016,
+      "field_2": 10160011,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 29,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 1016,
+      "field_2": 10160021,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 30,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 1016,
+      "field_2": 10160031,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 31,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 1016,
+      "field_2": 10160041,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 32,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 1016,
+      "field_2": 10160051,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 33,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 1016,
+      "field_2": 10160061,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 34,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 1016,
+      "field_2": 10160071,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 35,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 1016,
+      "field_2": 10160081,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 36,
+    "AspectGroupId": 1016,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 1016,
+      "field_2": 10160091,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 37,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 1000,
+      "field_2": 10140201,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 38,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 1000,
+      "field_2": 10140202,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 39,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 1000,
+      "field_2": 10120011,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 40,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 1000,
+      "field_2": 10120021,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 41,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 1000,
+      "field_2": 10120031,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 42,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 1000,
+      "field_2": 10120041,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 43,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 1000,
+      "field_2": 10120051,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 44,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 1000,
+      "field_2": 10120061,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 45,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 1000,
+      "field_2": 10120071,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 46,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 1000,
+      "field_2": 10120081,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 47,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 47,
+      "field_1": 1000,
+      "field_2": 10120091,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 48,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 48,
+      "field_1": 1000,
+      "field_2": 10150011,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 49,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 1000,
+      "field_2": 10150021,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 50,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 1000,
+      "field_2": 10150031,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 51,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 1000,
+      "field_2": 10150041,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 52,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 1000,
+      "field_2": 10150051,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 53,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 1000,
+      "field_2": 10150061,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 54,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 1000,
+      "field_2": 10150071,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 55,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 1000,
+      "field_2": 10150081,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 56,
+    "AspectGroupId": 1000,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 1000,
+      "field_2": 10150091,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 57,
+    "AspectGroupId": 3001,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 3001,
+      "field_2": 30010000,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 58,
+    "AspectGroupId": 3002,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 3002,
+      "field_2": 30020000,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 59,
+    "AspectGroupId": 3003,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 3003,
+      "field_2": 30030000,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 60,
+    "AspectGroupId": 3004,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 3004,
+      "field_2": 30040000,
+      "field_3": 1,
+      "field_4": 100
+    }
+  },
+  {
+    "Id": 61,
+    "AspectGroupId": 3005,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 3005,
+      "field_2": 30050000,
+      "field_3": 1,
+      "field_4": 100
+    }
+  }
+]

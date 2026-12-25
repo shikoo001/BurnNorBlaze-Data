@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "TowerId": 1001,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1001,
+      "field_2": 3,
+      "field_3": "System_TowerClimbing_Duty_Title_3",
+      "field_4": "/Game/Aki/UI/UIResources/UiTowerClimb/Image/T_TowerClimbLevelBgDps_UI.T_TowerClimbLevelBgDps_UI",
+      "field_5": "/Game/Aki/UI/UIResources/UiTowerClimb/Image/T_TowerClimbLevelDpsLock_UI.T_TowerClimbLevelDpsLock_UI"
+    }
+  },
+  {
+    "Id": 2,
+    "TowerId": 1002,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1002,
+      "field_2": 2,
+      "field_3": "System_TowerClimbing_Duty_Title_2",
+      "field_4": "/Game/Aki/UI/UIResources/UiTowerClimb/Image/T_TowerClimbLevelBgTreatment_UI.T_TowerClimbLevelBgTreatment_UI",
+      "field_5": "/Game/Aki/UI/UIResources/UiTowerClimb/Image/T_TowerClimbLevelTreatmentLock_UI.T_TowerClimbLevelTreatmentLock_UI"
+    }
+  },
+  {
+    "Id": 3,
+    "TowerId": 1003,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1003,
+      "field_2": 1,
+      "field_3": "System_TowerClimbing_Duty_Title_1",
+      "field_4": "/Game/Aki/UI/UIResources/UiTowerClimb/Image/T_TowerClimbLevelBgDefense_UI.T_TowerClimbLevelBgDefense_UI",
+      "field_5": "/Game/Aki/UI/UIResources/UiTowerClimb/Image/T_TowerClimbLevelDefenseLock_UI.T_TowerClimbLevelDefenseLock_UI"
+    }
+  }
+]

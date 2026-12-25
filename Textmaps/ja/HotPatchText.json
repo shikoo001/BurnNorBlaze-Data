@@ -1,0 +1,310 @@
+[
+  {
+    "Id": "DownloadStateNone",
+    "Content": "なし"
+  },
+  {
+    "Id": "DownloadStateHttpError",
+    "Content": "HTTP接続にエラーが発生しました"
+  },
+  {
+    "Id": "DownloadStateFileRenameError",
+    "Content": "ファイル名を変更できません"
+  },
+  {
+    "Id": "DownloadStateValidateError",
+    "Content": "ファイル検証にエラーが発生しました"
+  },
+  {
+    "Id": "DownloadStateOpenToWriteError",
+    "Content": "ファイルに書き込めません"
+  },
+  {
+    "Id": "DownloadStateNotEnoughSpace",
+    "Content": "空き容量が不足しています"
+  },
+  {
+    "Id": "DownloadStateDownloadCanceled",
+    "Content": "ダウンロードがキャンセルされました"
+  },
+  {
+    "Id": "DownloadStateSuccess",
+    "Content": "ダウンロードが完了しました"
+  },
+  {
+    "Id": "HotFixTipsTitle",
+    "Content": "アップデート情報"
+  },
+  {
+    "Id": "HotFixQuit",
+    "Content": "終了"
+  },
+  {
+    "Id": "HotFixRetry",
+    "Content": "リトライ"
+  },
+  {
+    "Id": "HotFixContinue",
+    "Content": "続ける"
+  },
+  {
+    "Id": "HotFixCancel",
+    "Content": "キャンセル"
+  },
+  {
+    "Id": "PatchDownload",
+    "Content": "ダウンロード中：{0}／{1}"
+  },
+  {
+    "Id": "PatchDownID",
+    "Content": "パッチファイル：{0}"
+  },
+  {
+    "Id": "PatchDownSpeed",
+    "Content": "ダウンロード速度：{0}"
+  },
+  {
+    "Id": "PatchClearTitle",
+    "Content": "ゲームリソース修復"
+  },
+  {
+    "Id": "PatchClear",
+    "Content": "ゲームリソースを削除して再ダウンロードしますか？"
+  },
+  {
+    "Id": "PatchClearButton",
+    "Content": "ゲームリソース修復"
+  },
+  {
+    "Id": "ConfirmText",
+    "Content": "OK"
+  },
+  {
+    "Id": "MobileDriverOutOfVersion",
+    "Content": "デバイスのドライバーのバージョンを更新してください"
+  },
+  {
+    "Id": "GetRemoteConfigFailed",
+    "Content": "リモート設定の取得に失敗しました"
+  },
+  {
+    "Id": "GetRemoteVersionFailed",
+    "Content": "リモートバージョン設定の取得に失敗しました"
+  },
+  {
+    "Id": "StartHotFix",
+    "Content": "ホットアップデートを開始します"
+  },
+  {
+    "Id": "GetRemoteVersion",
+    "Content": "リモートリソースのバージョンを取得しています"
+  },
+  {
+    "Id": "UpdateRecordFailed",
+    "Content": "ローカルリソースバージョンのデータベースを更新できません"
+  },
+  {
+    "Id": "ConfigValueError",
+    "Content": "設定データにエラーが発生しました"
+  },
+  {
+    "Id": "CDNNotRefreshed",
+    "Content": "CDNデータが更新されていません"
+  },
+  {
+    "Id": "NewVersionDetailDesc",
+    "Content": "外部ダウンロードへ"
+  },
+  {
+    "Id": "NewVersionDetailDownloadGetReward",
+    "Content": "新しいバージョンが見つかりました。ゲームは終了します。「外部ダウンロードへ」を押して報酬を獲得しましょう"
+  },
+  {
+    "Id": "DownloadIndexFileFailed",
+    "Content": "インデックスファイルのダウンロードに失敗しました"
+  },
+  {
+    "Id": "ResolveIndexFile",
+    "Content": "インデックスファイルを解析しています"
+  },
+  {
+    "Id": "ResolveIndexFileFailed",
+    "Content": "インデックスファイルの解析にエラーが発生しました"
+  },
+  {
+    "Id": "MountPak",
+    "Content": "新しいPAKをマウントします"
+  },
+  {
+    "Id": "CheckIntegrity",
+    "Content": "ファイルの完全性を確認しています（{0}）"
+  },
+  {
+    "Id": "CheckAppUpdate",
+    "Content": "ゲームのバージョンアップデートを確認しています"
+  },
+  {
+    "Id": "CheckResourceVersion",
+    "Content": "リソースのバージョンを確認しています"
+  },
+  {
+    "Id": "HotFixRestartToCompleteHotFix",
+    "Content": "アップデートが完了しました。ゲームを再起動してください"
+  },
+  {
+    "Id": "UserProtocolTitle",
+    "Content": "利用規約及びプライバシーポリシー"
+  },
+  {
+    "Id": "UserProtocolContent",
+    "Content": "お客様の権利を保護するため、ゲームを開始する前に、利用規約及びプライバシーポリシーをご確認の上、ご同意いただくようお願いいたします\n\n利用規約及びプライバシーポリシー"
+  },
+  {
+    "Id": "GetRemoteVersionConfigFailed",
+    "Content": "リモートバージョン設定の取得に失敗しました"
+  },
+  {
+    "Id": "CheckResourceFiles",
+    "Content": "リソースファイルを確認しています"
+  },
+  {
+    "Id": "ValidateResourceFailed",
+    "Content": "リソースの検証に失敗しました"
+  },
+  {
+    "Id": "DoesSavedDirHaveEnoughSpace",
+    "Content": "空き容量が不足しています"
+  },
+  {
+    "Id": "DownloadResourcePatchFailed",
+    "Content": "リソースパッチのダウンロードに失敗しました"
+  },
+  {
+    "Id": "GetResourceInfoFailed",
+    "Content": "リソース情報の取得に失敗しました"
+  },
+  {
+    "Id": "DownloadContinue",
+    "Content": "ダウンロードを続ける"
+  },
+  {
+    "Id": "Notice_Btn_Text",
+    "Content": "確認の上、同意する"
+  },
+  {
+    "Id": "EnterGameFailed",
+    "Content": "ゲームの起動に失敗しました"
+  },
+  {
+    "Id": "AgreeAndContinue",
+    "Content": "同意する"
+  },
+  {
+    "Id": "QuitGameDialogTitle",
+    "Content": "ゲーム終了"
+  },
+  {
+    "Id": "QuitGameDialogContent",
+    "Content": "ゲームを終了しますか？"
+  },
+  {
+    "Id": "DialogBtnYes",
+    "Content": "OK"
+  },
+  {
+    "Id": "AgeTipsContent",
+    "Content": "1.本游戏是一款多人动作类游戏，适用于年满16周岁及以上的用户，建议未成年人在家长监护下使用游戏产品。\n2.游戏内提供了丰富多彩的剧情，精美的游戏画面，优质的游戏配音演出，以及大世界探索与多人合作玩法。\n3.根据国家相关要求，本游戏中有用户实名认证系统，未通过实名认证的用户不可进入游戏；认证为未成年的用户除周五、周六、周日以及法定节假日每日20时至21时外其他时间均不可进入游戏。且认证为未成年的用户将接受以下管理：未满8周岁的用户不得进行充值；8周岁以上但未满16周岁的未成年人用户，单次充值金额不得超过50元人民币，每月充值金额累计不得超过200元人民币；16周岁以上的未成年人用户，单次充值金额不得超过100元人民币，每月充值金额累计不得超过400元人民币。\n4.游戏基于架空的故事背景和世界观进行创作，与真实历史和现实世界均无任何关联。"
+  },
+  {
+    "Id": "AgeTipsTitle",
+    "Content": "対象年齢のご案内"
+  },
+  {
+    "Id": "DialogNeedUpdateApp",
+    "Content": "アップデートが必要です。「OK」を押すとゲームは終了します"
+  },
+  {
+    "Id": "DialogNeedRestartLauncher",
+    "Content": "ランチャーリソースが更新されました。ゲームを再起動してください"
+  },
+  {
+    "Id": "DialogNeedRestartResource",
+    "Content": "ゲームリソースが更新されました。ゲームを再起動してください"
+  },
+  {
+    "Id": "ClearPatchConfirmTitle",
+    "Content": "パッチ削除"
+  },
+  {
+    "Id": "ClearPatchConfirmContent",
+    "Content": "パッチを削除するとダウンロードされたアップデート内容が消去され、再度のログインおよびホットアップデートが必要になります。\n削除しますか？"
+  },
+  {
+    "Id": "ClearPatchConfirmYes",
+    "Content": "削除する"
+  },
+  {
+    "Id": "RemoteConfigOutOfDate",
+    "Content": "リモートエントリ設定の有効期限が切れています"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDate",
+    "Content": "リモート設定ファイルが古いです"
+  },
+  {
+    "Id": "RemoteConfigUrlOutOfDateContent",
+    "Content": "リモートエントリ設定の有効期限が切れているため、CDN上の最新設定に戻って起動を続行します。\nローカルタイムスタンプ：{0}\n\n期限切れノード：\n{1}"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDateContent",
+    "Content": "リモート設定ファイルが古いため、最新のファイルに戻ってホットアップデートを続行します。\n最新タイムスタンプ：{0}\n\n旧設定：\n{1}"
+  },
+  {
+    "Id": "PrePlacedSequenceActorTitle",
+    "Content": "Sequence Actor設定にエラーが発生しました"
+  },
+  {
+    "Id": "PrePlacedSequenceActorContent",
+    "Content": "サブレベル {0} に配置済みのLevelSequenceActorが検出されたため、自動破棄しました。\nマップにLevelSequenceActorを配置せず、PlaySequenceAsyncでトリガーしてください。\n\nエラーActor：\n{1}"
+  },
+  {
+    "Id": "CompilingShader",
+    "Content": "シェーダーをコンパイル中：{0}"
+  },
+  {
+    "Id": "SplashHealthTip",
+    "Content": ""
+  },
+  {
+    "Id": "SplashWarningTitle",
+    "Content": ""
+  },
+  {
+    "Id": "SplashWarningContent",
+    "Content": ""
+  },
+  {
+    "Id": "ShaderResourceLoading",
+    "Content": ""
+  },
+  {
+    "Id": "ServerMaintenance",
+    "Content": ""
+  },
+  {
+    "Id": "ConnectServerFailed",
+    "Content": ""
+  },
+  {
+    "Id": "WatermarkDeclaration",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateFailed",
+    "Content": "ダウンロードに失敗した"
+  },
+  {
+    "Id": "DownloadStateHttpError404",
+    "Content": "HTTPエラー404 アドレスが見つかりません"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "TypeId": 0,
+    "BinData": {
+      "field_1": "GenericPromptTypes_9_GeneralText",
+      "field_2": [],
+      "field_3": [],
+      "field_4": 3,
+      "field_6": "FloatArea",
+      "field_7": 3,
+      "field_8": 0,
+      "field_10": []
+    }
+  },
+  {
+    "TypeId": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "GenericPromptTypes_9_GeneralText",
+      "field_2": [],
+      "field_3": [],
+      "field_4": 3,
+      "field_6": "FloatArea",
+      "field_7": 3,
+      "field_8": 0,
+      "field_10": []
+    }
+  }
+]

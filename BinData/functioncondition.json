@@ -1,0 +1,571 @@
+[
+  {
+    "Type": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "角色",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Role_Title",
+      "field_7": "FunctionCondition_Role_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconRole.SP_ComIconRole"
+    }
+  },
+  {
+    "Type": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "背包",
+      "field_2": 1,
+      "field_4": [],
+      "field_6": "FunctionCondition_Backpack_Title",
+      "field_7": "FunctionCondition_Backpack_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconInventory.SP_ComIconInventory"
+    }
+  },
+  {
+    "Type": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "任务",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Quest_Title",
+      "field_7": "FunctionCondition_Quest_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconInventory.SP_ComIconInventory"
+    }
+  },
+  {
+    "Type": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": "编队",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Team_Title",
+      "field_7": "FunctionCondition_Team_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconTeam.SP_ComIconTeam"
+    }
+  },
+  {
+    "Type": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "装备",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Equipment_Title",
+      "field_7": "FunctionCondition_Equipment_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconInventory.SP_ComIconInventory"
+    }
+  },
+  {
+    "Type": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "好友",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Friends_Title",
+      "field_7": "FunctionCondition_Friends_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconInventory.SP_ComIconInventory"
+    }
+  },
+  {
+    "Type": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "成就",
+      "field_6": "FunctionCondition_Achievement_Title",
+      "field_7": "FunctionCondition_Achievement_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconInventory.SP_ComIconInventory"
+    }
+  },
+  {
+    "Type": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "名片",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Card_Title",
+      "field_7": "FunctionCondition_Card_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconInventory.SP_ComIconInventory"
+    }
+  },
+  {
+    "Type": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "商城",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Shop_Title",
+      "field_7": "FunctionCondition_Shop_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconShop.SP_ComIconShop"
+    }
+  },
+  {
+    "Type": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "引导指南",
+      "field_2": 1,
+      "field_6": "FunctionCondition_GuideBook_Title",
+      "field_7": "FunctionCondition_GuideBook_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconGuideBook.SP_ComIconGuideBook"
+    }
+  },
+  {
+    "Type": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "活跃度",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": "FunctionCondition_DailyActivity_Title",
+      "field_7": "FunctionCondition_DailyActivity_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/UiGuideBook/Atlas/SP_GuideBookIconDaily.SP_GuideBookIconDaily"
+    }
+  },
+  {
+    "Type": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "副本入口",
+      "field_2": 1,
+      "field_6": "FunctionCondition_InstanceSelect_Title",
+      "field_7": "FunctionCondition_InstanceSelect_Desc",
+      "field_8": "/Game/Aki/UI/UIResources/UiGuideBook/Atlas/SP_GuideBookIconDungeon.SP_GuideBookIconDungeon"
+    }
+  },
+  {
+    "Type": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "邮件",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Mail _Title",
+      "field_7": "FunctionCondition_Mail _Desc",
+      "field_8": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconMail.SP_ComIconMail"
+    }
+  },
+  {
+    "Type": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "传送",
+      "field_2": 1,
+      "field_6": "FunctionCondition_Teleport _Title",
+      "field_7": "FunctionCondition_Teleport _Desc",
+      "field_8": []
+    }
+  },
+  {
+    "Type": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "仓库",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": "更换角色",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": "地图",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": "教学",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "招募板",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "生活职业",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": "天赋树",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": "技能",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": "角色外观",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": "技能外观",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": "坐骑",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": "剧情回顾",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 28,
+    "BinData": {
+      "field_0": 28,
+      "field_1": "聊天",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": "表情",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": "活动",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": "声望",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": "终局玩法",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": "家园",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": "宠物",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": "图鉴",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": "公会",
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": "画面设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": "按键设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": "音频设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": "游戏性设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": "语言设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": "其他设置",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": "BP",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 44,
+    "BinData": {
+      "field_0": 44,
+      "field_1": "等级同步",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": "交易行",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": "模糊搜索",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": "玩家信息查询",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 48,
+    "BinData": {
+      "field_0": 48,
+      "field_1": "爬塔",
+      "field_2": 1,
+      "field_3": 0,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": "主菜单",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": "伤害统计",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  },
+  {
+    "Type": 52,
+    "BinData": {
+      "field_0": 52,
+      "field_1": "脱离卡死",
+      "field_2": 1,
+      "field_6": [],
+      "field_7": [],
+      "field_8": []
+    }
+  }
+]

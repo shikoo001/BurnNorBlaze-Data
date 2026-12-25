@@ -1,0 +1,254 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/BTSceneSmoke/BTSceneSmoke_WP"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/BattleMap02/BattleMap02_WP"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/BattleMap03/BattleMap03_WP"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/Map/WorldPartition/Scene/BattleMap04/BattleMap04_WP",
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/BattleMap04/BattleMap04_WP"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/BossTest001/BossTest001_WP"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/City00/City00_WP"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/City02/City02_WP"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/EntityGroup/EntityGroup_WP"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Entity_WP/Entity_WP_WP"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/GhostOwl_Map/GhostOwl_Map_WP"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/GoddessField001/GoddessField001_WP"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/HS01/HS01_WP"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Island001/Island001_WP"
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/LevelGYM/LevelGYM_WP"
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/LocoTest/LocoTest_WP"
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/MainCity001/MainCity001_WP"
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/MainCityTest/MainCityTest_WP"
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/MainLand001/MainLand001_WP"
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Northern001/Northern001_WP"
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Northlands_Dungeon_Bell/Northlands_Dungeon_Bell_WP"
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Northlands_Gameplay_WP/Northlands_Gameplay_WP_WP"
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/P40BossTestMap/P40BossTestMap_WP"
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/P40BossTestP1Map/P40BossTestP1Map_WP"
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/P40BossTestP2Map/P40BossTestP2Map_WP"
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Prologue001/Prologue001_WP"
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/RaidVorax/RaidVorax_WP"
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/SW01/SW01_WP"
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": 28,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/SkillDemo001/SkillDemo001_WP"
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching01/Teaching01_WP"
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching02/Teaching02_WP"
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching03/Teaching03_WP"
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching04/Teaching04_WP"
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching05/Teaching05_WP"
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching06/Teaching06_WP"
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/Teaching07/Teaching07_WP"
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": "/Game/Aki/Map/WorldPartition/Scene/TeachingLevel/TeachingLevel_WP"
+    }
+  }
+]

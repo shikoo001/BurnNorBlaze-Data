@@ -1,0 +1,274 @@
+[
+  {
+    "Id": 1,
+    "Content": "Ts_宝箱_灵魂玻璃瓶"
+  },
+  {
+    "Id": 2,
+    "Content": "Ts_宝箱_小"
+  },
+  {
+    "Id": 3,
+    "Content": "Ts_传送点"
+  },
+  {
+    "Id": 4,
+    "Content": "Ts_蹦床"
+  },
+  {
+    "Id": 5,
+    "Content": "Ts_跑线区域"
+  },
+  {
+    "Id": 6,
+    "Content": "Ts_红眼区域"
+  },
+  {
+    "Id": 7,
+    "Content": "Ts_加速区域"
+  },
+  {
+    "Id": 8,
+    "Content": "Ts_特殊区域_蹬墙跳"
+  },
+  {
+    "Id": 9,
+    "Content": "Ts_空气墙"
+  },
+  {
+    "Id": 10,
+    "Content": "Ts_点位移_终点"
+  },
+  {
+    "Id": 11,
+    "Content": "Ts_点位移_交互触发"
+  },
+  {
+    "Id": 12,
+    "Content": "Ts_点位移_进入触发"
+  },
+  {
+    "Id": 13,
+    "Content": "Ts_带状态的可旋转岩石"
+  },
+  {
+    "Id": 14,
+    "Content": "Ts_带状态的可移动岩石"
+  },
+  {
+    "Id": 15,
+    "Content": "Ts_可旋转点"
+  },
+  {
+    "Id": 16,
+    "Content": "Ts_可旋转场景平板"
+  },
+  {
+    "Id": 17,
+    "Content": "Ts_可旋转方块"
+  },
+  {
+    "Id": 18,
+    "Content": "Ts_可移动圆柱"
+  },
+  {
+    "Id": 19,
+    "Content": "Ts_可旋转岩石"
+  },
+  {
+    "Id": 20,
+    "Content": "Ts_可移动岩石"
+  },
+  {
+    "Id": 21,
+    "Content": "Ts_桩点"
+  },
+  {
+    "Id": 22,
+    "Content": "Ts_消失平台"
+  },
+  {
+    "Id": 23,
+    "Content": "Ts_玩法行为树"
+  },
+  {
+    "Id": 24,
+    "Content": "Ts_删除玩法重生触发器"
+  },
+  {
+    "Id": 25,
+    "Content": "Ts_设置玩法重生触发器"
+  },
+  {
+    "Id": 26,
+    "Content": "Ts_坠落重生点更新区域"
+  },
+  {
+    "Id": 27,
+    "Content": "Ts_坠落重生触发器"
+  },
+  {
+    "Id": 28,
+    "Content": "Ts_进入副本"
+  },
+  {
+    "Id": 29,
+    "Content": "Ts_匹配界面"
+  },
+  {
+    "Id": 30,
+    "Content": "Ts_副本选择界面"
+  },
+  {
+    "Id": 31,
+    "Content": "Ts_副本出口"
+  },
+  {
+    "Id": 32,
+    "Content": "Ts_副本入口"
+  },
+  {
+    "Id": 33,
+    "Content": "Ts_可破坏方块高"
+  },
+  {
+    "Id": 34,
+    "Content": "Ts_可破坏方块大"
+  },
+  {
+    "Id": 35,
+    "Content": "Ts_可破坏方块"
+  },
+  {
+    "Id": 36,
+    "Content": "Ts_可破坏物测试"
+  },
+  {
+    "Id": 37,
+    "Content": "Ts_通用开关"
+  },
+  {
+    "Id": 38,
+    "Content": "Ts_采集物_硬币"
+  },
+  {
+    "Id": 39,
+    "Content": "Ts_泡泡道具_紫币"
+  },
+  {
+    "Id": 40,
+    "Content": "Ts_泡泡道具_硬币"
+  },
+  {
+    "Id": 41,
+    "Content": "Ts_触发器_范围"
+  },
+  {
+    "Id": 42,
+    "Content": "Ts_触发器_追击"
+  },
+  {
+    "Id": 43,
+    "Content": "Ts_带状态的刷怪器"
+  },
+  {
+    "Id": 44,
+    "Content": "Ts_本地隐藏实体区域"
+  },
+  {
+    "Id": 45,
+    "Content": "Ts_场景物件样例"
+  },
+  {
+    "Id": 46,
+    "Content": "Ts_触发器_交互"
+  },
+  {
+    "Id": 47,
+    "Content": "Ts_刷怪器"
+  },
+  {
+    "Id": 48,
+    "Content": "Ts_破碎玻璃"
+  },
+  {
+    "Id": 49,
+    "Content": "Ts_样条线"
+  },
+  {
+    "Id": 50,
+    "Content": "TsEntity_NPC001_快递员"
+  },
+  {
+    "Id": 51,
+    "Content": "TS_NPC_DcxTest1"
+  },
+  {
+    "Id": 52,
+    "Content": "TS_NPC_Fight"
+  },
+  {
+    "Id": 53,
+    "Content": "TS_NPC_Leave"
+  },
+  {
+    "Id": 54,
+    "Content": "TS_NPC_Enter"
+  },
+  {
+    "Id": 55,
+    "Content": "TS_NPC_Tele"
+  },
+  {
+    "Id": 56,
+    "Content": "TsEntity_Nami测试简单NPC"
+  },
+  {
+    "Id": 57,
+    "Content": "Ts_怪物代理(用于刷怪器)"
+  },
+  {
+    "Id": 58,
+    "Content": "TsEntity_Nami测试怪物A"
+  },
+  {
+    "Id": 59,
+    "Content": "Ts_TestNamiMonster_M800201A_BOSS大手"
+  },
+  {
+    "Id": 60,
+    "Content": "Ts_TestNamiMonster_M600401_木桩地面怪"
+  },
+  {
+    "Id": 61,
+    "Content": "Ts_TesNamiMonster_M700201A_绷带怪"
+  },
+  {
+    "Id": 62,
+    "Content": "Ts_TesNamiMonster_M600401A_除颤器怪"
+  },
+  {
+    "Id": 63,
+    "Content": "Ts_TestNamiMonster_M900201_白牛头"
+  },
+  {
+    "Id": 64,
+    "Content": "Ts_TestNamiMonster_M6005"
+  },
+  {
+    "Id": 65,
+    "Content": "Ts_关卡测试可战斗小怪"
+  },
+  {
+    "Id": 66,
+    "Content": "Ts_关卡测试用BOSS"
+  },
+  {
+    "Id": 67,
+    "Content": "Ts_TestNamiMonster_M600501_弱化飞行怪"
+  },
+  {
+    "Id": 68,
+    "Content": "Ts_关卡测试1HP小怪"
+  }
+]

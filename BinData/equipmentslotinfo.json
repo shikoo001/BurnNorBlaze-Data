@@ -1,0 +1,132 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Equipment_Slot_Type_Weapon",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconWeaponS.SP_ComEquipIconWeaponS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconWeaponS.SP_ComEquipIconWeaponS",
+      "field_4": [
+        1392706049,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Equipment_Slot_Type_Helmet",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconHeadS.SP_ComEquipIconHeadS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconHeadS.SP_ComEquipIconHeadS",
+      "field_4": [
+        1325597185,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Equipment_Slot_Type_Clothes",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconDressS.SP_ComEquipIconDressS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconDressS.SP_ComEquipIconDressS",
+      "field_4": [
+        1359151617,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": "Equipment_Slot_Type_Shoe",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconShoesS.SP_ComEquipIconShoesS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconShoesS.SP_ComEquipIconShoesS",
+      "field_4": [
+        1359151617,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": [
+        1459814913,
+        788529152,
+        1701667143
+      ],
+      "field_1": "Equipment_Slot_Type_Necklace",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconNecklaceS.SP_ComEquipIconNecklaceS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconNecklaceS.SP_ComEquipIconNecklaceS",
+      "field_4": [
+        1459814913,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "Equipment_Slot_Type_Ring",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconRingS.SP_ComEquipIconRingS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconRingS.SP_ComEquipIconRingS",
+      "field_4": [
+        1325597185,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "Equipment_Slot_Type_Accessory",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquiplconTalismanS.SP_ComEquiplconTalismanS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquiplconTalismanS.SP_ComEquiplconTalismanS",
+      "field_4": [
+        1459814913,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "Equipment_Slot_Type_Pants",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconPantsS.SP_ComEquipIconPantsS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconPantsS.SP_ComEquipIconPantsS",
+      "field_4": [
+        1359151617,
+        788529152,
+        1701667143
+      ]
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "Equipment_Slot_Type_Gloves",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconGloveS.SP_ComEquipIconGloveS",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComEquipIconGloveS.SP_ComEquipIconGloveS",
+      "field_4": [
+        1359151617,
+        788529152,
+        1701667143
+      ]
+    }
+  }
+]

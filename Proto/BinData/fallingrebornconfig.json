@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "BinData": {}
+  },
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_2": 30,
+      "field_3": 1
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_2": 10,
+      "field_4": 5
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_2": 10
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1,
+      "field_2": 10,
+      "field_4": 5
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_2": 30,
+      "field_4": 10
+    }
+  }
+]

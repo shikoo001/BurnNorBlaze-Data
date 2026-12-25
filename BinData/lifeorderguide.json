@@ -1,0 +1,59 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Blacksmith",
+      "field_2": "LifeGuide_Title1",
+      "field_3": "LifeGuide_Txt1",
+      "field_4": [
+        12,
+        32,
+        52
+      ],
+      "field_5": [
+        12,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Engraver",
+      "field_2": "LifeGuide_Title2",
+      "field_3": "LifeGuide_Txt2",
+      "field_4": [
+        12,
+        32,
+        52
+      ],
+      "field_5": [
+        12,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Chef",
+      "field_2": "LifeGuide_Title3",
+      "field_3": "LifeGuide_Txt3",
+      "field_4": [
+        12,
+        24,
+        44
+      ],
+      "field_5": [
+        12,
+        24,
+        36
+      ]
+    }
+  }
+]

@@ -1,0 +1,1334 @@
+[
+  {
+    "Id": -11988880,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -11988880,
+      "field_3": "/Game/Aki/Data/Audio/Preload/DT_AudioPreloadCommon.DT_AudioPreloadCommon",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -1081277639,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1081277639,
+      "field_2": 1,
+      "field_3": "/Game/Aki/Data/Audio/Common/DT_AudioBehaviorEvent.DT_AudioBehaviorEvent"
+    }
+  },
+  {
+    "Id": 477571664,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 477571664,
+      "field_2": 2,
+      "field_3": "/Game/Aki/Data/Audio/Common/DT_AudioModel.DT_AudioModel"
+    }
+  },
+  {
+    "Id": -1874577761,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1874577761,
+      "field_2": 3,
+      "field_3": "/Game/Aki/Data/Audio/Common/DT_AudioRTPC.DT_AudioRTPC"
+    }
+  },
+  {
+    "Id": -1358620660,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1358620660,
+      "field_2": 4,
+      "field_3": "/Game/Aki/Data/Audio/Common/DT_AudioRoleInfo.DT_AudioRoleInfo"
+    }
+  },
+  {
+    "Id": 566302917,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 566302917,
+      "field_2": 5,
+      "field_3": "/Game/Aki/Data/Audio/Common/DT_AudioState.DT_AudioState"
+    }
+  },
+  {
+    "Id": 1099998788,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1099998788,
+      "field_2": 6,
+      "field_3": "/Game/Aki/Data/Audio/Common/DT_SimpleEffectAudio.DT_SimpleEffectAudio"
+    }
+  },
+  {
+    "Id": 2126348358,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2126348358,
+      "field_2": 7,
+      "field_3": "/Game/Aki/Data/Audio/Common/Level/DT_AudioDrop.DT_AudioDrop"
+    }
+  },
+  {
+    "Id": -1560473635,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1560473635,
+      "field_2": "/Game/Aki/Data/Audio/Common/Level/DT_AudioLevelInteraction.DT_AudioLevelInteraction",
+      "field_3": "/Game/Aki/Data/Audio/Common/Level/DT_AudioLevelInteraction.DT_AudioLevelInteraction"
+    }
+  },
+  {
+    "Id": -795193296,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -795193296,
+      "field_2": 9,
+      "field_3": "/Game/Aki/Data/Audio/Common/Level/DT_AudioPhysicalMaterials.DT_AudioPhysicalMaterials"
+    }
+  },
+  {
+    "Id": -1013095458,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1013095458,
+      "field_2": 10,
+      "field_3": "/Game/Aki/Data/Audio/Common/UI/DT_AudioEmojis.DT_AudioEmojis"
+    }
+  },
+  {
+    "Id": -198082855,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -198082855,
+      "field_2": 11,
+      "field_3": "/Game/Aki/Data/Audio/Common/UI/DT_AudioKeyButton.DT_AudioKeyButton"
+    }
+  },
+  {
+    "Id": -261635208,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -261635208,
+      "field_2": 12,
+      "field_3": "/Game/Aki/Data/Audio/Common/UI/DT_AudioUICommon.DT_AudioUICommon"
+    }
+  },
+  {
+    "Id": -649964972,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -649964972,
+      "field_2": 13,
+      "field_3": "/Game/Aki/Data/Audio/Entity/Common/DT_AB_Common.DT_AB_Common"
+    }
+  },
+  {
+    "Id": 564099017,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 564099017,
+      "field_2": 14,
+      "field_3": "/Game/Aki/Data/Audio/Entity/Common/DT_AD_Common.DT_AD_Common"
+    }
+  },
+  {
+    "Id": 1294188066,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1294188066,
+      "field_2": 15,
+      "field_3": "/Game/Aki/Data/Audio/Entity/DT_AudioBuff.DT_AudioBuff"
+    }
+  },
+  {
+    "Id": -1978166282,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1978166282,
+      "field_2": 16,
+      "field_3": "/Game/Aki/Data/Audio/Voice/DT_AudioBNB.DT_AudioBNB"
+    }
+  },
+  {
+    "Id": 521968823,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 521968823,
+      "field_2": 17,
+      "field_3": "/Game/Aki/Data/Audio/Voice/DT_AudioDialogue.DT_AudioDialogue"
+    }
+  },
+  {
+    "Id": -27413088,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -27413088,
+      "field_2": 18,
+      "field_3": "/Game/Aki/Data/Audio/Voice/DT_AudioEffect.DT_AudioEffect"
+    }
+  },
+  {
+    "Id": 1050485495,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1050485495,
+      "field_2": 19,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Dun1_Season0_CaveKaboom_Act1_Scene1_Dia.DT_Dun1_Season0_CaveKaboom_Act1_Scene1_Dia"
+    }
+  },
+  {
+    "Id": -438287709,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -438287709,
+      "field_2": 20,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Dun1_Season0_CaveKaboom_Act1_Scene3_Dia.DT_Dun1_Season0_CaveKaboom_Act1_Scene3_Dia"
+    }
+  },
+  {
+    "Id": -302690880,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -302690880,
+      "field_2": 21,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Dun2_Season0_Max_Act1_Scene1_CBT1_Dia.DT_Dun2_Season0_Max_Act1_Scene1_CBT1_Dia"
+    }
+  },
+  {
+    "Id": -1202022405,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1202022405,
+      "field_2": 22,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Dun3_Season0_Bastielo_Act1_Scene1_CBT1_Dia.DT_Dun3_Season0_Bastielo_Act1_Scene1_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 751294376,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 751294376,
+      "field_2": 23,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Island_Event01_Dia.DT_Island_Event01_Dia"
+    }
+  },
+  {
+    "Id": -148649275,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -148649275,
+      "field_2": 24,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Island_Event02_Dia.DT_Island_Event02_Dia"
+    }
+  },
+  {
+    "Id": 146815106,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 146815106,
+      "field_2": 25,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Island_Event03_Dia.DT_Island_Event03_Dia"
+    }
+  },
+  {
+    "Id": 1401890959,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1401890959,
+      "field_2": 26,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Island_Event04_Dia.DT_Island_Event04_Dia"
+    }
+  },
+  {
+    "Id": -444500182,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -444500182,
+      "field_2": 27,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainCity_Other_NPC1.DT_MainCity_Other_NPC1"
+    }
+  },
+  {
+    "Id": -374462507,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -374462507,
+      "field_2": 28,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainCity_Other_NPC2.DT_MainCity_Other_NPC2"
+    }
+  },
+  {
+    "Id": -519706790,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -519706790,
+      "field_2": 29,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ0_Season0_Act1_Scene1.DT_MainQ0_Season0_Act1_Scene1"
+    }
+  },
+  {
+    "Id": 2143678880,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2143678880,
+      "field_2": 30,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ0_Season0_Act1_Scene2.DT_MainQ0_Season0_Act1_Scene2"
+    }
+  },
+  {
+    "Id": -542658617,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -542658617,
+      "field_2": 31,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ0_Season0_Act1_Scene3.DT_MainQ0_Season0_Act1_Scene3"
+    }
+  },
+  {
+    "Id": -1687316106,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1687316106,
+      "field_2": 32,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ0_Season0_Act1_Scene4_CBT1_Dia.DT_MainQ0_Season0_Act1_Scene4_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 58680611,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 58680611,
+      "field_2": 33,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ0_Season0_Act1_Scene5_CBT1_Dia.DT_MainQ0_Season0_Act1_Scene5_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 557803136,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 557803136,
+      "field_2": 34,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ0_Season0_Act2_Scene1_Q1_CBT1_Dia.DT_MainQ0_Season0_Act2_Scene1_Q1_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 1304964411,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1304964411,
+      "field_2": 35,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q1_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q1_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 628429402,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 628429402,
+      "field_2": 36,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q2_CBT1_P1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q2_CBT1_P1_Dia"
+    }
+  },
+  {
+    "Id": -376194687,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -376194687,
+      "field_2": 37,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q3_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q3_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 1849067792,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1849067792,
+      "field_2": 38,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q4_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q4_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 1693677207,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1693677207,
+      "field_2": 39,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q5_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q5_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 1529755911,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1529755911,
+      "field_2": 40,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q6_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q6_CBT1_Dia"
+    }
+  },
+  {
+    "Id": -153750800,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -153750800,
+      "field_2": 41,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q7_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q7_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 1522496029,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1522496029,
+      "field_2": 42,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q8_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q8_CBT1_Dia"
+    }
+  },
+  {
+    "Id": 1002622094,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1002622094,
+      "field_2": 43,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_MainQ1_Season0_Act1_Scene1_Q9_CBT1_Dia.DT_MainQ1_Season0_Act1_Scene1_Q9_CBT1_Dia"
+    }
+  },
+  {
+    "Id": -1433743355,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1433743355,
+      "field_2": 44,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Main_Baolie_1.DT_Main_Baolie_1"
+    }
+  },
+  {
+    "Id": -752027232,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -752027232,
+      "field_2": 45,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_Main_Baolie_2.DT_Main_Baolie_2"
+    }
+  },
+  {
+    "Id": -1014663311,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1014663311,
+      "field_2": 46,
+      "field_3": "/Game/Aki/Data/Audio/Dialogue/DT_SideQ1_Season0_Act1_Scene1_Dia.DT_SideQ1_Season0_Act1_Scene1_Dia"
+    }
+  },
+  {
+    "Id": 1935063198,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1935063198,
+      "field_2": 47,
+      "field_3": "/Game/Aki/WwiseAudio/Events/ExternalSource/VO_Story/Play_VO_Dialogue.Play_VO_Dialogue"
+    }
+  },
+  {
+    "Id": -1518435535,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1518435535,
+      "field_2": 48,
+      "field_3": "/Game/Aki/WwiseAudio/Events/ExternalSource/VO_Story/Play_VO_MiniStage.Play_VO_MiniStage"
+    }
+  },
+  {
+    "Id": -567835178,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -567835178,
+      "field_2": 49,
+      "field_3": "/Game/Aki/WwiseAudio/Events/ExternalSource/VO_Story/Play_VO_Pop.Play_VO_Pop"
+    }
+  },
+  {
+    "Id": -1157993532,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1157993532,
+      "field_2": 50,
+      "field_3": "/Game/Aki/WwiseAudio/Events/ExternalSource/VO_Story/Play_VO_PopUp.Play_VO_PopUp"
+    }
+  },
+  {
+    "Id": -894783547,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -894783547,
+      "field_2": 51,
+      "field_3": "/Game/Aki/WwiseAudio/Events/ExternalSource/VO_Story/Play_VO_Subtitle.Play_VO_Subtitle"
+    }
+  },
+  {
+    "Id": 2132040004,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2132040004,
+      "field_2": 52,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/AnchorTeleporter/Play_Interact_Common_AnchorTeleporter_ActivatePoint.Play_Interact_Common_AnchorTeleporter_ActivatePoint"
+    }
+  },
+  {
+    "Id": 1632961537,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1632961537,
+      "field_2": 53,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_EscapeDevice/Play_Interact_Common_CarryTransfer_EscapeDevice_EndExplosion.Play_Interact_Common_CarryTransfer_EscapeDevice_EndExplosion"
+    }
+  },
+  {
+    "Id": -1807751050,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1807751050,
+      "field_2": 54,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_RefinedDevice/Play_Interact_Common_CarryTransfer_RefinedDevice_AfterThrow.Play_Interact_Common_CarryTransfer_RefinedDevice_AfterThrow"
+    }
+  },
+  {
+    "Id": 744444621,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 744444621,
+      "field_2": 55,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_RefinedDevice/Play_Interact_Common_CarryTransfer_RefinedDevice_ItemThrow.Play_Interact_Common_CarryTransfer_RefinedDevice_ItemThrow"
+    }
+  },
+  {
+    "Id": -1102598648,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1102598648,
+      "field_2": 56,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_RefinedDevice/Play_Interact_Common_CarryTransfer_RefinedDevice_PickUp.Play_Interact_Common_CarryTransfer_RefinedDevice_PickUp"
+    }
+  },
+  {
+    "Id": -455607520,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -455607520,
+      "field_2": 57,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_UnrefinedDevice/Play_Interact_Common_CarryTransfer_UnrefinedDevice_AfterThrow.Play_Interact_Common_CarryTransfer_UnrefinedDevice_AfterThrow"
+    }
+  },
+  {
+    "Id": 1798170619,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1798170619,
+      "field_2": 58,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_UnrefinedDevice/Play_Interact_Common_CarryTransfer_UnrefinedDevice_ItemThrow.Play_Interact_Common_CarryTransfer_UnrefinedDevice_ItemThrow"
+    }
+  },
+  {
+    "Id": 1887591986,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1887591986,
+      "field_2": 59,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Common/CarryTransfer/CarryTransfer_UnrefinedDevice/Play_Interact_Common_CarryTransfer_UnrefinedDevice_PickUp.Play_Interact_Common_CarryTransfer_UnrefinedDevice_PickUp"
+    }
+  },
+  {
+    "Id": 823933499,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 823933499,
+      "field_2": 60,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_CarryTransfer/Play_Interact_CarryTransfer_AfterPick.Play_Interact_CarryTransfer_AfterPick"
+    }
+  },
+  {
+    "Id": 850666194,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 850666194,
+      "field_2": 61,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_CarryTransfer/Play_Interact_CarryTransfer_AfterThrow.Play_Interact_CarryTransfer_AfterThrow"
+    }
+  },
+  {
+    "Id": 1602917875,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1602917875,
+      "field_2": 62,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_CarryTransfer/Play_Interact_CarryTransfer_PickUp.Play_Interact_CarryTransfer_PickUp"
+    }
+  },
+  {
+    "Id": 2073879818,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2073879818,
+      "field_2": 63,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_CarryTransfer/Play_Interact_CarryTransfer_PutDown.Play_Interact_CarryTransfer_PutDown"
+    }
+  },
+  {
+    "Id": -1351550953,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1351550953,
+      "field_2": 64,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_CarryTransfer/Play_Interact_CarryTransfer_ThrowAway.Play_Interact_CarryTransfer_ThrowAway"
+    }
+  },
+  {
+    "Id": 112300282,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 112300282,
+      "field_2": 65,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DestruBox/Play_Interact_DestruBox_Break01.Play_Interact_DestruBox_Break01"
+    }
+  },
+  {
+    "Id": -996534949,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -996534949,
+      "field_2": 66,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DestruBox/Play_Interact_DestruBox_Break02.Play_Interact_DestruBox_Break02"
+    }
+  },
+  {
+    "Id": 620308760,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 620308760,
+      "field_2": 67,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DestruBox/Play_Interact_DestruBox_Break03.Play_Interact_DestruBox_Break03"
+    }
+  },
+  {
+    "Id": -1528886655,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1528886655,
+      "field_2": 68,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DestruBox/Play_Interact_DestruBox_Break04.Play_Interact_DestruBox_Break04"
+    }
+  },
+  {
+    "Id": 809239928,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 809239928,
+      "field_2": 69,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_AbsorbItem.Play_Interact_DropItem_AbsorbItem"
+    }
+  },
+  {
+    "Id": -58374756,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -58374756,
+      "field_2": 70,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_Accessory.Play_Interact_DropItem_Accessory"
+    }
+  },
+  {
+    "Id": 1896681977,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1896681977,
+      "field_2": 71,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_Armor.Play_Interact_DropItem_Armor"
+    }
+  },
+  {
+    "Id": -846984448,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -846984448,
+      "field_2": 72,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_DropCoins.Play_Interact_DropItem_DropCoins"
+    }
+  },
+  {
+    "Id": 1506821005,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1506821005,
+      "field_2": 73,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_Jewelry.Play_Interact_DropItem_Jewelry"
+    }
+  },
+  {
+    "Id": 1321679854,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1321679854,
+      "field_2": 74,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_Material.Play_Interact_DropItem_Material"
+    }
+  },
+  {
+    "Id": 1457902785,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1457902785,
+      "field_2": 75,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_DropItem/Play_Interact_DropItem_Weapon.Play_Interact_DropItem_Weapon"
+    }
+  },
+  {
+    "Id": -271417510,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -271417510,
+      "field_2": 76,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_FlameTransport/Play_Interact_FlameTransport_Finish.Play_Interact_FlameTransport_Finish"
+    }
+  },
+  {
+    "Id": -491164295,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -491164295,
+      "field_2": 77,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_FlameTransport/Play_Interact_FlameTransport_Process.Play_Interact_FlameTransport_Process"
+    }
+  },
+  {
+    "Id": 1513827718,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1513827718,
+      "field_2": 78,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_FlameTransport/Play_Interact_FlameTransport_Start.Play_Interact_FlameTransport_Start"
+    }
+  },
+  {
+    "Id": 1846157440,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1846157440,
+      "field_2": 79,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_FlameTunnel/Interact_FlameSingularity/Play_Interact_FlameSingularity_Finish.Play_Interact_FlameSingularity_Finish"
+    }
+  },
+  {
+    "Id": 1758657358,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1758657358,
+      "field_2": 80,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_FlameTunnel/Interact_FlameSingularity/Play_Interact_FlameSingularity_Start.Play_Interact_FlameSingularity_Start"
+    }
+  },
+  {
+    "Id": 1164221944,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1164221944,
+      "field_2": 81,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_BomberFly.Play_Interact_TreasureBox_BomberFly"
+    }
+  },
+  {
+    "Id": -408835967,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -408835967,
+      "field_2": 82,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_BomberOpen.Play_Interact_TreasureBox_BomberOpen"
+    }
+  },
+  {
+    "Id": -200365836,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -200365836,
+      "field_2": 83,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_LockedOpen.Play_Interact_TreasureBox_LockedOpen"
+    }
+  },
+  {
+    "Id": -1960907257,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1960907257,
+      "field_2": 84,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_SmallOpen.Play_Interact_TreasureBox_SmallOpen"
+    }
+  },
+  {
+    "Id": -372474344,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -372474344,
+      "field_2": 85,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_TreasureOpen.Play_Interact_TreasureBox_TreasureOpen"
+    }
+  },
+  {
+    "Id": 251258405,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 251258405,
+      "field_2": 86,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_TreasureStart.Play_Interact_TreasureBox_TreasureStart"
+    }
+  },
+  {
+    "Id": -836558246,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -836558246,
+      "field_2": 87,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_TreasureSteady_Loop.Play_Interact_TreasureBox_TreasureSteady_Loop"
+    }
+  },
+  {
+    "Id": 726790579,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 726790579,
+      "field_2": 88,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Play_Interact_TreasureBox_TreasureTail.Play_Interact_TreasureBox_TreasureTail"
+    }
+  },
+  {
+    "Id": 953297282,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 953297282,
+      "field_2": 89,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Interact_TreasureBox/Stop_Interact_TreasureBox_TreasurePermanent_Loop.Stop_Interact_TreasureBox_TreasurePermanent_Loop"
+    }
+  },
+  {
+    "Id": -424723713,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -424723713,
+      "field_2": 90,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Interact/Level/Island001/BaSiDiLuo/BaSiDiLuo_SceneBullet/Play_Interact_Island001_BaSiDiLuo_SceneBullet_StripBurst.Play_Interact_Island001_BaSiDiLuo_SceneBullet_StripBurst"
+    }
+  },
+  {
+    "Id": 2065504583,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2065504583,
+      "field_2": 91,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Bullet/Play_1P_BulletStart_Common_BNB01_A.Play_1P_BulletStart_Common_BNB01_A"
+    }
+  },
+  {
+    "Id": -1696163492,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1696163492,
+      "field_2": 92,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Bullet/Play_1P_BulletStart_Common_BNB01_B.Play_1P_BulletStart_Common_BNB01_B"
+    }
+  },
+  {
+    "Id": 1274986845,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1274986845,
+      "field_2": 93,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Bullet/Play_1P_BulletStart_Common_BNB01_C.Play_1P_BulletStart_Common_BNB01_C"
+    }
+  },
+  {
+    "Id": 115598289,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 115598289,
+      "field_2": 94,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Effect/Play_1P_Effect_Common_BNB01_A.Play_1P_Effect_Common_BNB01_A"
+    }
+  },
+  {
+    "Id": -1529322900,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1529322900,
+      "field_2": 95,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Hit/Play_1P_Hit_Common_BNB01_A.Play_1P_Hit_Common_BNB01_A"
+    }
+  },
+  {
+    "Id": -1823745293,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1823745293,
+      "field_2": 96,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Hit/Play_1P_Hit_Common_BNB01_B.Play_1P_Hit_Common_BNB01_B"
+    }
+  },
+  {
+    "Id": 423310078,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 423310078,
+      "field_2": 97,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/Common/1P_Common/HUD/Hit/Play_1P_Hit_Common_BNB01_C.Play_1P_Hit_Common_BNB01_C"
+    }
+  },
+  {
+    "Id": 1082955922,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1082955922,
+      "field_2": 98,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_Combat/UI_Combat_HUD/UIComponent/Play_UIComponent_Combat_HUD_BNB_Confirm.Play_UIComponent_Combat_HUD_BNB_Confirm"
+    }
+  },
+  {
+    "Id": 679304303,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 679304303,
+      "field_2": 99,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_Combat/UI_Combat_HUD/UIComponent/Play_UIComponent_Combat_HUD_BNB_Load.Play_UIComponent_Combat_HUD_BNB_Load"
+    }
+  },
+  {
+    "Id": -1360497822,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1360497822,
+      "field_2": 100,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_Combat/UI_Combat_HUD/UIComponent/Play_UIComponent_Combat_HUD_BNB_TotalDamage.Play_UIComponent_Combat_HUD_BNB_TotalDamage"
+    }
+  },
+  {
+    "Id": 1782810585,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1782810585,
+      "field_2": 101,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_DeathRevive/UIAnimation/Play_UIAnimation_DeathRevival_Show.Play_UIAnimation_DeathRevival_Show"
+    }
+  },
+  {
+    "Id": 614019702,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 614019702,
+      "field_2": 102,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_DeathRevive/UIAnimation/Play_UIAnimation_DeathRevive_Finish.Play_UIAnimation_DeathRevive_Finish"
+    }
+  },
+  {
+    "Id": -48319838,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -48319838,
+      "field_2": 103,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_DeathRevive/UIComponent/Play_UIComponent_DeathRevive_Emoji.Play_UIComponent_DeathRevive_Emoji"
+    }
+  },
+  {
+    "Id": 1735428059,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1735428059,
+      "field_2": 104,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_DeathRevive/UIComponent/Play_UIComponent_DeathRevive_Space.Play_UIComponent_DeathRevive_Space"
+    }
+  },
+  {
+    "Id": -1697570482,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1697570482,
+      "field_2": 105,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_DeathRevive/UIComponent/Play_UIComponent_DeathRevive_Up.Play_UIComponent_DeathRevive_Up"
+    }
+  },
+  {
+    "Id": 1366427134,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1366427134,
+      "field_2": 106,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_UI/UI_Roulette/UI_Roulette/Play_UIComponent_Roulette_Show.Play_UIComponent_Roulette_Show"
+    }
+  },
+  {
+    "Id": -1311721968,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1311721968,
+      "field_2": 107,
+      "field_3": "/Game/Aki/WwiseAudio/Events/Voice_Player/BNB/Play_1P_Voice_Player_BNB01_A.Play_1P_Voice_Player_BNB01_A"
+    }
+  },
+  {
+    "Id": 465326663,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 465326663,
+      "field_2": 108,
+      "field_3": "/Game/Aki/WwiseAudio/Events/Voice_Player/BNB/Play_1P_Voice_Player_BNB01_B.Play_1P_Voice_Player_BNB01_B"
+    }
+  },
+  {
+    "Id": -1290486558,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1290486558,
+      "field_2": 109,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Character/Role/Role_Foley/Role_Step_Move_Speed.Role_Step_Move_Speed"
+    }
+  },
+  {
+    "Id": -560103513,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -560103513,
+      "field_2": 110,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Character/Role/Role_Step_Speed/Role_Step_Land_Speed.Role_Step_Land_Speed"
+    }
+  },
+  {
+    "Id": -213303320,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -213303320,
+      "field_2": 111,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume.Volume"
+    }
+  },
+  {
+    "Id": 1543806220,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1543806220,
+      "field_2": 112,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_Music/Volume_Music.Volume_Music"
+    }
+  },
+  {
+    "Id": -1626807897,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1626807897,
+      "field_2": 113,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_SFX/Volume_SFX.Volume_SFX"
+    }
+  },
+  {
+    "Id": -557385339,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -557385339,
+      "field_2": 114,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_SFX/Volume_SFX_Character/Volume_SFX_Character.Volume_SFX_Character"
+    }
+  },
+  {
+    "Id": -2006121116,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -2006121116,
+      "field_2": 115,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_SFX/Volume_SFX_Environment/Volume_SFX_Environment.Volume_SFX_Environment"
+    }
+  },
+  {
+    "Id": 1174973565,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1174973565,
+      "field_2": 116,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_SFX/Volume_SFX_System/Volume_SFX_System.Volume_SFX_System"
+    }
+  },
+  {
+    "Id": 570404348,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 570404348,
+      "field_2": 117,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_Voice/Volume_Voice.Volume_Voice"
+    }
+  },
+  {
+    "Id": -1514909211,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1514909211,
+      "field_2": 118,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/Default_Work_Unit/Master-Mixer_Hierarchy/Volume/Volume_Voice/Volume_Voice_Character/Volume_Voice_Character.Volume_Voice_Character"
+    }
+  },
+  {
+    "Id": 1456816895,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1456816895,
+      "field_2": 119,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/NAMI/System/TOD_Time.TOD_Time"
+    }
+  },
+  {
+    "Id": -1126491189,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1126491189,
+      "field_2": 120,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/System/BNB_LeftRight.BNB_LeftRight"
+    }
+  },
+  {
+    "Id": -629142901,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -629142901,
+      "field_2": 121,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/System/UI/UI_Ambience.UI_Ambience"
+    }
+  },
+  {
+    "Id": 1214464730,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1214464730,
+      "field_2": 122,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/System/UI/UI_Music.UI_Music"
+    }
+  },
+  {
+    "Id": 1451495070,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1451495070,
+      "field_2": 123,
+      "field_3": "/Game/Aki/WwiseAudio/Game_Parameters/UI/UI/UI_Voice.UI_Voice"
+    }
+  },
+  {
+    "Id": -2047530099,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -2047530099,
+      "field_2": 124,
+      "field_3": "/Game/Aki/WwiseAudio/States/Default_Work_Unit/Character/Character_DeathRevive/Character_DeathRevive/Character_DeathRevive-Character_DeathRevive_Off.Character_DeathRevive-Character_DeathRevive_Off"
+    }
+  },
+  {
+    "Id": 2077668880,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2077668880,
+      "field_2": 125,
+      "field_3": "/Game/Aki/WwiseAudio/States/Default_Work_Unit/Character/Character_DeathRevive/Character_DeathRevive/Character_DeathRevive-Character_DeathRevive_On.Character_DeathRevive-Character_DeathRevive_On"
+    }
+  },
+  {
+    "Id": 1873398764,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1873398764,
+      "field_2": 126,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/AudioMode/AudioMode-Cinematic.AudioMode-Cinematic"
+    }
+  },
+  {
+    "Id": 2065864627,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 2065864627,
+      "field_2": 127,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/AudioMode/AudioMode-Gameplay.AudioMode-Gameplay"
+    }
+  },
+  {
+    "Id": 1156281904,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1156281904,
+      "field_2": 128,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/AudioMode/AudioMode-Menu.AudioMode-Menu"
+    }
+  },
+  {
+    "Id": 1684860487,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1684860487,
+      "field_2": 129,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/AudioMode/AudioMode-Teleport.AudioMode-Teleport"
+    }
+  },
+  {
+    "Id": 286834816,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 286834816,
+      "field_2": 130,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/System/TOD_Weather/TOD_Weather-Foggy.TOD_Weather-Foggy"
+    }
+  },
+  {
+    "Id": 426041899,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 426041899,
+      "field_2": 131,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/System/TOD_Weather/TOD_Weather-Rainy.TOD_Weather-Rainy"
+    }
+  },
+  {
+    "Id": -1412104222,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1412104222,
+      "field_2": 132,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/System/TOD_Weather/TOD_Weather-Snowy.TOD_Weather-Snowy"
+    }
+  },
+  {
+    "Id": -780694949,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -780694949,
+      "field_2": 133,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/System/TOD_Weather/TOD_Weather-Stormy.TOD_Weather-Stormy"
+    }
+  },
+  {
+    "Id": -1023141604,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1023141604,
+      "field_2": 134,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/System/TOD_Weather/TOD_Weather-Sunny.TOD_Weather-Sunny"
+    }
+  },
+  {
+    "Id": 1306098663,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1306098663,
+      "field_2": 135,
+      "field_3": "/Game/Aki/WwiseAudio/States/NAMI/System/TOD_Weather/TOD_Weather-Windy.TOD_Weather-Windy"
+    }
+  },
+  {
+    "Id": 1277013353,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1277013353,
+      "field_2": 136,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-Concrete.Step-Concrete"
+    }
+  },
+  {
+    "Id": -941602586,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -941602586,
+      "field_2": 137,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-Default.Step-Default"
+    }
+  },
+  {
+    "Id": 1444534723,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1444534723,
+      "field_2": 138,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-GrassShort.Step-GrassShort"
+    }
+  },
+  {
+    "Id": 1009554660,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1009554660,
+      "field_2": 139,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-GravelFine.Step-GravelFine"
+    }
+  },
+  {
+    "Id": -1056673358,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1056673358,
+      "field_2": 140,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-MetalHard.Step-MetalHard"
+    }
+  },
+  {
+    "Id": 661609669,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 661609669,
+      "field_2": 141,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-MetalMesh.Step-MetalMesh"
+    }
+  },
+  {
+    "Id": 1860353920,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1860353920,
+      "field_2": 142,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-MetalThin.Step-MetalThin"
+    }
+  },
+  {
+    "Id": -1492611955,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -1492611955,
+      "field_2": 143,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-SandDry.Step-SandDry"
+    }
+  },
+  {
+    "Id": 225557228,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 225557228,
+      "field_2": 144,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-SnowShallow.Step-SnowShallow"
+    }
+  },
+  {
+    "Id": 360904815,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 360904815,
+      "field_2": 145,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-Stone.Step-Stone"
+    }
+  },
+  {
+    "Id": -598498446,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": -598498446,
+      "field_2": 146,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-WaterDeep.Step-WaterDeep"
+    }
+  },
+  {
+    "Id": 1042175445,
+    "SpecId": 0,
+    "BinData": {
+      "field_0": 1042175445,
+      "field_2": 147,
+      "field_3": "/Game/Aki/WwiseAudio/Switches/Character/Role/Step/Step-WaterShallow.Step-WaterShallow"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "Id": 1001,
+    "BasicHatred": 200,
+    "AirBasicHatred": 120,
+    "OTCoefficient": 13000,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": 200,
+      "field_2": 120,
+      "field_3": 13000,
+      "field_4": 20000,
+      "field_5": 10000,
+      "field_6": 10000,
+      "field_7": 3000,
+      "field_8": 3000,
+      "field_9": 0,
+      "field_10": 0
+    }
+  },
+  {
+    "Id": 1002,
+    "BasicHatred": 100,
+    "AirBasicHatred": 120,
+    "OTCoefficient": 13000,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": 100,
+      "field_2": 120,
+      "field_3": 13000,
+      "field_4": 10000,
+      "field_5": 10000,
+      "field_6": 10000,
+      "field_7": 3000,
+      "field_8": 3000,
+      "field_9": 0,
+      "field_10": 0
+    }
+  },
+  {
+    "Id": 1003,
+    "BasicHatred": 100,
+    "AirBasicHatred": 120,
+    "OTCoefficient": 13000,
+    "BinData": {
+      "field_0": 1003,
+      "field_1": 100,
+      "field_2": 120,
+      "field_3": 13000,
+      "field_4": 10000,
+      "field_5": 10000,
+      "field_6": 10000,
+      "field_7": 3000,
+      "field_8": 3000,
+      "field_9": 0,
+      "field_10": 0
+    }
+  }
+]

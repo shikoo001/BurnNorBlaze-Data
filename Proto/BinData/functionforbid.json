@@ -1,0 +1,158 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 2,
+      "field_3": 155,
+      "field_4": 2,
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 3,
+      "field_3": 140,
+      "field_4": 12
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 4,
+      "field_3": 180,
+      "field_4": 3,
+      "field_5": 3
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": 5,
+      "field_3": 200,
+      "field_4": 4,
+      "field_5": [
+        200,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 6,
+      "field_3": 200,
+      "field_4": [],
+      "field_5": 5
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 7,
+      "field_2": 1,
+      "field_3": 110,
+      "field_4": 7,
+      "field_5": 6
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 7,
+      "field_2": 2,
+      "field_3": 100
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 8,
+      "field_3": 190,
+      "field_4": 10,
+      "field_5": []
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 9,
+      "field_3": 150,
+      "field_4": 9,
+      "field_5": 8,
+      "field_7": [
+        1,
+        2,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10,
+      "field_3": 170,
+      "field_4": 13,
+      "field_5": 13
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 11,
+      "field_3": 135,
+      "field_4": 14,
+      "field_5": 14
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 12,
+      "field_3": 160,
+      "field_4": 15,
+      "field_5": 15
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 160,
+      "field_4": 16,
+      "field_5": 16
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 2,
+      "field_2": 4,
+      "field_3": 156,
+      "field_4": 16,
+      "field_5": 16
+    }
+  }
+]

@@ -1,0 +1,1999 @@
+[
+  {
+    "Type": "CheckLevel",
+    "BinData": {
+      "field_0": "CheckLevel",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "FinishQuest",
+    "BinData": {
+      "field_0": "FinishQuest",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "KillAny",
+    "BinData": {
+      "field_0": "KillAny",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "ConsumeItem",
+    "BinData": {
+      "field_0": "ConsumeItem",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "AlwaysTrue",
+    "BinData": {
+      "field_0": "AlwaysTrue",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckCurRoleLevel",
+    "BinData": {
+      "field_0": "CheckCurRoleLevel",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckCurRoleEquipType",
+    "BinData": {
+      "field_0": "CheckCurRoleEquipType",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckCurRoleId",
+    "BinData": {
+      "field_0": "CheckCurRoleId",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "LifeDrawingUnlock",
+    "BinData": {
+      "field_0": "LifeDrawingUnlock",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "LifeCollectionUnlock",
+    "BinData": {
+      "field_0": "LifeCollectionUnlock",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckTalentTreeAddPoint",
+    "BinData": {
+      "field_0": "CheckTalentTreeAddPoint",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckSpecificTalentTreeNode",
+    "BinData": {
+      "field_0": "CheckSpecificTalentTreeNode",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckAnyRoleLevel",
+    "BinData": {
+      "field_0": "CheckAnyRoleLevel",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckCurRoleDutyType",
+    "BinData": {
+      "field_0": "CheckCurRoleDutyType",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckCurRoleEquipLv",
+    "BinData": {
+      "field_0": "CheckCurRoleEquipLv",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "DungeonFinish",
+    "BinData": {
+      "field_0": "DungeonFinish",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "RoleCount",
+    "BinData": {
+      "field_0": "RoleCount",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckLifeProfessionLevel",
+    "BinData": {
+      "field_0": "CheckLifeProfessionLevel",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckLifeOrderFinish",
+    "BinData": {
+      "field_0": "CheckLifeOrderFinish",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckLifeOrderCanSubmit",
+    "BinData": {
+      "field_0": "CheckLifeOrderCanSubmit",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "DungeonFinishProgress",
+    "BinData": {
+      "field_0": "DungeonFinishProgress",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckRoleEquipScore",
+    "BinData": {
+      "field_0": "CheckRoleEquipScore",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "AspectCollectProgress",
+    "BinData": {
+      "field_0": "AspectCollectProgress",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "RoleLevelProgress",
+    "BinData": {
+      "field_0": "RoleLevelProgress",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "LevelMonsterKillProgress",
+    "BinData": {
+      "field_0": "LevelMonsterKillProgress",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "LevelMonsterTypeKillProgress",
+    "BinData": {
+      "field_0": "LevelMonsterTypeKillProgress",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckOpenServerDay",
+    "BinData": {
+      "field_0": "CheckOpenServerDay",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckServerLevel",
+    "BinData": {
+      "field_0": "CheckServerLevel",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "EquipAnySkill",
+    "BinData": {
+      "field_0": "EquipAnySkill",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "SkillUpgradeTimesProgress",
+    "BinData": {
+      "field_0": "SkillUpgradeTimesProgress",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "EquipAnyEmberSkill",
+    "BinData": {
+      "field_0": "EquipAnyEmberSkill",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "EquipAnyItemShortcutKey",
+    "BinData": {
+      "field_0": "EquipAnyItemShortcutKey",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckWearEquipment",
+    "BinData": {
+      "field_0": "CheckWearEquipment",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckViewShowing",
+    "BinData": {
+      "field_0": "CheckViewShowing",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckTabViewShowing",
+    "BinData": {
+      "field_0": "CheckTabViewShowing",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "GuideFocusDragToTarget",
+    "BinData": {
+      "field_0": "GuideFocusDragToTarget",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckTowerClimbAllStar",
+    "BinData": {
+      "field_0": "CheckTowerClimbAllStar",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckTowerClimbTotalTime",
+    "BinData": {
+      "field_0": "CheckTowerClimbTotalTime",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckTowerClimbRoleMaxStars",
+    "BinData": {
+      "field_0": "CheckTowerClimbRoleMaxStars",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckWorldLevel",
+    "BinData": {
+      "field_0": "CheckWorldLevel",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckViewChildActive",
+    "BinData": {
+      "field_0": "CheckViewChildActive",
+      "field_1": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        8,
+        52
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckViewChildUnActive",
+    "BinData": {
+      "field_0": "CheckViewChildUnActive",
+      "field_1": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        8,
+        52
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "FashionUnlock",
+    "BinData": {
+      "field_0": "FashionUnlock",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "RoleUnlock",
+    "BinData": {
+      "field_0": "RoleUnlock",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "DungeonHistoryFinish",
+    "BinData": {
+      "field_0": "DungeonHistoryFinish",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "HistoricalEquipEmberSkillCount",
+    "BinData": {
+      "field_0": "HistoricalEquipEmberSkillCount",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckAreaReputationExp",
+    "BinData": {
+      "field_0": "CheckAreaReputationExp",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckAreaReputationLevel",
+    "BinData": {
+      "field_0": "CheckAreaReputationLevel",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "FinishQuestTimes",
+    "BinData": {
+      "field_0": "FinishQuestTimes",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "ClickLikeTimes",
+    "BinData": {
+      "field_0": "ClickLikeTimes",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "RescueTimes",
+    "BinData": {
+      "field_0": "RescueTimes",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "ForgeTimes",
+    "BinData": {
+      "field_0": "ForgeTimes",
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckQuestNodeState",
+    "BinData": {
+      "field_0": "CheckQuestNodeState",
+      "field_1": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_8": [
+        4
+      ],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckEquippedAspectCount",
+    "BinData": {
+      "field_0": "CheckEquippedAspectCount",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "TalentPointsInvested",
+    "BinData": {
+      "field_0": "TalentPointsInvested",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "EmberSkillRarityCollect",
+    "BinData": {
+      "field_0": "EmberSkillRarityCollect",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "DungeonFinishWithPlayerCountProgress",
+    "BinData": {
+      "field_0": "DungeonFinishWithPlayerCountProgress",
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": "0",
+      "field_6": [
+        4
+      ],
+      "field_7": "2",
+      "field_8": [
+        4
+      ],
+      "field_9": "0",
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "ExploreRate",
+    "BinData": {
+      "field_0": "ExploreRate",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckItemNum",
+    "BinData": {
+      "field_0": "CheckItemNum",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckDungeonEntryPlayerCount",
+    "BinData": {
+      "field_0": "CheckDungeonEntryPlayerCount",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": "Ge",
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckPlayerCombatState",
+    "BinData": {
+      "field_0": "CheckPlayerCombatState",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": "FALSE",
+      "field_6": [
+        4
+      ],
+      "field_7": "Current",
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckDungeonDifficultyType",
+    "BinData": {
+      "field_0": "CheckDungeonDifficultyType",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": "1",
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckTankHeldTargetDuration",
+    "BinData": {
+      "field_0": "CheckTankHeldTargetDuration",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckBossTargetDutyType",
+    "BinData": {
+      "field_0": "CheckBossTargetDutyType",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": "Eq",
+      "field_8": [
+        4
+      ],
+      "field_9": [],
+      "field_10": [
+        4
+      ],
+      "field_11": "0",
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckBossOverDriveState",
+    "BinData": {
+      "field_0": "CheckBossOverDriveState",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": "FALSE",
+      "field_6": [
+        4
+      ],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "OnBossBattleEnd",
+    "BinData": {
+      "field_0": "OnBossBattleEnd",
+      "field_1": 1,
+      "field_3": [
+        0
+      ],
+      "field_4": [
+        12
+      ],
+      "field_5": [],
+      "field_6": [
+        4
+      ],
+      "field_7": "BossDead,TeamWipe,BossLeaveBattle",
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "OnLocalPlayerUsePursueSkill",
+    "BinData": {
+      "field_0": "OnLocalPlayerUsePursueSkill",
+      "field_1": 1,
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "CheckSceneTransitionFinished",
+    "BinData": {
+      "field_0": "CheckSceneTransitionFinished",
+      "field_2": 1,
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  },
+  {
+    "Type": "GuideFocusRightClick",
+    "BinData": {
+      "field_0": "GuideFocusRightClick",
+      "field_1": 1,
+      "field_2": [],
+      "field_3": [
+        0
+      ],
+      "field_5": [],
+      "field_7": [],
+      "field_9": [],
+      "field_11": [],
+      "field_13": [],
+      "field_15": [],
+      "field_17": [],
+      "field_19": [],
+      "field_21": [],
+      "field_23": [],
+      "field_25": [],
+      "field_27": [],
+      "field_29": [],
+      "field_31": [],
+      "field_33": [],
+      "field_35": []
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_3": "Life_UI3",
+      "field_4": "/Game/Aki/UI/UIResources/UiLife/Atlas/SP_LifeOrderIcon.SP_LifeOrderIcon",
+      "field_5": "LifeOrderTab"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1,
+      "field_2": [],
+      "field_3": "Life_UI4",
+      "field_4": "/Game/Aki/UI/UIResources/UILife/Atlas/SP_LifeForgingIcon.SP_LifeForgingIcon",
+      "field_5": "LifeBlackSmithTab"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": "Life_UI7",
+      "field_4": "/Game/Aki/UI/UIResources/UiLife/Atlas/SP_LifeSynthesisIcon.SP_LifeSynthesisIcon",
+      "field_5": "LifeSynthesizeTab"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "LifeCollectTab",
+      "field_1": 3,
+      "field_2": [],
+      "field_3": "Life_UI8",
+      "field_4": "/Game/Aki/UI/UIResources/UILife/Atlas/SP_LifePickIcon.SP_LifePickIcon",
+      "field_5": "LifeCollectTab"
+    }
+  }
+]

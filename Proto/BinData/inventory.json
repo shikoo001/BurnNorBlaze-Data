@@ -1,0 +1,44 @@
+[
+  {
+    "Type": 1,
+    "BinData": {
+      "field_0": 1
+    }
+  },
+  {
+    "Type": 2,
+    "BinData": {
+      "field_0": 2
+    }
+  },
+  {
+    "Type": 3,
+    "BinData": {
+      "field_0": 3
+    }
+  },
+  {
+    "Type": 4,
+    "BinData": {
+      "field_0": 4
+    }
+  },
+  {
+    "Type": 5,
+    "BinData": {
+      "field_0": 5
+    }
+  },
+  {
+    "Type": 6,
+    "BinData": {
+      "field_0": 6
+    }
+  },
+  {
+    "Type": 7,
+    "BinData": {
+      "field_0": 7
+    }
+  }
+]

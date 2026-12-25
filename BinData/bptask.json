@@ -1,0 +1,1563 @@
+[
+  {
+    "TaskId": 3,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_03",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1060,
+      "field_6": "QuestType_0_canhuo_0",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Skill_Selected"
+    }
+  },
+  {
+    "TaskId": 4,
+    "BPType": 1,
+    "BinData": {
+      "field_0": "Skill_Selected",
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_04",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1061,
+      "field_6": "QuestType_0_canhuo_0",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Skill_Selected"
+    }
+  },
+  {
+    "TaskId": 17,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_17",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1011,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 18,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_18",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1012,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 19,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_19",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1013,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 20,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_20",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1014,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 28,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        32,
+        52,
+        -16,
+        15,
+        16,
+        0,
+        1048584,
+        262152,
+        8,
+        150,
+        30,
+        0
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_28",
+      "field_3": 2,
+      "field_4": 1,
+      "field_5": 1069,
+      "field_6": "QuestType_0_MainTypeName",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 29,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_29",
+      "field_3": 2,
+      "field_4": 1,
+      "field_5": 1070,
+      "field_6": "QuestType_0_MainTypeName",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 30,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_30",
+      "field_3": 2,
+      "field_4": 1,
+      "field_5": 1071,
+      "field_6": "QuestType_0_MainTypeName",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 31,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_31",
+      "field_3": 2,
+      "field_4": 1,
+      "field_5": 1072,
+      "field_6": "QuestType_0_MainTypeName",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 36,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_36",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1018,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 37,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_37",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1019,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 38,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_38",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1020,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 39,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_39",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1021,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 40,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        16,
+        0,
+        1048584,
+        262152,
+        8,
+        75,
+        30,
+        0,
+        21,
+        1936029009,
+        1886999668,
+        1597005669,
+        1735287159,
+        811559276,
+        49
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_40",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1022,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 41,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_41",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1023,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 42,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_42",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1024,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 43,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_43",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1025,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 44,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        16,
+        0,
+        -16,
+        150,
+        30,
+        0,
+        1048584,
+        262152,
+        8,
+        1,
+        10000017,
+        0,
+        21,
+        1936029009,
+        1886999668
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_44",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1026,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 46,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_46",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1028,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 47,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_47",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1029,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 48,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        0,
+        -16,
+        150,
+        30,
+        0,
+        1048584,
+        262152,
+        8,
+        1,
+        10000017,
+        0,
+        22,
+        1936029009,
+        1886999668,
+        1597005669,
+        1970037108
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_48",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1030,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 49,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_49",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1031,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 50,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_50",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1032,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 51,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_51",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1033,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 52,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_52",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1034,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 53,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_53",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1035,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 54,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_54",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1036,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 56,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_56",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1038,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 57,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_57",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1039,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 58,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_58",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1040,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 59,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_59",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1041,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 60,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_60",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1042,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 61,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_61",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1043,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 62,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 62,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_62",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1044,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 63,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 63,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_63",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1045,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 64,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        150,
+        30,
+        0,
+        1310728,
+        262152,
+        8,
+        1,
+        10000017
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_64",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1046,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 66,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_66",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1048,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 67,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_67",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1049,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 68,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_68",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1050,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 69,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_69",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1051,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 70,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_70",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1052,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 71,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 71,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_71",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1053,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 72,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_72",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1054,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 73,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_73",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1055,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 74,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_74",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1056,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 79,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 79,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_79",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1080,
+      "field_6": "QuestType_0_fuben_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 80,
+    "BPType": 1,
+    "BinData": {
+      "field_0": "QuestType_0_fuben_01",
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_80",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1081,
+      "field_6": "QuestType_0_fuben_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 81,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 81,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_81",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1082,
+      "field_6": "QuestType_0_fuben_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 82,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 82,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_82",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1083,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 83,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 83,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_83",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1084,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 84,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        1,
+        10000017,
+        0,
+        22,
+        1936029009,
+        1886999668,
+        1597005669,
+        1970037108
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_84",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1085,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 85,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 85,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_85",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1086,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 86,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 86,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_86",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1087,
+      "field_6": "QuestType_0_MainQ_02",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 87,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 87,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_87",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1088,
+      "field_6": "QuestType_0_MainQ_02",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 88,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        81,
+        117,
+        101,
+        115,
+        116,
+        84,
+        121,
+        112,
+        101,
+        95,
+        48,
+        95,
+        77
+      ],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_88",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1089,
+      "field_6": "QuestType_0_MainQ_02",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 89,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_89",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1090,
+      "field_6": "QuestType_0_MainQ_02",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 90,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_90",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1091,
+      "field_6": "QuestType_0_MainQ_02",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 95,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 95,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_95",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1096,
+      "field_6": "QuestType_0_Explore_01",
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 96,
+    "BPType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_96",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1097,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 97,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 97,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_97",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1098,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 98,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 98,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_98",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1099,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 99,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 99,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_99",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1100,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 100,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 100,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_100",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1101,
+      "field_6": "QuestType_0_DressUp_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 101,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 101,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_101",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1102,
+      "field_6": "QuestType_0_DressUp_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 102,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 102,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_102",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1103,
+      "field_6": "QuestType_0_DressUp_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 103,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 103,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_103",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1104,
+      "field_6": "QuestType_0_DressUp_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Quest_NowQuest"
+    }
+  },
+  {
+    "TaskId": 110,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 110,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_110",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1111,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        40,
+        52,
+        64,
+        76,
+        88,
+        100,
+        112,
+        124,
+        144,
+        164
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 111,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 111,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_111",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1112,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        40,
+        52,
+        64,
+        76,
+        88,
+        100,
+        112,
+        124,
+        136,
+        156
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 112,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 112,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_112",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1113,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        40,
+        52,
+        64,
+        76,
+        88,
+        100,
+        112,
+        124,
+        136,
+        156
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 113,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 113,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_113",
+      "field_3": 1,
+      "field_4": 2,
+      "field_5": 1114,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        40,
+        52,
+        64,
+        76,
+        88,
+        100,
+        112,
+        124,
+        136,
+        156
+      ],
+      "field_8": "RoleSwitchView"
+    }
+  },
+  {
+    "TaskId": 114,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 114,
+      "field_1": 1,
+      "field_2": "ConditionDescription_1111",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1342,
+      "field_6": "QuestType_0_Explore_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "LevelMapView"
+    }
+  },
+  {
+    "TaskId": 115,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 115,
+      "field_1": 1,
+      "field_2": "ConditionDescription_1112",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1343,
+      "field_6": "QuestType_0_Explore_01",
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "LevelMapView"
+    }
+  },
+  {
+    "TaskId": 116,
+    "BPType": 1,
+    "BinData": {
+      "field_0": "SeasonBattlePass_TempQuestDescript_116",
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_116",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1348,
+      "field_6": "QuestType_0_wangli_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Recruit"
+    }
+  },
+  {
+    "TaskId": 117,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 117,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_117",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1349,
+      "field_6": "QuestType_0_weiweiliya_01",
+      "field_7": [
+        12,
+        32,
+        52
+      ],
+      "field_8": "Recruit"
+    }
+  },
+  {
+    "TaskId": 118,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 118,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_118",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1350,
+      "field_6": "QuestType_0_wuming_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Recruit"
+    }
+  },
+  {
+    "TaskId": 119,
+    "BPType": 1,
+    "BinData": {
+      "field_0": 119,
+      "field_1": 1,
+      "field_2": "SeasonBattlePass_TempQuestDescript_119",
+      "field_3": 1,
+      "field_4": 1,
+      "field_5": 1351,
+      "field_6": "QuestType_0_taluosi_01",
+      "field_7": [
+        12,
+        24,
+        44
+      ],
+      "field_8": "Recruit"
+    }
+  }
+]

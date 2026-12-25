@@ -1,0 +1,146 @@
+[
+  {
+    "TagId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Skill_Tag_1",
+      "field_2": "SkillA"
+    }
+  },
+  {
+    "TagId": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Skill_Tag_2",
+      "field_2": "SkillA"
+    }
+  },
+  {
+    "TagId": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Skill_Tag_3",
+      "field_2": "SkillA"
+    }
+  },
+  {
+    "TagId": 4,
+    "BinData": {
+      "field_0": "SkillB",
+      "field_1": "Skill_Tag_4",
+      "field_2": "SkillB"
+    }
+  },
+  {
+    "TagId": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "Skill_Tag_5",
+      "field_2": "SkillB"
+    }
+  },
+  {
+    "TagId": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "Skill_Tag_6",
+      "field_2": "SkillB"
+    }
+  },
+  {
+    "TagId": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "Skill_Tag_7",
+      "field_2": "SkillB"
+    }
+  },
+  {
+    "TagId": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "Skill_Tag_8",
+      "field_2": "SkillD"
+    }
+  },
+  {
+    "TagId": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "Skill_Tag_9",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "Skill_Tag_10",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "Skill_Tag_11",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "Skill_Tag_12",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "Skill_Tag_13",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "Skill_Tag_14",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "Skill_Tag_15",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 16,
+    "BinData": {
+      "field_0": "Skill_Tag_16",
+      "field_1": "Skill_Tag_16",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "Skill_Tag_17",
+      "field_2": "SkillC"
+    }
+  },
+  {
+    "TagId": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": "Skill_Tag_18",
+      "field_2": "SkillC"
+    }
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "CharacterId": 1012,
+    "BinData": {
+      "field_0": 1012,
+      "field_1": [
+        12
+      ],
+      "field_2": 9,
+      "field_3": 60012001,
+      "field_4": "RoleSlogan_1012"
+    }
+  },
+  {
+    "CharacterId": 1013,
+    "BinData": {
+      "field_0": 1013,
+      "field_1": [
+        40,
+        84,
+        128,
+        172,
+        216,
+        260,
+        304,
+        348,
+        392,
+        444
+      ],
+      "field_2": "RoleSlogan_1013",
+      "field_3": 60013000,
+      "field_4": "RoleSlogan_1013"
+    }
+  },
+  {
+    "CharacterId": 1014,
+    "BinData": {
+      "field_0": 1014,
+      "field_1": [
+        12
+      ],
+      "field_2": 6,
+      "field_3": 60014001,
+      "field_4": "RoleSlogan_1014"
+    }
+  },
+  {
+    "CharacterId": 1015,
+    "BinData": {
+      "field_0": 1015,
+      "field_1": [
+        12
+      ],
+      "field_2": 8,
+      "field_3": 60015001,
+      "field_4": "RoleSlogan_1015"
+    }
+  },
+  {
+    "CharacterId": 1016,
+    "BinData": {
+      "field_0": 1016,
+      "field_1": [
+        12
+      ],
+      "field_2": 8,
+      "field_3": 60016001,
+      "field_4": "RoleSlogan_1016"
+    }
+  }
+]

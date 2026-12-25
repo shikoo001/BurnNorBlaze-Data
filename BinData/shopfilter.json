@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": [
+        0,
+        2,
+        3,
+        5,
+        8
+      ],
+      "field_2": [
+        "Shop_Filter1_Name_0",
+        "Shop_Filter1_Name_2",
+        "Shop_Filter1_Name_3",
+        "Shop_Filter1_Name_5",
+        "Shop_Filter1_Name_8"
+      ],
+      "field_3": "IsItemType",
+      "field_4": []
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "field_2": [
+        "Shop_Filter2_Name_0",
+        "Shop_Filter2_Name_1",
+        "Shop_Filter2_Name_2",
+        "Shop_Filter2_Name_3",
+        "Shop_Filter2_Name_4",
+        "Shop_Filter2_Name_5"
+      ],
+      "field_3": "IsQuality",
+      "field_4": []
+    }
+  }
+]

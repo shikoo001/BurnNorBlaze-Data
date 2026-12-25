@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon001.SP_MarkIcon001",
+      "field_2": "Map_Custom_1",
+      "field_3": 300,
+      "field_4": 99900003
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon002.SP_MarkIcon002",
+      "field_2": "Map_Custom_1",
+      "field_3": 300,
+      "field_4": 99900003
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon003.SP_MarkIcon003",
+      "field_2": "Map_Custom_1",
+      "field_3": 300,
+      "field_4": 99900003
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "Map_Custom_1",
+      "field_1": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon004.SP_MarkIcon004",
+      "field_2": "Map_Custom_1",
+      "field_3": 300,
+      "field_4": 99900003
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon005.SP_MarkIcon005",
+      "field_2": "Map_Custom_1",
+      "field_3": 300,
+      "field_4": 99900003
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "/Game/Aki/UI/UIResources/UiMap/Atlas/Mark/SP_MarkIcon006.SP_MarkIcon006",
+      "field_2": "Map_Custom_1",
+      "field_3": 300,
+      "field_4": 99900003
+    }
+  }
+]

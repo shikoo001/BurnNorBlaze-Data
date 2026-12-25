@@ -1,0 +1,310 @@
+[
+  {
+    "Id": "DownloadStateNone",
+    "Content": "None"
+  },
+  {
+    "Id": "DownloadStateHttpError",
+    "Content": "HTTP Connection Error"
+  },
+  {
+    "Id": "DownloadStateFileRenameError",
+    "Content": "Cannot Rename File"
+  },
+  {
+    "Id": "DownloadStateValidateError",
+    "Content": "File Validation Error"
+  },
+  {
+    "Id": "DownloadStateOpenToWriteError",
+    "Content": "Cannot Write File"
+  },
+  {
+    "Id": "DownloadStateNotEnoughSpace",
+    "Content": "Insufficient Storage"
+  },
+  {
+    "Id": "DownloadStateDownloadCanceled",
+    "Content": "Download Canceled"
+  },
+  {
+    "Id": "DownloadStateSuccess",
+    "Content": "Download Successful"
+  },
+  {
+    "Id": "HotFixTipsTitle",
+    "Content": "Update Notice"
+  },
+  {
+    "Id": "HotFixQuit",
+    "Content": "Exit"
+  },
+  {
+    "Id": "HotFixRetry",
+    "Content": "Retry"
+  },
+  {
+    "Id": "HotFixContinue",
+    "Content": "Continue"
+  },
+  {
+    "Id": "HotFixCancel",
+    "Content": "Cancel"
+  },
+  {
+    "Id": "PatchDownload",
+    "Content": "Downloading: {0}/{1}"
+  },
+  {
+    "Id": "PatchDownID",
+    "Content": "Update Package Size: {0}"
+  },
+  {
+    "Id": "PatchDownSpeed",
+    "Content": "Download Speed: {0}"
+  },
+  {
+    "Id": "PatchClearTitle",
+    "Content": "Game Resource Repair"
+  },
+  {
+    "Id": "PatchClear",
+    "Content": "Do you want to clear the current game resources and re-download all required files?"
+  },
+  {
+    "Id": "PatchClearButton",
+    "Content": "Game Resource Repair"
+  },
+  {
+    "Id": "ConfirmText",
+    "Content": "Confirm"
+  },
+  {
+    "Id": "MobileDriverOutOfVersion",
+    "Content": "The graphics driver on this device is out of date."
+  },
+  {
+    "Id": "GetRemoteConfigFailed",
+    "Content": "Failed to retrieve remote config."
+  },
+  {
+    "Id": "GetRemoteVersionFailed",
+    "Content": "Failed to retrieve remote config version."
+  },
+  {
+    "Id": "StartHotFix",
+    "Content": "Start updating…"
+  },
+  {
+    "Id": "GetRemoteVersion",
+    "Content": "Retrieving remote config version…"
+  },
+  {
+    "Id": "UpdateRecordFailed",
+    "Content": "Failed to update local resource database."
+  },
+  {
+    "Id": "ConfigValueError",
+    "Content": "Config data error."
+  },
+  {
+    "Id": "CDNNotRefreshed",
+    "Content": "CDN data is out of date."
+  },
+  {
+    "Id": "NewVersionDetailDesc",
+    "Content": "Download onto External Drives"
+  },
+  {
+    "Id": "NewVersionDetailDownloadGetReward",
+    "Content": "A new version detected, and the game will close soon. Select \"Download onto External Drives\" to earn the rewards!"
+  },
+  {
+    "Id": "DownloadIndexFileFailed",
+    "Content": "Failed to download index file."
+  },
+  {
+    "Id": "ResolveIndexFile",
+    "Content": "Resolving index file…"
+  },
+  {
+    "Id": "ResolveIndexFileFailed",
+    "Content": "An error occurred while resolving index file…"
+  },
+  {
+    "Id": "MountPak",
+    "Content": "New PAK files will be mounted."
+  },
+  {
+    "Id": "CheckIntegrity",
+    "Content": "Checking file integrity… ({0})"
+  },
+  {
+    "Id": "CheckAppUpdate",
+    "Content": "Checking for game version updates…"
+  },
+  {
+    "Id": "CheckResourceVersion",
+    "Content": "Checking for resource updates…"
+  },
+  {
+    "Id": "HotFixRestartToCompleteHotFix",
+    "Content": "Update completed. Please restart the game."
+  },
+  {
+    "Id": "UserProtocolTitle",
+    "Content": "User Agreement & Privacy Policy"
+  },
+  {
+    "Id": "UserProtocolContent",
+    "Content": "To protect your personal rights and interests, please take a few minutes to review and accept these terms before using the game. \n\nTerms of the Game"
+  },
+  {
+    "Id": "GetRemoteVersionConfigFailed",
+    "Content": "Failed to retrieve remote version config"
+  },
+  {
+    "Id": "CheckResourceFiles",
+    "Content": "Checking for resource files"
+  },
+  {
+    "Id": "ValidateResourceFailed",
+    "Content": "Resource verification failed"
+  },
+  {
+    "Id": "DoesSavedDirHaveEnoughSpace",
+    "Content": "Insufficient Storage"
+  },
+  {
+    "Id": "DownloadResourcePatchFailed",
+    "Content": "Patch download failed"
+  },
+  {
+    "Id": "GetResourceInfoFailed",
+    "Content": "Couldn't retrieve update info"
+  },
+  {
+    "Id": "DownloadContinue",
+    "Content": "Resume Download"
+  },
+  {
+    "Id": "Notice_Btn_Text",
+    "Content": "I have read and agree"
+  },
+  {
+    "Id": "EnterGameFailed",
+    "Content": "Couldn't start the game"
+  },
+  {
+    "Id": "AgreeAndContinue",
+    "Content": "Agree"
+  },
+  {
+    "Id": "QuitGameDialogTitle",
+    "Content": "Quit"
+  },
+  {
+    "Id": "QuitGameDialogContent",
+    "Content": "Are you sure you want to quit the game?"
+  },
+  {
+    "Id": "DialogBtnYes",
+    "Content": "Confirm"
+  },
+  {
+    "Id": "AgeTipsContent",
+    "Content": "1. This is a multiplayer action game suitable for users aged 16 and above. Minors should play under guardian supervision.\n2. The game offers rich and varied storylines, high-quality visuals, premium voice acting, as well as open-world exploration and multiplayer co-op gameplay.\n3. In accordance with relevant national regulations, the game features a real-name authentication system. Users who fail authentication cannot enter the game. Users authenticated as minors cannot enter the game except between 20:00 and 21:00 on Fridays, Saturdays, Sundays and statutory holidays. Minors are also subject to the following limits: users under 8 years of age cannot make any purchases; users aged 8 and above but under 16 may spend no more than RMB 50 per transaction and no more than RMB 200 per month; users aged 16 and above but under 18 may spend no more than RMB 100 per transaction and no more than RMB 400 per month.\n4. The game is set in a fictional story background and worldview, and has no connection to real history or the real world."
+  },
+  {
+    "Id": "AgeTipsTitle",
+    "Content": "Age-Appropriateness Notice"
+  },
+  {
+    "Id": "DialogNeedUpdateApp",
+    "Content": "A new version is required. The game will close so you can update it."
+  },
+  {
+    "Id": "DialogNeedRestartLauncher",
+    "Content": "The launcher has been updated. The game will now restart."
+  },
+  {
+    "Id": "DialogNeedRestartResource",
+    "Content": "The update is ready. The game will now restart to apply it."
+  },
+  {
+    "Id": "ClearPatchConfirmTitle",
+    "Content": "Clear Downloaded Data"
+  },
+  {
+    "Id": "ClearPatchConfirmContent",
+    "Content": "This will delete all downloaded update files. You'll need to sign in and download the update again.\nContinue?"
+  },
+  {
+    "Id": "ClearPatchConfirmYes",
+    "Content": "Clear"
+  },
+  {
+    "Id": "RemoteConfigOutOfDate",
+    "Content": "Stale Remote Entry Config"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDate",
+    "Content": "Outdated Remote Config File"
+  },
+  {
+    "Id": "RemoteConfigUrlOutOfDateContent",
+    "Content": "A remote stale entry config was detected and rolled back. The latest config from the CDN has been applied and the game will restart.\nLocal: {0}\n\nStale node:\n{1}"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDateContent",
+    "Content": "A remote stale config file was detected and rolled back. The latest file has been applied and the update will continue.\nLatest: {0}\n\nStale config:\n{1}"
+  },
+  {
+    "Id": "PrePlacedSequenceActorTitle",
+    "Content": "Invalid Level Sequence Actor"
+  },
+  {
+    "Id": "PrePlacedSequenceActorContent",
+    "Content": "A pre-placed Level Sequence Actor was found in sublevel {0} and has been removed automatically.\nTrigger sequences via PlaySequenceAsync; do not place Level Sequence Actors in the map.\n\nOffending Actor: {1}"
+  },
+  {
+    "Id": "CompilingShader",
+    "Content": "Compiling Shaders: {0}"
+  },
+  {
+    "Id": "SplashHealthTip",
+    "Content": "Say no to unhealthy games and piracy. Protect yourself and beware of fraud. Moderate gaming benefits the mind, while addiction harms the body. Manage your time and enjoy a healthy life.\nApproval No.: ISBN  Publisher:  Copyright Holder: Guangzhou Kuro Technology Co., Ltd."
+  },
+  {
+    "Id": "SplashWarningTitle",
+    "Content": "Warning: Please Read Before Playing"
+  },
+  {
+    "Id": "SplashWarningContent",
+    "Content": "Exposure to certain light patterns or flashing lights may trigger photosensitive epilepsy symptoms in a very small number of people, including those with epilepsy and even some who have never had a seizure, such as dizziness, discoloration of the face, twitching of the eyes or face, frothing at the mouth, confusion or loss of consciousness, and convulsions. If you, your family members, or anyone in your household has ever experienced similar symptoms, please consult a doctor before playing. If you experience any of these symptoms while playing, stop playing immediately and seek medical attention as soon as possible, and consult a doctor before continuing to play."
+  },
+  {
+    "Id": "ShaderResourceLoading",
+    "Content": "Loading shader resources: {0}"
+  },
+  {
+    "Id": "ServerMaintenance",
+    "Content": "Server under maintenance"
+  },
+  {
+    "Id": "ConnectServerFailed",
+    "Content": "Failed to connect to the server. Please check your network or try again later."
+  },
+  {
+    "Id": "WatermarkDeclaration",
+    "Content": "Closed beta build; does not represent the final game quality."
+  },
+  {
+    "Id": "DownloadStateFailed",
+    "Content": "Download Failed"
+  },
+  {
+    "Id": "DownloadStateHttpError404",
+    "Content": "HTTP Error Address Not Found"
+  }
+]

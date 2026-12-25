@@ -1,0 +1,324 @@
+[
+  {
+    "Id": 1,
+    "TowerId": 1001,
+    "DungeonId": 20005411,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1001,
+      "field_2": 20005411,
+      "field_3": "System_TowerClimbing_Level_Title_20005411",
+      "field_4": "System_TowerClimbing_Level_Desc_20005411",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 2,
+    "TowerId": 1001,
+    "DungeonId": 20005412,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1001,
+      "field_2": 20005412,
+      "field_3": "System_TowerClimbing_Level_Title_20005412",
+      "field_4": "System_TowerClimbing_Level_Desc_20005412",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 3,
+    "TowerId": 1001,
+    "DungeonId": 20005413,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1001,
+      "field_2": 20005413,
+      "field_3": "System_TowerClimbing_Level_Title_20005413",
+      "field_4": "System_TowerClimbing_Level_Desc_20005413",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 4,
+    "TowerId": 1001,
+    "DungeonId": 20005414,
+    "BinData": {
+      "field_0": "0",
+      "field_1": 1001,
+      "field_2": 20005414,
+      "field_3": "System_TowerClimbing_Level_Title_20005414",
+      "field_4": "System_TowerClimbing_Level_Desc_20005414",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 5,
+    "TowerId": 1001,
+    "DungeonId": 20005415,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1001,
+      "field_2": 20005415,
+      "field_3": "System_TowerClimbing_Level_Title_20005415",
+      "field_4": "System_TowerClimbing_Level_Desc_20005415",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 6,
+    "TowerId": 1001,
+    "DungeonId": 20005416,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1001,
+      "field_2": 20005416,
+      "field_3": "System_TowerClimbing_Level_Title_20005416",
+      "field_4": "System_TowerClimbing_Level_Desc_20005416",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 7,
+    "TowerId": 1001,
+    "DungeonId": 20005417,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1001,
+      "field_2": 20005417,
+      "field_3": "System_TowerClimbing_Level_Title_20005417",
+      "field_4": "System_TowerClimbing_Level_Desc_20005417",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 8,
+    "TowerId": 1002,
+    "DungeonId": 20005421,
+    "BinData": {
+      "field_0": [
+        40,
+        0,
+        0,
+        0,
+        83,
+        121,
+        115,
+        116,
+        101,
+        109,
+        95,
+        84,
+        111,
+        119,
+        101,
+        114,
+        67,
+        108,
+        105,
+        109,
+        98,
+        105,
+        110,
+        103,
+        95,
+        76,
+        101,
+        118,
+        101,
+        108,
+        95,
+        68,
+        101,
+        115,
+        99,
+        95,
+        50,
+        48,
+        48,
+        48,
+        53,
+        52,
+        50,
+        49,
+        0,
+        0,
+        0,
+        0
+      ],
+      "field_1": 1002,
+      "field_2": 20005421,
+      "field_3": "System_TowerClimbing_Level_Title_20005421",
+      "field_4": "System_TowerClimbing_Level_Desc_20005421",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 9,
+    "TowerId": 1002,
+    "DungeonId": 20005422,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 1002,
+      "field_2": 20005422,
+      "field_3": "System_TowerClimbing_Level_Title_20005422",
+      "field_4": "System_TowerClimbing_Level_Desc_20005422",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 10,
+    "TowerId": 1002,
+    "DungeonId": 20005423,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 1002,
+      "field_2": 20005423,
+      "field_3": "System_TowerClimbing_Level_Title_20005423",
+      "field_4": "System_TowerClimbing_Level_Desc_20005423",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 11,
+    "TowerId": 1002,
+    "DungeonId": 20005424,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 1002,
+      "field_2": 20005424,
+      "field_3": "System_TowerClimbing_Level_Title_20005424",
+      "field_4": "System_TowerClimbing_Level_Desc_20005424",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 12,
+    "TowerId": 1002,
+    "DungeonId": 20005425,
+    "BinData": {
+      "field_0": "System_TowerClimbing_Level_Desc_20005425",
+      "field_1": 1002,
+      "field_2": 20005425,
+      "field_3": "System_TowerClimbing_Level_Title_20005425",
+      "field_4": "System_TowerClimbing_Level_Desc_20005425",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 13,
+    "TowerId": 1002,
+    "DungeonId": 20005426,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 1002,
+      "field_2": 20005426,
+      "field_3": "System_TowerClimbing_Level_Title_20005426",
+      "field_4": "System_TowerClimbing_Level_Desc_20005426",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 14,
+    "TowerId": 1002,
+    "DungeonId": 20005427,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 1002,
+      "field_2": 20005427,
+      "field_3": "System_TowerClimbing_Level_Title_20005427",
+      "field_4": "System_TowerClimbing_Level_Desc_20005427",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 15,
+    "TowerId": 1003,
+    "DungeonId": 20005431,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 1003,
+      "field_2": 20005431,
+      "field_3": "System_TowerClimbing_Level_Title_20005431",
+      "field_4": "System_TowerClimbing_Level_Desc_20005431",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 16,
+    "TowerId": 1003,
+    "DungeonId": 20005432,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 1003,
+      "field_2": 20005432,
+      "field_3": "System_TowerClimbing_Level_Title_20005432",
+      "field_4": "System_TowerClimbing_Level_Desc_20005432",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 17,
+    "TowerId": 1003,
+    "DungeonId": 20005433,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 1003,
+      "field_2": 20005433,
+      "field_3": "System_TowerClimbing_Level_Title_20005433",
+      "field_4": "System_TowerClimbing_Level_Desc_20005433",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 18,
+    "TowerId": 1003,
+    "DungeonId": 20005434,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 1003,
+      "field_2": 20005434,
+      "field_3": "System_TowerClimbing_Level_Title_20005434",
+      "field_4": "System_TowerClimbing_Level_Desc_20005434",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 19,
+    "TowerId": 1003,
+    "DungeonId": 20005435,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 1003,
+      "field_2": 20005435,
+      "field_3": "System_TowerClimbing_Level_Title_20005435",
+      "field_4": "System_TowerClimbing_Level_Desc_20005435",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 20,
+    "TowerId": 1003,
+    "DungeonId": 20005436,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 1003,
+      "field_2": 20005436,
+      "field_3": "System_TowerClimbing_Level_Title_20005436",
+      "field_4": "System_TowerClimbing_Level_Desc_20005436",
+      "field_5": "0"
+    }
+  },
+  {
+    "Id": 21,
+    "TowerId": 1003,
+    "DungeonId": 20005437,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 1003,
+      "field_2": 20005437,
+      "field_3": "System_TowerClimbing_Level_Title_20005437",
+      "field_4": "System_TowerClimbing_Level_Desc_20005437",
+      "field_5": "0"
+    }
+  }
+]

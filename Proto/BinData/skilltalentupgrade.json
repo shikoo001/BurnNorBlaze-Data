@@ -1,0 +1,254 @@
+[
+  {
+    "Key": 1,
+    "SkillId": 10040507,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 10040507,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 2,
+    "SkillId": 10040507,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 10040507,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 3,
+    "SkillId": 10040510,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 10040510,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 4,
+    "SkillId": 10040510,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": "talent_node_desc_common_attribute",
+      "field_1": 10040510,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 5,
+    "SkillId": 10040512,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 10040512,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 6,
+    "SkillId": 10040512,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 10040512,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 7,
+    "SkillId": 10130507,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 10130507,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 8,
+    "SkillId": 10130507,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 10130507,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 9,
+    "SkillId": 10130510,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 10130510,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 10,
+    "SkillId": 10130510,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10130510,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 11,
+    "SkillId": 10130512,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 10130512,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 12,
+    "SkillId": 10130512,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 10130512,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 13,
+    "SkillId": 10050507,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 10050507,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 14,
+    "SkillId": 10050507,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 10050507,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 15,
+    "SkillId": 10050510,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 10050510,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 16,
+    "SkillId": 10050510,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 10050510,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 17,
+    "SkillId": 10050512,
+    "TalentPoint": 1,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 10050512,
+      "field_2": 1,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  },
+  {
+    "Key": 18,
+    "SkillId": 10050512,
+    "TalentPoint": 2,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 10050512,
+      "field_2": 2,
+      "field_3": [
+        12
+      ],
+      "field_4": "talent_node_desc_common_attribute"
+    }
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "Id": 1,
+    "TypeId": 1,
+    "InputControllerType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_2": 1,
+      "field_3": "KeySetting_1_Name",
+      "field_4": 2,
+      "field_5": "moveforward",
+      "field_7": [
+        "W"
+      ],
+      "field_8": [
+        "Gamepad_LeftY"
+      ],
+      "field_12": 1065353216,
+      "field_13": 1065353216,
+      "field_14": 1065353216,
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 2,
+    "TypeId": 1,
+    "InputControllerType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_2": 1,
+      "field_3": "KeySetting_2_Name",
+      "field_4": 2,
+      "field_5": "moveforward",
+      "field_7": [
+        "S"
+      ],
+      "field_8": [
+        "Gamepad_LeftY"
+      ],
+      "field_12": -1082130432,
+      "field_13": 1065353216,
+      "field_14": 1065353216,
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 3,
+    "TypeId": 1,
+    "InputControllerType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_2": 1,
+      "field_3": "KeySetting_3_Name",
+      "field_4": 2,
+      "field_5": "moveright",
+      "field_7": [
+        "A"
+      ],
+      "field_8": [
+        "Gamepad_LeftX"
+      ],
+      "field_12": -1082130432,
+      "field_13": 1065353216,
+      "field_14": 1065353216,
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 4,
+    "TypeId": 1,
+    "InputControllerType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_2": 1,
+      "field_3": "KeySetting_4_Name",
+      "field_4": 2,
+      "field_5": "moveright",
+      "field_7": [
+        "D"
+      ],
+      "field_8": [
+        "Gamepad_LeftX"
+      ],
+      "field_12": 1065353216,
+      "field_13": 1065353216,
+      "field_14": 1065353216,
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 5,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": [],
+      "field_3": "KeySetting_5_Name",
+      "field_4": 1,
+      "field_5": "natk",
+      "field_7": [
+        "LeftMouseButton"
+      ],
+      "field_8": [
+        "Gamepad_FaceButton_Left"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 6,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": [],
+      "field_3": "KeySetting_13_Name",
+      "field_4": 1,
+      "field_5": "def",
+      "field_7": [
+        "RightMouseButton"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 7,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": [],
+      "field_3": "KeySetting_7_Name",
+      "field_4": 1,
+      "field_5": "uatk",
+      "field_7": [
+        "G"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 8,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": [],
+      "field_3": "KeySetting_8_Name",
+      "field_4": 1,
+      "field_5": "ember",
+      "field_7": [
+        "C"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 9,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 9,
+      "field_3": "KeySetting_9_Name",
+      "field_4": 1,
+      "field_5": "satk01",
+      "field_7": [
+        "One"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 10,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 10,
+      "field_3": "KeySetting_10_Name",
+      "field_4": 1,
+      "field_5": "satk02",
+      "field_7": [
+        "Two"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 11,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 11,
+      "field_3": "KeySetting_11_Name",
+      "field_4": 1,
+      "field_5": "satk03",
+      "field_7": [
+        "Three"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 12,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": [
+        "Four"
+      ],
+      "field_3": "KeySetting_12_Name",
+      "field_4": 1,
+      "field_5": "satk04",
+      "field_7": [
+        "Four"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 13,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 13,
+      "field_3": "KeySetting_6_Name",
+      "field_4": 1,
+      "field_5": "eatk",
+      "field_7": [
+        "E"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 14,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 14,
+      "field_3": "KeySetting_14_Name",
+      "field_4": 1,
+      "field_5": "dash",
+      "field_7": [
+        "LeftShift"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 15,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 15,
+      "field_3": "KeySetting_15_Name",
+      "field_4": 1,
+      "field_5": "jump",
+      "field_7": [
+        "SpaceBar"
+      ],
+      "field_8": [
+        "Gamepad_FaceButton_Bottom"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 16,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": [
+        20,
+        1701667143,
+        1600414064,
+        1751607634
+      ],
+      "field_3": "KeySetting_16_Name",
+      "field_4": 1,
+      "field_5": "locktarget",
+      "field_7": [
+        "MiddleMouseButton"
+      ],
+      "field_8": [
+        "Gamepad_RightTrigger"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 17,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 17,
+      "field_3": "KeySetting_17_Name",
+      "field_4": 1,
+      "field_5": "道具拾取",
+      "field_7": [
+        "F"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 18,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 18,
+      "field_3": "KeySetting_18_Name",
+      "field_4": 1,
+      "field_5": "pursue",
+      "field_7": [
+        "F"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 19,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 19,
+      "field_3": "KeySetting_19_Name",
+      "field_4": 1,
+      "field_5": "battlemark",
+      "field_7": [
+        "Tab"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 20,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": "R",
+      "field_3": "KeySetting_20_Name",
+      "field_4": 1,
+      "field_5": "qatk",
+      "field_7": [
+        "R"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 21,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 21,
+      "field_3": "KeySetting_21_Name",
+      "field_4": 1,
+      "field_5": "ratk",
+      "field_7": [
+        "Q"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 1001,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": 2,
+      "field_3": "KeySetting_1001_Name",
+      "field_4": 1,
+      "field_5": "功能菜单",
+      "field_7": [
+        "Escape"
+      ],
+      "field_8": [
+        "Gamepad_Special_Right"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 1002,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": 2,
+      "field_3": "KeySetting_1002_Name",
+      "field_4": 1,
+      "field_5": "地图",
+      "field_7": [
+        "M"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 1003,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1003,
+      "field_1": 2,
+      "field_3": "KeySetting_1003_Name",
+      "field_4": 1,
+      "field_5": "通用交互",
+      "field_7": [
+        "F"
+      ],
+      "field_8": [
+        "Gamepad_FaceButton_Right"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 1004,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1004,
+      "field_1": 2,
+      "field_3": "KeySetting_2004_Name",
+      "field_4": 1,
+      "field_5": "任务",
+      "field_7": [
+        "J"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 1007,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1007,
+      "field_1": 2,
+      "field_3": "MenuFirst_Char",
+      "field_4": 1,
+      "field_5": "角色装备",
+      "field_7": [
+        "P"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 1009,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1009,
+      "field_1": 2,
+      "field_3": "KeySetting_1009_Name",
+      "field_4": 1,
+      "field_5": "显示鼠标",
+      "field_7": [
+        "LeftAlt"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 1011,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1011,
+      "field_1": 2,
+      "field_3": "KeySetting_1011_Name",
+      "field_4": 1,
+      "field_5": "玩法交互",
+      "field_7": [
+        "R"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 1012,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1012,
+      "field_1": 2,
+      "field_3": "KeySetting_1012_Name",
+      "field_4": 1,
+      "field_5": "天赋树",
+      "field_7": [
+        "I"
+      ],
+      "field_15": 1,
+      "field_17": []
+    }
+  },
+  {
+    "Id": 1013,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1013,
+      "field_1": 2,
+      "field_3": "KeySetting_1013_Name",
+      "field_4": 1,
+      "field_5": "技能界面",
+      "field_7": [
+        "K"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 22,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 22,
+      "field_3": "KeySetting_22_Name",
+      "field_4": 1,
+      "field_5": "背包",
+      "field_7": [
+        "B"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 23,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 23,
+      "field_3": "KeySetting_23_Name",
+      "field_4": 1,
+      "field_5": "打开目标玩家主页",
+      "field_7": [
+        "H"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 24,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 24,
+      "field_3": "KeySetting_24_Name",
+      "field_4": 1,
+      "field_5": "组队",
+      "field_7": [
+        "U"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 25,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 25,
+      "field_3": "KeySetting_25_Name",
+      "field_4": 1,
+      "field_5": "useitem",
+      "field_7": [
+        "X"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 27,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 27,
+      "field_3": "KeySetting_27_Name",
+      "field_4": 1,
+      "field_5": "局内交流",
+      "field_7": [
+        "O"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 29,
+    "TypeId": 1,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 29,
+      "field_3": "KeySetting_29_Name",
+      "field_4": 1,
+      "field_5": "社交",
+      "field_7": [
+        "Enter"
+      ],
+      "field_8": [
+        "Gamepad_Special_Left"
+      ],
+      "field_17": [],
+      "field_18": 101,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 30,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 2,
+      "field_3": "MenuOthers_Activity",
+      "field_4": 1,
+      "field_5": "活动",
+      "field_7": [
+        "F7"
+      ],
+      "field_17": [],
+      "field_18": 102,
+      "field_19": 201
+    }
+  },
+  {
+    "Id": 1014,
+    "TypeId": 2,
+    "InputControllerType": 0,
+    "BinData": {
+      "field_0": 1014,
+      "field_1": 2,
+      "field_3": "MenuOthers_BattlePass",
+      "field_4": 1,
+      "field_5": "bp",
+      "field_7": [
+        "F6"
+      ],
+      "field_17": [],
+      "field_18": 102,
+      "field_19": 201
+    }
+  }
+]

@@ -1,0 +1,1378 @@
+[
+  {
+    "Id": 10160101,
+    "BinData": {
+      "field_0": 10160101,
+      "field_2": [
+        "NAtk;10160101",
+        "NAtk;10160101",
+        "NAtk;10160101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10160101,
+        10160102,
+        10160103
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160107,
+    "BinData": {
+      "field_0": 10160107,
+      "field_2": [
+        "NAtk;10160101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_102"
+      ],
+      "field_5": [
+        10160107
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160301,
+    "BinData": {
+      "field_0": 10160301,
+      "field_2": [
+        "EAtk;10160301"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_5": [
+        10160301
+      ],
+      "field_7": [
+        111016122
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160305,
+    "BinData": {
+      "field_0": 10160305,
+      "field_2": [
+        "NAtk;10160101",
+        "NAtk;10160101",
+        "NAtk;10160101",
+        "EAtk;10160305"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10160101,
+        10160102,
+        10160103,
+        10160305
+      ],
+      "field_7": [
+        111016122
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160303,
+    "BinData": {
+      "field_0": 10160303,
+      "field_2": [
+        "NAtk;10160101",
+        "EAtk;10160303"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_102",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        8,
+        12
+      ],
+      "field_5": [
+        10160107,
+        10160303
+      ],
+      "field_7": [
+        111016122
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160401,
+    "BinData": {
+      "field_0": 10160401,
+      "field_2": [
+        "RAtk;10160401",
+        "RAtk;10160402",
+        "RAtk;10160403"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_101",
+        "ComboTeaching_IconText_RAtk_102",
+        "ComboTeaching_IconText_RAtk_103"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10160401,
+        10160402,
+        10160403
+      ],
+      "field_7": [
+        111016121
+      ],
+      "field_9": [],
+      "field_10": [],
+      "field_11": 0
+    }
+  },
+  {
+    "Id": 10160307,
+    "BinData": {
+      "field_0": 10160307,
+      "field_2": [
+        "RAtk;10160401",
+        "RAtk;10160402",
+        "RAtk;10160403",
+        "EAtk;10160309"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_101",
+        "ComboTeaching_IconText_RAtk_102",
+        "ComboTeaching_IconText_RAtk_103",
+        "ComboTeaching_IconText_EAtk_103"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10160401,
+        10160402,
+        10160403,
+        10160309
+      ],
+      "field_7": [
+        111016121,
+        0
+      ],
+      "field_9": [],
+      "field_10": [],
+      "field_11": 0
+    }
+  },
+  {
+    "Id": 10160309,
+    "BinData": {
+      "field_0": 10160309,
+      "field_2": [
+        "RAtk;10160401",
+        "EAtk;10160307",
+        "RAtk;10160402",
+        "EAtk;10160308",
+        "RAtk;10160403",
+        "EAtk;10160309"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_101",
+        "ComboTeaching_IconText_EAtk_101",
+        "ComboTeaching_IconText_RAtk_102",
+        "ComboTeaching_IconText_EAtk_102",
+        "ComboTeaching_IconText_RAtk_103",
+        "ComboTeaching_IconText_EAtk_103"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10160401,
+        10160307,
+        10160402,
+        10160308,
+        10160403,
+        10160309
+      ],
+      "field_7": [
+        111016121,
+        0
+      ],
+      "field_9": [],
+      "field_10": [],
+      "field_11": 0
+    }
+  },
+  {
+    "Id": 10160501,
+    "BinData": {
+      "field_0": 10160501,
+      "field_2": [
+        "SAtk01;10160501",
+        "EAtk;10160305"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        8,
+        12
+      ],
+      "field_5": [
+        10160501,
+        10160305
+      ],
+      "field_7": [
+        111016122
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160508,
+    "BinData": {
+      "field_0": 10160508,
+      "field_2": [
+        "SAtk01;10160508",
+        "SAtk01;10160509"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_01",
+        "ComboTeaching_IconText_SAtk_01"
+      ],
+      "field_5": [
+        10160508,
+        10160509
+      ],
+      "field_7": [
+        111016122,
+        0
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160601,
+    "BinData": {
+      "field_0": 10160601,
+      "field_2": [
+        "QAtk;10160601"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10160601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10160602,
+    "BinData": {
+      "field_0": 10160602,
+      "field_2": [
+        "QAtk;10160601",
+        "QAtk;10160601",
+        "QAtk;10160601"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10160601,
+        10160601,
+        10160601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150101,
+    "BinData": {
+      "field_0": 10150101,
+      "field_2": [
+        "NAtk;1015010101",
+        "NAtk;1015010102",
+        "NAtk;1015010103"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        1015010101,
+        1015010102,
+        1015010103
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150102,
+    "BinData": {
+      "field_0": 10150102,
+      "field_2": [
+        "NAtk;1015010201"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_102"
+      ],
+      "field_5": [
+        1015010201
+      ],
+      "field_7": [
+        111015023
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150301,
+    "BinData": {
+      "field_0": 10150301,
+      "field_2": [
+        "EAtk;1015030101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_RoleEnergy_Full"
+      ],
+      "field_5": [
+        1015030101
+      ],
+      "field_7": [
+        111015022,
+        0
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150302,
+    "BinData": {
+      "field_0": 10150302,
+      "field_2": [
+        "EAtk;1015030101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_FamiliarEnergy_Full"
+      ],
+      "field_5": [
+        1015030101
+      ],
+      "field_7": [
+        111015023
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150303,
+    "BinData": {
+      "field_0": 10150303,
+      "field_2": [
+        "EAtk;1015030101",
+        "EAtk;1015030101",
+        "EAtk;1015030101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_FamiliarEnergy_Full",
+        "ComboTeaching_IconText_RoleEnergy_Full",
+        "ComboTeaching_IconText_RoleEnergy_NotFull"
+      ],
+      "field_5": [
+        1015030101,
+        1015030101,
+        1015030101
+      ],
+      "field_7": [
+        111015022,
+        0
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150503,
+    "BinData": {
+      "field_0": 10150503,
+      "field_2": [
+        "SAtk03;1015050301"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_03"
+      ],
+      "field_5": [
+        1015050301
+      ],
+      "field_7": [
+        111015021
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150504,
+    "BinData": {
+      "field_0": 10150504,
+      "field_2": [
+        "SAtk04;1015050401"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_04"
+      ],
+      "field_5": [
+        1015050401
+      ],
+      "field_7": [
+        111015021,
+        0,
+        111015022
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150401,
+    "BinData": {
+      "field_0": 10150401,
+      "field_2": [
+        "RAtk;1015040101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_01"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        1015040101
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150402,
+    "BinData": {
+      "field_0": 10150402,
+      "field_2": [
+        "RAtk;1015040101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_02"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        1015040102
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150103,
+    "BinData": {
+      "field_0": 10150103,
+      "field_2": [
+        "NAtk;1015010301",
+        "NAtk;1015010302",
+        "NAtk;1015010303"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        1015010301,
+        1015010302,
+        1015010303
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150601,
+    "BinData": {
+      "field_0": 10150601,
+      "field_2": [
+        "QAtk;1015060101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10150601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10150602,
+    "BinData": {
+      "field_0": 10150602,
+      "field_2": [
+        "QAtk;1015060101",
+        "QAtk;1015060101",
+        "QAtk;1015060101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10150601,
+        10150601,
+        10150601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140101,
+    "BinData": {
+      "field_0": 10140101,
+      "field_2": [
+        "NAtk;10140101",
+        "NAtk;10140102",
+        "NAtk;10140103",
+        "NAtk;10140104"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04"
+      ],
+      "field_4": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "field_5": [
+        10140101,
+        10140102,
+        10140103,
+        10140104
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140200,
+    "BinData": {
+      "field_0": 10140200,
+      "field_2": [
+        "EAtk;10140200"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_5": [
+        10140200
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140204,
+    "BinData": {
+      "field_0": 10140204,
+      "field_2": [
+        "NAtk;10140101",
+        "EAtk;10140204"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_101",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        8,
+        12
+      ],
+      "field_5": [
+        10140101,
+        10140204
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140205,
+    "BinData": {
+      "field_0": 10140205,
+      "field_2": [
+        "NAtk;10140101",
+        "NAtk;10140102",
+        "EAtk;10140205",
+        "EAtk;10141205"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10140101,
+        10140102,
+        10140205,
+        10141205
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140206,
+    "BinData": {
+      "field_0": 10140206,
+      "field_2": [
+        "NAtk;10140101",
+        "NAtk;10140102",
+        "NAtk;10140103",
+        "EAtk;10140206",
+        "EAtk;10141206"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "field_5": [
+        10140101,
+        10140102,
+        10140103,
+        10140206,
+        10141206
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140207,
+    "BinData": {
+      "field_0": 10140207,
+      "field_2": [
+        "NAtk;10140101",
+        "NAtk;10140102",
+        "NAtk;10140103",
+        "NAtk;10140104",
+        "EAtk;10140207",
+        "EAtk;10141207"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        20,
+        24,
+        28,
+        32,
+        36
+      ],
+      "field_5": [
+        10140101,
+        10140102,
+        10140103,
+        10140104,
+        10140207,
+        10141207
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10142209,
+    "BinData": {
+      "field_0": 10142209,
+      "field_2": [
+        "RAtk;10140209"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_02"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_RAtk_Full"
+      ],
+      "field_5": [
+        10142209
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140209,
+    "BinData": {
+      "field_0": 10140209,
+      "field_2": [
+        "RAtk;10140209"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_01"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_RAtk_Full_Click"
+      ],
+      "field_5": [
+        10140209
+      ],
+      "field_7": [
+        111014324
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140400,
+    "BinData": {
+      "field_0": 10140400,
+      "field_2": [
+        "Def;10140916",
+        "NAtk;10140101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_Def_02",
+        "ComboTeaching_IconText_NAtk_101"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_Def_Keep",
+        "ComboTeaching_IconText_Def_Keep_BeAtk"
+      ],
+      "field_5": [
+        10140916,
+        10140400
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10141400,
+    "BinData": {
+      "field_0": 10141400,
+      "field_2": [
+        "Def;10140916",
+        "EAtk;10140101",
+        "EAtk;10142207",
+        "EAtk;10143207"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_Def_01",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        16,
+        44,
+        48,
+        52
+      ],
+      "field_5": [
+        10140917,
+        10141400,
+        10142207,
+        10143207
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140106,
+    "BinData": {
+      "field_0": 10140106,
+      "field_2": [
+        "SAtk01;10140106",
+        "EAtk;10142207",
+        "EAtk;10143207"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_01",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10140106,
+        10142207,
+        10143207
+      ],
+      "field_7": [
+        111014147
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140113,
+    "BinData": {
+      "field_0": 10140113,
+      "field_2": [
+        "SAtk02;10140113",
+        "EAtk;10142207",
+        "EAtk;10143207"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_02",
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_EAtk_01"
+      ],
+      "field_4": [
+        16,
+        44,
+        48,
+        52
+      ],
+      "field_5": [
+        10140113,
+        10142207,
+        10143207
+      ],
+      "field_7": [
+        111014147
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140601,
+    "BinData": {
+      "field_0": 10140601,
+      "field_2": [
+        "QAtk;10140006"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10140601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10140602,
+    "BinData": {
+      "field_0": 10140602,
+      "field_2": [
+        "QAtk;10140006",
+        "QAtk;10140006",
+        "QAtk;10140006"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10140601,
+        10140601,
+        10140601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120101,
+    "BinData": {
+      "field_0": 10120101,
+      "field_2": [
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10120101,
+        10120102,
+        10120103
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120150,
+    "BinData": {
+      "field_0": 10120150,
+      "field_2": [
+        "NAtk;10120101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_102"
+      ],
+      "field_5": [
+        10120150
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120301,
+    "BinData": {
+      "field_0": 10120301,
+      "field_2": [
+        "EAtk;10120301",
+        "NAtk;10120101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_EAtk_01",
+        "ComboTeaching_IconText_NAtk_101"
+      ],
+      "field_4": [
+        8,
+        12
+      ],
+      "field_5": [
+        10120301,
+        10120139
+      ],
+      "field_7": [
+        111000123,
+        0
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120501,
+    "BinData": {
+      "field_0": 10120501,
+      "field_2": [
+        "SAtk02;10125011",
+        "SAtk02;10125012",
+        "SAtk02;10125013"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_SAtk_02",
+        "ComboTeaching_IconText_SAtk_02",
+        "ComboTeaching_IconText_SAtk_02"
+      ],
+      "field_4": [
+        12,
+        16,
+        20
+      ],
+      "field_5": [
+        10125011,
+        10125012,
+        10125013
+      ],
+      "field_7": [
+        111012365
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120402,
+    "BinData": {
+      "field_0": 10120402,
+      "field_2": [
+        "RAtk;10120402"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_RAtk_01"
+      ],
+      "field_5": [
+        10120402
+      ],
+      "field_7": [
+        111012215
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120215,
+    "BinData": {
+      "field_0": 10120215,
+      "field_2": [
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus"
+      ],
+      "field_5": [
+        10120215,
+        10120216,
+        10120217,
+        10120233
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120216,
+    "BinData": {
+      "field_0": 10120216,
+      "field_2": [
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04",
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04",
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus"
+      ],
+      "field_5": [
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218
+      ],
+      "field_7": [
+        111012557,
+        0
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120221,
+    "BinData": {
+      "field_0": 10120221,
+      "field_2": [
+        "NAtk;10120101"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_102"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_ShurikenStatus"
+      ],
+      "field_5": [
+        10120221
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120428,
+    "BinData": {
+      "field_0": 10120428,
+      "field_2": [
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "NAtk;10120101",
+        "RAtk;10120428"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04",
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04",
+        "ComboTeaching_IconText_NAtk_01",
+        "ComboTeaching_IconText_NAtk_02",
+        "ComboTeaching_IconText_NAtk_03",
+        "ComboTeaching_IconText_NAtk_04",
+        "ComboTeaching_IconText_RAtk_01"
+      ],
+      "field_4": [
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus",
+        "ComboTeaching_IconText_ShurikenStatus"
+      ],
+      "field_5": [
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120218,
+        10120428
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120601,
+    "BinData": {
+      "field_0": 10120601,
+      "field_2": [
+        "QAtk;10120601"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10120601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10120602,
+    "BinData": {
+      "field_0": 10120602,
+      "field_2": [
+        "QAtk;10120601",
+        "QAtk;10120601",
+        "QAtk;10120601"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10120601,
+        10120601,
+        10120601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10010601,
+    "BinData": {
+      "field_0": 10010601,
+      "field_2": [
+        "QAtk;10120601"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": [
+        10010601
+      ],
+      "field_9": [],
+      "field_10": []
+    }
+  },
+  {
+    "Id": 10010602,
+    "BinData": {
+      "field_0": 10010602,
+      "field_2": [
+        "QAtk;10120601",
+        "QAtk;10120601",
+        "QAtk;10120601"
+      ],
+      "field_3": [
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01",
+        "ComboTeaching_IconText_QAtk_01"
+      ],
+      "field_5": "鿘",
+      "field_9": [],
+      "field_10": []
+    }
+  }
+]

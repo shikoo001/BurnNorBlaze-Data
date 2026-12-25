@@ -1,0 +1,408 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Emote_Communicate_Pic_Name_1",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent07_UI.T_ExpreContent07_UI",
+      "field_4": [
+        1
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_11": "Emote_Communicate_Pic_Name_1"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Emote_Communicate_Pic_Name_2",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent08_UI.T_ExpreContent08_UI",
+      "field_4": [
+        2
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 1,
+      "field_11": "Emote_Communicate_Pic_Name_2"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Emote_Communicate_Pic_Name_3",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent09_UI.T_ExpreContent09_UI",
+      "field_4": [
+        3
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 2,
+      "field_11": "Emote_Communicate_Pic_Name_3"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_Name_4",
+      "field_1": "Emote_Communicate_Pic_Name_4",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent10_UI.T_ExpreContent10_UI",
+      "field_4": [
+        "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent10_UI.T_ExpreContent10_UI"
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 3,
+      "field_11": "Emote_Communicate_Pic_Name_4"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "Emote_Communicate_Pic_Name_5",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent11_UI.T_ExpreContent11_UI",
+      "field_4": [
+        5
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [
+        16777216
+      ],
+      "field_11": "Emote_Communicate_Pic_Name_5"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "Emote_Communicate_Pic_Name_6",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent12_UI.T_ExpreContent12_UI",
+      "field_4": [
+        6
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Pic_Name_6"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "Emote_Communicate_Pic_Name_7",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent13_UI.T_ExpreContent13_UI",
+      "field_4": [
+        7
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Pic_Name_7"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "Emote_Communicate_Pic_Name_8",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent14_UI.T_ExpreContent14_UI",
+      "field_4": [
+        8
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Pic_Name_8"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "Emote_Communicate_Txt1",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        1
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 1,
+      "field_11": "Emote_Communicate_Txt1"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "Emote_Communicate_Txt2",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        2
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 2,
+      "field_11": "Emote_Communicate_Txt2"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "Emote_Communicate_Txt3",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        3
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 3,
+      "field_11": "Emote_Communicate_Txt3"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "Emote_Communicate_Txt4",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon"
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [
+        16777216
+      ],
+      "field_11": "Emote_Communicate_Txt4"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "Emote_Communicate_Txt5",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        5
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Txt5"
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "Emote_Communicate_Txt6",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        6
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Txt6"
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "Emote_Communicate_Txt7",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        7
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Txt7"
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": "Emote_Communicate_Txt8",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        8
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 8,
+      "field_11": "Emote_Communicate_Txt8"
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "Emote_Communicate_Txt9",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": "\t",
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 9,
+      "field_11": "Emote_Communicate_Txt9"
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": "Emote_Communicate_Txt10",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": "\n",
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 10,
+      "field_11": "Emote_Communicate_Txt10"
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": "Emote_Communicate_Txt11",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        11
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": 11,
+      "field_11": "Emote_Communicate_Txt11"
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "Emote_Communicate_Txt12",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": [
+        12
+      ],
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [
+        0,
+        0,
+        0,
+        2,
+        48,
+        0,
+        0,
+        0,
+        124,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        23,
+        0,
+        0,
+        0,
+        69,
+        109,
+        111,
+        116,
+        101,
+        95,
+        67,
+        111,
+        109,
+        109,
+        117,
+        110,
+        105,
+        99,
+        97,
+        116,
+        101,
+        95,
+        84,
+        120,
+        116,
+        49,
+        50,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_11": "Emote_Communicate_Txt12"
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "Emote_Communicate_Txt13",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Atlas/SP_EssayIcon.SP_EssayIcon",
+      "field_3": 2,
+      "field_4": "\r",
+      "field_7": 1,
+      "field_8": [],
+      "field_10": [],
+      "field_11": "Emote_Communicate_Txt13"
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": "Emote_Communicate_Pic_Name_9",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent15_UI.T_ExpreContent15_UI",
+      "field_4": "\t",
+      "field_5": 1,
+      "field_8": [],
+      "field_10": 8,
+      "field_11": "ItemInfo_80001004_BgDescription",
+      "field_12": [
+        100010
+      ]
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": "Emote_Communicate_Pic_Name_10",
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent16_UI.T_ExpreContent16_UI",
+      "field_4": "\n",
+      "field_5": 1,
+      "field_8": [],
+      "field_10": 9,
+      "field_11": "ItemInfo_80001005_BgDescription",
+      "field_12": [
+        49000006
+      ]
+    }
+  }
+]

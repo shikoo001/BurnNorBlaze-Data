@@ -1,0 +1,114 @@
+[
+  {
+    "IdKey": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "MenuFirst_Char",
+      "field_3": "导航菜单_角色选项",
+      "field_4": "Equipment"
+    }
+  },
+  {
+    "IdKey": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "MenuFirst_Look",
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "RoleLook"
+    }
+  },
+  {
+    "IdKey": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "MenuFirst_Quest",
+      "field_2": 2,
+      "field_3": [],
+      "field_4": "Quest"
+    }
+  },
+  {
+    "IdKey": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": "MenuFirst_World",
+      "field_2": 3,
+      "field_3": [],
+      "field_4": "LevelMap"
+    }
+  },
+  {
+    "IdKey": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "MenuFirst_Challenge",
+      "field_2": [
+        0,
+        0,
+        0,
+        5,
+        11,
+        0,
+        0,
+        0,
+        76,
+        101,
+        118,
+        101,
+        108,
+        83,
+        101,
+        108,
+        101,
+        99,
+        116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0
+      ],
+      "field_3": [],
+      "field_4": "LevelSelect"
+    }
+  },
+  {
+    "IdKey": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "MenuFirst_Social",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "Friends"
+    }
+  },
+  {
+    "IdKey": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "MenuFirst_Cozy",
+      "field_2": [],
+      "field_3": "导航菜单_休闲选项",
+      "field_4": "Life"
+    }
+  },
+  {
+    "IdKey": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "MenuFirst_Setting",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "AudioSetting"
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "StickerKey": "Emote_Communicate_Pic_1",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_1",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent07_UI.T_ExpreContent07_UI",
+      "field_3": "Emote_Communicate_Pic_Name_1"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_2",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_2",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent08_UI.T_ExpreContent08_UI",
+      "field_3": "Emote_Communicate_Pic_Name_2"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_3",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_3",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent09_UI.T_ExpreContent09_UI",
+      "field_3": "Emote_Communicate_Pic_Name_3"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_4",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_4",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent10_UI.T_ExpreContent10_UI",
+      "field_3": "Emote_Communicate_Pic_Name_4"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_5",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_5",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent11_UI.T_ExpreContent11_UI",
+      "field_3": "Emote_Communicate_Pic_Name_5"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_6",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_6",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent12_UI.T_ExpreContent12_UI",
+      "field_3": "Emote_Communicate_Pic_Name_6"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_7",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_7",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent13_UI.T_ExpreContent13_UI",
+      "field_3": "Emote_Communicate_Pic_Name_7"
+    }
+  },
+  {
+    "StickerKey": "Emote_Communicate_Pic_8",
+    "BinData": {
+      "field_0": "Emote_Communicate_Pic_8",
+      "field_1": 1,
+      "field_2": "/Game/Aki/UI/UIResources/UiCommunication/Image/Emoji/T_ExpreContent14_UI.T_ExpreContent14_UI",
+      "field_3": "Emote_Communicate_Pic_Name_8"
+    }
+  }
+]

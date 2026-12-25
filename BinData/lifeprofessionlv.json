@@ -1,0 +1,205 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1,
+      "field_2": [],
+      "field_3": 25,
+      "field_4": 1,
+      "field_5": 1
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1,
+      "field_2": [],
+      "field_3": 200,
+      "field_4": 2,
+      "field_5": 2
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1,
+      "field_2": [],
+      "field_3": 1350,
+      "field_4": 3,
+      "field_5": 2,
+      "field_6": [
+        5
+      ]
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [
+        5
+      ],
+      "field_1": 1,
+      "field_2": 4,
+      "field_3": 2900,
+      "field_4": 4,
+      "field_5": 2,
+      "field_6": [
+        5
+      ]
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1,
+      "field_2": 5,
+      "field_3": 2900,
+      "field_4": 4,
+      "field_5": 2,
+      "field_6": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1,
+      "field_2": 6,
+      "field_3": 99999999,
+      "field_4": 4,
+      "field_5": 3,
+      "field_6": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": [],
+      "field_4": 1
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": 200,
+      "field_4": 2
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 2,
+      "field_2": [],
+      "field_3": 1350,
+      "field_4": 3
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 2,
+      "field_2": 4,
+      "field_3": 2900,
+      "field_4": 4
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 2,
+      "field_2": 5,
+      "field_3": 2900,
+      "field_4": 4
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 2,
+      "field_2": 6,
+      "field_3": 99999999,
+      "field_4": 4
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 3,
+      "field_2": [],
+      "field_3": [],
+      "field_4": 1
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 3,
+      "field_2": [],
+      "field_3": 200,
+      "field_4": 2
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 3,
+      "field_2": [],
+      "field_3": 1350,
+      "field_4": 3
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 3,
+      "field_2": 4,
+      "field_3": 2900,
+      "field_4": 4
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 3,
+      "field_2": 5,
+      "field_3": 2900,
+      "field_4": 4
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 3,
+      "field_2": 6,
+      "field_3": 99999999,
+      "field_4": 4
+    }
+  }
+]

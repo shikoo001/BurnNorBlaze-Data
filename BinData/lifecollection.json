@@ -1,0 +1,124 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1001,
+      "field_2": "LifeCollection_Name1",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0056.T_UI_Icon_Item_0056",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000000",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000000",
+      "field_6": 2520,
+      "field_7": 10000000
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1003,
+      "field_2": "LifeCollection_Name2",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0055.T_UI_Icon_Item_0055",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000001",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000001",
+      "field_6": 2502,
+      "field_7": 10000001
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1002,
+      "field_2": "LifeCollection_Name3",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0061.T_UI_Icon_Item_0061",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000002",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000002",
+      "field_6": 2521,
+      "field_7": 10000002
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1005,
+      "field_2": "LifeCollection_Name5",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0059.T_UI_Icon_Item_0059",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000004",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000004",
+      "field_6": 2522,
+      "field_7": 10000004,
+      "field_8": 10000005
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1006,
+      "field_2": "LifeCollection_Name6",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0057.T_UI_Icon_Item_0057",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000006",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000006",
+      "field_6": 2523,
+      "field_7": 10000006,
+      "field_8": 10000007
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 1007,
+      "field_2": "LifeCollection_Name7",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0062.T_UI_Icon_Item_0062",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000008",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000008",
+      "field_6": 2524,
+      "field_7": 10000008,
+      "field_8": 10000009
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 1004,
+      "field_2": "LifeCollection_Name9",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0052.T_UI_Icon_Item_0052",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000011",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000011",
+      "field_6": 2525,
+      "field_7": 10000011
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 1008,
+      "field_2": "LifeCollection_Name10",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0063.T_UI_Icon_Item_0063",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000012",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000012",
+      "field_6": 2526,
+      "field_7": 10000012,
+      "field_8": 10000013
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 1009,
+      "field_2": "LifeCollection_Name11",
+      "field_3": "/Game/Aki/UI/UIResources/Common/Image/IconItem/T_UI_Icon_Item_0054.T_UI_Icon_Item_0054",
+      "field_4": "Pvx_PVXGatherable_FuncDescription_10000014",
+      "field_5": "Pvx_PVXGatherable_FuncDescription_10000014",
+      "field_6": 2527,
+      "field_7": 10000014,
+      "field_8": 10000015
+    }
+  }
+]

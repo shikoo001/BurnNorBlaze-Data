@@ -1,0 +1,232 @@
+[
+  {
+    "ChannelType": 0,
+    "BinData": {
+      "field_1": [
+        1
+      ],
+      "field_2": 1,
+      "field_3": "ChatChannelName_World",
+      "field_4": "/Game/Aki/UI/UIResources/UiFriends/Atlas/SP_FriendsWorldIcon.SP_FriendsWorldIcon",
+      "field_5": 1,
+      "field_7": 2
+    }
+  },
+  {
+    "ChannelType": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [
+        2
+      ],
+      "field_2": 2,
+      "field_3": "ChatChannelName_Team",
+      "field_4": "/Game/Aki/UI/UIResources/UiFriends/Atlas/SP_FriendsTeamIcon.SP_FriendsTeamIcon",
+      "field_5": 2,
+      "field_7": 3
+    }
+  },
+  {
+    "ChannelType": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [
+        3
+      ],
+      "field_2": 3,
+      "field_3": "ChatChannelName_Friend",
+      "field_4": "/Game/Aki/UI/UIResources/UiFriends/Atlas/SP_FriendIcon.SP_FriendIcon",
+      "field_5": 3,
+      "field_7": [
+        20,
+        92,
+        3
+      ]
+    }
+  },
+  {
+    "ChannelType": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": [
+        4
+      ],
+      "field_2": [
+        0,
+        0,
+        0,
+        3,
+        80,
+        0,
+        0,
+        0,
+        47,
+        71,
+        97,
+        109,
+        101,
+        47,
+        65,
+        107,
+        105,
+        47,
+        85,
+        73,
+        47,
+        85,
+        73,
+        82,
+        101,
+        115,
+        111,
+        117,
+        114,
+        99,
+        101,
+        115,
+        47,
+        85,
+        105,
+        70,
+        114,
+        105,
+        101,
+        110,
+        100,
+        115,
+        47,
+        65,
+        116,
+        108,
+        97,
+        115,
+        47,
+        83,
+        80,
+        95,
+        70,
+        114,
+        105,
+        101,
+        110,
+        100,
+        115,
+        84,
+        111,
+        103,
+        78,
+        101,
+        97,
+        114,
+        98,
+        121,
+        46,
+        83,
+        80,
+        95,
+        70,
+        114,
+        105,
+        101,
+        110,
+        100,
+        115,
+        84,
+        111,
+        103,
+        78,
+        101,
+        97,
+        114,
+        98,
+        121,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        67,
+        104,
+        97,
+        116,
+        67,
+        104,
+        97,
+        110,
+        110,
+        101,
+        108,
+        78,
+        97,
+        109,
+        101,
+        95,
+        77,
+        97,
+        112,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "field_3": "ChatChannelName_Map",
+      "field_4": "/Game/Aki/UI/UIResources/UiFriends/Atlas/SP_FriendsTogNearby.SP_FriendsTogNearby",
+      "field_5": [
+        104,
+        4,
+        120,
+        50331648,
+        80,
+        1835091759,
+        1799434085,
+        1230319465,
+        1380537647,
+        1970238309,
+        1936024434,
+        1181308207,
+        1852139890,
+        1093628772,
+        1935764596,
+        1599099695,
+        1701409350,
+        1416848494,
+        1699637103,
+        2036494945
+      ],
+      "field_7": 5
+    }
+  },
+  {
+    "ChannelType": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": [
+        5
+      ],
+      "field_2": [],
+      "field_3": "ChatChannelName_System",
+      "field_4": "/Game/Aki/UI/UIResources/UiFriends/Atlas/SP_FriendsSystemIcon.SP_FriendsSystemIcon",
+      "field_5": 5,
+      "field_6": 0,
+      "field_7": 6
+    }
+  },
+  {
+    "ChannelType": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": [
+        6
+      ],
+      "field_2": [],
+      "field_3": "ChatChannelName_Private",
+      "field_4": "/Game/Aki/UI/UIResources/UiChat/Atlas/SP_ChatNearby.SP_ChatNearby",
+      "field_5": 6,
+      "field_7": 7
+    }
+  }
+]

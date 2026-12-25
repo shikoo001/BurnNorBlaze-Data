@@ -1,0 +1,5093 @@
+[
+  {
+    "LevelId": 9001,
+    "BinData": {
+      "field_0": 9001,
+      "field_1": [],
+      "field_2": "【废弃】8.5医疗箱庭场景",
+      "field_4": "InstanceDungeon_10006_LevelName",
+      "field_5": "HS01",
+      "field_7": 1,
+      "field_8": [
+        -400,
+        17140,
+        40650,
+        4,
+        825250632,
+        0,
+        31,
+        1953721929,
+        1701015137,
+        1735292228
+      ]
+    }
+  },
+  {
+    "LevelId": 9004,
+    "BinData": {
+      "field_0": 9004,
+      "field_1": [],
+      "field_2": "【废弃】主城00",
+      "field_4": "InstanceDungeon_9004_LevelName",
+      "field_5": "City00",
+      "field_7": 1,
+      "field_8": [
+        -1680,
+        -6107,
+        40074,
+        6,
+        2037672259,
+        12336,
+        30,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_9": 2
+    }
+  },
+  {
+    "LevelId": 9006,
+    "BinData": {
+      "field_0": 9006,
+      "field_1": [],
+      "field_2": "【废弃】主城02",
+      "field_4": "InstanceDungeon_9006_LevelName",
+      "field_5": "City02",
+      "field_7": 1,
+      "field_8": [
+        6,
+        2037672259,
+        12848,
+        30
+      ]
+    }
+  },
+  {
+    "LevelId": 9995,
+    "BinData": {
+      "field_0": 9995,
+      "field_1": [],
+      "field_2": "【临时】Lumen测试场景-海岛",
+      "field_4": "Level_9995_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "ClientIslandLightingScenarioDay",
+        "ClientIslandLightingScenarioNight",
+        "ClientIslandLightingScenarioTest"
+      ],
+      "field_7": 3,
+      "field_8": [
+        14418,
+        -85545,
+        -37227,
+        3,
+        12,
+        44,
+        80,
+        31,
+        1701407811,
+        1934193774
+      ]
+    }
+  },
+  {
+    "LevelId": 9996,
+    "BinData": {
+      "field_0": 9996,
+      "field_1": [],
+      "field_2": "【临时】TOD测试场景-海岛",
+      "field_4": "Level_9996_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "ClientIslandLightingScenarioDay",
+        "ClientIslandLightingScenarioNight",
+        "ClientIslandLightingScenarioTest"
+      ],
+      "field_7": 3,
+      "field_8": [
+        14418,
+        -85545,
+        -37227,
+        3,
+        12,
+        44,
+        80,
+        31,
+        1701407811,
+        1934193774
+      ]
+    }
+  },
+  {
+    "LevelId": 9999,
+    "BinData": {
+      "field_0": 9999,
+      "field_1": [],
+      "field_2": "【临时】关卡实体测试场景",
+      "field_4": "InstanceDungeon_10008_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        1200,
+        350,
+        -1317,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        31,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 114000602,
+      "field_13": 510000089
+    }
+  },
+  {
+    "LevelId": 8888,
+    "BinData": {
+      "field_0": 8888,
+      "field_1": [],
+      "field_2": "【临时】关卡自动化冒烟测试场景",
+      "field_4": "Level_8888_LevelName",
+      "field_5": "BTSceneSmoke",
+      "field_8": [
+        2532,
+        -19190,
+        -20690,
+        12,
+        1666405442,
+        1399156325,
+        1701539693,
+        0,
+        20,
+        1702257996
+      ],
+      "field_10": 1075922862,
+      "field_12": 8888,
+      "field_13": 138001000,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [
+        50331648
+      ],
+      "field_22": -20000
+    }
+  },
+  {
+    "LevelId": 90000301,
+    "BinData": {
+      "field_0": 90000301,
+      "field_1": [],
+      "field_2": "【废弃】test/关卡验证GYM",
+      "field_4": "InstanceDungeon_90000301_LevelName",
+      "field_5": "LevelGYM",
+      "field_8": [
+        8,
+        1702257996,
+        1297696620,
+        0
+      ],
+      "field_12": 10100101,
+      "field_13": 527000000
+    }
+  },
+  {
+    "LevelId": 90000302,
+    "BinData": {
+      "field_0": 90000302,
+      "field_1": [],
+      "field_2": "【废弃】test/关卡验证GYM_01",
+      "field_4": "InstanceDungeon_90000302_LevelName",
+      "field_5": "LevelGYM",
+      "field_8": [
+        8,
+        1702257996,
+        1297696620,
+        0
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 10004201,
+    "BinData": {
+      "field_0": 10004201,
+      "field_1": [],
+      "field_2": "【废弃】流程副本BUSS战",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_10004201_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 501000000,
+      "field_15": 4
+    }
+  },
+  {
+    "LevelId": 10004202,
+    "BinData": {
+      "field_0": 10004202,
+      "field_1": [],
+      "field_2": "【废弃】流程副本BUSS战(团体）",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_10004202_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 501000010,
+      "field_15": 4
+    }
+  },
+  {
+    "LevelId": 20004216,
+    "BinData": {
+      "field_0": 20004216,
+      "field_1": [],
+      "field_2": "【废弃】新战斗副本9",
+      "field_4": "InstanceDungeon_20004216_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 20005201,
+    "BinData": {
+      "field_0": 20005201,
+      "field_1": [],
+      "field_2": "【废弃】0.52版本教学关卡3",
+      "field_4": "InstanceDungeon_30005203_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        5408,
+        -513,
+        -538,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101,
+      "field_13": 501000031,
+      "field_19": 1,
+      "field_21": 1013
+    }
+  },
+  {
+    "LevelId": 20005202,
+    "BinData": {
+      "field_0": 20005202,
+      "field_1": [],
+      "field_2": "【废弃】0.52版本教学关卡2",
+      "field_3": 2,
+      "field_4": "InstanceDungeon_30005202_LevelName",
+      "field_5": "Teaching02",
+      "field_8": [
+        4868,
+        -1533,
+        -12660,
+        10,
+        1667327316,
+        1735289192,
+        12848,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101,
+      "field_13": 501000029
+    }
+  },
+  {
+    "LevelId": 20005203,
+    "BinData": {
+      "field_0": 20005203,
+      "field_1": [],
+      "field_2": "【废弃】0.52版本教学关卡1",
+      "field_4": "InstanceDungeon_30005201_LevelName",
+      "field_5": "Teaching03",
+      "field_8": [
+        179,
+        3563,
+        -4480,
+        10,
+        1667327316,
+        1735289192,
+        13104,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101,
+      "field_13": 501000027
+    }
+  },
+  {
+    "LevelId": 20005204,
+    "BinData": {
+      "field_0": 20005204,
+      "field_1": [],
+      "field_2": "【废弃】0.52版本教学关卡4",
+      "field_3": [
+        132,
+        0,
+        0,
+        0,
+        84,
+        65,
+        49,
+        1,
+        0,
+        0,
+        10,
+        0,
+        16,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        10,
+        0,
+        0,
+        0,
+        159,
+        248,
+        255,
+        255,
+        171,
+        3,
+        0,
+        0,
+        63,
+        129,
+        255,
+        255,
+        10,
+        0,
+        0,
+        0,
+        84,
+        101,
+        97,
+        99,
+        104,
+        105,
+        110,
+        103,
+        48,
+        52,
+        0,
+        0,
+        34,
+        0,
+        0,
+        0,
+        73,
+        110,
+        115,
+        116,
+        97,
+        110,
+        99,
+        101,
+        68,
+        117,
+        110,
+        103,
+        101,
+        111,
+        110,
+        95,
+        51,
+        48,
+        48,
+        48,
+        53,
+        50,
+        48,
+        52,
+        95,
+        76,
+        101,
+        118,
+        101,
+        108,
+        78,
+        97,
+        109,
+        101,
+        0,
+        0,
+        35,
+        0,
+        0,
+        0
+      ],
+      "field_4": "InstanceDungeon_30005204_LevelName",
+      "field_5": "Teaching04",
+      "field_8": [
+        -1889,
+        939,
+        -32449,
+        10,
+        1667327316,
+        1735289192,
+        13360,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_10": 1127219200,
+      "field_12": 10100101,
+      "field_13": 501000035
+    }
+  },
+  {
+    "LevelId": 20005205,
+    "BinData": {
+      "field_0": 20005205,
+      "field_1": [],
+      "field_2": "【废弃】5月版本raid关",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_30005205_LevelName",
+      "field_5": "Teaching05",
+      "field_8": [
+        1423,
+        5870,
+        -37532,
+        10,
+        1667327316,
+        1735289192,
+        13616,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101,
+      "field_13": 501000043,
+      "field_15": 3
+    }
+  },
+  {
+    "LevelId": 20005206,
+    "BinData": {
+      "field_0": 20005206,
+      "field_1": [],
+      "field_2": "【废弃】5月版本raid关(优化)",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_30005206_LevelName",
+      "field_5": "Teaching07",
+      "field_8": [
+        1423,
+        5870,
+        -37532,
+        10,
+        1667327316,
+        1735289192,
+        14128,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 30100112,
+      "field_13": 501000068,
+      "field_15": 4
+    }
+  },
+  {
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 20005211,
+      "field_1": [],
+      "field_2": "【废弃】教学关",
+      "field_4": "InstanceDungeon_30005211_LevelName",
+      "field_5": "Teaching03",
+      "field_8": [
+        -71,
+        35400,
+        -457,
+        10,
+        1667327316,
+        1735289192,
+        13104,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_10": -1028390912,
+      "field_12": 10100101,
+      "field_13": 519000019
+    }
+  },
+  {
+    "LevelId": 20006201,
+    "BinData": {
+      "field_0": 20006201,
+      "field_1": [],
+      "field_2": "【废弃】0.62版本教学关卡杏",
+      "field_4": "InstanceDungeon_20006201_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        4261,
+        -412391,
+        9058,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501003828,
+      "field_12": 30100112,
+      "field_13": 501000075,
+      "field_21": 1013
+    }
+  },
+  {
+    "LevelId": 20006202,
+    "BinData": {
+      "field_0": 20006202,
+      "field_1": [],
+      "field_2": "【废弃】0.62版本教学关卡大只佬",
+      "field_4": "InstanceDungeon_20006202_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        5438,
+        520662,
+        11178,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501003829,
+      "field_12": 30100112,
+      "field_13": 501000077,
+      "field_21": 1014
+    }
+  },
+  {
+    "LevelId": 20006203,
+    "BinData": {
+      "field_0": 20006203,
+      "field_1": [],
+      "field_2": "【废弃】0.62版本教学关卡6",
+      "field_4": "InstanceDungeon_20006203_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2441,
+        -513,
+        10614,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501003830,
+      "field_12": 30100112,
+      "field_13": 501000073,
+      "field_21": 1105
+    }
+  },
+  {
+    "LevelId": 20006204,
+    "BinData": {
+      "field_0": 20006204,
+      "field_1": [],
+      "field_2": "【废弃】0.62版本教学关卡女忍者",
+      "field_4": "InstanceDungeon_20006204_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        5408,
+        -513,
+        -538,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 20006205,
+    "BinData": {
+      "field_0": 20006205,
+      "field_1": [],
+      "field_2": "【废弃】0.62版本教学关卡特殊",
+      "field_4": "InstanceDungeon_20006205_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        5408,
+        -513,
+        -538,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 20006401,
+    "BinData": {
+      "field_0": 20006401,
+      "field_1": [],
+      "field_2": "【废弃】0.64版本教学关卡杏",
+      "field_4": "InstanceDungeon_20006401_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501004106,
+      "field_12": 10100101,
+      "field_13": 501000088,
+      "field_21": 1013
+    }
+  },
+  {
+    "LevelId": 20006402,
+    "BinData": {
+      "field_0": 20006402,
+      "field_1": [],
+      "field_2": "【废弃】0.64版本教学关卡大只佬",
+      "field_4": "InstanceDungeon_20006402_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501004108,
+      "field_12": 10100101,
+      "field_13": 501000104,
+      "field_21": 1013
+    }
+  },
+  {
+    "LevelId": 20006403,
+    "BinData": {
+      "field_0": 20006403,
+      "field_1": [],
+      "field_2": "【废弃】0.64版本教学关卡6",
+      "field_4": "InstanceDungeon_20006403_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501004119,
+      "field_12": 10100101,
+      "field_13": 501000120,
+      "field_21": 1013
+    }
+  },
+  {
+    "LevelId": 20006404,
+    "BinData": {
+      "field_0": 20006404,
+      "field_1": [],
+      "field_2": "【废弃】0.64版本教学关卡女忍者",
+      "field_4": "InstanceDungeon_20006404_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 501004171,
+      "field_12": 10100101,
+      "field_13": 501000136,
+      "field_21": 1013
+    }
+  },
+  {
+    "LevelId": 20005301,
+    "BinData": {
+      "field_0": 20005301,
+      "field_1": [],
+      "field_2": "【废弃】5月版本练功房1",
+      "field_4": "InstanceDungeon_30005301_LevelName",
+      "field_5": "Teaching06",
+      "field_8": [
+        3950,
+        4403,
+        7324,
+        10,
+        1667327316,
+        1735289192,
+        13872,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 30100112
+    }
+  },
+  {
+    "LevelId": 20005302,
+    "BinData": {
+      "field_0": 20005302,
+      "field_1": [],
+      "field_2": "【废弃】5月版本练功房2",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_30005302_LevelName",
+      "field_5": "Teaching06",
+      "field_8": [
+        3950,
+        4403,
+        7324,
+        10,
+        1667327316,
+        1735289192,
+        13872,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 30100112
+    }
+  },
+  {
+    "LevelId": 20005303,
+    "BinData": {
+      "field_0": 20005303,
+      "field_1": [],
+      "field_2": "【废弃】5月版本练功房3",
+      "field_3": 10,
+      "field_4": "InstanceDungeon_30005303_LevelName",
+      "field_5": "Teaching06",
+      "field_8": [
+        3950,
+        4403,
+        7324,
+        10,
+        1667327316,
+        1735289192,
+        13872,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 30100112
+    }
+  },
+  {
+    "LevelId": 20005304,
+    "BinData": {
+      "field_0": 20005304,
+      "field_1": [],
+      "field_2": "【废弃】5月版本练功房4",
+      "field_3": 15,
+      "field_4": "InstanceDungeon_30005304_LevelName",
+      "field_5": "Teaching06",
+      "field_8": [
+        3950,
+        4403,
+        7324,
+        10,
+        1667327316,
+        1735289192,
+        13872,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 20005305,
+    "BinData": {
+      "field_0": 20005305,
+      "field_1": [],
+      "field_2": "【废弃】5月版本练功房5",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_30005305_LevelName",
+      "field_5": "Teaching06",
+      "field_8": [
+        3950,
+        4403,
+        7324,
+        10,
+        1667327316,
+        1735289192,
+        13872,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 20005220,
+    "BinData": {
+      "field_0": 20005220,
+      "field_1": [],
+      "field_2": "【废弃】战斗木桩关",
+      "field_4": "InstanceDungeon_20005220_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519002318,
+      "field_12": 10100101,
+      "field_13": 519000129
+    }
+  },
+  {
+    "LevelId": 20005221,
+    "BinData": {
+      "field_0": 20005221,
+      "field_1": [],
+      "field_2": "【废弃】战斗教学无名（旧版）",
+      "field_4": "InstanceDungeon_20005221_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 519001790,
+      "field_12": 10100101,
+      "field_13": 519000105,
+      "field_21": 1016
+    }
+  },
+  {
+    "LevelId": 20005222,
+    "BinData": {
+      "field_0": 20005222,
+      "field_1": [],
+      "field_2": "【废弃】战斗教学六酱（旧版）",
+      "field_4": "InstanceDungeon_20005222_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 519001791,
+      "field_12": 10100101,
+      "field_13": 519000107,
+      "field_21": 1015
+    }
+  },
+  {
+    "LevelId": 20005223,
+    "BinData": {
+      "field_0": 20005223,
+      "field_1": [],
+      "field_2": "【废弃】战斗教学大只佬（旧版）",
+      "field_4": "InstanceDungeon_20005223_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 519001792,
+      "field_12": 10100101,
+      "field_13": 519000109,
+      "field_21": 1014
+    }
+  },
+  {
+    "LevelId": 20005224,
+    "BinData": {
+      "field_0": 20005224,
+      "field_1": [],
+      "field_2": "【废弃】战斗教学罔理（旧版）",
+      "field_4": "InstanceDungeon_20005224_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        2358,
+        243276,
+        -6849,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 519001793,
+      "field_12": 10100101,
+      "field_13": 519000111,
+      "field_21": 1012
+    }
+  },
+  {
+    "LevelId": 20005311,
+    "BinData": {
+      "field_0": 20005311,
+      "field_1": [],
+      "field_2": "【废弃】冒险房1（难度1-3）",
+      "field_3": 10,
+      "field_4": "InstanceDungeon_20005311_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_8": [
+        7759,
+        -18116,
+        -10803,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_10": 1119617024,
+      "field_12": 30100112,
+      "field_13": 519000011
+    }
+  },
+  {
+    "LevelId": 20005314,
+    "BinData": {
+      "field_0": 20005314,
+      "field_1": [],
+      "field_2": "【废弃】冒险房2（难度1-3）",
+      "field_3": 10,
+      "field_4": "InstanceDungeon_20005314_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_8": [
+        16220,
+        -69130,
+        -38450,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_10": -1035468800,
+      "field_12": 30100112,
+      "field_13": 519000015
+    }
+  },
+  {
+    "LevelId": 20005321,
+    "BinData": {
+      "field_0": 20005321,
+      "field_1": [],
+      "field_2": "【废弃】RaidPOI",
+      "field_3": 15,
+      "field_4": "InstanceDungeon_20005321_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "NaHeiMiSelect01",
+        "NaHeiMiSelect02"
+      ],
+      "field_8": [
+        12041,
+        -60530,
+        -22450,
+        5,
+        20,
+        44,
+        68,
+        80,
+        96,
+        22
+      ],
+      "field_10": -1032847360,
+      "field_12": 10100101,
+      "field_13": 519000020
+    }
+  },
+  {
+    "LevelId": 90000501,
+    "BinData": {
+      "field_0": 90000501,
+      "field_1": [],
+      "field_2": "【废弃】场景破碎测试地图",
+      "field_3": 10,
+      "field_4": "Level_90000501_LevelName",
+      "field_5": "BattleMap02",
+      "field_8": [
+        99,
+        -13178,
+        -15714,
+        11,
+        1953784130,
+        1632462188,
+        3289200,
+        24,
+        1702257996,
+        809066348
+      ],
+      "field_12": 10100101,
+      "field_13": 501000033,
+      "field_19": 2
+    }
+  },
+  {
+    "LevelId": 90000502,
+    "BinData": {
+      "field_0": 90000502,
+      "field_1": [],
+      "field_2": "【废弃】联机功能测试地图",
+      "field_4": "Level_90000502_LevelName",
+      "field_5": "BattleMap03",
+      "field_8": [
+        11,
+        1953784130,
+        1632462188,
+        3354736
+      ],
+      "field_12": 10100101
+    }
+  },
+  {
+    "LevelId": 90000503,
+    "BinData": {
+      "field_0": 90000503,
+      "field_1": [],
+      "field_2": "【废弃】场景破碎测试地图",
+      "field_3": 15,
+      "field_4": "Level_90000503_LevelName",
+      "field_5": "BattleMap02",
+      "field_8": [
+        99,
+        -13178,
+        -15714,
+        11,
+        1953784130,
+        1632462188,
+        3289200,
+        24,
+        1702257996,
+        809066348
+      ],
+      "field_12": 10100101,
+      "field_13": 501000041,
+      "field_15": 3,
+      "field_19": [
+        501000041,
+        10100101,
+        40
+      ]
+    }
+  },
+  {
+    "LevelId": 90000504,
+    "BinData": {
+      "field_0": 90000504,
+      "field_1": [],
+      "field_2": "【废弃】战斗测试场地缓存",
+      "field_4": "Level_90000504_LevelName",
+      "field_5": "BattleMap04",
+      "field_7": 3,
+      "field_8": [
+        99,
+        -13178,
+        -15714,
+        11,
+        1953784130,
+        1632462188,
+        3420272,
+        24,
+        1702257996,
+        809066348
+      ],
+      "field_11": 507002356
+    }
+  },
+  {
+    "LevelId": 90000505,
+    "BinData": {
+      "field_0": 90000505,
+      "field_1": [],
+      "field_2": "【临时】P40BOSS测试地图",
+      "field_4": "Level_90000505_LevelName",
+      "field_5": "P40BossTestMap",
+      "field_7": 3,
+      "field_8": [
+        14,
+        1110455376,
+        1416852335,
+        1299477349
+      ],
+      "field_11": 507002382,
+      "field_15": 3
+    }
+  },
+  {
+    "LevelId": 90000506,
+    "BinData": {
+      "field_0": 90000506,
+      "field_1": [],
+      "field_2": "【临时】战斗测试场地",
+      "field_4": "Level_90000506_LevelName",
+      "field_5": "BattleMap04",
+      "field_7": 3,
+      "field_8": [
+        99,
+        -13178,
+        -15714,
+        11,
+        1953784130,
+        1632462188,
+        3420272,
+        24,
+        1702257996,
+        809066348
+      ],
+      "field_11": 510001470
+    }
+  },
+  {
+    "LevelId": 90000507,
+    "BinData": {
+      "field_0": 90000507,
+      "field_1": [],
+      "field_2": "【废弃】巴斯蒂洛BOSS测试地图P1",
+      "field_4": "Level_90000507_LevelName",
+      "field_5": "P40BossTestP1Map",
+      "field_7": 3,
+      "field_8": [
+        16,
+        1110455376,
+        1416852335,
+        1349808997
+      ],
+      "field_15": 3,
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 90000508,
+    "BinData": {
+      "field_0": 90000508,
+      "field_1": [],
+      "field_2": "【废弃】巴斯蒂洛BOSS测试地图P2",
+      "field_4": "Level_90000508_LevelName",
+      "field_5": "P40BossTestP2Map",
+      "field_7": 3,
+      "field_8": [
+        16,
+        1110455376,
+        1416852335,
+        1349808997
+      ],
+      "field_15": 3,
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 40100001,
+    "BinData": {
+      "field_0": 40100001,
+      "field_1": [],
+      "field_2": "第一章主线任务关卡01",
+      "field_3": 5,
+      "field_4": "Level_40100001_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 4,
+      "field_8": [
+        6340,
+        -450,
+        -10740,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ]
+    }
+  },
+  {
+    "LevelId": 40100002,
+    "BinData": {
+      "field_0": 40100002,
+      "field_1": [],
+      "field_2": "CE海岛B区域-山崖大炮区域任务位面",
+      "field_3": 10,
+      "field_4": "Level_40100002_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 4,
+      "field_8": [
+        17400,
+        -104310,
+        17380,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ]
+    }
+  },
+  {
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 40100101,
+      "field_1": [],
+      "field_2": "【临时】测试关卡01",
+      "field_4": "Level_40100101_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        8769,
+        386430,
+        -3178,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344,
+      "field_11": 519001943,
+      "field_13": 519000000
+    }
+  },
+  {
+    "LevelId": 40100102,
+    "BinData": {
+      "field_0": 40100102,
+      "field_1": [],
+      "field_2": "【废弃】单人位面测试关卡",
+      "field_4": "Level_40100102_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDBeforeExplosion02",
+        "IslandDBeforeExplosion03",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5",
+        "IslandBPOI4BeforeExplosion",
+        "IslandBPOI4AfterExplosion",
+        "UndergroundDungeon"
+      ],
+      "field_7": 4,
+      "field_8": [
+        5790,
+        34910,
+        -13290,
+        15,
+        60,
+        84,
+        108,
+        136,
+        164,
+        176
+      ],
+      "field_10": -1031012352
+    }
+  },
+  {
+    "LevelId": 40100103,
+    "BinData": {
+      "field_0": 40100103,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡02",
+      "field_4": "Level_40100103_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        95,
+        16291,
+        66554,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344,
+      "field_13": 523000000
+    }
+  },
+  {
+    "LevelId": 40100104,
+    "BinData": {
+      "field_0": 40100104,
+      "field_1": [],
+      "field_2": "任务关卡框架验证-任务位面01",
+      "field_3": 5,
+      "field_4": "Level_40100104_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 4,
+      "field_8": [
+        6340,
+        -450,
+        -10740,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ]
+    }
+  },
+  {
+    "LevelId": 40100110,
+    "BinData": {
+      "field_0": 40100110,
+      "field_1": [],
+      "field_2": "海岛刷怪流程demo",
+      "field_4": "Level_40100110_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_8": [
+        3,
+        12,
+        36,
+        60
+      ],
+      "field_11": 531000008,
+      "field_13": 531000000
+    }
+  },
+  {
+    "LevelId": 50100101,
+    "BinData": {
+      "field_0": 50100101,
+      "field_1": [],
+      "field_2": "牛头团本",
+      "field_4": "Level_50100101_LevelName",
+      "field_5": "RaidVorax",
+      "field_8": [
+        140,
+        -5280,
+        9,
+        1684627794,
+        1634889558,
+        120,
+        24,
+        1702257996,
+        808804204,
+        825241649
+      ],
+      "field_11": 531000050,
+      "field_13": 531000001
+    }
+  },
+  {
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 10100101,
+      "field_1": [],
+      "field_2": "主城001",
+      "field_4": "Level_10100101_LevelName",
+      "field_5": "MainCity001",
+      "field_6": [
+        "maincityTiaotiaole"
+      ],
+      "field_7": 1,
+      "field_8": [
+        38663,
+        22781,
+        -32740,
+        1,
+        4,
+        18,
+        1852399981,
+        2037672291,
+        1868654932,
+        1868654964
+      ],
+      "field_9": 3,
+      "field_10": 1127481344,
+      "field_11": 510001415,
+      "field_20": 0,
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 10100102,
+    "BinData": {
+      "field_0": 10100102,
+      "field_1": [],
+      "field_2": "CE海岛主城",
+      "field_4": "Level_10100102_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 1,
+      "field_8": [
+        90,
+        50120,
+        -20140,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_9": 3,
+      "field_10": -1028390912
+    }
+  },
+  {
+    "LevelId": 10100111,
+    "BinData": {
+      "field_0": 10100111,
+      "field_1": [],
+      "field_2": "海岛安全屋",
+      "field_4": "Level_10100111_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5"
+      ],
+      "field_7": 3,
+      "field_8": [
+        14114,
+        -52782,
+        -22733,
+        10,
+        40,
+        64,
+        88,
+        100,
+        116,
+        136
+      ],
+      "field_9": 3,
+      "field_13": 514000000
+    }
+  },
+  {
+    "LevelId": 10100201,
+    "BinData": {
+      "field_0": 10100201,
+      "field_1": [],
+      "field_2": "女神燧火域",
+      "field_4": "Level_10100201_LevelName",
+      "field_5": "GoddessField001",
+      "field_7": 1,
+      "field_8": [
+        14014,
+        7702,
+        25155,
+        15,
+        1684303687,
+        1181971301,
+        1684825449,
+        3223600,
+        24,
+        1702257996
+      ],
+      "field_11": 519002205,
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 10100301,
+    "BinData": {
+      "field_0": 10100301,
+      "field_1": [],
+      "field_2": "主城-跳跳乐开启状态",
+      "field_4": "Level_10100301_LevelName",
+      "field_5": "MainCity001",
+      "field_7": 1,
+      "field_8": [
+        38663,
+        22781,
+        -32740,
+        11,
+        1852399949,
+        2037672259,
+        3223600,
+        24,
+        1702257996,
+        808542060
+      ],
+      "field_9": 3,
+      "field_10": 1127481344,
+      "field_11": 510001415,
+      "field_20": 0,
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 30100111,
+      "field_1": [],
+      "field_2": "海岛A区域mmo野外",
+      "field_3": 12,
+      "field_4": "Level_30100111_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "UndergroundDungeon"
+      ],
+      "field_7": 3,
+      "field_8": [
+        90,
+        50120,
+        -20140,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_9": 1,
+      "field_10": -1028390912,
+      "field_11": 507002568,
+      "field_13": 507000030,
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 30100112,
+      "field_1": [],
+      "field_2": "海岛B区域mmo野外",
+      "field_3": 6,
+      "field_4": "Level_30100112_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5",
+        "IslandBPOI4BeforeExplosion",
+        "IslandBPOI4AfterExplosion"
+      ],
+      "field_7": 3,
+      "field_8": [
+        18155,
+        -58050,
+        -23608,
+        12,
+        48,
+        72,
+        96,
+        108,
+        124,
+        144
+      ],
+      "field_10": -1028390912,
+      "field_13": 507000032,
+      "field_15": 5,
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 30100113,
+    "BinData": {
+      "field_0": 30100113,
+      "field_1": [],
+      "field_2": "海岛C区域mmo野外",
+      "field_3": 10,
+      "field_4": "Level_30100113_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 3,
+      "field_8": [
+        20072,
+        -112785,
+        -58342,
+        2,
+        8,
+        32,
+        21,
+        1634497353,
+        1095001198,
+        1919251558
+      ],
+      "field_13": 507000045,
+      "field_19": 6,
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 30100114,
+    "BinData": {
+      "field_0": 30100114,
+      "field_1": [],
+      "field_2": "海岛D区域mmo野外",
+      "field_3": 10,
+      "field_4": "Level_30100114_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 3,
+      "field_8": [
+        3817,
+        -60459,
+        -78484,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_13": 507000047,
+      "field_19": 6,
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 20100401,
+    "BinData": {
+      "field_0": 20100401,
+      "field_1": [],
+      "field_2": "【废弃】v0.5海岛B区流程野外",
+      "field_3": 7,
+      "field_4": "Level_20100401_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion"
+      ],
+      "field_8": [
+        14114,
+        -52782,
+        -22733,
+        1,
+        4,
+        22,
+        1634497353,
+        1111778414,
+        1919903333,
+        1886930277
+      ],
+      "field_12": 9004,
+      "field_13": 507000014,
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 20100201,
+    "BinData": {
+      "field_0": 20100201,
+      "field_1": [],
+      "field_2": "【废弃】海岛-巴斯蒂落副本",
+      "field_3": 18,
+      "field_4": "Level_20100201_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDBeforeExplosion02",
+        "IslandDBeforeExplosion03"
+      ],
+      "field_8": [
+        16050,
+        -128070,
+        -82040,
+        4,
+        16,
+        40,
+        64,
+        92,
+        22,
+        1634497353
+      ],
+      "field_10": 1121714176,
+      "field_12": 30100112,
+      "field_13": 507000024,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [
+        50331648
+      ],
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 20100203,
+    "BinData": {
+      "field_0": 20100203,
+      "field_1": [],
+      "field_2": "B.B.B-麦克斯副本",
+      "field_3": 18,
+      "field_4": "Level_20100203_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDBeforeExplosion02",
+        "IslandDBeforeExplosion03"
+      ],
+      "field_8": [
+        16050,
+        -127327,
+        -82420,
+        4,
+        16,
+        40,
+        64,
+        92,
+        22,
+        1634497353
+      ],
+      "field_10": 1121714176,
+      "field_12": 30100112,
+      "field_13": 513000098,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [
+        50331648,
+        513000098
+      ],
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 20100303,
+    "BinData": {
+      "field_0": 20100303,
+      "field_1": [],
+      "field_2": "B.B.B-巴斯蒂落副本",
+      "field_3": 18,
+      "field_4": "Level_20100303_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion"
+      ],
+      "field_8": [
+        680,
+        -96090,
+        -98080,
+        2,
+        8,
+        32,
+        22,
+        1634497353,
+        1111778414,
+        1919903333
+      ],
+      "field_10": 1112014848,
+      "field_12": 30100112,
+      "field_13": 527000018,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [
+        50331648,
+        527000018
+      ],
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 20070301,
+    "BinData": {
+      "field_0": 20070301,
+      "field_1": [],
+      "field_2": "【临时】CBT1牛头副本",
+      "field_3": 20,
+      "field_4": "Level_20070301_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueMoraxP2"
+      ],
+      "field_8": [
+        8117,
+        18724,
+        -24309,
+        1,
+        4,
+        15,
+        1818587728,
+        1702193007,
+        1634889549,
+        3297400
+      ],
+      "field_10": 1123024896,
+      "field_12": 10100101,
+      "field_13": 540000007,
+      "field_16": 3,
+      "field_17": [],
+      "field_18": [],
+      "field_19": [
+        50331648
+      ],
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 40100201,
+    "BinData": {
+      "field_0": 40100201,
+      "field_1": [],
+      "field_2": "海岛-巴斯蒂落副本结尾任务位面",
+      "field_3": 18,
+      "field_4": "Level_40100201_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDAfterExplosion"
+      ],
+      "field_7": 4,
+      "field_8": [
+        -17277,
+        49480,
+        -119240,
+        1,
+        4,
+        21,
+        1634497353,
+        1095001198,
+        1919251558,
+        1819310149
+      ],
+      "field_13": 544000017,
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 90100001,
+    "BinData": {
+      "field_0": 90100001,
+      "field_1": [],
+      "field_2": "【废弃】BOSS战机制测试用副本",
+      "field_4": "Level_90100001_LevelName",
+      "field_5": "BossTest001",
+      "field_8": [
+        3776,
+        18507,
+        -2449,
+        11,
+        1936944962,
+        1953719636,
+        3223600,
+        24,
+        1702257996,
+        809066348
+      ],
+      "field_12": 9004,
+      "field_13": 501000066
+    }
+  },
+  {
+    "LevelId": 20100101,
+    "BinData": {
+      "field_0": 20100101,
+      "field_1": [],
+      "field_2": "【废弃】序章副本01",
+      "field_4": "Level_20100101_LevelName",
+      "field_5": "Prologue001",
+      "field_8": [
+        11,
+        1819243088,
+        1702193007,
+        3223600
+      ],
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 40100105,
+    "BinData": {
+      "field_0": 40100105,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡03-副本",
+      "field_4": "Level_40100105_LevelName",
+      "field_5": "Entity_WP",
+      "field_8": [
+        95,
+        16291,
+        66554,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344,
+      "field_13": 523000022
+    }
+  },
+  {
+    "LevelId": 40100106,
+    "BinData": {
+      "field_0": 40100106,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡_野外",
+      "field_4": "Level_40100106_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        9,
+        1769238085,
+        1465874804,
+        80
+      ],
+      "field_10": 1127481344,
+      "field_13": 527000000
+    }
+  },
+  {
+    "LevelId": 20100202,
+    "BinData": {
+      "field_0": 20100202,
+      "field_1": [],
+      "field_2": "【废弃】CE主线B区打道格副本",
+      "field_3": 15,
+      "field_4": "Level_20100202_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion"
+      ],
+      "field_8": [
+        6200,
+        -125890,
+        -18970,
+        1,
+        4,
+        22,
+        1634497353,
+        1111778414,
+        1919903333,
+        1886930277
+      ],
+      "field_10": 1132593152,
+      "field_12": 30100112,
+      "field_13": 507000041,
+      "field_15": 2,
+      "field_19": [
+        507000041,
+        30100112
+      ]
+    }
+  },
+  {
+    "LevelId": 40100107,
+    "BinData": {
+      "field_0": 40100107,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡Z1",
+      "field_4": "Level_40100107_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        875,
+        -11381,
+        10809,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344
+    }
+  },
+  {
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 40100108,
+      "field_1": [],
+      "field_2": "A到D区联通副本",
+      "field_3": 14,
+      "field_4": "Level_40100108_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "UndergroundDungeon"
+      ],
+      "field_8": [
+        2532,
+        -19050,
+        -21337,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_10": 1075922862,
+      "field_12": 10100111,
+      "field_13": 527000002,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [
+        50331648,
+        527000002
+      ],
+      "field_22": -20000
+    }
+  },
+  {
+    "LevelId": 40100109,
+    "BinData": {
+      "field_0": 40100109,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡Z1-任务位面",
+      "field_4": "Level_40100109_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 4,
+      "field_8": [
+        875,
+        -11381,
+        10809,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344
+    }
+  },
+  {
+    "LevelId": 40100114,
+    "BinData": {
+      "field_0": 40100114,
+      "field_1": [],
+      "field_2": "【临时】屠夫测试副本",
+      "field_3": 14,
+      "field_4": "Level_40100114_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "UndergroundDungeon"
+      ],
+      "field_8": [
+        -11170,
+        -22214,
+        -118083,
+        1,
+        4,
+        18,
+        1701080661,
+        1869768562,
+        1147432565,
+        1701277301
+      ],
+      "field_10": 1075922862,
+      "field_12": 10100111,
+      "field_13": 527000012,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [
+        50331648
+      ],
+      "field_22": -20000
+    }
+  },
+  {
+    "LevelId": 40100115,
+    "BinData": {
+      "field_0": 40100115,
+      "field_1": [],
+      "field_2": "【临时】宝箱副本测试",
+      "field_4": "Level_40100115_LevelName",
+      "field_5": "Entity_WP",
+      "field_8": [
+        8769,
+        386430,
+        -3178,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344,
+      "field_11": 519004029,
+      "field_13": 519004001
+    }
+  },
+  {
+    "LevelId": 40100111,
+    "BinData": {
+      "field_0": 40100111,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡Z1-野外",
+      "field_4": "Level_40100111_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        875,
+        -11381,
+        10809,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344
+    }
+  },
+  {
+    "LevelId": 40100112,
+    "BinData": {
+      "field_0": 40100112,
+      "field_1": [],
+      "field_2": "【废弃】测试关卡-序章跑图-副本",
+      "field_4": "Level_40100112_LevelName",
+      "field_5": "MainLand001",
+      "field_8": [
+        95,
+        16291,
+        66554,
+        11,
+        1852399949,
+        1684955468,
+        3223600,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344,
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 40100113,
+    "BinData": {
+      "field_0": 40100113,
+      "field_1": [],
+      "field_2": "玩法实体组模板关卡",
+      "field_4": "Level_40100113_LevelName",
+      "field_5": "EntityGroup",
+      "field_7": 3,
+      "field_8": [
+        11,
+        1769238085,
+        1917286772,
+        7370095
+      ],
+      "field_22": -20000
+    }
+  },
+  {
+    "LevelId": 40100121,
+    "BinData": {
+      "field_0": 40100121,
+      "field_1": [],
+      "field_2": "【废弃】跑酷测试关",
+      "field_4": "Level_40100121_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        8769,
+        386430,
+        -3178,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        808738668
+      ],
+      "field_10": 1127481344,
+      "field_11": 519002363,
+      "field_13": 519000132
+    }
+  },
+  {
+    "LevelId": 40100122,
+    "BinData": {
+      "field_0": 40100122,
+      "field_1": [],
+      "field_2": "【废弃】教学测试关",
+      "field_4": "InstanceDungeon_40100122_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519004018,
+      "field_12": 10100101,
+      "field_13": 519004000,
+      "field_21": 1014
+    }
+  },
+  {
+    "LevelId": 40065001,
+    "BinData": {
+      "field_0": 40065001,
+      "field_1": [],
+      "field_2": "B.B.B主线-任务01+02",
+      "field_3": 2,
+      "field_4": "Level_40065001_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 4,
+      "field_8": [
+        5770,
+        67081,
+        -23360,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_10": -1029046272
+    }
+  },
+  {
+    "LevelId": 40065002,
+    "BinData": {
+      "field_0": 40065002,
+      "field_1": [],
+      "field_2": "序章主线-任务01（任务位面）",
+      "field_4": "Level_40065002_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueBase",
+        "PrelogueInAir",
+        "PrelogueLunaPre"
+      ],
+      "field_7": 4,
+      "field_8": [
+        30557,
+        129588,
+        70769,
+        3,
+        12,
+        28,
+        44,
+        12,
+        1818587728,
+        1702193007
+      ],
+      "field_10": 1120796672,
+      "field_12": 30100112,
+      "field_13": 523000032,
+      "field_16": 3,
+      "field_17": [],
+      "field_21": 1013,
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 30065001,
+    "BinData": {
+      "field_0": 30065001,
+      "field_1": [],
+      "field_2": "序章主线-任务02（多人野外）",
+      "field_4": "Level_30065001_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueLunaPre",
+        "PrelogueLunaAfter"
+      ],
+      "field_7": 3,
+      "field_8": [
+        19180,
+        125454,
+        27268,
+        2,
+        8,
+        24,
+        15,
+        1818587728,
+        1702193007,
+        1634628940
+      ],
+      "field_10": 1127481344,
+      "field_13": 523000042,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [],
+      "field_21": 1013,
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 40065003,
+    "BinData": {
+      "field_0": 40065003,
+      "field_1": [],
+      "field_2": "序章主线-任务03（任务位面）",
+      "field_4": "Level_40065003_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueLunaPre",
+        "PrelogueLunaAfter"
+      ],
+      "field_7": 4,
+      "field_8": [
+        18372,
+        107195,
+        13386,
+        2,
+        8,
+        24,
+        15,
+        1818587728,
+        1702193007,
+        1634628940
+      ],
+      "field_10": 1127481344,
+      "field_13": 523000044,
+      "field_16": 3,
+      "field_17": [],
+      "field_21": 1013,
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 20065201,
+    "BinData": {
+      "field_0": 20065201,
+      "field_1": [],
+      "field_2": "【临时】序章主线-牛头副本（多人副本）",
+      "field_4": "Level_20065201_LevelName",
+      "field_5": "MainLand001",
+      "field_8": [
+        8255,
+        12882,
+        -25288,
+        11,
+        1852399949,
+        1684955468,
+        3223600,
+        24,
+        1702257996,
+        808607596
+      ],
+      "field_10": 1127481344,
+      "field_19": 4,
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 30065002,
+    "BinData": {
+      "field_0": 30065002,
+      "field_1": [],
+      "field_2": "序章主线-任务04牛头（多人野外）",
+      "field_4": "Level_30065002_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueMoraxP1",
+        "PrelogueMoraxP2",
+        "PrelogueEnd"
+      ],
+      "field_7": 3,
+      "field_8": [
+        12938,
+        45105,
+        -9637,
+        3,
+        12,
+        28,
+        44,
+        15,
+        1818587728,
+        1702193007
+      ],
+      "field_10": 1127481344,
+      "field_13": 523000046,
+      "field_16": 3,
+      "field_17": [],
+      "field_19": [],
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 40065004,
+    "BinData": {
+      "field_0": 40065004,
+      "field_1": [],
+      "field_2": "序章主线-任务05灰域（任务位面）",
+      "field_4": "Level_40065004_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueEnd"
+      ],
+      "field_7": 4,
+      "field_8": [
+        11801,
+        15226,
+        -22880,
+        1,
+        4,
+        11,
+        1818587728,
+        1702193007,
+        6581829,
+        11
+      ],
+      "field_10": 1126563840,
+      "field_13": 523000048,
+      "field_16": 3,
+      "field_17": [],
+      "field_22": -70000
+    }
+  },
+  {
+    "LevelId": 40065005,
+    "BinData": {
+      "field_0": 40065005,
+      "field_1": [],
+      "field_2": "B.B.B主线-任务03",
+      "field_3": [
+        237,
+        87,
+        99,
+        2,
+        0,
+        0,
+        10,
+        0,
+        16,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        10,
+        0,
+        0,
+        0,
+        138,
+        22,
+        0,
+        0,
+        9,
+        6,
+        1,
+        0,
+        192,
+        164,
+        255,
+        255,
+        4,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        40,
+        0,
+        0,
+        0,
+        64,
+        0,
+        0,
+        0,
+        76,
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        68,
+        66,
+        101,
+        102,
+        111,
+        114,
+        101,
+        69,
+        120,
+        112,
+        108,
+        111,
+        115,
+        105,
+        111,
+        110,
+        0,
+        0,
+        21,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        68,
+        65,
+        102,
+        116,
+        101,
+        114,
+        69,
+        120,
+        112,
+        108,
+        111,
+        115,
+        105,
+        111,
+        110,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        68,
+        87,
+        105,
+        108,
+        100,
+        0,
+        14,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        87,
+        111,
+        114,
+        107,
+        115,
+        104,
+        111,
+        112,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        48,
+        48,
+        49,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        76,
+        101,
+        118,
+        101,
+        108,
+        95,
+        52,
+        48,
+        48,
+        54,
+        53,
+        48,
+        48,
+        53,
+        95,
+        76,
+        101,
+        118,
+        101,
+        108,
+        78,
+        97,
+        109,
+        101,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        66,
+        46,
+        66,
+        46,
+        66,
+        228,
+        184,
+        187,
+        231,
+        186,
+        191,
+        45,
+        228,
+        187,
+        187,
+        229,
+        138,
+        161,
+        48,
+        51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "field_4": "Level_40065005_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop"
+      ],
+      "field_7": 4,
+      "field_8": [
+        5770,
+        67081,
+        -23360,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_10": -1029046272
+    }
+  },
+  {
+    "LevelId": 40065006,
+    "BinData": {
+      "field_0": 40065006,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务09-任务专用飞天大炮",
+      "field_3": 15,
+      "field_4": "Level_40065006_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 4,
+      "field_8": [
+        16858,
+        -105117,
+        16422,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_10": -1029046272,
+      "field_13": 513000087
+    }
+  },
+  {
+    "LevelId": 40065007,
+    "BinData": {
+      "field_0": 40065007,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务专用",
+      "field_3": 6,
+      "field_4": "Level_40065007_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5"
+      ],
+      "field_7": 4,
+      "field_8": [
+        8131,
+        -23755,
+        -9851,
+        10,
+        40,
+        64,
+        88,
+        100,
+        116,
+        136
+      ],
+      "field_10": -1029046272,
+      "field_13": 513000094
+    }
+  },
+  {
+    "LevelId": 40065008,
+    "BinData": {
+      "field_0": 40065008,
+      "field_1": [],
+      "field_2": "CBT1-任务专用女神燧火域-任务专用",
+      "field_4": "Level_40065008_LevelName",
+      "field_5": "GoddessField001",
+      "field_7": 4,
+      "field_8": [
+        13127,
+        -4677,
+        -7868,
+        15,
+        1684303687,
+        1181971301,
+        1684825449,
+        3223600,
+        24,
+        1702257996
+      ],
+      "field_13": 513000238,
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 40065009,
+    "BinData": {
+      "field_0": 40065009,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务06_任务专用安全屋",
+      "field_3": 6,
+      "field_4": "Level_40065009_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5"
+      ],
+      "field_7": 4,
+      "field_8": [
+        13950,
+        -51820,
+        -23450,
+        10,
+        40,
+        64,
+        88,
+        100,
+        116,
+        136
+      ],
+      "field_13": 513000240
+    }
+  },
+  {
+    "LevelId": 40065010,
+    "BinData": {
+      "field_0": 40065010,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务07_任务专用废弃工坊",
+      "field_3": 11,
+      "field_4": "Level_40065010_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop"
+      ],
+      "field_7": 4,
+      "field_8": [
+        10520,
+        -108548,
+        -30732,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_13": 513000246
+    }
+  },
+  {
+    "LevelId": 40065011,
+    "BinData": {
+      "field_0": 40065011,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-B.B.B地图任务位面_演出专用",
+      "field_3": 6,
+      "field_4": "Level_40065011_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop"
+      ],
+      "field_7": 4,
+      "field_8": [
+        14114,
+        -52782,
+        -22733,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ]
+    }
+  },
+  {
+    "LevelId": 40065012,
+    "BinData": {
+      "field_0": 40065012,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务08_任务专用爆裂洞窟",
+      "field_3": 6,
+      "field_4": "Level_40065012_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop"
+      ],
+      "field_7": 3,
+      "field_8": [
+        1725,
+        -18575,
+        -27039,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_13": 513000262,
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 40065013,
+    "BinData": {
+      "field_0": 40065013,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务10_任务专用能源钻井区",
+      "field_3": 6,
+      "field_4": "Level_40065013_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandDBeforeExplosion02",
+        "IslandDBeforeExplosion03"
+      ],
+      "field_7": 4,
+      "field_8": [
+        13534,
+        -96101,
+        -98079,
+        6,
+        24,
+        48,
+        72,
+        84,
+        100,
+        128
+      ],
+      "field_13": 513000264
+    }
+  },
+  {
+    "LevelId": 40065014,
+    "BinData": {
+      "field_0": 40065014,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务11_任务专用巨大弹坑",
+      "field_3": 6,
+      "field_4": "Level_40065014_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandDBeforeExplosion02",
+        "IslandDBeforeExplosion03"
+      ],
+      "field_7": 4,
+      "field_8": [
+        11025,
+        -70920,
+        -19485,
+        6,
+        24,
+        48,
+        72,
+        84,
+        100,
+        128
+      ],
+      "field_13": 513000266
+    }
+  },
+  {
+    "LevelId": 40065015,
+    "BinData": {
+      "field_0": 40065015,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务14-任务专用燧火域",
+      "field_4": "Level_40065015_LevelName",
+      "field_5": "GoddessField001",
+      "field_7": 4,
+      "field_8": [
+        13127,
+        -4677,
+        -7868,
+        15,
+        1684303687,
+        1181971301,
+        1684825449,
+        3223600,
+        24,
+        1702257996
+      ],
+      "field_13": 513000324,
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 40065016,
+    "BinData": {
+      "field_0": 40065016,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务15-任务专用燧火域",
+      "field_4": "Level_40065016_LevelName",
+      "field_5": "GoddessField001",
+      "field_7": 4,
+      "field_8": [
+        13127,
+        -4677,
+        -7868,
+        15,
+        1684303687,
+        1181971301,
+        1684825449,
+        3223600,
+        24,
+        1702257996
+      ],
+      "field_13": 513000322,
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 40065017,
+    "BinData": {
+      "field_0": 40065017,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务08_任务专用爆裂洞窟02",
+      "field_3": 6,
+      "field_4": "Level_40065017_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop"
+      ],
+      "field_7": 4,
+      "field_8": [
+        5436,
+        -1608,
+        -18030,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_13": 513000328
+    }
+  },
+  {
+    "LevelId": 40065018,
+    "BinData": {
+      "field_0": 40065018,
+      "field_1": [],
+      "field_2": "CBT1-B.B.B主线-任务09_任务专用飞天大炮02",
+      "field_3": 6,
+      "field_4": "Level_40065018_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop"
+      ],
+      "field_7": 4,
+      "field_8": [
+        21083,
+        -137110,
+        -22458,
+        4,
+        16,
+        40,
+        64,
+        76,
+        22,
+        1634497353
+      ],
+      "field_13": 513000336
+    }
+  },
+  {
+    "LevelId": 20005411,
+    "BinData": {
+      "field_0": 20005411,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV1",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005411_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000168,
+      "field_12": 30100112,
+      "field_13": 526000000,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005412,
+    "BinData": {
+      "field_0": 20005412,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV2",
+      "field_3": 10,
+      "field_4": "InstanceDungeon_20005412_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000172,
+      "field_12": 30100112,
+      "field_13": 526000001,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005413,
+    "BinData": {
+      "field_0": 20005413,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV3",
+      "field_3": 15,
+      "field_4": "InstanceDungeon_20005413_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000173,
+      "field_12": 30100112,
+      "field_13": 526000003,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005414,
+    "BinData": {
+      "field_0": 20005414,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV4",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_20005414_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000174,
+      "field_12": 30100112,
+      "field_13": 526000005,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005415,
+    "BinData": {
+      "field_0": 20005415,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV5",
+      "field_4": "InstanceDungeon_20005415_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000007,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005416,
+    "BinData": {
+      "field_0": 20005416,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV6",
+      "field_4": "InstanceDungeon_20005416_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000009,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005417,
+    "BinData": {
+      "field_0": 20005417,
+      "field_1": [],
+      "field_2": "【废弃】输出职业练功房-LV7",
+      "field_4": "InstanceDungeon_20005417_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000011,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005421,
+    "BinData": {
+      "field_0": 20005421,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV1",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005421_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000175,
+      "field_12": 30100112,
+      "field_13": 526000013,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005422,
+    "BinData": {
+      "field_0": 20005422,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV2",
+      "field_3": 10,
+      "field_4": "InstanceDungeon_20005422_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000176,
+      "field_12": 30100112,
+      "field_13": 526000015,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005423,
+    "BinData": {
+      "field_0": 20005423,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV3",
+      "field_3": 15,
+      "field_4": "InstanceDungeon_20005423_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000177,
+      "field_12": 30100112,
+      "field_13": 526000017,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005424,
+    "BinData": {
+      "field_0": 20005424,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV4",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_20005424_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000178,
+      "field_12": 30100112,
+      "field_13": 526000019,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005425,
+    "BinData": {
+      "field_0": 20005425,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV5",
+      "field_4": "InstanceDungeon_20005425_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000021,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005426,
+    "BinData": {
+      "field_0": 20005426,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV6",
+      "field_4": "InstanceDungeon_20005426_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000023,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005427,
+    "BinData": {
+      "field_0": 20005427,
+      "field_1": [],
+      "field_2": "【废弃】治疗职业练功房-LV7",
+      "field_4": "InstanceDungeon_20005427_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000025,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005431,
+    "BinData": {
+      "field_0": 20005431,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV1",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005431_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000179,
+      "field_12": 30100112,
+      "field_13": 526000027,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005432,
+    "BinData": {
+      "field_0": 20005432,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV2",
+      "field_3": 10,
+      "field_4": "InstanceDungeon_20005432_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000180,
+      "field_12": 30100112,
+      "field_13": 526000029,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005433,
+    "BinData": {
+      "field_0": 20005433,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV3",
+      "field_3": 15,
+      "field_4": "InstanceDungeon_20005433_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000181,
+      "field_12": 30100112,
+      "field_13": 526000043,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005434,
+    "BinData": {
+      "field_0": 20005434,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV4",
+      "field_3": 20,
+      "field_4": "InstanceDungeon_20005434_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_11": 526000182,
+      "field_12": 30100112,
+      "field_13": 526000045,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005435,
+    "BinData": {
+      "field_0": 20005435,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV5",
+      "field_4": "InstanceDungeon_20005435_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000047,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005436,
+    "BinData": {
+      "field_0": 20005436,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV6",
+      "field_4": "InstanceDungeon_20005436_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000049,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005437,
+    "BinData": {
+      "field_0": 20005437,
+      "field_1": [],
+      "field_2": "【废弃】坦克职业练功房-LV7",
+      "field_4": "InstanceDungeon_20005437_LevelName",
+      "field_5": "SW01",
+      "field_8": [
+        10058,
+        10000,
+        4,
+        825251667,
+        0,
+        34,
+        1953721929,
+        1701015137,
+        1735292228,
+        1601072997
+      ],
+      "field_12": 30100112,
+      "field_13": 526000051,
+      "field_15": 4,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 90065100,
+    "BinData": {
+      "field_0": 90065100,
+      "field_1": [],
+      "field_2": "【临时】hzy_测试关卡",
+      "field_4": "Level_90065100_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        875,
+        -11381,
+        10809,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        24,
+        1702257996,
+        809066348
+      ],
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 40065100,
+    "BinData": {
+      "field_0": 40065100,
+      "field_1": [],
+      "field_2": "A到D区联通副本引入支线",
+      "field_3": 16,
+      "field_4": "Level_40065100_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 4,
+      "field_8": [
+        58,
+        -11840,
+        -29830,
+        2,
+        8,
+        32,
+        21,
+        1634497353,
+        1095001198,
+        1919251558
+      ],
+      "field_10": -1035468800
+    }
+  },
+  {
+    "LevelId": 40065101,
+    "BinData": {
+      "field_0": 40065101,
+      "field_1": [],
+      "field_2": "支线-炸弹特调师（第三次喝酒）",
+      "field_4": "Level_40065101_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5"
+      ],
+      "field_7": 4,
+      "field_8": [
+        13982,
+        -52951,
+        -23357,
+        10,
+        40,
+        64,
+        88,
+        100,
+        116,
+        136
+      ]
+    }
+  },
+  {
+    "LevelId": 40070101,
+    "BinData": {
+      "field_0": 40070101,
+      "field_1": [],
+      "field_2": "支线-炸弹特调师（第四次喝酒）",
+      "field_4": "Level_40070101_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5"
+      ],
+      "field_7": 4,
+      "field_8": [
+        13982,
+        -52951,
+        -23357,
+        8,
+        32,
+        44,
+        60,
+        80,
+        100,
+        120
+      ],
+      "field_13": 506000013
+    }
+  },
+  {
+    "LevelId": 40070102,
+    "BinData": {
+      "field_0": 40070102,
+      "field_1": [],
+      "field_2": "支线-炸弹特调师（第一次喝酒）",
+      "field_4": "Level_40070102_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild",
+        "IslandWorkshop",
+        "IslandBSafeHouseLv0",
+        "IslandBSafeHouseLv1",
+        "IslandBSafeHouseLv2",
+        "IslandBSafeHouseLv3",
+        "IslandBSafeHouseLv4",
+        "IslandBSafeHouseLv5"
+      ],
+      "field_7": 4,
+      "field_8": [
+        13982,
+        -52951,
+        -23357,
+        10,
+        40,
+        64,
+        88,
+        100,
+        116,
+        136
+      ],
+      "field_13": 506000013
+    }
+  },
+  {
+    "LevelId": 20005441,
+    "BinData": {
+      "field_0": 20005441,
+      "field_1": [],
+      "field_2": "爬塔玩法1-4关（暴徒场地）",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005441_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion"
+      ],
+      "field_8": [
+        25400,
+        53710,
+        -105540,
+        1,
+        4,
+        22,
+        1634497353,
+        1111778414,
+        1919903333,
+        1886930277
+      ],
+      "field_11": 526000233,
+      "field_12": 30100112,
+      "field_13": 526000054,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005442,
+    "BinData": {
+      "field_0": 20005442,
+      "field_1": [],
+      "field_2": "爬塔玩法5-7关（帝国场地）",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005442_LevelName",
+      "field_5": "MainLand001",
+      "field_6": [
+        "PrelogueLunaPre",
+        "PrelogueLunaAfter"
+      ],
+      "field_8": [
+        18388,
+        114098,
+        19023,
+        2,
+        8,
+        24,
+        15,
+        1818587728,
+        1702193007,
+        1634628940
+      ],
+      "field_11": 526000231,
+      "field_12": 30100112,
+      "field_13": 526000052,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 80070001,
+    "BinData": {
+      "field_0": 80070001,
+      "field_1": [],
+      "field_2": "战斗教学无名",
+      "field_4": "InstanceDungeon_80070001_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519002209,
+      "field_12": 10100101,
+      "field_13": 519000119,
+      "field_21": 1016
+    }
+  },
+  {
+    "LevelId": 80070002,
+    "BinData": {
+      "field_0": 80070002,
+      "field_1": [],
+      "field_2": "战斗教学六酱",
+      "field_4": "InstanceDungeon_80070002_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519002265,
+      "field_12": 10100101,
+      "field_13": 519000121,
+      "field_21": 1015
+    }
+  },
+  {
+    "LevelId": 80070003,
+    "BinData": {
+      "field_0": 80070003,
+      "field_1": [],
+      "field_2": "战斗教学大只佬",
+      "field_4": "InstanceDungeon_80070003_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519002283,
+      "field_12": 10100101,
+      "field_13": 519000123,
+      "field_21": 1014
+    }
+  },
+  {
+    "LevelId": 80070004,
+    "BinData": {
+      "field_0": 80070004,
+      "field_1": [],
+      "field_2": "战斗教学罔理",
+      "field_4": "InstanceDungeon_80070004_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519002292,
+      "field_12": 10100101,
+      "field_13": 519000125,
+      "field_21": 1012
+    }
+  },
+  {
+    "LevelId": 80070101,
+    "BinData": {
+      "field_0": 80070101,
+      "field_1": [],
+      "field_2": "怪物教学关",
+      "field_4": "InstanceDungeon_80070101_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_11": 519002303,
+      "field_12": 10100101,
+      "field_13": 519000127,
+      "field_21": 1014
+    }
+  },
+  {
+    "LevelId": 80070102,
+    "BinData": {
+      "field_0": 80070102,
+      "field_1": [],
+      "field_2": "群加教学-1015",
+      "field_4": "InstanceDungeon_80070102_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_12": 10100101,
+      "field_21": 1015
+    }
+  },
+  {
+    "LevelId": 80070103,
+    "BinData": {
+      "field_0": 80070103,
+      "field_1": [],
+      "field_2": "角力教学-1014",
+      "field_4": "InstanceDungeon_80070103_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_12": 10100101,
+      "field_21": 1014
+    }
+  },
+  {
+    "LevelId": 80070104,
+    "BinData": {
+      "field_0": 80070104,
+      "field_1": [],
+      "field_2": "特殊教学占位4",
+      "field_4": "InstanceDungeon_80070104_LevelName",
+      "field_5": "TeachingLevel",
+      "field_8": [
+        2358,
+        13,
+        1667327316,
+        1735289192,
+        1702257996,
+        108,
+        34,
+        1953721929,
+        1701015137,
+        1735292228
+      ],
+      "field_12": 10100101,
+      "field_21": 1012
+    }
+  },
+  {
+    "LevelId": 20100301,
+    "BinData": {
+      "field_0": 20100301,
+      "field_1": [],
+      "field_2": "【副本】Boss连战副本",
+      "field_3": 20,
+      "field_4": "Level_20100301_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDBeforeExplosion02",
+        "IslandDBeforeExplosion03",
+        "UndergroundDungeon"
+      ],
+      "field_8": [
+        13925,
+        -101301,
+        -105652,
+        5,
+        20,
+        44,
+        68,
+        96,
+        124,
+        22
+      ],
+      "field_10": 1106247680,
+      "field_12": 10100111,
+      "field_13": 527000024,
+      "field_15": 2,
+      "field_17": 1,
+      "field_18": [
+        2
+      ],
+      "field_19": [
+        1,
+        2,
+        527000024,
+        10100111
+      ],
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 20005443,
+    "BinData": {
+      "field_0": 20005443,
+      "field_1": [],
+      "field_2": "爬塔玩法6关（暴徒场地）",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005443_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion"
+      ],
+      "field_8": [
+        25400,
+        53710,
+        -105540,
+        1,
+        4,
+        22,
+        1634497353,
+        1111778414,
+        1919903333,
+        1886930277
+      ],
+      "field_11": 526000335,
+      "field_12": 30100112,
+      "field_13": 526000058,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 20005444,
+    "BinData": {
+      "field_0": 20005444,
+      "field_1": [],
+      "field_2": "爬塔玩法7关（暴徒场地）",
+      "field_3": 5,
+      "field_4": "InstanceDungeon_20005444_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion"
+      ],
+      "field_8": [
+        25400,
+        53710,
+        -105540,
+        1,
+        4,
+        22,
+        1634497353,
+        1111778414,
+        1919903333,
+        1886930277
+      ],
+      "field_11": 526000349,
+      "field_12": 30100112,
+      "field_13": 526000060,
+      "field_19": 1
+    }
+  },
+  {
+    "LevelId": 10100001,
+    "BinData": {
+      "field_0": 10100001,
+      "field_1": [],
+      "field_2": "【临时】主城测试",
+      "field_4": "Level_10100001_LevelName",
+      "field_5": "MainCityTest",
+      "field_7": 1,
+      "field_8": [
+        12,
+        1852399949,
+        2037672259,
+        1953719636
+      ],
+      "field_23": 1001
+    }
+  },
+  {
+    "LevelId": 30071001,
+    "BinData": {
+      "field_0": 30071001,
+      "field_1": [],
+      "field_2": "【临时】新人练手场景_0071001",
+      "field_4": "InstanceDungeon_30071001_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        1200,
+        350,
+        -1317,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 114000602,
+      "field_13": 510000089
+    }
+  },
+  {
+    "LevelId": 90071001,
+    "BinData": {
+      "field_0": 90071001,
+      "field_1": [],
+      "field_2": "【临时】hrp_测试关卡",
+      "field_4": "InstanceDungeon_90071001_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        856,
+        -173,
+        125730,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_13": 553000000
+    }
+  },
+  {
+    "LevelId": 90071201,
+    "BinData": {
+      "field_0": 90071201,
+      "field_1": [],
+      "field_2": "【临时】hrp_测试副本",
+      "field_4": "InstanceDungeon_90071201_LevelName",
+      "field_5": "Entity_WP",
+      "field_8": [
+        856,
+        -173,
+        125730,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_12": 90071001,
+      "field_13": 553000001,
+      "field_19": 4
+    }
+  },
+  {
+    "LevelId": 30071002,
+    "BinData": {
+      "field_0": 30071002,
+      "field_1": [],
+      "field_2": "【临时】新人gfg练手场景_0071002",
+      "field_4": "InstanceDungeon_30071002_LevelName",
+      "field_5": "Entity_WP",
+      "field_7": 3,
+      "field_8": [
+        1200,
+        350,
+        -1317,
+        9,
+        1769238085,
+        1465874804,
+        80,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_11": 114000602,
+      "field_13": 554000000
+    }
+  },
+  {
+    "LevelId": 30100101,
+    "BinData": {
+      "field_0": 30100101,
+      "field_1": [],
+      "field_2": "海岛区域01（暂时废弃）",
+      "field_3": 6,
+      "field_4": "Level_30100101_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 3,
+      "field_8": [
+        300,
+        36734,
+        -13234,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_14": 2,
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 30100102,
+    "BinData": {
+      "field_0": 30100102,
+      "field_1": [],
+      "field_2": "海岛区域02（暂时废弃）",
+      "field_3": 7,
+      "field_4": "Level_30100102_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 3,
+      "field_8": [
+        14114,
+        -52782,
+        -22733,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_19": []
+    }
+  },
+  {
+    "LevelId": 30100103,
+    "BinData": {
+      "field_0": 30100103,
+      "field_1": [],
+      "field_2": "海岛区域03（暂时废弃）",
+      "field_3": [
+        135,
+        74,
+        203,
+        1,
+        0,
+        0,
+        10,
+        0,
+        16,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        10,
+        0,
+        0,
+        0,
+        104,
+        78,
+        0,
+        0,
+        111,
+        71,
+        254,
+        255,
+        26,
+        28,
+        255,
+        255,
+        3,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        68,
+        66,
+        101,
+        102,
+        111,
+        114,
+        101,
+        69,
+        120,
+        112,
+        108,
+        111,
+        115,
+        105,
+        111,
+        110,
+        0,
+        0,
+        21,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        68,
+        65,
+        102,
+        116,
+        101,
+        114,
+        69,
+        120,
+        112,
+        108,
+        111,
+        115,
+        105,
+        111,
+        110,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        68,
+        87,
+        105,
+        108,
+        100,
+        0,
+        9,
+        0,
+        0,
+        0,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        48,
+        48,
+        49,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        76,
+        101,
+        118,
+        101,
+        108,
+        95,
+        51,
+        48,
+        49,
+        48,
+        48,
+        49,
+        48,
+        51,
+        95,
+        76,
+        101,
+        118,
+        101,
+        108,
+        78,
+        97,
+        109,
+        101,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        230,
+        181,
+        183,
+        229,
+        178,
+        155,
+        229,
+        140,
+        186,
+        229,
+        159,
+        159,
+        48,
+        51,
+        239,
+        188,
+        136,
+        230,
+        154,
+        130,
+        230,
+        151,
+        182,
+        229,
+        186,
+        159,
+        229,
+        188,
+        131,
+        239,
+        188,
+        137,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "field_4": "Level_30100103_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 3,
+      "field_8": [
+        20072,
+        -112785,
+        -58342,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_19": []
+    }
+  },
+  {
+    "LevelId": 30100104,
+    "BinData": {
+      "field_0": 30100104,
+      "field_1": [],
+      "field_2": "海岛区域04（暂时废弃）",
+      "field_3": 9,
+      "field_4": "Level_30100104_LevelName",
+      "field_5": "Island001",
+      "field_6": [
+        "IslandDBeforeExplosion",
+        "IslandDAfterExplosion",
+        "IslandDWild"
+      ],
+      "field_7": 3,
+      "field_8": [
+        3817,
+        -60459,
+        -78484,
+        3,
+        12,
+        36,
+        60,
+        22,
+        1634497353,
+        1111778414
+      ],
+      "field_19": []
+    }
+  },
+  {
+    "LevelId": 20062201,
+    "BinData": {
+      "field_0": 20062201,
+      "field_1": [],
+      "field_2": "0.62版本教学关卡1",
+      "field_4": "InstanceDungeon_20062201_LevelName",
+      "field_5": "Teaching01",
+      "field_8": [
+        5365,
+        -546,
+        -2007,
+        10,
+        1667327316,
+        1735289192,
+        12592,
+        34,
+        1953721929,
+        1701015137
+      ],
+      "field_9": [
+        48,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0,
+        0,
+        96,
+        0,
+        0,
+        0,
+        120,
+        0,
+        0,
+        0,
+        249,
+        31,
+        50,
+        1,
+        0,
+        0,
+        10,
+        0,
+        16,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      "field_12": 30100111,
+      "field_13": 510000085,
+      "field_14": 2
+    }
+  },
+  {
+    "LevelId": 30100201,
+    "BinData": {
+      "field_0": 30100201,
+      "field_1": [],
+      "field_2": "大陆mmo野外A",
+      "field_3": 5,
+      "field_4": "Level_30100201_LevelName",
+      "field_5": "Northern001",
+      "field_7": 3,
+      "field_8": [
+        11,
+        1953656654,
+        1852990824,
+        3223600
+      ],
+      "field_19": [],
+      "field_22": -30000
+    }
+  },
+  {
+    "LevelId": 80100001,
+    "BinData": {
+      "field_0": 80100001,
+      "field_1": [],
+      "field_2": "技能界面WP",
+      "field_4": "Level_80100001_LevelName",
+      "field_5": "SkillDemo001",
+      "field_7": 3,
+      "field_8": [
+        12,
+        1818848083,
+        1835353196,
+        825241711
+      ],
+      "field_19": []
+    }
+  },
+  {
+    "LevelId": 80100002,
+    "BinData": {
+      "field_0": 80100002,
+      "field_1": [],
+      "field_2": "技能界面WP——燧火域",
+      "field_4": "Level_80100002_LevelName",
+      "field_5": "TeachingLevel",
+      "field_7": 3,
+      "field_8": [
+        13,
+        1667327316,
+        1735289192,
+        1702257996
+      ],
+      "field_11": 510001483,
+      "field_19": 6
+    }
+  },
+  {
+    "LevelId": 99999999,
+    "BinData": {
+      "field_0": 99999999,
+      "field_1": [],
+      "field_2": "LOCO测试场地",
+      "field_4": "Level_99999999_LevelName",
+      "field_5": "LocoTest",
+      "field_7": 3,
+      "field_8": [
+        8,
+        1868787532,
+        1953719636,
+        0
+      ],
+      "field_11": 510001475
+    }
+  },
+  {
+    "LevelId": 20080100,
+    "BinData": {
+      "field_0": 20080100,
+      "field_1": [],
+      "field_2": "北境玩法预研新场景",
+      "field_4": "NorthlandsGameplay_20080100_LevelName",
+      "field_5": "Northlands_Gameplay_WP",
+      "field_8": [
+        22,
+        1953656654,
+        1851878504,
+        1197437796
+      ],
+      "field_13": 554000001,
+      "field_19": 4
+    }
+  },
+  {
+    "LevelId": 20080101,
+    "BinData": {
+      "field_0": 20080101,
+      "field_1": [],
+      "field_2": "北境玩法通天塔01",
+      "field_4": "NorthlandsGameplay_20080101_LevelName",
+      "field_5": "Northlands_Gameplay_WP",
+      "field_8": [
+        22,
+        1953656654,
+        1851878504,
+        1197437796
+      ],
+      "field_13": 554000001,
+      "field_19": 4
+    }
+  },
+  {
+    "LevelId": 20080201,
+    "BinData": {
+      "field_0": 20080201,
+      "field_1": [],
+      "field_2": "北境鬼鸮",
+      "field_4": "NorthlandsGameplay_20080201_LevelName",
+      "field_5": "GhostOwl_Map",
+      "field_8": [
+        7104,
+        602,
+        11827,
+        12,
+        1936681031,
+        1819758452,
+        1885424991,
+        0,
+        37,
+        1953656654
+      ],
+      "field_10": 1124204544,
+      "field_13": 544004005,
+      "field_19": 4
+    }
+  },
+  {
+    "LevelId": 20080202,
+    "BinData": {
+      "field_0": 20080202,
+      "field_1": [],
+      "field_2": "北境虫虫本",
+      "field_4": "NorthlandsGameplay_20080202_LevelName",
+      "field_5": "Northlands_Dungeon_Bell",
+      "field_8": [
+        23,
+        1953656654,
+        1851878504,
+        1147106148
+      ],
+      "field_19": [
+        28,
+        52,
+        92,
+        108,
+        20080202,
+        262148,
+        4,
+        23,
+        1953656654,
+        1851878504,
+        1147106148,
+        1701277301,
+        1113550447,
+        7105637,
+        37,
+        1953656654,
+        1851878504,
+        1632072548,
+        1819305325,
+        845117793,
+        808988720,
+        1597124658,
+        1702257996,
+        1835093612,
+        101,
+        15,
+        -443052827,
+        -1712815198
+      ]
+    }
+  }
+]

@@ -1,0 +1,2570 @@
+[
+  {
+    "KeyName": "TestParam",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "login_fail_reset_time",
+    "BinData": "wKgAAA=="
+  },
+  {
+    "KeyName": "sdk_relogin_time",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "normal_heartbeat_interval_ms",
+    "BinData": "gAwAAA=="
+  },
+  {
+    "KeyName": "normal_heartbeat_timeout_ms",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "normal_heartbeat_timeout_reconnect",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "battle_heartbeat_interval_ms",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "battle_heartbeat_timeout_ms",
+    "BinData": "hAMAAA=="
+  },
+  {
+    "KeyName": "battle_heartbeat_timeout_reconnect",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "debug_heartbeat_interval_ms",
+    "BinData": "gAwAAA=="
+  },
+  {
+    "KeyName": "debug_heartbeat_timeout_ms",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "debug_heartbeat_timeout_reconnect",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "max_try_reconnect_count",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "reconnect_base_delay_ms",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "reconnect_max_delay_ms",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "reconnect_request_timeout_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "transition_map",
+    "BinData": "7gMAAA=="
+  },
+  {
+    "KeyName": "network_mask_time",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "network_mask_box_time",
+    "BinData": "DwAAAA=="
+  },
+  {
+    "KeyName": "into_bag_list_low_count",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "into_bag_list_fast_count",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "into_bag_show_time",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "into_bag_next_item_time",
+    "BinData": "UAAAAA=="
+  },
+  {
+    "KeyName": "into_bag_slide_time",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "into_bag_next_item_low_time",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "into_bag_next_item_fast_time",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "item_prior_list_max_size",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "item_list_max_size",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "npc_headinfo_offsetz",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "npc_headinfo_limit_min_distance",
+    "BinData": "UAAAAA=="
+  },
+  {
+    "KeyName": "npc_headinfo_limit_max_distance",
+    "BinData": "WBsAAA=="
+  },
+  {
+    "KeyName": "npc_headinfo_name_limit_distance",
+    "BinData": "oA8AAA=="
+  },
+  {
+    "KeyName": "role_headinfo_limit_min_distance",
+    "BinData": "UAAAAA=="
+  },
+  {
+    "KeyName": "role_headinfo_limit_max_distance",
+    "BinData": "QJwAAA=="
+  },
+  {
+    "KeyName": "role_headinfo_name_limit_distance",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "player_name_max_length",
+    "BinData": "EgAAAA=="
+  },
+  {
+    "KeyName": "player_signature_max_length",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "player_rename_cd",
+    "BinData": "oAUAAA=="
+  },
+  {
+    "KeyName": "default_main_level",
+    "BinData": "hR2aAA=="
+  },
+  {
+    "KeyName": "headstate_distance",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "mail_size",
+    "BinData": "YwAAAA=="
+  },
+  {
+    "KeyName": "max_stamina",
+    "BinData": "8AAAAA=="
+  },
+  {
+    "KeyName": "max_save_stamina",
+    "BinData": "YAkAAA=="
+  },
+  {
+    "KeyName": "recover_stamina_timespan",
+    "BinData": "aAEAAA=="
+  },
+  {
+    "KeyName": "recover_save_stamina_timespan",
+    "BinData": "0AIAAA=="
+  },
+  {
+    "KeyName": "default_aoi_grid_width",
+    "BinData": "ThsAAA=="
+  },
+  {
+    "KeyName": "ai_far_away_distance_check",
+    "BinData": "xAkAAA=="
+  },
+  {
+    "KeyName": "ai_pre_switch_cd_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "ai_distance_check_cd_ms",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "ai_hate_check_cd_ms",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "ai_rtt_network_good",
+    "BinData": "lgAAAA=="
+  },
+  {
+    "KeyName": "item_id_rune_piece",
+    "BinData": "BVpiAg=="
+  },
+  {
+    "KeyName": "neardeath_time_ms",
+    "BinData": "AFElAg=="
+  },
+  {
+    "KeyName": "waiting_manual_revive_time_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "rescue_time_ms",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "rescue_radius",
+    "BinData": "kAEAAA=="
+  },
+  {
+    "KeyName": "rescue_track_min_dis",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "real_day_time_ms",
+    "BinData": "AOtBAA=="
+  },
+  {
+    "KeyName": "period_per_day",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "MatchingTotalTimeout",
+    "BinData": "gO42AA=="
+  },
+  {
+    "KeyName": "MatchSelectionTimeout",
+    "BinData": "mDoAAA=="
+  },
+  {
+    "KeyName": "match_lock_timeout_ms",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "match_force_timeout_s",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "match_enter_dungeon_timeout_s",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "match_reject_cd_s",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "born_position_random_radius",
+    "BinData": "wMYtAA=="
+  },
+  {
+    "KeyName": "team_invite_timeout_ms",
+    "BinData": "AFwmBQ=="
+  },
+  {
+    "KeyName": "team_apply_timeout_ms",
+    "BinData": "AFwmBQ=="
+  },
+  {
+    "KeyName": "as_single_enter_level_player_cnt_max",
+    "BinData": "CAAAAA=="
+  },
+  {
+    "KeyName": "as_team_enter_level_player_cnt_max",
+    "BinData": "DAAAAA=="
+  },
+  {
+    "KeyName": "invite_to_team_timeout_ms",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "assemble_team_timeout_ms",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "apply_join_team_timeout_ms",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "team_size_limit",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "team_assemble_cd_sec",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "team_apply_count_limit",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "friend_count_limit",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "friend_apply_count_limit",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "friend_apply_expire_day",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "friend_apply_time_limit",
+    "BinData": "wCcJAA=="
+  },
+  {
+    "KeyName": "friend_duplicate_apply_ignore_time",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "friend_apply_reject_cd",
+    "BinData": "EA4AAA=="
+  },
+  {
+    "KeyName": "online_recently_players_save_day",
+    "BinData": "BwAAAA=="
+  },
+  {
+    "KeyName": "online_recently_players_count_limit",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "search_player_limit",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "team_invite_count_limit",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "equipment_preset_count",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "equipment_preset_name_max_length",
+    "BinData": "CAAAAA=="
+  },
+  {
+    "KeyName": "role_display_attr_count",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "role_init_talent_point_count",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "drop_item_overlap_distance",
+    "BinData": "YOoAAA=="
+  },
+  {
+    "KeyName": "drop_item_interact_distance",
+    "BinData": "YOoAAA=="
+  },
+  {
+    "KeyName": "drop_item_take_distance",
+    "BinData": "KAAAAA=="
+  },
+  {
+    "KeyName": "quit_wild_event_timeout_ms",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "quit_small_wild_event_timeout_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "wild_event_pre_start_time",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "bounty_empty_time_out",
+    "BinData": "tAAAAA=="
+  },
+  {
+    "KeyName": "interact_monopoly_timeout_s",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "interact_monopoly_timeout_forecast_s",
+    "BinData": "GQAAAA=="
+  },
+  {
+    "KeyName": "interact_move_max_distance_m",
+    "BinData": "KAAAAA=="
+  },
+  {
+    "KeyName": "interact_max_distance_m",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "drop_item_once_max_count",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "drop_item_level_max_count",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "role_storage_max_count",
+    "BinData": "rwAAAA=="
+  },
+  {
+    "KeyName": "role_storage_initial_unlock_cell_count",
+    "BinData": "tAAAAA=="
+  },
+  {
+    "KeyName": "player_storage_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "house_bag_max_count",
+    "BinData": "8AMAAA=="
+  },
+  {
+    "KeyName": "global_bag_max_count",
+    "BinData": "tAAAAA=="
+  },
+  {
+    "KeyName": "equipment_bag_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "pvx_gatherable_bag_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "precious_bag_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "fashion_bag_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "virtual_item_type_max_count",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "role_item_info_max_count",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "equipment_slot_max_count",
+    "BinData": "MgAAAA=="
+  },
+  {
+    "KeyName": "bag_max_cell_count",
+    "BinData": "tAAAAA=="
+  },
+  {
+    "KeyName": "global_bag_page_cell_count",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "house_bag_page_cell_count",
+    "BinData": "VAAAAA=="
+  },
+  {
+    "KeyName": "defeat_delay_revive_time_ms",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "roll_drop_item_timeout_s",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "roll_drop_item_score_max",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "mark_point_send_cd_sec",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "friend_brief_info_fetch_interval",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "server_carry_item_take_distance",
+    "BinData": "DwAAAA=="
+  },
+  {
+    "KeyName": "client_carry_item_take_distance",
+    "BinData": "CQAAAA=="
+  },
+  {
+    "KeyName": "server_carry_item_deliver_distance",
+    "BinData": "kAEAAA=="
+  },
+  {
+    "KeyName": "client_carry_item_delay_take_time",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "client_carry_item_deliver_min_distance",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "client_carry_item_deliver_max_distance",
+    "BinData": "GQAAAA=="
+  },
+  {
+    "KeyName": "mail_recv_view_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "mail_recv_logic_max_count",
+    "BinData": "3AUAAA=="
+  },
+  {
+    "KeyName": "mail_recv_notify_full_count",
+    "BinData": "3gMAAA=="
+  },
+  {
+    "KeyName": "mail_collect_max_count",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "mail_attachment_max_count",
+    "BinData": "CAAAAA=="
+  },
+  {
+    "KeyName": "mark_point_clear_member_mark",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "dungeon_wait_load_timeout_s",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "dungeon_wait_transport_timeout_s",
+    "BinData": "WAIAAA=="
+  },
+  {
+    "KeyName": "dungeon_wait_failed_timeout_s",
+    "BinData": "eAAAAA=="
+  },
+  {
+    "KeyName": "dungeon_settle_stay_timeout_s",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "storage_full_mail_id",
+    "BinData": "7AMAAA=="
+  },
+  {
+    "KeyName": "drop_expire_mail_id",
+    "BinData": "1gcAAA=="
+  },
+  {
+    "KeyName": "compass_def_show_direction",
+    "BinData": "UAAAAA=="
+  },
+  {
+    "KeyName": "item_storage_sort_interval_timeout_s",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "talent_default_scale",
+    "BinData": "KCMAAA=="
+  },
+  {
+    "KeyName": "talent_universal_points_upper_limit",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "talent_role_points_upper_limit",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "talent_plan_upper_limit",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "life_strength_max",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "life_forging_low",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "life_forging_normal",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "life_forging_best",
+    "BinData": "DwAAAA=="
+  },
+  {
+    "KeyName": "life_forging_lv_ratio",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "life_forging_low_qte_ratio",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "life_forging_best_qte_ratio",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "life_weekly_num",
+    "BinData": "AgAAAA=="
+  },
+  {
+    "KeyName": "HudQuestShowLimit",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "MaxAcceptQuestLimit",
+    "BinData": "MgAAAA=="
+  },
+  {
+    "KeyName": "morph_move_entity_max_distance",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "morph_move_buff_id",
+    "BinData": "FrqdBgAAAAA="
+  },
+  {
+    "KeyName": "life_daily_order_cd",
+    "BinData": "gFEBAA=="
+  },
+  {
+    "KeyName": "reach_area_condition_extra_distance",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "dungeon_mvp_timeout",
+    "BinData": "DwAAAA=="
+  },
+  {
+    "KeyName": "dungeon_evaluation_id_max_count",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "life_level_collection_cd",
+    "BinData": "tAAAAA=="
+  },
+  {
+    "KeyName": "custom_mark_max_count",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "custom_mark_name_max_length",
+    "BinData": "EAAAAA=="
+  },
+  {
+    "KeyName": "talent_plan_name_max_length",
+    "BinData": "GAAAAA=="
+  },
+  {
+    "KeyName": "trade_take_off_second",
+    "BinData": "gFEBAA=="
+  },
+  {
+    "KeyName": "trade_deposit_ratio",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "trade_price_wave_ratio",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "trade_price_wave_max",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "trade_close_second",
+    "BinData": "WAIAAA=="
+  },
+  {
+    "KeyName": "trade_buy_num_limit",
+    "BinData": "YwAAAA=="
+  },
+  {
+    "KeyName": "trade_sale_order_num",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "trade_sale_order_item_num",
+    "BinData": "YwAAAA=="
+  },
+  {
+    "KeyName": "trade_sale_success_mail_id",
+    "BinData": "0QcAAA=="
+  },
+  {
+    "KeyName": "trade_sale_timeout_mail_id",
+    "BinData": "0gcAAA=="
+  },
+  {
+    "KeyName": "trade_sale_take_off_mail_id",
+    "BinData": "0wcAAA=="
+  },
+  {
+    "KeyName": "trade_buy_success_mail_id",
+    "BinData": "1AcAAA=="
+  },
+  {
+    "KeyName": "trade_buy_part_mail_id",
+    "BinData": "1QcAAA=="
+  },
+  {
+    "KeyName": "trade_currency_id",
+    "BinData": "EAAAAA=="
+  },
+  {
+    "KeyName": "fashion_preset_limit_count",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "switch_fashion_preset_cooldowm_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "trade_refresh_cd",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "trade_base_price_ratio",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "trade_base_price_ratio_min",
+    "BinData": "WBsAAA=="
+  },
+  {
+    "KeyName": "trade_base_price_ratio_max",
+    "BinData": "yDIAAA=="
+  },
+  {
+    "KeyName": "trade_tax_ratio",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "trade_buy_record_limit",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "trade_sale_record_limit",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "rescue_count_down_delay_start_ms",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "recruit_announcement_length_limit",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "recruitinfo_top_cooldown_sec",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "recruitinfo_update_cooldown_sec",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "recruitinfo_search_cooldown_sec",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "recruit_hiding_check_timeout_ms",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "recruit_query_info_cooldown_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "recruit_apply_join_cooldown_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "recruit_query_apply_cooldown_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "recruit_search_cooldown_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "recruit_cancel_cooldown_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "communicate_emoji_cd",
+    "BinData": "AgAAAA=="
+  },
+  {
+    "KeyName": "communicate_emoji_show_range",
+    "BinData": "oA8AAA=="
+  },
+  {
+    "KeyName": "communicate_change_cd",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "communicate_recent_emote_count",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "communicate_recent_text_count",
+    "BinData": "CAAAAA=="
+  },
+  {
+    "KeyName": "destruct_scene_item_restore_time_s",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "destruct_scene_item_restore_distance_cm",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "private_chat_offline_queue_limit_size",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "friend_apply_offline_queue_limit_size",
+    "BinData": "MgAAAA=="
+  },
+  {
+    "KeyName": "chat_text_limit_size",
+    "BinData": "lgAAAA=="
+  },
+  {
+    "KeyName": "query_player_info_fast_team_cooldown_sec",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "query_player_info_fast_team_timeout_ms",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "talent_all_highlighted",
+    "BinData": "DAEAAA=="
+  },
+  {
+    "KeyName": "troop_cannon_timeout",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_second",
+    "BinData": "hAMAAA=="
+  },
+  {
+    "KeyName": "blacksmith_count",
+    "BinData": "DAAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_event_min",
+    "BinData": "AgAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_event_max",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_exp_ratio",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "blacksmith_drop_ratio",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "blacksmith_give_back_probability",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "blacksmith_give_back_ratio",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "blacksmith_score_ratio_max",
+    "BinData": "TB0AAA=="
+  },
+  {
+    "KeyName": "blacksmith_score_ratio",
+    "BinData": "pAYAAA=="
+  },
+  {
+    "KeyName": "blacksmith_bonus_unlock_level",
+    "BinData": "AgAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_min_settle_second",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_concentrate_min_continuous_count",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "team_formation_angle",
+    "BinData": "wCcJAA=="
+  },
+  {
+    "KeyName": "team_formation_space",
+    "BinData": "gBoGAA=="
+  },
+  {
+    "KeyName": "team_character_scale",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "team_camera_offsetx",
+    "BinData": "wL3w/w=="
+  },
+  {
+    "KeyName": "role_level_sync_min_operate_interval_ms",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "bp_exp_double_total_limit",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "bp_loop_task_daily_finish_limit",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "bp_task_refresh_count",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "bp_exp_double_daily_limit",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "bp_batch_take_task_reward_limit",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "weather_uniform_transition_time",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "area_reputation_daily_quest_cap",
+    "BinData": "BgAAAA=="
+  },
+  {
+    "KeyName": "area_reputation_stash_cap",
+    "BinData": "DAAAAA=="
+  },
+  {
+    "KeyName": "area_reputation_refresh_cost",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "area_reputation_weekly_coin_cap",
+    "BinData": "oIYBAA=="
+  },
+  {
+    "KeyName": "area_reputation_daily_quest_num",
+    "BinData": "CAAAAA=="
+  },
+  {
+    "KeyName": "team_gather_lock_duration_ms",
+    "BinData": "wNQBAA=="
+  },
+  {
+    "KeyName": "team_move_to_member_cd_sec",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "public_event_map_prestart_window_sec",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "large_event_map_prestart_window_sec",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "public_event_map_tracked_gray_sec",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "large_event_map_tracked_gray_sec",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "public_event_map_untracked_keep_sec",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "large_event_map_untracked_keep_sec",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "submit_order_goto_mark_id",
+    "BinData": "5O0tAA=="
+  },
+  {
+    "KeyName": "smith_goto_mark_id",
+    "BinData": "5e0tAA=="
+  },
+  {
+    "KeyName": "exqatk_activate_radius",
+    "BinData": "IKEHAA=="
+  },
+  {
+    "KeyName": "exqatk_buff_id",
+    "BinData": "aLqdBg=="
+  },
+  {
+    "KeyName": "drop_item_roll_auto_close_s",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "drop_item_roll_auto_shrink_s",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "drop_item_roll_batch_giveup_long_press_s",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "tower_max_stars",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "red_name_tag_show_distance",
+    "BinData": "oA8AAA=="
+  },
+  {
+    "KeyName": "red_name_tag_hide_distance",
+    "BinData": "cBcAAA=="
+  },
+  {
+    "KeyName": "seat_max_occupy_count",
+    "BinData": "AgAAAA=="
+  },
+  {
+    "KeyName": "dungeon_settlement_camera_hold",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "world_chat_cd",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "born_quest_level_config_id",
+    "BinData": "6ldjAg=="
+  },
+  {
+    "KeyName": "blacksmith_round_second",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_combo_time",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "blacksmith_combo_interval",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_supplement_ratio",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "blacksmith_concentrate_ratio",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "blacksmith_coordinate_ratio",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "blacksmith_fly_particle_time",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "blacksmith_zoom_ratio",
+    "BinData": "+CoAAA=="
+  },
+  {
+    "KeyName": "blacksmith_gauge_total_value",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "blacksmith_attribute_area_min_length",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_attribute_area_max_length",
+    "BinData": "+gAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_empty_area_min_length",
+    "BinData": "KAAAAA=="
+  },
+  {
+    "KeyName": "blacksmith_pointer_cycle",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "blacksmith_input_lock_time",
+    "BinData": "3AUAAA=="
+  },
+  {
+    "KeyName": "max_selected_player_count",
+    "BinData": "AwAAAA=="
+  },
+  {
+    "KeyName": "friend_apply_timeout_ms",
+    "BinData": "4C4AAA=="
+  },
+  {
+    "KeyName": "chat_sticker_panel_scale",
+    "BinData": "eB4AAA=="
+  },
+  {
+    "KeyName": "chat_sticker_message_scale",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "chat_sticker_widget_scale",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "dungeon_auto_open_chest_delay_s",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "dungeon_end_presentation_timeout_s",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "city_max_visible_player_num",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "city_affinity_refresh_interval_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "city_affinity_refresh_max_distance",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "PlayerIdleTimeuoutMs",
+    "BinData": "wNQBAA=="
+  },
+  {
+    "KeyName": "season_talent_point_limit",
+    "BinData": "KAAAAA=="
+  },
+  {
+    "KeyName": "ui_track_safe_area_width_ratio",
+    "BinData": "KCMAAA=="
+  },
+  {
+    "KeyName": "ui_track_safe_area_height_ratio",
+    "BinData": "KCMAAA=="
+  },
+  {
+    "KeyName": "communicate_hud_bubble_duration",
+    "BinData": "UMMAAA=="
+  },
+  {
+    "KeyName": "friend_black_list_limit",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "chat_min_interval_seconds",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "wp_path_skip_first_point_distance",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "wp_path_point_z_delta",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "afk_no_input_delay_ms",
+    "BinData": "IL8CAA=="
+  },
+  {
+    "KeyName": "afk_background_delay_ms",
+    "BinData": "IL8CAA=="
+  },
+  {
+    "KeyName": "afk_heartbeat_interval_ms",
+    "BinData": "4JMEAA=="
+  },
+  {
+    "KeyName": "afk_check_interval_ms",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "player_report_cd",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "player_report_description_limit",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "Map_boundary_buffer_ratio",
+    "BinData": "KCMAAA=="
+  },
+  {
+    "KeyName": "normal_logic_heartbeat_timeout_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "battle_logic_heartbeat_timeout_ms",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "session_heartbeat_timeout_ms",
+    "BinData": "MHUAAA=="
+  },
+  {
+    "KeyName": "pay_debt_mail_id",
+    "BinData": "7AMAAA=="
+  },
+  {
+    "KeyName": "daily_refresh_hour",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "system_activity_resign_card_item_id",
+    "BinData": "Rq7rAg=="
+  },
+  {
+    "KeyName": "wild_event_mark_show_seconds_after_start",
+    "BinData": "PAAAAA=="
+  },
+  {
+    "KeyName": "transition_render_casting_skill_duration_seconds",
+    "BinData": "UMMAAA=="
+  },
+  {
+    "KeyName": "transition_render_up_skill_duration_seconds",
+    "BinData": "xAkAAA=="
+  },
+  {
+    "KeyName": "transition_render_casting_skill_target_progress",
+    "BinData": "HCUAAA=="
+  },
+  {
+    "KeyName": "role_headinfo_hold_distance_m",
+    "BinData": "4JMEAA=="
+  },
+  {
+    "KeyName": "escape_stuck_cd_sec",
+    "BinData": "WAIAAA=="
+  },
+  {
+    "KeyName": "MapScaleSmoothSpeed",
+    "BinData": "4JMEAA=="
+  },
+  {
+    "KeyName": "MapScaleSmoothMaxSpeed",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "login_fail_params",
+    "BinData": "BwAAADMsM3w2LDY="
+  },
+  {
+    "KeyName": "dev_sdk_loginserver_ip",
+    "BinData": "DgAAADE5Mi4xNjguMTEuMTY0"
+  },
+  {
+    "KeyName": "mainline_sdk_loginserver_ip",
+    "BinData": "DgAAADE5Mi4xNjguMTIuMTMx"
+  },
+  {
+    "KeyName": "npcicon_socketname",
+    "BinData": "CAAAAE1hcmtDYXNl"
+  },
+  {
+    "KeyName": "active_tag_name",
+    "BinData": "GwAAAOWFs+WNoS5Db21tb24u54q25oCBLua/gOa0uw=="
+  },
+  {
+    "KeyName": "normal_tag_name",
+    "BinData": "GwAAAOWFs+WNoS5Db21tb24u54q25oCBLuW4uOaAgQ=="
+  },
+  {
+    "KeyName": "hide_tag_name",
+    "BinData": "GwAAAOWFs+WNoS5Db21tb24u54q25oCBLumakOiXjw=="
+  },
+  {
+    "KeyName": "is_enable_match_first_prepare",
+    "BinData": "AQ=="
+  },
+  {
+    "KeyName": "is_enable_match_second_prepare",
+    "BinData": "AA=="
+  },
+  {
+    "KeyName": "safe_zone_tag_name",
+    "BinData": "GwAAAOWFs+WNoS5TcGVjaWFsQXJlYS5TYWZlWm9uZQ=="
+  },
+  {
+    "KeyName": "stop_battle_zone_tag_name",
+    "BinData": "IQAAAOWFs+WNoS5TcGVjaWFsQXJlYS5TdG9wQmF0dGxlWm9uZQ=="
+  },
+  {
+    "KeyName": "mail_question_key",
+    "BinData": "JAAAADM0ZDdlY2E1LTk2ZTktNDZkOC1iNDc1LWU2ODdkOWVmOWEwZA=="
+  },
+  {
+    "KeyName": "be_caught_name",
+    "BinData": "GgAAAEJ1ZmbmoIfor4Yu6KKr5oqT5Y+W54q25oCB"
+  },
+  {
+    "KeyName": "monster_level_idle_state_tag_name",
+    "BinData": "GgAAAOWFs+WNoS7mgKrnianmoIfor4Yu5LyR6Zey"
+  },
+  {
+    "KeyName": "is_ce_version",
+    "BinData": "AQ=="
+  },
+  {
+    "KeyName": "compass_height_diff_horizontal_dist",
+    "BinData": "BQAAADIwIzEw"
+  },
+  {
+    "KeyName": "compass_height_diff_vertical_dist",
+    "BinData": "BAAAADEwIzU="
+  },
+  {
+    "KeyName": "trade_currency_icon_path",
+    "BinData": "eQAAADx0ZXh0dXJlPS9HYW1lL0FraS9VSS9VSVJlc291cmNlcy9Db21tb24vSW1hZ2UvSXRlbTI1Ni9UX0ljb25fVmlydHVhbF9DdXJyZW5jeV8wMDZfVUkuVF9JY29uX1ZpcnR1YWxfQ3VycmVuY3lfMDA2X1VJLDAuMj4="
+  },
+  {
+    "KeyName": "player_profile_small_card_allow_in_dungeon",
+    "BinData": "AA=="
+  },
+  {
+    "KeyName": "init_role_list",
+    "BinData": "BAAAAOwDAADtAwAA7gMAAPADAAA="
+  },
+  {
+    "KeyName": "init_item_map",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "init_male_headicon",
+    "BinData": "AQAAACXIIQUAAAAA"
+  },
+  {
+    "KeyName": "init_female_headicon",
+    "BinData": "AQAAACXIIQUAAAAA"
+  },
+  {
+    "KeyName": "init_formation",
+    "BinData": "AwAAAOwDAADwAwAA7QMAAA=="
+  },
+  {
+    "KeyName": "digital_state_tag_name",
+    "BinData": "CAAAACIAAADlhbPljaEuQ29tbW9uLuaVsOWtl+eKtuaAgS7nirbmgIExIgAAAOWFs+WNoS5Db21tb24u5pWw5a2X54q25oCBLueKtuaAgTIiAAAA5YWz5Y2hLkNvbW1vbi7mlbDlrZfnirbmgIEu54q25oCBMyIAAADlhbPljaEuQ29tbW9uLuaVsOWtl+eKtuaAgS7nirbmgIE0IgAAAOWFs+WNoS5Db21tb24u5pWw5a2X54q25oCBLueKtuaAgTUiAAAA5YWz5Y2hLkNvbW1vbi7mlbDlrZfnirbmgIEu54q25oCBNiIAAADlhbPljaEuQ29tbW9uLuaVsOWtl+eKtuaAgS7nirbmgIE3IgAAAOWFs+WNoS5Db21tb24u5pWw5a2X54q25oCBLueKtuaAgTg="
+  },
+  {
+    "KeyName": "talent_universal_points",
+    "BinData": "BAAAAAoAAAACAAAAAQAAAAIAAAA="
+  },
+  {
+    "KeyName": "talent_role_points",
+    "BinData": "BAAAAAUAAAAAAAAABQAAAAAAAAA="
+  },
+  {
+    "KeyName": "talent_panel_scale",
+    "BinData": "AgAAADIAAAAgAwAA"
+  },
+  {
+    "KeyName": "life_daily_num",
+    "BinData": "BgAAAAEAAAADAAAAAwAAAAMAAAADAAAAAwAAAA=="
+  },
+  {
+    "KeyName": "MarkCollisionRange",
+    "BinData": "AgAAAGB5/v+ghgEA"
+  },
+  {
+    "KeyName": "equip_random_attr_type",
+    "BinData": "BAAAAHAAAABxAAAAdQAAAHcAAAA="
+  },
+  {
+    "KeyName": "team_name_offset",
+    "BinData": "AwAAAAAAAAAAAAAAEOsJAA=="
+  },
+  {
+    "KeyName": "team_name_offset_ui",
+    "BinData": "EAAAAAAAAAAAAAAAAAAAAMDy/P8AAAAAwPL8/wAAAADgXvj/AAAAAOBe+P8AAAAAAMvz/wAAAAAAy/P/QA0DACA37/8="
+  },
+  {
+    "KeyName": "relogin_resume_quest_level_list",
+    "BinData": "EAAAAOpXYwLrV2MC7FdjAvBXYwLvV2MC8VdjAvJXYwL1V2MC9ldjAvdXYwL4V2MC+VdjAvpXYwJNWGMC1WtjAtZrYwI="
+  },
+  {
+    "KeyName": "AutoLongPressTime",
+    "BinData": "+gAAAA=="
+  },
+  {
+    "KeyName": "ActiveInteractGuideCount",
+    "BinData": "AgAAAA=="
+  },
+  {
+    "KeyName": "ShowLongPressTime",
+    "BinData": "LQEAAA=="
+  },
+  {
+    "KeyName": "AutoInteractionGuideCount",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "RewardViewAutoCloseDuration",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "WorldLevelTipsAutoCloseMs",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "MapDragInertiaTime",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "MiniMap_Mark_Scale",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "MiniMap_Map_Scale",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "MapMarkSelectedAdditionScale",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "MonsterHealthBarOffsetsetX",
+    "BinData": "QEIPAA=="
+  },
+  {
+    "KeyName": "MonsterHealthBarOffsetsetZ",
+    "BinData": "QEIPAA=="
+  },
+  {
+    "KeyName": "MonsterHealthBarUseCurveDistance",
+    "BinData": "gJaYAA=="
+  },
+  {
+    "KeyName": "ComHPAttenuateBufferSpeed",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "PlayerHPAttenuateBufferSpeed",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "BossHPAttenuateBufferSpeed",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "HitDelayTime",
+    "BinData": "+gAAAA=="
+  },
+  {
+    "KeyName": "HitRefreshCount",
+    "BinData": "CAAAAA=="
+  },
+  {
+    "KeyName": "HitBufferDisappearTime",
+    "BinData": "+gAAAA=="
+  },
+  {
+    "KeyName": "TeamWarnQueueLimit",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "TeamWarnTweenOffset",
+    "BinData": "QQAAAA=="
+  },
+  {
+    "KeyName": "TeamWarnTweenTime",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "TeamWarnDuration",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "MinDamageOffsetScale",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "MaxDamageOffsetScale",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "MinDamageOffsetDistance",
+    "BinData": "wM9qAA=="
+  },
+  {
+    "KeyName": "MaxDamageOffsetDistance",
+    "BinData": "AOmkNQ=="
+  },
+  {
+    "KeyName": "OffsetScaleX",
+    "BinData": "ZBkAAA=="
+  },
+  {
+    "KeyName": "ReferenceDepth",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "MinFactor",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "MaxFactor",
+    "BinData": "IKEHAA=="
+  },
+  {
+    "KeyName": "RoleInfoBar_Bnb_Bg_MaxDuration",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "role_interact_press_ms",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "role_interact_range",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "role_interact_exitrange",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "floatinfo_offset_by_cusor_x",
+    "BinData": "wCcJAA=="
+  },
+  {
+    "KeyName": "floatinfo_offset_by_cusor_y",
+    "BinData": "wCcJAA=="
+  },
+  {
+    "KeyName": "scene_bomb_arrow_distance",
+    "BinData": "gJaYAA=="
+  },
+  {
+    "KeyName": "talent_tree_scale_min",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "talent_tree_scale_max",
+    "BinData": "4C4AAA=="
+  },
+  {
+    "KeyName": "talent_tree_move_y_min",
+    "BinData": "4FW7/w=="
+  },
+  {
+    "KeyName": "talent_tree_move_y_max",
+    "BinData": "IKpEAA=="
+  },
+  {
+    "KeyName": "talent_tree_move_x_min",
+    "BinData": "4ENB/w=="
+  },
+  {
+    "KeyName": "talent_tree_move_x_max",
+    "BinData": "ILy+AA=="
+  },
+  {
+    "KeyName": "talent_tree_connector_duration",
+    "BinData": "oA8AAA=="
+  },
+  {
+    "KeyName": "talent_tree_back_ground_size",
+    "BinData": "gIQeAA=="
+  },
+  {
+    "KeyName": "click_interval_ms",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "WhiteBarDurationTime",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "WhiteBarMaxTime",
+    "BinData": "mDoAAA=="
+  },
+  {
+    "KeyName": "HittingFlashDuration",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "AccumulateFlyTextMaxTime",
+    "BinData": "oIYBAA=="
+  },
+  {
+    "KeyName": "AccumulateFlyTextId",
+    "BinData": "ZwAAAA=="
+  },
+  {
+    "KeyName": "ParalyzedAccumulateFlyTextId",
+    "BinData": "aAAAAA=="
+  },
+  {
+    "KeyName": "AccumulateDamageFlyTextId",
+    "BinData": "aQAAAA=="
+  },
+  {
+    "KeyName": "AccumulateCritDamageFlyTextId",
+    "BinData": "agAAAA=="
+  },
+  {
+    "KeyName": "DungeonReportInterval",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "DungeonCheckMoveInterval",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "Navigation_click_gap",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "EmoteRouletteInnerRadius",
+    "BinData": "UAAAAA=="
+  },
+  {
+    "KeyName": "EmoteRouletteOuterRadius",
+    "BinData": "+gAAAA=="
+  },
+  {
+    "KeyName": "InventoryRouletteInnerRadius",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "InventoryRouletteOuterRadius",
+    "BinData": "+gAAAA=="
+  },
+  {
+    "KeyName": "marquee_speed",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "MechanismBar_1014_StageDuration",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "MechanismBar_1014_EnhancedDuration",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "MechanismBar_1014_ResetDuration",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "Def_Player_HeadIcon",
+    "BinData": "JcghBQ=="
+  },
+  {
+    "KeyName": "MainUiTopRightEntranceTweenDuration",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "MatchingViewAutoCollapseTime",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "track_auto_cancel_horizontal_distance",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "track_auto_cancel_vertical_distance",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "MonsterSpeechBubbleScreenOffsetY",
+    "BinData": "IKEHAA=="
+  },
+  {
+    "KeyName": "equipment_quick_replace_duration_ms",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "test_build_notice",
+    "BinData": "MHUAAA=="
+  },
+  {
+    "KeyName": "TeamMemberNumberHudLocalScale",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "TeamMemberNumberHudTeamScale",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "TeamMemberNumberHeadInfoScale",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "TeamMemberNumberOffScreenScale",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "TeamMemberNumberBigMapScale",
+    "BinData": "mDoAAA=="
+  },
+  {
+    "KeyName": "TeamMemberNumberMiniMapScale",
+    "BinData": "mDoAAA=="
+  },
+  {
+    "KeyName": "GmViewPath",
+    "BinData": "OAAAAC9HYW1lL05vdEluRmluYWxQYWNrYWdlL1VJL0dtT3JkZXJfUHJlZmFiLkdtT3JkZXJfUHJlZmFi"
+  },
+  {
+    "KeyName": "GmLoginViewPath",
+    "BinData": "WQAAAC9HYW1lL05vdEluRmluYWxQYWNrYWdlL1dpdGhvdXRTREsvVUkvVWlWaWV3X0xvZ2luX0RlYnVnX1ByZWZhYi5VaVZpZXdfTG9naW5fRGVidWdfUHJlZmFi"
+  },
+  {
+    "KeyName": "TutorialSearchColor",
+    "BinData": "BwAAACNFNjMwMTc="
+  },
+  {
+    "KeyName": "NewGmViewPath",
+    "BinData": "LgAAAC9HYW1lL05vdEluRmluYWxQYWNrYWdlL1VJL1VpVmlld19HTS5VaVZpZXdfR00="
+  },
+  {
+    "KeyName": "safe_zone_buffId",
+    "BinData": "DLqdBgAAAAA="
+  },
+  {
+    "KeyName": "stop_battle_zone_buffId",
+    "BinData": "C7qdBgAAAAA="
+  },
+  {
+    "KeyName": "can_grapple_buffId",
+    "BinData": "GbqdBgAAAAA="
+  },
+  {
+    "KeyName": "role_grapple_buffId",
+    "BinData": "GrqdBgAAAAA="
+  },
+  {
+    "KeyName": "monster_grapple_buffId",
+    "BinData": "G7qdBgAAAAA="
+  },
+  {
+    "KeyName": "grapple_max_time",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "grapple_min_time",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "grapple_click_value",
+    "BinData": "FAAAAA=="
+  },
+  {
+    "KeyName": "grapple_start_value",
+    "BinData": "MgAAAA=="
+  },
+  {
+    "KeyName": "grapple_dec_per_sceond",
+    "BinData": "MgAAAA=="
+  },
+  {
+    "KeyName": "grapple_trigger_wait_time",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "grapple_value_sync_time",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "grapple_click_coolown",
+    "BinData": "gIQeAA=="
+  },
+  {
+    "KeyName": "grapple_min_value",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "grapple_max_value",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "grapple_max_height_diff",
+    "BinData": "HgAAAA=="
+  },
+  {
+    "KeyName": "grapple_default_end_anim_time",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "leave_battle_reduce_zero_hate_time",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "shield_power_param_a",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "shield_power_param_b",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "shield_power_param_c",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "shield_power_param_d",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "shield_default_permillage",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "shield_hurt_delay",
+    "BinData": "QB8AAA=="
+  },
+  {
+    "KeyName": "shield_recovery_permillage",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "shield_fall_delay",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "shield_fall_permillage",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "shield_max_overflow_hurt",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "shield_normal_absorb_permillage",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "shield_stance_absorb_permillage",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "monster_leave_battle_can_attack_stick_time",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "break_ability_buff_id",
+    "BinData": "KbqdBg=="
+  },
+  {
+    "KeyName": "strong_break_ability_buff_id",
+    "BinData": "K7qdBg=="
+  },
+  {
+    "KeyName": "break_ability_max_count_buff_id",
+    "BinData": "LbqdBg=="
+  },
+  {
+    "KeyName": "monster_in_red_light_skill_buff_id",
+    "BinData": "SLqdBg=="
+  },
+  {
+    "KeyName": "monster_red_light_skill_cooldown_buff_id",
+    "BinData": "SbqdBg=="
+  },
+  {
+    "KeyName": "monster_red_light_skill_cooldown_range",
+    "BinData": "4C4AAA=="
+  },
+  {
+    "KeyName": "entity_filter_range_tolerance",
+    "BinData": "wMYtAA=="
+  },
+  {
+    "KeyName": "entity_filter_max_count",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "summon_retry_interval_ms",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "summon_retry_max_times",
+    "BinData": "BgAAAA=="
+  },
+  {
+    "KeyName": "summon_monster_template_id",
+    "BinData": "iYDLBgAAAgA="
+  },
+  {
+    "KeyName": "inventory_page_count",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "inventory_page_grid_count",
+    "BinData": "IwAAAA=="
+  },
+  {
+    "KeyName": "defend_unfaced_poise_threshold",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "monster_hatred_value_max_bound",
+    "BinData": "AMqaOw=="
+  },
+  {
+    "KeyName": "customer_map_mark_req_interval_sec",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "throw_trigger_wait_time",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "paralyzed_value_acml_buff",
+    "BinData": "1rmdBg=="
+  },
+  {
+    "KeyName": "player_position_sync_interval",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "entity_bron_location_teleport_min_range",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "character_summon_template_id",
+    "BinData": "fj68BgAAAgA="
+  },
+  {
+    "KeyName": "float_phase_buffId",
+    "BinData": "ZrqdBgAAAAA="
+  },
+  {
+    "KeyName": "float_ascend_buffId",
+    "BinData": "ZbqdBgAAAAA="
+  },
+  {
+    "KeyName": "teleport_buffId",
+    "BinData": "+rmdBgAAAAA="
+  },
+  {
+    "KeyName": "helix_hook_buffId",
+    "BinData": "bLqdBgAAAAA="
+  },
+  {
+    "KeyName": "helix_hook_buff_duration_sec",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "camera_special_buffId",
+    "BinData": "VbqdBgAAAAA="
+  },
+  {
+    "KeyName": "role_invincible_buffId",
+    "BinData": "s7qdBgAAAAA="
+  },
+  {
+    "KeyName": "ukemi_buffId",
+    "BinData": "VrqdBgAAAAA="
+  },
+  {
+    "KeyName": "input_cache_time_jump_press",
+    "BinData": "bgoAAA=="
+  },
+  {
+    "KeyName": "input_cache_time_jump_hold",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_forbidden_level_type",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_forbidden_in_prologue",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_lead_time",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_interp_icon_entry",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_interp_finish",
+    "BinData": "LAEAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_interp_link",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_interp_hit",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_interp_disable",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_qte_pause_cd_on_hit",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_chain_window",
+    "BinData": "/AgAAA=="
+  },
+  {
+    "KeyName": "ultracombo_chain_window_show",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "ultracombo_fail_buffid",
+    "BinData": "mbqdBgAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_lock_buff",
+    "BinData": "HbqdBgAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_time_pause_buff",
+    "BinData": "trqdBgAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_latter_attack_damage_id",
+    "BinData": "1pxhPAAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_damage_id",
+    "BinData": "pYqPPAAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_cutin_wait_time_out",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_time_out",
+    "BinData": "vDQAAA=="
+  },
+  {
+    "KeyName": "ultracombo_full_skill_name_duration",
+    "BinData": "xAkAAA=="
+  },
+  {
+    "KeyName": "ultracombo_cutin_entry_time",
+    "BinData": "9AEAAA=="
+  },
+  {
+    "KeyName": "ultracombo_cutin_duration_time",
+    "BinData": "3AUAAA=="
+  },
+  {
+    "KeyName": "ultracombo_cutin_done_req_delay",
+    "BinData": "yAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_bullet_tag_duration",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_bullet_tag_radius",
+    "BinData": "mDoAAA=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_damage_text_delay",
+    "BinData": "6AMAAA=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_damage_text_duration",
+    "BinData": "0AcAAA=="
+  },
+  {
+    "KeyName": "ultracombo_settle_input_lock_delay",
+    "BinData": "oA8AAA=="
+  },
+  {
+    "KeyName": "ultracombo_max_count",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_paralyzed_add_buff",
+    "BinData": "ubqdBgAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_lock_ultimate_buff",
+    "BinData": "urqdBgAAAAA="
+  },
+  {
+    "KeyName": "ultimate_energy_rescue",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "ultimate_energy_block",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "red_name_monster_buffId",
+    "BinData": "arqdBgAAAAA="
+  },
+  {
+    "KeyName": "env_monster_entity_config_id",
+    "BinData": "VX8OAAAAAAA="
+  },
+  {
+    "KeyName": "RevealSimpleDistance",
+    "BinData": "AFpiAg=="
+  },
+  {
+    "KeyName": "HideSimpleDistance",
+    "BinData": "QKWuAg=="
+  },
+  {
+    "KeyName": "InitialFullRemainTime",
+    "BinData": "QJwAAA=="
+  },
+  {
+    "KeyName": "TriggerSurroundNum",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "SurroundDesireNum",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "ExistBattleUIDistance",
+    "BinData": "gPD6Ag=="
+  },
+  {
+    "KeyName": "OnHitHighLightTimer",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "MonsterHealthBarOcclusionCheckInterval",
+    "BinData": "TB0AAA=="
+  },
+  {
+    "KeyName": "HealthChangedCombatDistance",
+    "BinData": "4J2jAQ=="
+  },
+  {
+    "KeyName": "HealthChangedCombatRemainTime",
+    "BinData": "YOoAAA=="
+  },
+  {
+    "KeyName": "BOSS_HEALTHBAR_GRACE_SECONDS",
+    "BinData": "YOoAAA=="
+  },
+  {
+    "KeyName": "new_rescue_limit_distance",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "HudPlayerBuffMaxCount",
+    "BinData": "EgAAAA=="
+  },
+  {
+    "KeyName": "HudPlayerCoreBuffMaxCount",
+    "BinData": "BQAAAA=="
+  },
+  {
+    "KeyName": "HudTeamMemberBuffMaxCount",
+    "BinData": "BgAAAA=="
+  },
+  {
+    "KeyName": "HudMonsterBuffMaxCount",
+    "BinData": "BgAAAA=="
+  },
+  {
+    "KeyName": "HudSmallMonsterBuffMaxCount",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "HudMonsterBuffItemScale",
+    "BinData": "cBcAAA=="
+  },
+  {
+    "KeyName": "HudEliteMonsterBuffItemScale",
+    "BinData": "oA8AAA=="
+  },
+  {
+    "KeyName": "HudSmallMonsterBuffItemScale",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "HudBuffTooltipBelowOffset",
+    "BinData": "QA0DAA=="
+  },
+  {
+    "KeyName": "HudBuffBreathFrequency1",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "HudBuffBreathFrequency2",
+    "BinData": "IE4AAA=="
+  },
+  {
+    "KeyName": "HudBuffBreathFrequency3",
+    "BinData": "QJwAAA=="
+  },
+  {
+    "KeyName": "death_rattle_add_buff",
+    "BinData": "tbqdBgAAAAA="
+  },
+  {
+    "KeyName": "exqatk_check_range",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "BreakCombatDistance",
+    "BinData": "4J2jAQ=="
+  },
+  {
+    "KeyName": "no_add_buff_tag_name",
+    "BinData": "EgAAAE5QQ1N0YXRlLk5vQWRkQnVmZg=="
+  },
+  {
+    "KeyName": "doge_tag_name",
+    "BinData": "EAAAAE5QQ1N0YXRlLkluRG9kZ2U="
+  },
+  {
+    "KeyName": "no_damage_tag_name",
+    "BinData": "EQAAAE5QQ1N0YXRlLk5vRGFtYWdl"
+  },
+  {
+    "KeyName": "no_time_dilation_tag_name",
+    "BinData": "FwAAAE5QQ1N0YXRlLk5vVGltZURpbGF0aW9u"
+  },
+  {
+    "KeyName": "invincible_tag_name",
+    "BinData": "EwAAAE5QQ1N0YXRlLkludmluY2libGU="
+  },
+  {
+    "KeyName": "shield_tag_name",
+    "BinData": "DwAAAE5QQ1N0YXRlLlNoaWVsZA=="
+  },
+  {
+    "KeyName": "no_damage_attacker_tag_name",
+    "BinData": "GQAAAE5QQ1N0YXRlLk5vRGFtYWdlQXR0YWNrZXI="
+  },
+  {
+    "KeyName": "can_grapple_tag_name",
+    "BinData": "EwAAAE5QQ1N0YXRlLkNhbkdyYXBwbGU="
+  },
+  {
+    "KeyName": "shield_stance_tag_name",
+    "BinData": "IAAAAOaImOaWl+eKtuaAgS7kuLvliqjnirbmgIEu5oyB55u+"
+  },
+  {
+    "KeyName": "defend_tag_name",
+    "BinData": "IAAAAOihjOS4uueKtuaAgS7liqjkvZznirbmgIEu6Ziy5b6h"
+  },
+  {
+    "KeyName": "detect_box_type_single_laser_tag_name",
+    "BinData": "JQAAAOaUu+WHu+ebkuexu+Weiy7ljZXmrKHmv4DlhYnlrZDlvLnnsbs="
+  },
+  {
+    "KeyName": "detect_box_type_persist_laser_tag_name",
+    "BinData": "JQAAAOaUu+WHu+ebkuexu+Weiy7mjIHnu63mv4DlhYnlrZDlvLnnsbs="
+  },
+  {
+    "KeyName": "detect_box_type_small_breath_tag_name",
+    "BinData": "HQAAAOaUu+WHu+ebkuexu+Weiy7lkJDmga/nsbst5bCP"
+  },
+  {
+    "KeyName": "detect_box_type_large_breath_tag_name",
+    "BinData": "HQAAAOaUu+WHu+ebkuexu+Weiy7lkJDmga/nsbst5aSn"
+  },
+  {
+    "KeyName": "detect_box_type_parasitic_tag_name",
+    "BinData": "HwAAAOaUu+WHu+ebkuexu+Weiy7lr4TnlJ/nsbvmi5vlvI8="
+  },
+  {
+    "KeyName": "detect_box_type_melee_tag_name",
+    "BinData": "JQAAAOaUu+WHu+ebkuexu+Weiy7luLjop4Tov5HmiJjmjqXop6bnsbs="
+  },
+  {
+    "KeyName": "detect_box_type_range_tag_name",
+    "BinData": "JQAAAOaUu+WHu+ebkuexu+Weiy7luLjop4Tpo57ooYzlrZDlvLnnsbs="
+  },
+  {
+    "KeyName": "detect_box_type_throw_tag_name",
+    "BinData": "FgAAAOaUu+WHu+ebkuexu+Weiy7mipXmioA="
+  },
+  {
+    "KeyName": "detect_box_type_abnormal_tag_name",
+    "BinData": "JQAAAOaUu+WHu+ebkuexu+Weiy7lvILluLjnirbmgIHnmoTkvKTlrrM="
+  },
+  {
+    "KeyName": "detect_box_type_env_tag_name",
+    "BinData": "HwAAAOaUu+WHu+ebkuexu+Weiy7njq/looPkvKTlrrPnsbs="
+  },
+  {
+    "KeyName": "detect_box_type_red_light_tag_name",
+    "BinData": "GQAAAOaUu+WHu+ebkuexu+Weiy7nuqLlhYnmioA="
+  },
+  {
+    "KeyName": "default_main_tag_name",
+    "BinData": "HQAAAOaKgOiDvVRhZy7kuLtUYWcu5YW25LuW5oqA6IO9"
+  },
+  {
+    "KeyName": "paralyzed_tag_name",
+    "BinData": "IwAAAOaImOaWl+eKtuaAgS7ooqvliqjnirbmgIEuUGFyYWx5emVk"
+  },
+  {
+    "KeyName": "skill_charge_tag_name",
+    "BinData": "JwAAAOaKgOiDvVRhZy7pgJrnlKhUYWcu6JOE5YqbLuiThOWKm+acn+mXtA=="
+  },
+  {
+    "KeyName": "shield_skill_tag_name",
+    "BinData": "LAAAAOinkuiJsi5SMTAxNDAxQS7mioDog73moIfor4Yu55u+5oqA6IO95qCH6K+G"
+  },
+  {
+    "KeyName": "hero_summon_tag_name",
+    "BinData": "HQAAAOWPrOWUpOeJqS7nsbvlnosu6Iux6ZuE5Y2V5L2N"
+  },
+  {
+    "KeyName": "ultracombo_an_link_name",
+    "BinData": "GgAAAEFOX1VsdHJhQ29tYm9fTGlua01hcmtlcl9D"
+  },
+  {
+    "KeyName": "ultracombo_range_fx",
+    "BinData": "bQAAAC9HYW1lL0FraS9FZmZlY3QvRGF0YUFzc2V0L05pYWdhcmEvQ29tYmF0L0JuYi9GaXJlL1RlbXAvREFfRlhfTlNfQm5iX1dpbmdfTG9vcF8wMDEuREFfRlhfTlNfQm5iX1dpbmdfTG9vcF8wMDE="
+  },
+  {
+    "KeyName": "ultracombo_ban_tag_name",
+    "BinData": "MAAAAOaImOaWl+eKtuaAgS7ooqvliqjnirbmgIEu6L+e5pC6LuS4jeWPr+iiq+i/nuaQug=="
+  },
+  {
+    "KeyName": "ultracombo_confirm_attack_tag_name",
+    "BinData": "KQAAAOinkuiJsi5Db21tb24u5oqA6IO957G75Z6LLuWkp+aLmy7lpKfmi5sx"
+  },
+  {
+    "KeyName": "ultracombo_later_attack_tag_name",
+    "BinData": "KQAAAOinkuiJsi5Db21tb24u5oqA6IO957G75Z6LLuWkp+aLmy7lpKfmi5sy"
+  },
+  {
+    "KeyName": "ultracombo_full_chain_bullet_tag_to_team_roles",
+    "BinData": "NgAAAOinkuiJsi5Db21tb24u5aSn5oub6L+e5pC6Lui/nuaQuuaAu+aUu+WHu+WtkOW8uemAu+i+kQ=="
+  },
+  {
+    "KeyName": "ultracombo_enable_paralyzed",
+    "BinData": "AQ=="
+  },
+  {
+    "KeyName": "offset_skip_tag_name",
+    "BinData": "JAAAAOaKgOiDvVRhZy7kuLtUYWcuT2Zmc2V05oqA6IO9Lui3s+autQ=="
+  },
+  {
+    "KeyName": "open_rescue_pursue",
+    "BinData": "AQ=="
+  },
+  {
+    "KeyName": "open_passive_predict",
+    "BinData": "AA=="
+  },
+  {
+    "KeyName": "open_paralyzed_loco_takeover",
+    "BinData": "AQ=="
+  },
+  {
+    "KeyName": "open_break_loco_takeover",
+    "BinData": "AA=="
+  },
+  {
+    "KeyName": "rebound_enable_wall",
+    "BinData": "AA=="
+  },
+  {
+    "KeyName": "rebound_enable_floor",
+    "BinData": "AA=="
+  },
+  {
+    "KeyName": "default_player_faction",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "extra_white_list_bp_buff_ids",
+    "BinData": "EgAAAPG5nQYAAAAADOqdBgAAAACV6p0GAAAAAJfqnQYAAAAAq+qdBgAAAADO6p0GAAAAAOTqnQYAAAAA5eqdBgAAAADm6p0GAAAAAOfqnQYAAAAAx+udBgAAAAAJ7Z0GAAAAAHDtnQYAAAAAc+2dBgAAAACF7Z0GAAAAAK3tnQYAAAAAhfCdBgAAAAAH8Z0GAAAAAA=="
+  },
+  {
+    "KeyName": "extra_white_list_montage_buff_ids",
+    "BinData": "EgAAAMG5nQYAAAAAz7mdBgAAAADeuZ0GAAAAAPq5nQYAAAAAGbqdBgAAAABRup0GAAAAAFS6nQYAAAAAbbqdBgAAAACO7J0GAAAAAHPwnQYAAAAAdPCdBgAAAACC8J0GAAAAAPzwnQYAAAAABvGdBgAAAAAN8p0GAAAAAPb4nQYAAAAA+PidBgAAAAD5+J0GAAAAAA=="
+  },
+  {
+    "KeyName": "impact_trans_param",
+    "BinData": "AwAAAAUAAAAKAAAAZAAAAA=="
+  },
+  {
+    "KeyName": "throw_skill_process_buff_to_target",
+    "BinData": "AQAAAB26nQY="
+  },
+  {
+    "KeyName": "main_tag_name",
+    "BinData": "BwAAABQAAADmioDog71UYWcu5Li7VGFnLkJOQh0AAADmioDog71UYWcu5Li7VGFnLuWFtuS7luaKgOiDvR0AAADmioDog71UYWcu5Li7VGFnLueJueauiuaUu+WHuxcAAADmioDog71UYWcu5Li7VGFnLui/veWHuxoAAADmioDog71UYWcu5Li7VGFnLumAiemFjeaKgB0AAADmioDog71UYWcu5Li7VGFnLumAmuW4uOaUu+WHuxcAAADmioDog71UYWcu5Li7VGFnLumXqumBvw=="
+  },
+  {
+    "KeyName": "charge_succeed_tag_name",
+    "BinData": "BQAAAC0AAADmioDog71UYWcu6YCa55SoVGFnLuiThOWKmy7ok4TlipvkuIDmrrXlrozmiJAtAAAA5oqA6IO9VGFnLumAmueUqFRhZy7ok4Tlipsu6JOE5Yqb5LqM5q615a6M5oiQLQAAAOaKgOiDvVRhZy7pgJrnlKhUYWcu6JOE5YqbLuiThOWKm+S4ieauteWujOaIkC0AAADmioDog71UYWcu6YCa55SoVGFnLuiThOWKmy7ok4Tlipvlm5vmrrXlrozmiJAtAAAA5oqA6IO9VGFnLumAmueUqFRhZy7ok4Tlipsu6JOE5Yqb5LqU5q615a6M5oiQ"
+  },
+  {
+    "KeyName": "connection_ui_display_buff",
+    "BinData": "AgAAAGH0nQZi9J0G"
+  },
+  {
+    "KeyName": "role_hurt_whitelist_buffIds",
+    "BinData": "AgAAAMS5nQYAAAAA+rmdBgAAAAA="
+  },
+  {
+    "KeyName": "ultracombo_forbidden_level_types",
+    "BinData": "AwAAAAEAAAADAAAABAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_forbidden_dungeon_types",
+    "BinData": "AQAAAAYAAAA="
+  },
+  {
+    "KeyName": "ultracombo_forbidden_tip_by_level_types",
+    "BinData": "AgAAAAEAAAADAAAA"
+  },
+  {
+    "KeyName": "ultracombo_check_range",
+    "BinData": "AwAAANAHAADcBQAA6AMAAA=="
+  },
+  {
+    "KeyName": "ultracombo_latter_attack_damage_ids",
+    "BinData": "BAAAAO4dUzwAAAAAbqJxPAAAAACu5IA8AAAAAO4mkDwAAAAA"
+  },
+  {
+    "KeyName": "ultracombo_full_chain_damage_ids",
+    "BinData": "AwAAAOnNmjsAAAAA6s2aOwAAAADrzZo7AAAAAA=="
+  },
+  {
+    "KeyName": "ultracombo_bullet_by_player_cnt_map",
+    "BinData": "AwAAAAIAAAAPAAAAOTk5OTAxMTk5OTcwMDAwAwAAAA8AAAA5OTk5MDExOTk5ODAwMDAEAAAADwAAADk5OTkwMTE5OTk5MDAwMA=="
+  },
+  {
+    "KeyName": "ultracombo_full_skill_names",
+    "BinData": "AwAAAAIAAAAYAAAAdWx0cmFjb21ib19uYW1lX2ZpcmVfbHYxAwAAABgAAAB1bHRyYWNvbWJvX25hbWVfZmlyZV9sdjIEAAAAGAAAAHVsdHJhY29tYm9fbmFtZV9maXJlX2x2Mw=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_bullet_tag_map",
+    "BinData": "AwAAAAIAAAA8AAAA6KeS6ImyLkNvbW1vbi7lpKfmi5vov57mkLou6L+e5pC65oC75pS75Ye75a2Q5by56YC76L6RMkNoYWluAwAAADwAAADop5LoibIuQ29tbW9uLuWkp+aLm+i/nuaQui7ov57mkLrmgLvmlLvlh7vlrZDlvLnpgLvovpEzQ2hhaW4EAAAAPAAAAOinkuiJsi5Db21tb24u5aSn5oub6L+e5pC6Lui/nuaQuuaAu+aUu+WHu+WtkOW8uemAu+i+kTRDaGFpbg=="
+  },
+  {
+    "KeyName": "ultracombo_full_chain_bullet_tag_duration_map",
+    "BinData": "AwAAAAIAAACA1UMCAwAAAIDegAIEAAAAgPD6Ag=="
+  },
+  {
+    "KeyName": "ultimate_energy_take_damage_map",
+    "BinData": "EgAAAAEAAACIEwAAAgAAAIgTAAADAAAAiBMAAAQAAACIEwAABQAAAIgTAAAGAAAAiBMAAAcAAACIEwAACAAAAIgTAAAJAAAAiBMAAAoAAACIEwAACwAAAIgTAAAMAAAAiBMAAA0AAACIEwAADwAAAIgTAAAQAAAAiBMAABEAAACIEwAAEgAAAIgTAAATAAAAiBMAAA=="
+  },
+  {
+    "KeyName": "ultimate_energy_team_grant",
+    "BinData": "BQAAAKCGAQCghgEAoIYBAKCGAQCghgEA"
+  },
+  {
+    "KeyName": "ultimate_energy_combo_grant",
+    "BinData": "BAAAAAAAAAAAAAAAAAAAAAAAAAA="
+  },
+  {
+    "KeyName": "HudBuffBreathRemainTime1",
+    "BinData": "AgAAAFDDAAAgTgAA"
+  },
+  {
+    "KeyName": "HudBuffBreathRemainTime2",
+    "BinData": "AgAAACBOAAAQJwAA"
+  },
+  {
+    "KeyName": "HudBuffBreathRemainTime3",
+    "BinData": "AgAAABAnAAAAAAAA"
+  },
+  {
+    "KeyName": "damage_random_floating_value",
+    "BinData": "AAAAAA=="
+  },
+  {
+    "KeyName": "battle_defense_factor_a",
+    "BinData": "CgAAAA=="
+  },
+  {
+    "KeyName": "battle_defense_factor_b",
+    "BinData": "IAMAAA=="
+  },
+  {
+    "KeyName": "status_effect1_max_hp_param",
+    "BinData": "ECcAAA=="
+  },
+  {
+    "KeyName": "status_effect1_resistance_param",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "defense_sprint_energy_cost_param",
+    "BinData": "ZAAAAA=="
+  },
+  {
+    "KeyName": "almighty_dec_rate",
+    "BinData": "iBMAAA=="
+  },
+  {
+    "KeyName": "almighty_paralyzed",
+    "BinData": "AQAAAA=="
+  },
+  {
+    "KeyName": "attenuation_max_num",
+    "BinData": "BAAAAA=="
+  },
+  {
+    "KeyName": "damage_reduce_max_rate",
+    "BinData": "uAsAAA=="
+  },
+  {
+    "KeyName": "module_debug_attacker_attrs",
+    "BinData": "GQAAAAEAAAAjAAAAKAAAACkAAABEAAAARQAAAEYAAABHAAAASAAAAEkAAABKAAAASwAAAEwAAABNAAAATgAAAE8AAABQAAAAUQAAAFIAAABTAAAAVAAAAFUAAABWAAAAcgAAAHYAAAA="
+  },
+  {
+    "KeyName": "module_debug_injured_attrs",
+    "BinData": "CwAAAAEAAAAkAAAAVwAAAFgAAABZAAAAWgAAAFsAAABcAAAAXQAAAF4AAAByAAAA"
+  },
+  {
+    "KeyName": "module_debug_heal_attrs",
+    "BinData": "BAAAACMAAAAoAAAAKQAAAG0AAAA="
+  },
+  {
+    "KeyName": "module_debug_be_heal_attrs",
+    "BinData": "AgAAAG4AAABvAAAA"
+  },
+  {
+    "KeyName": "poise_lv_sprint_damage",
+    "BinData": "AwAAAAAAAAAgoQcAQEIPAA=="
+  },
+  {
+    "KeyName": "combo_attack_num_rate",
+    "BinData": "CAAAABAnAAAVNAAAGkEAACBOAADkVwAAqGEAAGxrAAAwdQAA"
+  }
+]

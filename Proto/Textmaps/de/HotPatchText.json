@@ -1,0 +1,310 @@
+[
+  {
+    "Id": "DownloadStateNone",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateHttpError",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateFileRenameError",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateValidateError",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateOpenToWriteError",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateNotEnoughSpace",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateDownloadCanceled",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateSuccess",
+    "Content": ""
+  },
+  {
+    "Id": "HotFixTipsTitle",
+    "Content": ""
+  },
+  {
+    "Id": "HotFixQuit",
+    "Content": ""
+  },
+  {
+    "Id": "HotFixRetry",
+    "Content": ""
+  },
+  {
+    "Id": "HotFixContinue",
+    "Content": ""
+  },
+  {
+    "Id": "HotFixCancel",
+    "Content": ""
+  },
+  {
+    "Id": "PatchDownload",
+    "Content": ""
+  },
+  {
+    "Id": "PatchDownID",
+    "Content": ""
+  },
+  {
+    "Id": "PatchDownSpeed",
+    "Content": ""
+  },
+  {
+    "Id": "PatchClearTitle",
+    "Content": ""
+  },
+  {
+    "Id": "PatchClear",
+    "Content": ""
+  },
+  {
+    "Id": "PatchClearButton",
+    "Content": ""
+  },
+  {
+    "Id": "ConfirmText",
+    "Content": ""
+  },
+  {
+    "Id": "MobileDriverOutOfVersion",
+    "Content": ""
+  },
+  {
+    "Id": "GetRemoteConfigFailed",
+    "Content": ""
+  },
+  {
+    "Id": "GetRemoteVersionFailed",
+    "Content": ""
+  },
+  {
+    "Id": "StartHotFix",
+    "Content": ""
+  },
+  {
+    "Id": "GetRemoteVersion",
+    "Content": ""
+  },
+  {
+    "Id": "UpdateRecordFailed",
+    "Content": ""
+  },
+  {
+    "Id": "ConfigValueError",
+    "Content": ""
+  },
+  {
+    "Id": "CDNNotRefreshed",
+    "Content": ""
+  },
+  {
+    "Id": "NewVersionDetailDesc",
+    "Content": ""
+  },
+  {
+    "Id": "NewVersionDetailDownloadGetReward",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadIndexFileFailed",
+    "Content": ""
+  },
+  {
+    "Id": "ResolveIndexFile",
+    "Content": ""
+  },
+  {
+    "Id": "ResolveIndexFileFailed",
+    "Content": ""
+  },
+  {
+    "Id": "MountPak",
+    "Content": ""
+  },
+  {
+    "Id": "CheckIntegrity",
+    "Content": ""
+  },
+  {
+    "Id": "CheckAppUpdate",
+    "Content": ""
+  },
+  {
+    "Id": "CheckResourceVersion",
+    "Content": ""
+  },
+  {
+    "Id": "HotFixRestartToCompleteHotFix",
+    "Content": ""
+  },
+  {
+    "Id": "UserProtocolTitle",
+    "Content": ""
+  },
+  {
+    "Id": "UserProtocolContent",
+    "Content": ""
+  },
+  {
+    "Id": "GetRemoteVersionConfigFailed",
+    "Content": ""
+  },
+  {
+    "Id": "CheckResourceFiles",
+    "Content": ""
+  },
+  {
+    "Id": "ValidateResourceFailed",
+    "Content": ""
+  },
+  {
+    "Id": "DoesSavedDirHaveEnoughSpace",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadResourcePatchFailed",
+    "Content": ""
+  },
+  {
+    "Id": "GetResourceInfoFailed",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadContinue",
+    "Content": ""
+  },
+  {
+    "Id": "Notice_Btn_Text",
+    "Content": ""
+  },
+  {
+    "Id": "EnterGameFailed",
+    "Content": ""
+  },
+  {
+    "Id": "AgreeAndContinue",
+    "Content": ""
+  },
+  {
+    "Id": "QuitGameDialogTitle",
+    "Content": ""
+  },
+  {
+    "Id": "QuitGameDialogContent",
+    "Content": ""
+  },
+  {
+    "Id": "DialogBtnYes",
+    "Content": ""
+  },
+  {
+    "Id": "AgeTipsContent",
+    "Content": ""
+  },
+  {
+    "Id": "AgeTipsTitle",
+    "Content": ""
+  },
+  {
+    "Id": "DialogNeedUpdateApp",
+    "Content": ""
+  },
+  {
+    "Id": "DialogNeedRestartLauncher",
+    "Content": ""
+  },
+  {
+    "Id": "DialogNeedRestartResource",
+    "Content": ""
+  },
+  {
+    "Id": "ClearPatchConfirmTitle",
+    "Content": ""
+  },
+  {
+    "Id": "ClearPatchConfirmContent",
+    "Content": ""
+  },
+  {
+    "Id": "ClearPatchConfirmYes",
+    "Content": ""
+  },
+  {
+    "Id": "RemoteConfigOutOfDate",
+    "Content": ""
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDate",
+    "Content": ""
+  },
+  {
+    "Id": "RemoteConfigUrlOutOfDateContent",
+    "Content": ""
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDateContent",
+    "Content": ""
+  },
+  {
+    "Id": "PrePlacedSequenceActorTitle",
+    "Content": ""
+  },
+  {
+    "Id": "PrePlacedSequenceActorContent",
+    "Content": ""
+  },
+  {
+    "Id": "CompilingShader",
+    "Content": ""
+  },
+  {
+    "Id": "SplashHealthTip",
+    "Content": ""
+  },
+  {
+    "Id": "SplashWarningTitle",
+    "Content": ""
+  },
+  {
+    "Id": "SplashWarningContent",
+    "Content": ""
+  },
+  {
+    "Id": "ShaderResourceLoading",
+    "Content": ""
+  },
+  {
+    "Id": "ServerMaintenance",
+    "Content": ""
+  },
+  {
+    "Id": "ConnectServerFailed",
+    "Content": ""
+  },
+  {
+    "Id": "WatermarkDeclaration",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateFailed",
+    "Content": ""
+  },
+  {
+    "Id": "DownloadStateHttpError404",
+    "Content": ""
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "Id": 1,
+    "KeyName": "Gamepad_FaceButton_Bottom",
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Gamepad_FaceButton_Bottom",
+      "field_2": "A",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_A.T_UI_InputGlyph_Dark_Controller_A",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Cross.T_UI_InputGlyph_Dark_Controller_Cross"
+    }
+  },
+  {
+    "Id": 2,
+    "KeyName": "Gamepad_FaceButton_Left",
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Gamepad_FaceButton_Left",
+      "field_2": "X",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_X.T_UI_InputGlyph_Dark_Controller_X",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Square.T_UI_InputGlyph_Dark_Controller_Square"
+    }
+  },
+  {
+    "Id": 3,
+    "KeyName": "Gamepad_FaceButton_Top",
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Gamepad_FaceButton_Top",
+      "field_2": "Y",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Y.T_UI_InputGlyph_Dark_Controller_Y",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Triangle.T_UI_InputGlyph_Dark_Controller_Triangle"
+    }
+  },
+  {
+    "Id": 4,
+    "KeyName": "Gamepad_FaceButton_Right",
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Circle.T_UI_InputGlyph_Dark_Controller_Circle",
+      "field_1": "Gamepad_FaceButton_Right",
+      "field_2": "B",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_B.T_UI_InputGlyph_Dark_Controller_B",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Circle.T_UI_InputGlyph_Dark_Controller_Circle"
+    }
+  },
+  {
+    "Id": 5,
+    "KeyName": "Gamepad_LeftX",
+    "BinData": {
+      "field_0": 5,
+      "field_1": "Gamepad_LeftX",
+      "field_2": "左摇杆X",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 6,
+    "KeyName": "Gamepad_LeftY",
+    "BinData": {
+      "field_0": 6,
+      "field_1": "Gamepad_LeftY",
+      "field_2": "左摇杆Y",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 7,
+    "KeyName": "Gamepad_RightX",
+    "BinData": {
+      "field_0": 7,
+      "field_1": "Gamepad_RightX",
+      "field_2": "右摇杆X",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  },
+  {
+    "Id": 8,
+    "KeyName": "Gamepad_RightY",
+    "BinData": {
+      "field_0": 8,
+      "field_1": "Gamepad_RightY",
+      "field_2": "右摇杆Y",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  },
+  {
+    "Id": 9,
+    "KeyName": "Gamepad_DPad_Down",
+    "BinData": {
+      "field_0": 9,
+      "field_1": "Gamepad_DPad_Down",
+      "field_2": "控制键下",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadDown.T_UI_InputGlyph_Dark_Controller_DPadDown",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadDown.T_UI_InputGlyph_Dark_Controller_DPadDown"
+    }
+  },
+  {
+    "Id": 10,
+    "KeyName": "Gamepad_DPad_Left",
+    "BinData": {
+      "field_0": 10,
+      "field_1": "Gamepad_DPad_Left",
+      "field_2": "控制键左",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadLeft.T_UI_InputGlyph_Dark_Controller_DPadLeft",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadLeft.T_UI_InputGlyph_Dark_Controller_DPadLeft"
+    }
+  },
+  {
+    "Id": 11,
+    "KeyName": "Gamepad_DPad_Up",
+    "BinData": {
+      "field_0": 11,
+      "field_1": "Gamepad_DPad_Up",
+      "field_2": "控制键上",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadUp.T_UI_InputGlyph_Dark_Controller_DPadUp",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadUp.T_UI_InputGlyph_Dark_Controller_DPadUp"
+    }
+  },
+  {
+    "Id": 12,
+    "KeyName": "Gamepad_DPad_Right",
+    "BinData": {
+      "field_0": 12,
+      "field_1": "Gamepad_DPad_Right",
+      "field_2": "控制键右",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadRight.T_UI_InputGlyph_Dark_Controller_DPadRight",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_DPadRight.T_UI_InputGlyph_Dark_Controller_DPadRight"
+    }
+  },
+  {
+    "Id": 13,
+    "KeyName": "Gamepad_Special_Left",
+    "BinData": {
+      "field_0": 13,
+      "field_1": "Gamepad_Special_Left",
+      "field_2": "左边特殊键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Share.T_UI_InputGlyph_Dark_Controller_Share",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Share.T_UI_InputGlyph_Dark_Controller_Share"
+    }
+  },
+  {
+    "Id": 14,
+    "KeyName": "Gamepad_Special_Right",
+    "BinData": {
+      "field_0": 14,
+      "field_1": "Gamepad_Special_Right",
+      "field_2": "右边特殊键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Options.T_UI_InputGlyph_Dark_Controller_Options",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_Options.T_UI_InputGlyph_Dark_Controller_Options"
+    }
+  },
+  {
+    "Id": 15,
+    "KeyName": "Gamepad_LeftShoulder",
+    "BinData": {
+      "field_0": 15,
+      "field_1": "Gamepad_LeftShoulder",
+      "field_2": "左肩键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LB.T_UI_InputGlyph_Dark_Controller_LB",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_L1.T_UI_InputGlyph_Dark_Controller_L1"
+    }
+  },
+  {
+    "Id": 16,
+    "KeyName": "Gamepad_RightShoulder",
+    "BinData": {
+      "field_0": 16,
+      "field_1": "Gamepad_RightShoulder",
+      "field_2": "右肩键",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RB.T_UI_InputGlyph_Dark_Controller_RB",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_R1.T_UI_InputGlyph_Dark_Controller_R1"
+    }
+  },
+  {
+    "Id": 17,
+    "KeyName": "Gamepad_LeftTriggerAxis",
+    "BinData": {
+      "field_0": 17,
+      "field_1": "Gamepad_LeftTriggerAxis",
+      "field_2": "左扳机（轴）",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LT.T_UI_InputGlyph_Dark_Controller_LT",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_L2.T_UI_InputGlyph_Dark_Controller_L2"
+    }
+  },
+  {
+    "Id": 18,
+    "KeyName": "Gamepad_RightTriggerAxis",
+    "BinData": {
+      "field_0": 18,
+      "field_1": "Gamepad_RightTriggerAxis",
+      "field_2": "右扳机（轴）",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RT.T_UI_InputGlyph_Dark_Controller_RT",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_R2.T_UI_InputGlyph_Dark_Controller_R2"
+    }
+  },
+  {
+    "Id": 19,
+    "KeyName": "Gamepad_RightThumbstick",
+    "BinData": {
+      "field_0": 19,
+      "field_1": "Gamepad_RightThumbstick",
+      "field_2": "右摇杆按下",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_R3.T_UI_InputGlyph_Dark_Controller_R3"
+    }
+  },
+  {
+    "Id": 20,
+    "KeyName": "Gamepad_LeftTrigger",
+    "BinData": {
+      "field_0": 20,
+      "field_1": "Gamepad_LeftTrigger",
+      "field_2": "左触发杆",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LT.T_UI_InputGlyph_Dark_Controller_LT",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_L2.T_UI_InputGlyph_Dark_Controller_L2"
+    }
+  },
+  {
+    "Id": 21,
+    "KeyName": "Gamepad_RightTrigger",
+    "BinData": {
+      "field_0": 21,
+      "field_1": "Gamepad_RightTrigger",
+      "field_2": "右触发杆",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RT.T_UI_InputGlyph_Dark_Controller_RT",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_R2.T_UI_InputGlyph_Dark_Controller_R2"
+    }
+  },
+  {
+    "Id": 22,
+    "KeyName": "Gamepad_LeftThumbstick",
+    "BinData": {
+      "field_0": 22,
+      "field_1": "Gamepad_LeftThumbstick",
+      "field_2": "左摇杆按下",
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_L3.T_UI_InputGlyph_Dark_Controller_L3"
+    }
+  },
+  {
+    "Id": 23,
+    "KeyName": "Gamepad_LeftStick_Up",
+    "BinData": {
+      "field_0": 23,
+      "field_1": "Gamepad_LeftStick_Up",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 24,
+    "KeyName": "Gamepad_LeftStick_Down",
+    "BinData": {
+      "field_0": 24,
+      "field_1": "Gamepad_LeftStick_Down",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 25,
+    "KeyName": "Gamepad_LeftStick_Right",
+    "BinData": {
+      "field_0": 25,
+      "field_1": "Gamepad_LeftStick_Right",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 26,
+    "KeyName": "Gamepad_LeftStick_Left",
+    "BinData": {
+      "field_0": 26,
+      "field_1": "Gamepad_LeftStick_Left",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 27,
+    "KeyName": "Gamepad_RightStick_Up",
+    "BinData": {
+      "field_0": 27,
+      "field_1": "Gamepad_RightStick_Up",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  },
+  {
+    "Id": 28,
+    "KeyName": "Gamepad_RightStick_Down",
+    "BinData": {
+      "field_0": 28,
+      "field_1": "Gamepad_RightStick_Down",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  },
+  {
+    "Id": 29,
+    "KeyName": "Gamepad_RightStick_Right",
+    "BinData": {
+      "field_0": 29,
+      "field_1": "Gamepad_RightStick_Right",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  },
+  {
+    "Id": 30,
+    "KeyName": "Gamepad_RightStick_Left",
+    "BinData": {
+      "field_0": 30,
+      "field_1": "Gamepad_RightStick_Left",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  },
+  {
+    "Id": 31,
+    "KeyName": "Gamepad_Left2D",
+    "BinData": {
+      "field_0": 31,
+      "field_1": "Gamepad_Left2D",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_LS.T_UI_InputGlyph_Dark_Controller_LS"
+    }
+  },
+  {
+    "Id": 32,
+    "KeyName": "Gamepad_Right2D",
+    "BinData": {
+      "field_0": 32,
+      "field_1": "Gamepad_Right2D",
+      "field_2": [],
+      "field_3": [],
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Image/InputGlyph/T_UI_InputGlyph_Dark_Controller_RS.T_UI_InputGlyph_Dark_Controller_RS"
+    }
+  }
+]

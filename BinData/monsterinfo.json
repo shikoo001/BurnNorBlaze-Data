@@ -1,0 +1,1145 @@
+[
+  {
+    "Id": 800100,
+    "BinData": {
+      "field_0": 800100,
+      "field_1": "阿三",
+      "field_2": "MonsterName_800100",
+      "field_3": 800100,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 603
+    }
+  },
+  {
+    "Id": 600501,
+    "BinData": {
+      "field_0": 600501,
+      "field_1": "(已弃用)医院鸟人",
+      "field_2": "MonsterName_600501",
+      "field_3": 600501,
+      "field_5": 303,
+      "field_6": 303
+    }
+  },
+  {
+    "Id": 600401,
+    "BinData": {
+      "field_0": 600401,
+      "field_1": "(已弃用)医院除颤器小怪",
+      "field_2": "MonsterName_600401",
+      "field_3": 600401,
+      "field_5": 301,
+      "field_6": 301
+    }
+  },
+  {
+    "Id": 600402,
+    "BinData": {
+      "field_0": 600402,
+      "field_1": "(已弃用)医院除颤器小怪(空手无霸体)",
+      "field_2": "MonsterName_600402",
+      "field_3": 600402,
+      "field_5": 301,
+      "field_6": 301
+    }
+  },
+  {
+    "Id": 600403,
+    "BinData": {
+      "field_0": 600403,
+      "field_1": "(已弃用)医院除颤器小怪(高血量)",
+      "field_2": "MonsterName_600403",
+      "field_3": 600403,
+      "field_5": 301,
+      "field_6": 301
+    }
+  },
+  {
+    "Id": 600404,
+    "BinData": {
+      "field_0": 600404,
+      "field_1": "(已弃用)医院除颤器小怪(空手无霸体)01",
+      "field_2": "MonsterName_600404",
+      "field_3": 600404,
+      "field_5": 301,
+      "field_6": 301
+    }
+  },
+  {
+    "Id": 600405,
+    "BinData": {
+      "field_0": 600405,
+      "field_1": "(已弃用)医院除颤器小怪(空手无霸体)02",
+      "field_2": "MonsterName_600405",
+      "field_3": 600405,
+      "field_5": 301,
+      "field_6": 301
+    }
+  },
+  {
+    "Id": 600406,
+    "BinData": {
+      "field_0": 600406,
+      "field_1": "(已弃用)医院除颤器小怪02",
+      "field_2": "MonsterName_600406",
+      "field_3": 600406,
+      "field_5": 301,
+      "field_6": 301
+    }
+  },
+  {
+    "Id": 900201,
+    "BinData": {
+      "field_0": 900201,
+      "field_1": "深渊巨兽",
+      "field_2": "MonsterName_900201",
+      "field_3": 900201,
+      "field_4": 1002,
+      "field_5": 803,
+      "field_6": 903,
+      "field_9": 3000
+    }
+  },
+  {
+    "Id": 900202,
+    "BinData": {
+      "field_0": 900202,
+      "field_1": "深渊巨兽(好像没区别，不知道为什么多配了一个)",
+      "field_2": "MonsterName_900202",
+      "field_3": 900202,
+      "field_4": 1002,
+      "field_5": 803,
+      "field_6": 903
+    }
+  },
+  {
+    "Id": 900203,
+    "BinData": {
+      "field_0": 900203,
+      "field_1": "深渊巨兽(团本)",
+      "field_2": "MonsterName_900203",
+      "field_3": 900203,
+      "field_4": 1002,
+      "field_5": 803,
+      "field_6": 903,
+      "field_9": 3000
+    }
+  },
+  {
+    "Id": 900204,
+    "BinData": {
+      "field_0": 900204,
+      "field_1": "黑牛头",
+      "field_2": "MonsterName_900204",
+      "field_3": 900204,
+      "field_4": 1002,
+      "field_5": 803,
+      "field_6": 903,
+      "field_9": 3000,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 900205,
+    "BinData": {
+      "field_0": 900205,
+      "field_1": "黑牛头P2",
+      "field_2": "MonsterName_900204",
+      "field_3": 900204,
+      "field_4": 1002,
+      "field_5": 803,
+      "field_6": 903,
+      "field_9": 3000,
+      "field_10": 1
+    }
+  },
+  {
+    "Id": 700201,
+    "BinData": {
+      "field_0": 700201,
+      "field_1": "(已弃用)绷带狂徒",
+      "field_2": "MonsterName_700201",
+      "field_3": 700201,
+      "field_5": 401,
+      "field_6": 501,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 800201,
+    "BinData": {
+      "field_0": 800201,
+      "field_1": "异维之手",
+      "field_2": "MonsterName_800201",
+      "field_3": 800201,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 803,
+      "field_9": 3000
+    }
+  },
+  {
+    "Id": 600502,
+    "BinData": {
+      "field_0": 600502,
+      "field_1": "(已弃用)医院鸟人(无剪刀)",
+      "field_2": "MonsterName_600502",
+      "field_3": 600502,
+      "field_5": 303,
+      "field_6": 303
+    }
+  },
+  {
+    "Id": 600901,
+    "BinData": {
+      "field_0": 600901,
+      "field_1": "(已弃用)空中近战飞剑小怪",
+      "field_2": "MonsterName_600901",
+      "field_3": 600901,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 600801,
+    "BinData": {
+      "field_0": 600801,
+      "field_1": "(已弃用)咬咬怪(无霸体)",
+      "field_2": "MonsterName_600801",
+      "field_3": 600801,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 600802,
+    "BinData": {
+      "field_0": 600802,
+      "field_1": "(已弃用)咬咬怪(霸体)",
+      "field_2": "MonsterName_600802",
+      "field_3": 600802,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 600803,
+    "BinData": {
+      "field_0": 600803,
+      "field_1": "(已弃用)咬咬怪(纯木桩)",
+      "field_2": "MonsterName_600803",
+      "field_3": 600803,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601201,
+    "BinData": {
+      "field_0": 601201,
+      "field_1": "(已弃用)游荡怪脑",
+      "field_2": "MonsterName_601201",
+      "field_3": 601201,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 601202,
+    "BinData": {
+      "field_0": 601202,
+      "field_1": "(已弃用)游荡怪脑（教学关关AI）",
+      "field_2": "MonsterName_601202",
+      "field_3": 601202,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 601301,
+    "BinData": {
+      "field_0": 601301,
+      "field_1": "(已弃用)游荡怪口",
+      "field_2": "MonsterName_601301",
+      "field_3": 601301,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601001,
+    "BinData": {
+      "field_0": 601001,
+      "field_1": "(已弃用)空中连射水母",
+      "field_2": "MonsterName_601001",
+      "field_3": 601001,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 601101,
+    "BinData": {
+      "field_0": 601101,
+      "field_1": "(已弃用)空中散射水母",
+      "field_2": "MonsterName_601101",
+      "field_3": 601101,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 601701,
+    "BinData": {
+      "field_0": 601701,
+      "field_1": "(已弃用)地雷爆徒",
+      "field_2": "MonsterName_601701",
+      "field_3": 601701,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601702,
+    "BinData": {
+      "field_0": 601702,
+      "field_1": "(已弃用)持雷爆徒队长",
+      "field_2": "MonsterName_601702",
+      "field_3": 601702,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 601703,
+    "BinData": {
+      "field_0": 601703,
+      "field_1": "光盗小怪-双手持地雷（放大中怪）",
+      "field_2": "MonsterName_601702",
+      "field_3": 601702,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 601801,
+    "BinData": {
+      "field_0": 601801,
+      "field_1": "战斧爆徒",
+      "field_2": "MonsterName_601801",
+      "field_3": 601801,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601802,
+    "BinData": {
+      "field_0": 601802,
+      "field_1": "战斧爆徒队长",
+      "field_2": "MonsterName_601802",
+      "field_3": 601802,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 601803,
+    "BinData": {
+      "field_0": 601803,
+      "field_1": "战斧爆徒（教学关高血量高韧性关AI）",
+      "field_2": "MonsterName_601803",
+      "field_3": 601803,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601804,
+    "BinData": {
+      "field_0": 601804,
+      "field_1": "战斧爆徒（教学关一般血量关AI）",
+      "field_2": "MonsterName_601804",
+      "field_3": 601804,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601901,
+    "BinData": {
+      "field_0": 601901,
+      "field_1": "战槌爆徒",
+      "field_2": "MonsterName_601901",
+      "field_3": 601901,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601902,
+    "BinData": {
+      "field_0": 601902,
+      "field_1": "战槌爆徒队长",
+      "field_2": "MonsterName_601902",
+      "field_3": 601902,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 800202,
+    "BinData": {
+      "field_0": 800202,
+      "field_1": "异维之手，二阶(群体)",
+      "field_2": "MonsterName_800202",
+      "field_3": 800202,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 803,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 800301,
+    "BinData": {
+      "field_0": 800301,
+      "field_1": "巴斯蒂洛",
+      "field_2": "MonsterName_800301",
+      "field_3": 800301,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 800401,
+    "BinData": {
+      "field_0": 800401,
+      "field_1": "麦克斯",
+      "field_2": "MonsterName_800401",
+      "field_3": 800401,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 603,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 601401,
+    "BinData": {
+      "field_0": 601401,
+      "field_1": "(已弃用)地面激光小怪",
+      "field_2": "MonsterName_601401",
+      "field_3": 601401,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 601402,
+    "BinData": {
+      "field_0": 601402,
+      "field_1": "(已弃用)地面激光小怪(仇恨目标接近之前不对峙)",
+      "field_2": "MonsterName_601402",
+      "field_3": 601401,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 601501,
+    "BinData": {
+      "field_0": 601501,
+      "field_1": "(已弃用)地面龙车小怪",
+      "field_2": "MonsterName_601501",
+      "field_3": 601501,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601601,
+    "BinData": {
+      "field_0": 601601,
+      "field_1": "(已弃用)飞弹爆徒",
+      "field_2": "MonsterName_601601",
+      "field_3": 601601,
+      "field_5": 302,
+      "field_6": 302,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 602001,
+    "BinData": {
+      "field_0": 602001,
+      "field_1": "榴弹爆徒",
+      "field_2": "MonsterName_602001",
+      "field_3": 602001,
+      "field_5": 301,
+      "field_6": 301,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 602002,
+    "BinData": {
+      "field_0": 602002,
+      "field_1": "榴弹爆徒（教学关高血量复读被破招技）",
+      "field_2": "MonsterName_602002",
+      "field_3": 602002,
+      "field_5": 301,
+      "field_6": 301,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 602003,
+    "BinData": {
+      "field_0": 602003,
+      "field_1": "榴弹爆徒(红名)",
+      "field_2": "MonsterName_602001",
+      "field_3": 602003,
+      "field_5": 301,
+      "field_6": 401,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 602101,
+    "BinData": {
+      "field_0": 602101,
+      "field_1": "飞行火枪暴徒",
+      "field_2": "MonsterName_602101",
+      "field_3": 602101,
+      "field_5": 202,
+      "field_6": 202
+    }
+  },
+  {
+    "Id": 602102,
+    "BinData": {
+      "field_0": 602102,
+      "field_1": "飞行火枪爆徒",
+      "field_2": "MonsterName_602101",
+      "field_3": 602102,
+      "field_5": 202,
+      "field_6": 202
+    }
+  },
+  {
+    "Id": 602201,
+    "BinData": {
+      "field_0": 602201,
+      "field_1": "飞行战斧暴徒",
+      "field_2": "MonsterName_602201",
+      "field_3": 602201,
+      "field_5": 202,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 602202,
+    "BinData": {
+      "field_0": 602202,
+      "field_1": "飞行战斧暴徒（红名）",
+      "field_2": "MonsterName_602201",
+      "field_3": 602202,
+      "field_5": 202,
+      "field_6": 402
+    }
+  },
+  {
+    "Id": 602301,
+    "BinData": {
+      "field_0": 602301,
+      "field_1": "火枪暴徒",
+      "field_2": "MonsterName_602301",
+      "field_3": 602301,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 700301,
+    "BinData": {
+      "field_0": 700301,
+      "field_1": "巨噬怪花",
+      "field_2": "MonsterName_700301",
+      "field_3": 700301,
+      "field_5": 403,
+      "field_6": 503,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 700302,
+    "BinData": {
+      "field_0": 700302,
+      "field_1": "巨噬怪花（红名）",
+      "field_2": "MonsterName_700301",
+      "field_3": 700302,
+      "field_5": 403,
+      "field_6": 403,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 700401,
+    "BinData": {
+      "field_0": 700401,
+      "field_1": "歼击陀螺",
+      "field_2": "MonsterName_700401",
+      "field_3": 700401,
+      "field_5": 403,
+      "field_6": 503,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 700402,
+    "BinData": {
+      "field_0": 700402,
+      "field_1": "歼击陀螺（关卡用）",
+      "field_2": "MonsterName_700402",
+      "field_3": 700401,
+      "field_5": 403,
+      "field_6": 403,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 950101,
+    "BinData": {
+      "field_0": 950101,
+      "field_1": "环境",
+      "field_2": "MonsterName_950101",
+      "field_3": 950101,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950201,
+    "BinData": {
+      "field_0": 950201,
+      "field_1": "关卡测试木桩",
+      "field_2": "MonsterName_950201",
+      "field_3": 950201,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950202,
+    "BinData": {
+      "field_0": 950202,
+      "field_1": "关卡测试木桩1000血",
+      "field_2": "MonsterName_950202",
+      "field_3": 950202,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950211,
+    "BinData": {
+      "field_0": 950211,
+      "field_1": "帝国供能中枢I型",
+      "field_2": "MonsterName_950211",
+      "field_3": 950211,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950212,
+    "BinData": {
+      "field_0": 950212,
+      "field_1": "帝国供能中枢II型",
+      "field_2": "MonsterName_950212",
+      "field_3": 950212,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950221,
+    "BinData": {
+      "field_0": 950221,
+      "field_1": "劫掠者供能中枢",
+      "field_2": "MonsterName_950221",
+      "field_3": 950221,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950301,
+    "BinData": {
+      "field_0": 950301,
+      "field_1": "导弹怪物",
+      "field_2": "MonsterName_950301",
+      "field_3": 950301,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 950401,
+    "BinData": {
+      "field_0": 950401,
+      "field_1": "P40关卡炮台",
+      "field_2": "MonsterName_950401",
+      "field_3": 950401,
+      "field_5": 101,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 950501,
+    "BinData": {
+      "field_0": 950501,
+      "field_1": "不稳定的烟花爆筒",
+      "field_2": "MonsterName_950501",
+      "field_3": 950501,
+      "field_5": 300,
+      "field_6": 300
+    }
+  },
+  {
+    "Id": 700499,
+    "BinData": {
+      "field_0": 700499,
+      "field_1": "陀螺挂载炮台",
+      "field_2": "MonsterName_700499",
+      "field_3": 700499,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 950601,
+    "BinData": {
+      "field_0": 950601,
+      "field_1": "大只佬木桩怪（教学关用）",
+      "field_2": "MonsterName_950601",
+      "field_3": 950601,
+      "field_5": 101,
+      "field_6": 101,
+      "field_8": 8
+    }
+  },
+  {
+    "Id": 950602,
+    "BinData": {
+      "field_0": 950602,
+      "field_1": "无名木桩怪（教学关用）",
+      "field_2": "MonsterName_950602",
+      "field_3": 950601,
+      "field_5": 101,
+      "field_6": 101,
+      "field_8": 8
+    }
+  },
+  {
+    "Id": 950603,
+    "BinData": {
+      "field_0": 950603,
+      "field_1": "卡尔科木桩怪（CBT1主线用）",
+      "field_2": "MonsterName_950603",
+      "field_3": 950601,
+      "field_5": 101,
+      "field_6": 101,
+      "field_8": 8
+    }
+  },
+  {
+    "Id": 950604,
+    "BinData": {
+      "field_0": 950604,
+      "field_1": "希尔德表演怪",
+      "field_2": "MonsterName_950604",
+      "field_3": 950601,
+      "field_5": 101,
+      "field_6": 101,
+      "field_8": 8
+    }
+  },
+  {
+    "Id": 950701,
+    "BinData": {
+      "field_0": 950701,
+      "field_1": "自爆导弹",
+      "field_2": "MonsterName_950701",
+      "field_3": 950701,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 602401,
+    "BinData": {
+      "field_0": 602401,
+      "field_1": "重枪队长",
+      "field_2": "MonsterName_602401",
+      "field_3": 602401,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 602402,
+    "BinData": {
+      "field_0": 602402,
+      "field_1": "重枪队长",
+      "field_2": "MonsterName_602401",
+      "field_3": 602402,
+      "field_5": 201,
+      "field_6": 503
+    }
+  },
+  {
+    "Id": 602501,
+    "BinData": {
+      "field_0": 602501,
+      "field_1": "长枪铁役",
+      "field_2": "MonsterName_602501",
+      "field_3": 602501,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 602601,
+    "BinData": {
+      "field_0": 602601,
+      "field_1": "长弓铁役",
+      "field_2": "MonsterName_602601",
+      "field_3": 602601,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 602701,
+    "BinData": {
+      "field_0": 602701,
+      "field_1": "墙刃",
+      "field_2": "MonsterName_602701",
+      "field_3": 602701,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 602801,
+    "BinData": {
+      "field_0": 602801,
+      "field_1": "铁壁剃刀",
+      "field_2": "MonsterName_602801",
+      "field_3": 602801,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 700801,
+    "BinData": {
+      "field_0": 700801,
+      "field_1": "重壁铁卫",
+      "field_2": "MonsterName_700801",
+      "field_3": 700801,
+      "field_5": 401,
+      "field_6": 501,
+      "field_9": 1000
+    }
+  },
+  {
+    "Id": 601898,
+    "BinData": {
+      "field_0": 601898,
+      "field_1": "QA专用木桩-1000韧",
+      "field_2": "MonsterName_601801",
+      "field_3": 601898,
+      "field_4": 9999,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 601899,
+    "BinData": {
+      "field_0": 601899,
+      "field_1": "QA专用木桩-0韧",
+      "field_2": "MonsterName_601801",
+      "field_3": 601899,
+      "field_4": 9999,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 700501,
+    "BinData": {
+      "field_0": 700501,
+      "field_1": "屠夫爆徒",
+      "field_2": "MonsterName_700501",
+      "field_3": 700501,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 700503,
+    "BinData": {
+      "field_0": 700503,
+      "field_1": "屠夫爆徒",
+      "field_2": "MonsterName_700501",
+      "field_3": 700503,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 700601,
+    "BinData": {
+      "field_0": 700601,
+      "field_1": "典狱长",
+      "field_2": "MonsterName_700601",
+      "field_3": 700601,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 603,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 700602,
+    "BinData": {
+      "field_0": 700602,
+      "field_1": "重锤爆徒",
+      "field_2": "MonsterName_700602",
+      "field_3": 700602,
+      "field_5": 303,
+      "field_6": 303,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 700603,
+    "BinData": {
+      "field_0": 700603,
+      "field_1": "重锤爆徒（红名）",
+      "field_2": "MonsterName_700602",
+      "field_3": 700603,
+      "field_5": 303,
+      "field_6": 403,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 700701,
+    "BinData": {
+      "field_0": 700701,
+      "field_1": "烈拳爆徒",
+      "field_2": "MonsterName_700701",
+      "field_3": 700701,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 700702,
+    "BinData": {
+      "field_0": 700702,
+      "field_1": "烈拳爆徒（测试）",
+      "field_2": "MonsterName_700701",
+      "field_3": 700702,
+      "field_5": 201,
+      "field_6": 401
+    }
+  },
+  {
+    "Id": 700703,
+    "BinData": {
+      "field_0": 700703,
+      "field_1": "烈拳爆徒（红名）",
+      "field_2": "MonsterName_700701",
+      "field_3": 700702,
+      "field_5": 201,
+      "field_6": 401
+    }
+  },
+  {
+    "Id": 700901,
+    "BinData": {
+      "field_0": 700901,
+      "field_1": "重锤百夫长",
+      "field_2": "MonsterName_700901",
+      "field_3": 700901,
+      "field_5": 303,
+      "field_6": 303
+    }
+  },
+  {
+    "Id": 700902,
+    "BinData": {
+      "field_0": 700902,
+      "field_1": "重锤百夫长",
+      "field_2": "MonsterName_700901",
+      "field_3": 700902,
+      "field_5": 303,
+      "field_6": 503
+    }
+  },
+  {
+    "Id": 700903,
+    "BinData": {
+      "field_0": 700903,
+      "field_1": "重锤百夫长-测试",
+      "field_2": "MonsterName_700901",
+      "field_3": 700903,
+      "field_5": 303,
+      "field_6": 303
+    }
+  },
+  {
+    "Id": 701001,
+    "BinData": {
+      "field_0": 701001,
+      "field_1": "铁翼鬼鸮",
+      "field_2": "MonsterName_701001",
+      "field_3": 701001,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 999999,
+    "BinData": {
+      "field_0": 999999,
+      "field_1": "部位实体生成用占位ID",
+      "field_2": "MonsterName_999999",
+      "field_3": 601899,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 700502,
+    "BinData": {
+      "field_0": 700502,
+      "field_1": "歌莉娅屠夫",
+      "field_2": "MonsterName_700501",
+      "field_3": 700502,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 603,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 602502,
+    "BinData": {
+      "field_0": 602502,
+      "field_1": "长枪铁役_脊柱强化",
+      "field_2": "MonsterName_602502",
+      "field_3": 602502,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 602602,
+    "BinData": {
+      "field_0": 602602,
+      "field_1": "铁幕小怪_弓 脊柱强化",
+      "field_2": "MonsterName_602602",
+      "field_3": 602602,
+      "field_5": 102,
+      "field_6": 102
+    }
+  },
+  {
+    "Id": 701201,
+    "BinData": {
+      "field_0": 701201,
+      "field_1": "烈空鲨",
+      "field_2": "MonsterName_701201",
+      "field_3": 701201,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 601805,
+    "BinData": {
+      "field_0": 601805,
+      "field_1": "战斧爆徒",
+      "field_2": "MonsterName_601801",
+      "field_3": 601801,
+      "field_5": 101,
+      "field_6": 101
+    }
+  },
+  {
+    "Id": 603001,
+    "BinData": {
+      "field_0": 603001,
+      "field_1": "铁壁刺针",
+      "field_2": "MonsterName_603001",
+      "field_3": 603001,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 602901,
+    "BinData": {
+      "field_0": 602901,
+      "field_1": "铁壁枪钉",
+      "field_2": "MonsterName_602901",
+      "field_3": 602901,
+      "field_5": 201,
+      "field_6": 201
+    }
+  },
+  {
+    "Id": 800402,
+    "BinData": {
+      "field_0": 800402,
+      "field_1": "8004（破招教学）",
+      "field_2": "MonsterName_800401",
+      "field_3": 800402,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 2000
+    }
+  },
+  {
+    "Id": 701301,
+    "BinData": {
+      "field_0": 701301,
+      "field_1": "铁壁丧钟",
+      "field_2": "MonsterName_701301",
+      "field_3": 701301,
+      "field_4": 1002,
+      "field_5": 603,
+      "field_6": 703,
+      "field_9": 2000
+    }
+  }
+]

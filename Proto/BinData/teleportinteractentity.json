@@ -1,0 +1,332 @@
+[
+  {
+    "Id": 1,
+    "LevelId": 9004,
+    "EntityId": 510000585,
+    "BinData": {
+      "field_0": [],
+      "field_1": 9004,
+      "field_2": 510000585,
+      "field_3": 30100111
+    }
+  },
+  {
+    "Id": 2,
+    "LevelId": 10100101,
+    "EntityId": 513000615,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": 513000615,
+      "field_3": 10100111
+    }
+  },
+  {
+    "Id": 3,
+    "LevelId": 10100101,
+    "EntityId": 513000615,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": 513000615,
+      "field_3": 40065009
+    }
+  },
+  {
+    "Id": 4,
+    "LevelId": 10100101,
+    "EntityId": 519002351,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": 519002351,
+      "field_3": 10100111
+    }
+  },
+  {
+    "Id": 5,
+    "LevelId": 10100101,
+    "EntityId": 519002351,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 10100101,
+      "field_2": 519002351,
+      "field_3": 40065007
+    }
+  },
+  {
+    "Id": 6,
+    "LevelId": 10100111,
+    "EntityId": 513002513,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 10100111,
+      "field_2": 513002513,
+      "field_3": 40065015
+    }
+  },
+  {
+    "Id": 7,
+    "LevelId": 10100111,
+    "EntityId": 513002513,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 10100111,
+      "field_2": 513002513,
+      "field_3": 40065016
+    }
+  },
+  {
+    "Id": 8,
+    "LevelId": 10100111,
+    "EntityId": 514001546,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 10100111,
+      "field_2": 514001546,
+      "field_3": 30100112
+    }
+  },
+  {
+    "Id": 9,
+    "LevelId": 10100111,
+    "EntityId": 514001546,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 10100111,
+      "field_2": 514001546,
+      "field_3": 30100112
+    }
+  },
+  {
+    "Id": 10,
+    "LevelId": 10100111,
+    "EntityId": 514001546,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10100111,
+      "field_2": 514001546,
+      "field_3": 40065012
+    }
+  },
+  {
+    "Id": 11,
+    "LevelId": 10100111,
+    "EntityId": 514001546,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 10100111,
+      "field_2": 514001546,
+      "field_3": 40065017
+    }
+  },
+  {
+    "Id": 12,
+    "LevelId": 20005221,
+    "EntityId": 519002343,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 20005221,
+      "field_2": 519002343,
+      "field_3": 9999
+    }
+  },
+  {
+    "Id": 13,
+    "LevelId": 30100112,
+    "EntityId": 513002670,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 30100112,
+      "field_2": 513002670,
+      "field_3": 30100112
+    }
+  },
+  {
+    "Id": 14,
+    "LevelId": 40065012,
+    "EntityId": 513002488,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 40065012,
+      "field_2": 513002488,
+      "field_3": 10100111
+    }
+  },
+  {
+    "Id": 15,
+    "LevelId": 40065017,
+    "EntityId": 513002509,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 40065017,
+      "field_2": 513002509,
+      "field_3": 40065016
+    }
+  },
+  {
+    "Id": 16,
+    "LevelId": 40065018,
+    "EntityId": 513002638,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 40065018,
+      "field_2": 513002638,
+      "field_3": 30100112
+    }
+  },
+  {
+    "Id": 17,
+    "LevelId": 40100102,
+    "EntityId": 513000447,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 40100102,
+      "field_2": 513000447,
+      "field_3": 9004
+    }
+  },
+  {
+    "Id": 18,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 30100111
+    }
+  },
+  {
+    "Id": 19,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 30100111
+    }
+  },
+  {
+    "Id": 20,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 40100109
+    }
+  },
+  {
+    "Id": 21,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 40100109
+    }
+  },
+  {
+    "Id": 22,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 40100109
+    }
+  },
+  {
+    "Id": 23,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 40100111
+    }
+  },
+  {
+    "Id": 24,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 40100111
+    }
+  },
+  {
+    "Id": 25,
+    "LevelId": 40100107,
+    "EntityId": 513001040,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 40100107,
+      "field_2": 513001040,
+      "field_3": 40100111
+    }
+  },
+  {
+    "Id": 26,
+    "LevelId": 40100107,
+    "EntityId": 513001202,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 40100107,
+      "field_2": 513001202,
+      "field_3": 40100109
+    }
+  },
+  {
+    "Id": 27,
+    "LevelId": 40100109,
+    "EntityId": 513001044,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 40100109,
+      "field_2": 513001044,
+      "field_3": 40100107
+    }
+  },
+  {
+    "Id": 28,
+    "LevelId": 40100109,
+    "EntityId": 513001468,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 40100109,
+      "field_2": 513001468,
+      "field_3": 40100107
+    }
+  },
+  {
+    "Id": 29,
+    "LevelId": 40100111,
+    "EntityId": 513001045,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 40100111,
+      "field_2": 513001045,
+      "field_3": 40100107
+    }
+  },
+  {
+    "Id": 30,
+    "LevelId": 80070101,
+    "EntityId": 519002299,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 80070101,
+      "field_2": 519002299,
+      "field_3": 10100111
+    }
+  }
+]

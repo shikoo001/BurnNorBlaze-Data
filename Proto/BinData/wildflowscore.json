@@ -1,0 +1,145 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 20100401,
+      "field_2": 3,
+      "field_3": 70003,
+      "field_4": 10,
+      "field_5": "已破坏陷阱"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 20100401,
+      "field_2": 1,
+      "field_3": 100,
+      "field_4": 10,
+      "field_5": "已击杀敌人"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 20100401,
+      "field_2": 1,
+      "field_3": 200,
+      "field_4": "已击杀敌人",
+      "field_5": "已击杀敌人"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "已击杀敌人",
+      "field_1": 20100401,
+      "field_2": 1,
+      "field_3": 300,
+      "field_4": "已击杀敌人",
+      "field_5": "已击杀敌人"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 20100401,
+      "field_2": 1,
+      "field_3": 400,
+      "field_4": 40,
+      "field_5": "已击杀敌人"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 20100401,
+      "field_2": 2,
+      "field_3": 507000000,
+      "field_4": 100,
+      "field_5": "已清理据点"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 20100401,
+      "field_2": 2,
+      "field_3": 507000003,
+      "field_4": 100,
+      "field_5": "已清理据点"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": [],
+      "field_1": 20005311,
+      "field_2": 1,
+      "field_3": 100,
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 20005311,
+      "field_2": 1,
+      "field_3": 200,
+      "field_4": 8,
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 20005311,
+      "field_2": 1,
+      "field_3": 300,
+      "field_4": 10,
+      "field_5": []
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 20005314,
+      "field_2": 1,
+      "field_3": 100,
+      "field_4": [],
+      "field_5": []
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 20005314,
+      "field_2": 1,
+      "field_3": 200,
+      "field_4": 8,
+      "field_5": []
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 20005314,
+      "field_2": 1,
+      "field_3": 300,
+      "field_4": 10,
+      "field_5": []
+    }
+  }
+]

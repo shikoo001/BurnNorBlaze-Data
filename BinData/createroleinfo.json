@@ -1,0 +1,45 @@
+[
+  {
+    "Id": 1016,
+    "BinData": {
+      "field_0": 1016,
+      "field_1": 1,
+      "field_2": 1,
+      "field_4": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_UiCreateCharacter/UI_LevelSequence/Ani_CreateRole1013.Ani_CreateRole1013",
+      "field_5": []
+    }
+  },
+  {
+    "Id": 1015,
+    "BinData": {
+      "field_0": 1015,
+      "field_1": 1,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_UiCreateCharacter/UI_LevelSequence/Ani_CreateRole1005.Ani_CreateRole1005",
+      "field_5": []
+    }
+  },
+  {
+    "Id": 1014,
+    "BinData": {
+      "field_0": 1014,
+      "field_1": 1,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_UiCreateCharacter/UI_LevelSequence/Ani_CreateRole1014.Ani_CreateRole1014",
+      "field_5": []
+    }
+  },
+  {
+    "Id": 1012,
+    "BinData": {
+      "field_0": 1012,
+      "field_1": 1,
+      "field_2": 1,
+      "field_3": 3,
+      "field_4": [],
+      "field_5": []
+    }
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Trade_Type_Weapon",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/TabIcon/SP_ComTabArms.SP_ComTabArms",
+      "field_3": 3,
+      "field_4": "IsWeaponType",
+      "field_5": "WeaponTypeList",
+      "field_6": [
+        "IsWeaponType",
+        "IsEquipLv",
+        "IsEquipCanWear"
+      ],
+      "field_7": [
+        "WeaponTypeList",
+        "EquipLvList",
+        "EquipCanWearList"
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Trade_Type_Armor",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/TabIcon/SP_ComTabArmor.SP_ComTabArmor",
+      "field_3": 3,
+      "field_4": "IsEquipType",
+      "field_5": "EquipTypeList",
+      "field_6": [
+        "IsEquipType",
+        "IsEquipLv",
+        "IsEquipSubType",
+        "IsEquipCanWear"
+      ],
+      "field_7": [
+        "EquipTypeList",
+        "EquipLvList",
+        "EquipSubTypeList",
+        "EquipCanWearList"
+      ]
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Trade_Type_Consumables",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/TabIcon/SP_ComTabConsumables.SP_ComTabConsumables",
+      "field_3": 2,
+      "field_4": "IsConsumeType",
+      "field_5": "ConsumeTypeList",
+      "field_6": [
+        "IsConsumeType",
+        "IsItemQuality"
+      ],
+      "field_7": [
+        "ConsumeTypeList",
+        "ItemQualityList"
+      ]
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [
+        "ItemQualityList"
+      ],
+      "field_1": "Trade_Type_Material",
+      "field_2": "/Game/Aki/UI/UIResources/Common/Atlas/TabIcon/SP_ComTabMaterial.SP_ComTabMaterial",
+      "field_3": 2,
+      "field_4": "IsMaterialType",
+      "field_5": "MaterialTypeList",
+      "field_6": [
+        "IsItemQuality"
+      ],
+      "field_7": [
+        "ItemQualityList"
+      ]
+    }
+  }
+]

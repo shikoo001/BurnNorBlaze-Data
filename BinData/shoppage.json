@@ -1,0 +1,57 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [
+        11,
+        12
+      ],
+      "field_2": "ShopView",
+      "field_3": "赛季商店"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [
+        21
+      ],
+      "field_2": "ShopView",
+      "field_3": "声望商店"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": [
+        31
+      ],
+      "field_2": "ShopView",
+      "field_3": "药剂师商店"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "铁匠商店",
+      "field_1": ")",
+      "field_2": "ShopView",
+      "field_3": "铁匠商店"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": [
+        12,
+        11
+      ],
+      "field_2": "ShopView",
+      "field_3": "循迹商店"
+    }
+  }
+]

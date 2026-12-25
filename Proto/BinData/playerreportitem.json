@@ -1,0 +1,85 @@
+[
+  {
+    "Id": 1000,
+    "BinData": {
+      "field_0": 1000,
+      "field_1": 1,
+      "field_3": "PlayerReport_Category_Cheat"
+    }
+  },
+  {
+    "Id": 2000,
+    "BinData": {
+      "field_0": 2000,
+      "field_1": 1,
+      "field_3": "PlayerReport_Category_AudioViolation",
+      "field_4": 2
+    }
+  },
+  {
+    "Id": 3000,
+    "BinData": {
+      "field_0": 3000,
+      "field_1": 1,
+      "field_3": "PlayerReport_Category_ProfileViolation",
+      "field_4": 3
+    }
+  },
+  {
+    "Id": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": 2,
+      "field_2": 1000,
+      "field_3": "PlayerReport_Reason_ThirdPartyProgram"
+    }
+  },
+  {
+    "Id": 1002,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": 2,
+      "field_2": 1000,
+      "field_3": "PlayerReport_Reason_ModifyGameData",
+      "field_4": 2
+    }
+  },
+  {
+    "Id": 2001,
+    "BinData": {
+      "field_0": 2001,
+      "field_1": 2,
+      "field_2": 2000,
+      "field_3": "PlayerReport_Reason_AbusiveVoice"
+    }
+  },
+  {
+    "Id": 2002,
+    "BinData": {
+      "field_0": 2002,
+      "field_1": 2,
+      "field_2": 2000,
+      "field_3": "PlayerReport_Reason_ProhibitedAudio",
+      "field_4": 2
+    }
+  },
+  {
+    "Id": 3001,
+    "BinData": {
+      "field_0": 3001,
+      "field_1": 2,
+      "field_2": 3000,
+      "field_3": "PlayerReport_Reason_NicknameViolation"
+    }
+  },
+  {
+    "Id": 3002,
+    "BinData": {
+      "field_0": 3002,
+      "field_1": 2,
+      "field_2": 3000,
+      "field_3": "PlayerReport_Reason_SignatureViolation",
+      "field_4": 2
+    }
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "#C8D558FF",
+      "field_2": "#A3AE46FF",
+      "field_3": "#C8D558FF",
+      "field_4": "#808937FF",
+      "field_5": "#A3AE46FF"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "#63E4A8FF",
+      "field_2": "#51BD8BFF",
+      "field_3": "#63E4A8FF",
+      "field_4": "#40956DFF",
+      "field_5": "#51BD8BFF"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "#9DC1FDFF",
+      "field_2": "#678ECFFF",
+      "field_3": "#9DC1FDFF",
+      "field_4": "#3E5883FF",
+      "field_5": "#678ECFFF"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "#F0BF14FF",
+      "field_1": "#FFD74DFF",
+      "field_2": "#F0BF14FF",
+      "field_3": "#FFD74DFF",
+      "field_4": "#8F7417FF",
+      "field_5": "#F0BF14FF"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "#FF6698FF",
+      "field_2": "#E73972FF",
+      "field_3": "#FF6698FF",
+      "field_4": "#AF214FFF",
+      "field_5": "#E73972FF"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "#AEADA4FF",
+      "field_2": "#676661FF",
+      "field_3": "#AEADA4FF",
+      "field_4": "#43423FFF",
+      "field_5": "#676661FF"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "#B2BED8FF",
+      "field_2": "#98A1C8FF",
+      "field_3": "#B2BED8FF",
+      "field_4": "#345171FF",
+      "field_5": "#98A1C8FF"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "#9FBDBFFF",
+      "field_2": "#568B91FF",
+      "field_3": "#9FBDBFFF",
+      "field_4": "#276469FF",
+      "field_5": "#568B91FF"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "#C8AD80FF",
+      "field_2": "#8F6A3EFF",
+      "field_3": "#C8AD80FF",
+      "field_4": "#7A673FFF",
+      "field_5": "#8F6A3EFF"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "#E9C5C5FF",
+      "field_2": "#855541FF",
+      "field_3": "#E9C5C5FF",
+      "field_4": "#553621FF",
+      "field_5": "#855541FF"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "#F0E498FF",
+      "field_2": "#B39825FF",
+      "field_3": "#F0E498FF",
+      "field_4": "#70600BFF",
+      "field_5": "#B39825FF"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "#61C7ECFF",
+      "field_2": "#55ACCCFF",
+      "field_3": "#61C7ECFF",
+      "field_4": "#3B7990FF",
+      "field_5": "#55ACCCFF"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "#F16F2FFF",
+      "field_2": "#E25612FF",
+      "field_3": "#F16F2FFF",
+      "field_4": "#893A13FF",
+      "field_5": "#E25612FF"
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "#C89AFFFF",
+      "field_2": "#875DBAFF",
+      "field_3": "#C89AFFFF",
+      "field_4": "#66468DFF",
+      "field_5": "#875DBAFF"
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "#F74E41FF",
+      "field_2": "#D24035FF",
+      "field_3": "#F74E41FF",
+      "field_4": "#A9332AFF",
+      "field_5": "#D24035FF"
+    }
+  }
+]

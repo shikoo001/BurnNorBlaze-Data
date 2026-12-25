@@ -1,0 +1,339 @@
+[
+  {
+    "ID": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": "Encyclopedia_1001_Title",
+      "field_2": [
+        100101,
+        100102
+      ],
+      "field_3": 5
+    }
+  },
+  {
+    "ID": 1002,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": "Encyclopedia_1002_Title",
+      "field_2": [
+        100201,
+        100202
+      ],
+      "field_3": 5
+    }
+  },
+  {
+    "ID": 1003,
+    "BinData": {
+      "field_0": 1003,
+      "field_1": "Encyclopedia_1003_Title",
+      "field_2": [
+        100301,
+        100302,
+        100303,
+        100304
+      ],
+      "field_3": 5
+    }
+  },
+  {
+    "ID": 1004,
+    "BinData": {
+      "field_0": 1004,
+      "field_1": "Encyclopedia_1004_Title",
+      "field_2": [
+        100401,
+        100402
+      ],
+      "field_3": 5
+    }
+  },
+  {
+    "ID": 1005,
+    "BinData": {
+      "field_0": 1005,
+      "field_1": "Encyclopedia_1005_Title",
+      "field_2": [
+        100501
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1006,
+    "BinData": {
+      "field_0": 1006,
+      "field_1": "Encyclopedia_1006_Title",
+      "field_2": [
+        100601
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1007,
+    "BinData": {
+      "field_0": 1007,
+      "field_1": "Encyclopedia_1007_Title",
+      "field_2": [
+        100701
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1008,
+    "BinData": {
+      "field_0": 1008,
+      "field_1": "Encyclopedia_1008_Title",
+      "field_2": [
+        100801
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1011,
+    "BinData": {
+      "field_0": 1011,
+      "field_1": "Encyclopedia_1011_Title",
+      "field_2": [
+        101101,
+        101102,
+        101103
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1012,
+    "BinData": {
+      "field_0": 1012,
+      "field_1": "Encyclopedia_1012_Title",
+      "field_2": [
+        101201,
+        101202,
+        101203
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1013,
+    "BinData": {
+      "field_0": 1013,
+      "field_1": "Encyclopedia_1013_Title",
+      "field_2": [
+        101301,
+        101302,
+        101303
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1014,
+    "BinData": {
+      "field_0": 1014,
+      "field_1": "Encyclopedia_1014_Title",
+      "field_2": [
+        101401,
+        101402,
+        101403
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1022,
+    "BinData": {
+      "field_0": 1022,
+      "field_1": "Encyclopedia_1022_Title",
+      "field_2": [
+        102201,
+        102202
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1023,
+    "BinData": {
+      "field_0": 1023,
+      "field_1": "Encyclopedia_1023_Title",
+      "field_2": [
+        102301,
+        102302
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1024,
+    "BinData": {
+      "field_0": 1024,
+      "field_1": "Encyclopedia_1024_Title",
+      "field_2": [
+        103801,
+        102401,
+        102402
+      ],
+      "field_3": 2
+    }
+  },
+  {
+    "ID": 1025,
+    "BinData": {
+      "field_0": 1025,
+      "field_1": "Encyclopedia_1025_Title",
+      "field_2": [
+        102501,
+        102502
+      ],
+      "field_3": 1
+    }
+  },
+  {
+    "ID": 1033,
+    "BinData": {
+      "field_0": 1033,
+      "field_1": "Encyclopedia_1033_Title",
+      "field_2": [
+        103301
+      ],
+      "field_3": 2
+    }
+  },
+  {
+    "ID": 1034,
+    "BinData": {
+      "field_0": 1034,
+      "field_1": "Encyclopedia_1034_Title",
+      "field_2": [
+        103401
+      ],
+      "field_3": 2
+    }
+  },
+  {
+    "ID": 1035,
+    "BinData": {
+      "field_0": 1035,
+      "field_1": "Encyclopedia_1035_Title",
+      "field_2": [
+        103501
+      ],
+      "field_3": 2
+    }
+  },
+  {
+    "ID": 1036,
+    "BinData": {
+      "field_0": 1036,
+      "field_1": "Encyclopedia_1036_Title",
+      "field_2": [
+        103601
+      ],
+      "field_3": 2
+    }
+  },
+  {
+    "ID": 1037,
+    "BinData": {
+      "field_0": 1037,
+      "field_1": "Encyclopedia_1037_Title",
+      "field_2": [
+        103701
+      ],
+      "field_3": 2
+    }
+  },
+  {
+    "ID": 901,
+    "BinData": {
+      "field_0": 901,
+      "field_1": "Encyclopedia_901_Title",
+      "field_3": 1,
+      "field_4": [
+        1011,
+        1012,
+        1013,
+        1014
+      ]
+    }
+  },
+  {
+    "ID": 902,
+    "BinData": {
+      "field_0": 902,
+      "field_1": "Encyclopedia_902_Title",
+      "field_3": 1,
+      "field_4": [
+        1005,
+        1006
+      ]
+    }
+  },
+  {
+    "ID": 903,
+    "BinData": {
+      "field_0": 903,
+      "field_1": "Encyclopedia_903_Title",
+      "field_3": 1,
+      "field_4": [
+        1007,
+        1008
+      ]
+    }
+  },
+  {
+    "ID": 904,
+    "BinData": {
+      "field_0": 904,
+      "field_1": "Encyclopedia_904_Title",
+      "field_3": 5,
+      "field_4": [
+        1003,
+        1004
+      ]
+    }
+  },
+  {
+    "ID": 905,
+    "BinData": {
+      "field_0": 905,
+      "field_1": "Encyclopedia_905_Title",
+      "field_3": 1,
+      "field_4": [
+        1022,
+        1023
+      ]
+    }
+  },
+  {
+    "ID": 906,
+    "BinData": {
+      "field_0": 906,
+      "field_1": "Encyclopedia_906_Title",
+      "field_3": 2,
+      "field_4": [
+        1033,
+        1034,
+        1035
+      ]
+    }
+  },
+  {
+    "ID": 907,
+    "BinData": {
+      "field_0": 907,
+      "field_1": "Encyclopedia_907_Title",
+      "field_3": 2,
+      "field_4": [
+        1036,
+        1037
+      ]
+    }
+  }
+]

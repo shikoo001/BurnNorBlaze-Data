@@ -1,0 +1,310 @@
+[
+  {
+    "Id": "DownloadStateNone",
+    "Content": "None"
+  },
+  {
+    "Id": "DownloadStateHttpError",
+    "Content": "HTTP Connection Error"
+  },
+  {
+    "Id": "DownloadStateFileRenameError",
+    "Content": "Cannot Rename File"
+  },
+  {
+    "Id": "DownloadStateValidateError",
+    "Content": "File Validation Error"
+  },
+  {
+    "Id": "DownloadStateOpenToWriteError",
+    "Content": "Cannot Write to the File"
+  },
+  {
+    "Id": "DownloadStateNotEnoughSpace",
+    "Content": "Insufficient Storage"
+  },
+  {
+    "Id": "DownloadStateDownloadCanceled",
+    "Content": "Download Canceled"
+  },
+  {
+    "Id": "DownloadStateSuccess",
+    "Content": "Download Successful"
+  },
+  {
+    "Id": "HotFixTipsTitle",
+    "Content": "Update Notice"
+  },
+  {
+    "Id": "HotFixQuit",
+    "Content": "Exit"
+  },
+  {
+    "Id": "HotFixRetry",
+    "Content": "Retry"
+  },
+  {
+    "Id": "HotFixContinue",
+    "Content": "Continue"
+  },
+  {
+    "Id": "HotFixCancel",
+    "Content": "Cancel"
+  },
+  {
+    "Id": "PatchDownload",
+    "Content": "Downloading: {0}/{1}"
+  },
+  {
+    "Id": "PatchDownID",
+    "Content": "Update Package Size: {0}"
+  },
+  {
+    "Id": "PatchDownSpeed",
+    "Content": "Download Speed: {0}"
+  },
+  {
+    "Id": "PatchClearTitle",
+    "Content": "Repair Game Files"
+  },
+  {
+    "Id": "PatchClear",
+    "Content": "Do you want to clear previously downloaded resources and redownload all required files?"
+  },
+  {
+    "Id": "PatchClearButton",
+    "Content": "Repair Game Files"
+  },
+  {
+    "Id": "ConfirmText",
+    "Content": "Confirm"
+  },
+  {
+    "Id": "MobileDriverOutOfVersion",
+    "Content": "This device's graphics driver is out of date."
+  },
+  {
+    "Id": "GetRemoteConfigFailed",
+    "Content": "Failed to retrieve remote config."
+  },
+  {
+    "Id": "GetRemoteVersionFailed",
+    "Content": "Failed to retrieve remote config version."
+  },
+  {
+    "Id": "StartHotFix",
+    "Content": "Start updating…"
+  },
+  {
+    "Id": "GetRemoteVersion",
+    "Content": "Retrieving remote config version…"
+  },
+  {
+    "Id": "UpdateRecordFailed",
+    "Content": "Failed to update local resource database."
+  },
+  {
+    "Id": "ConfigValueError",
+    "Content": "Config data error."
+  },
+  {
+    "Id": "CDNNotRefreshed",
+    "Content": "CDN data is out of date."
+  },
+  {
+    "Id": "NewVersionDetailDesc",
+    "Content": "Download onto External Drives"
+  },
+  {
+    "Id": "NewVersionDetailDownloadGetReward",
+    "Content": "A new version detected, and the game will close soon. Select \"Download onto External Drives\" to earn the rewards!"
+  },
+  {
+    "Id": "DownloadIndexFileFailed",
+    "Content": "Failed to download index file."
+  },
+  {
+    "Id": "ResolveIndexFile",
+    "Content": "Resolving index file…"
+  },
+  {
+    "Id": "ResolveIndexFileFailed",
+    "Content": "An error occurred while resolving index file…"
+  },
+  {
+    "Id": "MountPak",
+    "Content": "New PAK files will be mounted."
+  },
+  {
+    "Id": "CheckIntegrity",
+    "Content": "Checking file integrity… ({0})"
+  },
+  {
+    "Id": "CheckAppUpdate",
+    "Content": "Checking for game version updates…"
+  },
+  {
+    "Id": "CheckResourceVersion",
+    "Content": "Checking for resource updates…"
+  },
+  {
+    "Id": "HotFixRestartToCompleteHotFix",
+    "Content": "Update completed. Please restart the game."
+  },
+  {
+    "Id": "UserProtocolTitle",
+    "Content": "User Agreement & Privacy Policy"
+  },
+  {
+    "Id": "UserProtocolContent",
+    "Content": "To protect your rights, please read and agree to the Terms of Service before playing.\n\nTerms of Service"
+  },
+  {
+    "Id": "GetRemoteVersionConfigFailed",
+    "Content": "Failed to retrieve remote version config"
+  },
+  {
+    "Id": "CheckResourceFiles",
+    "Content": "Check for Resource Files"
+  },
+  {
+    "Id": "ValidateResourceFailed",
+    "Content": "Resource Verification Failed"
+  },
+  {
+    "Id": "DoesSavedDirHaveEnoughSpace",
+    "Content": "Insufficient Storage"
+  },
+  {
+    "Id": "DownloadResourcePatchFailed",
+    "Content": "Update Package Download Failed"
+  },
+  {
+    "Id": "GetResourceInfoFailed",
+    "Content": "Update Info Retrieval Failed"
+  },
+  {
+    "Id": "DownloadContinue",
+    "Content": "Resume Download"
+  },
+  {
+    "Id": "Notice_Btn_Text",
+    "Content": "I have read and agree"
+  },
+  {
+    "Id": "EnterGameFailed",
+    "Content": "Failed to Enter Game"
+  },
+  {
+    "Id": "AgreeAndContinue",
+    "Content": "Agree"
+  },
+  {
+    "Id": "QuitGameDialogTitle",
+    "Content": "Quit"
+  },
+  {
+    "Id": "QuitGameDialogContent",
+    "Content": "Are you sure you want to quit the game?"
+  },
+  {
+    "Id": "DialogBtnYes",
+    "Content": "Confirm"
+  },
+  {
+    "Id": "AgeTipsContent",
+    "Content": "/"
+  },
+  {
+    "Id": "AgeTipsTitle",
+    "Content": "Age Rating"
+  },
+  {
+    "Id": "DialogNeedUpdateApp",
+    "Content": "An update is required. Select Confirm to exit the game."
+  },
+  {
+    "Id": "DialogNeedRestartLauncher",
+    "Content": "The launcher has been updated. Please restart the game."
+  },
+  {
+    "Id": "DialogNeedRestartResource",
+    "Content": "The game resources have been updated. Please restart the game."
+  },
+  {
+    "Id": "ClearPatchConfirmTitle",
+    "Content": "Clear Patch Files"
+  },
+  {
+    "Id": "ClearPatchConfirmContent",
+    "Content": "Clearing patch files will delete downloaded update data and restart the login and in-game update process. Continue?"
+  },
+  {
+    "Id": "ClearPatchConfirmYes",
+    "Content": "Clear"
+  },
+  {
+    "Id": "RemoteConfigOutOfDate",
+    "Content": "Remote Entry Config Expired"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDate",
+    "Content": "Remote Config File Out of Date"
+  },
+  {
+    "Id": "RemoteConfigUrlOutOfDateContent",
+    "Content": "Expired remote entry config detected. Falling back to the latest config available on the CDN to continue startup.\nLocal Timestamp: {0}\n\nExpired Node:\n{1}"
+  },
+  {
+    "Id": "RemoteConfigFileOutOfDateContent",
+    "Content": "Outdated remote config detected. Falling back to the latest available config to continue the update.\nLatest Timestamp: {0}\n\nExpired Config:\n{1}"
+  },
+  {
+    "Id": "PrePlacedSequenceActorTitle",
+    "Content": "Invalid Level Sequence Actor"
+  },
+  {
+    "Id": "PrePlacedSequenceActorContent",
+    "Content": "A pre-placed LevelSequenceActor was detected in sublevel {0} and has been removed automatically.\nPlease use PlaySequenceAsync to trigger sequences instead of placing LevelSequenceActors in the level.\n\nOffending Actor:\n{1}"
+  },
+  {
+    "Id": "CompilingShader",
+    "Content": "Compiling shaders: {0}"
+  },
+  {
+    "Id": "SplashHealthTip",
+    "Content": "/"
+  },
+  {
+    "Id": "SplashWarningTitle",
+    "Content": "WARNING: READ BEFORE PLAYING"
+  },
+  {
+    "Id": "SplashWarningContent",
+    "Content": "A very small percentage of people may experience photosensitive seizures when exposed to certain visual patterns or flashing lights. This can happen even to people who have never been diagnosed with epilepsy. Symptoms may include dizziness, a bluish tint to the face, eye or facial twitching, foaming at the mouth, disorientation, loss of awareness, or stiffness throughout the body. If you or anyone in your family has ever experienced similar symptoms, consult your doctor before playing. If you experience any of these symptoms while playing, STOP IMMEDIATELY and seek medical attention as soon as possible. Consult your doctor before playing again."
+  },
+  {
+    "Id": "ShaderResourceLoading",
+    "Content": "Loading shaders: {0}"
+  },
+  {
+    "Id": "ServerMaintenance",
+    "Content": "The server is down for maintenance."
+  },
+  {
+    "Id": "ConnectServerFailed",
+    "Content": "Unable to connect to the server. Please check your connection or try again later."
+  },
+  {
+    "Id": "WatermarkDeclaration",
+    "Content": "Closed beta build; does not represent the final game quality."
+  },
+  {
+    "Id": "DownloadStateFailed",
+    "Content": "Download Failed"
+  },
+  {
+    "Id": "DownloadStateHttpError404",
+    "Content": "HTTP Error Address Not Found"
+  }
+]

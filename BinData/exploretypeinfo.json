@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_Text_3",
+      "field_2": []
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_Text_4",
+      "field_2": []
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_Text_5",
+      "field_2": []
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_Text_6",
+      "field_2": []
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Map_Text_7",
+      "field_2": []
+    }
+  }
+]

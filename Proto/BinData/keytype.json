@@ -1,0 +1,34 @@
+[
+  {
+    "TypeId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "KeyType_1_Name",
+      "field_2": "/Game/Aki/UI/UIResources/UiSetting/Atlas/SP_UiKeySettingIconFightAndExplore.SP_UiKeySettingIconFightAndExplore"
+    }
+  },
+  {
+    "TypeId": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "KeyType_2_Name",
+      "field_2": "/Game/Aki/UI/UIResources/UiSetting/Atlas/SP_UiKeySettingIconCustomize.SP_UiKeySettingIconCustomize"
+    }
+  },
+  {
+    "TypeId": 3,
+    "BinData": {
+      "field_0": [],
+      "field_1": "KeyType_3_Name",
+      "field_2": []
+    }
+  },
+  {
+    "TypeId": 4,
+    "BinData": {
+      "field_0": [],
+      "field_1": "KeyType_4_Name",
+      "field_2": []
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "Reputation_UnlockFuc_1",
+      "field_2": "/Game/Aki/UI/UIResources/UiReputation/Image/T_Icon_Shop_Prestige_UI.T_Icon_Shop_Prestige_UI"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "Reputation_UnlockFuc_2",
+      "field_2": "/Game/Aki/UI/UIResources/UiReputation/Image/T_Icon_Map_Prestige_UI.T_Icon_Map_Prestige_UI"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "Reputation_UnlockFuc_3",
+      "field_2": "/Game/Aki/UI/UIResources/UiReputation/Image/T_Icon_Bounty_Prestige_UI.T_Icon_Bounty_Prestige_UI"
+    }
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "RoleLevel": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1000
+    }
+  },
+  {
+    "RoleLevel": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1100
+    }
+  },
+  {
+    "RoleLevel": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1220
+    }
+  },
+  {
+    "RoleLevel": 4,
+    "BinData": {
+      "field_0": 4,
+      "field_1": 1340
+    }
+  },
+  {
+    "RoleLevel": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1490
+    }
+  },
+  {
+    "RoleLevel": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1640
+    }
+  },
+  {
+    "RoleLevel": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1820
+    }
+  },
+  {
+    "RoleLevel": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 2010
+    }
+  },
+  {
+    "RoleLevel": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 2220
+    }
+  },
+  {
+    "RoleLevel": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 2450
+    }
+  },
+  {
+    "RoleLevel": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 2710
+    }
+  },
+  {
+    "RoleLevel": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 3000
+    }
+  },
+  {
+    "RoleLevel": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 3320
+    }
+  },
+  {
+    "RoleLevel": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 3660
+    }
+  },
+  {
+    "RoleLevel": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 4050
+    }
+  },
+  {
+    "RoleLevel": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 4480
+    }
+  },
+  {
+    "RoleLevel": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 4950
+    }
+  },
+  {
+    "RoleLevel": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 5470
+    }
+  },
+  {
+    "RoleLevel": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 6040
+    }
+  },
+  {
+    "RoleLevel": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 7380
+    }
+  },
+  {
+    "RoleLevel": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 8160
+    }
+  },
+  {
+    "RoleLevel": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 9020
+    }
+  },
+  {
+    "RoleLevel": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 9970
+    }
+  },
+  {
+    "RoleLevel": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 11020
+    }
+  },
+  {
+    "RoleLevel": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 12180
+    }
+  },
+  {
+    "RoleLevel": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 13460
+    }
+  },
+  {
+    "RoleLevel": 28,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 14870
+    }
+  },
+  {
+    "RoleLevel": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 16440
+    }
+  },
+  {
+    "RoleLevel": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 18170
+    }
+  },
+  {
+    "RoleLevel": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 20080
+    }
+  },
+  {
+    "RoleLevel": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 22190
+    }
+  },
+  {
+    "RoleLevel": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 24530
+    }
+  },
+  {
+    "RoleLevel": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 27110
+    }
+  },
+  {
+    "RoleLevel": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 29960
+    }
+  },
+  {
+    "RoleLevel": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 33110
+    }
+  },
+  {
+    "RoleLevel": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 36590
+    }
+  },
+  {
+    "RoleLevel": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 40440
+    }
+  },
+  {
+    "RoleLevel": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 44700
+    }
+  },
+  {
+    "RoleLevel": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 49400
+    }
+  },
+  {
+    "RoleLevel": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 54590
+    }
+  },
+  {
+    "RoleLevel": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 60340
+    }
+  },
+  {
+    "RoleLevel": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 66680
+    }
+  },
+  {
+    "RoleLevel": 44,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 73690
+    }
+  },
+  {
+    "RoleLevel": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 81450
+    }
+  },
+  {
+    "RoleLevel": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 90010
+    }
+  },
+  {
+    "RoleLevel": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": 99480
+    }
+  },
+  {
+    "RoleLevel": 48,
+    "BinData": {
+      "field_0": 48,
+      "field_1": 109940
+    }
+  },
+  {
+    "RoleLevel": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 121510
+    }
+  },
+  {
+    "RoleLevel": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 134280
+    }
+  },
+  {
+    "RoleLevel": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 148410
+    }
+  },
+  {
+    "RoleLevel": 52,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 164020
+    }
+  },
+  {
+    "RoleLevel": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 181270
+    }
+  },
+  {
+    "RoleLevel": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 200330
+    }
+  },
+  {
+    "RoleLevel": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 221400
+    }
+  },
+  {
+    "RoleLevel": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 244690
+    }
+  },
+  {
+    "RoleLevel": 57,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 270420
+    }
+  },
+  {
+    "RoleLevel": 58,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 298860
+    }
+  },
+  {
+    "RoleLevel": 59,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 330290
+    }
+  },
+  {
+    "RoleLevel": 60,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 365030
+    }
+  },
+  {
+    "RoleLevel": 61,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 62,
+    "BinData": {
+      "field_0": 62,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 63,
+    "BinData": {
+      "field_0": 63,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 64,
+    "BinData": {
+      "field_0": 64,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 65,
+    "BinData": {
+      "field_0": 65,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 66,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 67,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 68,
+    "BinData": {
+      "field_0": 68,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 69,
+    "BinData": {
+      "field_0": 69,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 70,
+    "BinData": {
+      "field_0": 70,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 71,
+    "BinData": {
+      "field_0": 71,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 72,
+    "BinData": {
+      "field_0": 72,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 73,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 74,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 75,
+    "BinData": {
+      "field_0": 75,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 76,
+    "BinData": {
+      "field_0": 76,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 77,
+    "BinData": {
+      "field_0": 77,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 78,
+    "BinData": {
+      "field_0": 78,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 79,
+    "BinData": {
+      "field_0": 79,
+      "field_1": 9999999
+    }
+  },
+  {
+    "RoleLevel": 80,
+    "BinData": {
+      "field_0": 80,
+      "field_1": 9999999
+    }
+  }
+]

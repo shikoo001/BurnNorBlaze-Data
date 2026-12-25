@@ -1,0 +1,453 @@
+[
+  {
+    "SkillId": 30120006,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 30120006,
+      "field_1": 1012,
+      "field_2": "talent_node_name_30130009",
+      "field_3": "talent_node_desc_30130009",
+      "field_4": [],
+      "field_5": 1,
+      "field_8": [
+        12
+      ],
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1012/T_1012_0801_UI.T_1012_0801_UI",
+      "field_12": 0,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30120007,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 30120007,
+      "field_1": 1012,
+      "field_2": "talent_node_name_30130010",
+      "field_3": "talent_node_desc_30130010",
+      "field_4": 40,
+      "field_5": 2,
+      "field_6": [
+        18
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1012.弹道修正"
+      ],
+      "field_10": [
+        236,
+        264,
+        1012,
+        30120007,
+        0,
+        0,
+        89,
+        1835091759,
+        1799434085,
+        1230319465,
+        1380537647,
+        1970238309,
+        1936024434,
+        1382634799,
+        1399155823,
+        1819044203,
+        1634552111,
+        1160734055,
+        1919246957,
+        1818848083,
+        827469676,
+        791818544,
+        808542036,
+        811545137,
+        1597124664,
+        1412319573,
+        825241951,
+        942694194,
+        1432302128,
+        73,
+        1,
+        4,
+        61,
+        -393041944,
+        1127133833,
+        1869442415,
+        -1964626322,
+        -1115428736,
+        1417984999,
+        -433166495
+      ],
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1012/T_1012_0802_UI.T_1012_0802_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30120008,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 30120008,
+      "field_1": 1012,
+      "field_2": "talent_node_name_30130011",
+      "field_3": "talent_node_desc_30130011",
+      "field_4": 60,
+      "field_5": 2,
+      "field_6": [
+        18
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1012.定时起爆"
+      ],
+      "field_10": [
+        236,
+        264,
+        1012,
+        30120008,
+        0,
+        0,
+        89,
+        1835091759,
+        1799434085,
+        1230319465,
+        1380537647,
+        1970238309,
+        1936024434,
+        1382634799,
+        1399155823,
+        1819044203,
+        1634552111,
+        1160734055,
+        1919246957,
+        1818848083,
+        827469676,
+        791818544,
+        808542036,
+        811545137,
+        1597190200,
+        1412319573,
+        825241951,
+        942694194,
+        1432302384,
+        73,
+        1,
+        4,
+        61,
+        -393041944,
+        1127133833,
+        1869442415,
+        -1964626322,
+        -1115428736,
+        1417984999,
+        -433166495,
+        -2115531858,
+        -2138380629,
+        -407010328,
+        1378780347,
+        842084401,
+        -1699814098,
+        -390686746,
+        -1998080075,
+        134,
+        1,
+        12,
+        1048584,
+        262152,
+        8,
+        1,
+        111012910,
+        0,
+        1,
+        18,
+        25
+      ],
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1012/T_1012_0803_UI.T_1012_0803_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30120009,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 30120009,
+      "field_1": 1012,
+      "field_2": "talent_node_name_30130012",
+      "field_3": "talent_node_desc_30130012",
+      "field_4": 100,
+      "field_5": 3,
+      "field_7": 10120901,
+      "field_10": 180,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1012/T_1012_0804_UI.T_1012_0804_UI",
+      "field_12": 0,
+      "field_13": "/Game/Aki/Movies/RoleSkill/1012/Role1012_Ember.Role1012_Ember"
+    }
+  },
+  {
+    "SkillId": 30130001,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 30130001,
+      "field_1": 1016,
+      "field_2": "talent_node_name_30130001",
+      "field_3": "talent_node_desc_30130001",
+      "field_4": [],
+      "field_5": 1,
+      "field_8": [
+        12
+      ],
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1016/T_1016_0801_UI.T_1016_0801_UI",
+      "field_12": 0,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30130002,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 30130002,
+      "field_1": 1016,
+      "field_2": "talent_node_name_30130002",
+      "field_3": "talent_node_desc_30130002",
+      "field_4": 40,
+      "field_5": 2,
+      "field_6": [
+        10,
+        18
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1013.无伤"
+      ],
+      "field_10": 10,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1016/T_1016_0802_UI.T_1016_0802_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30130003,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 30130003,
+      "field_1": 1016,
+      "field_2": "talent_node_name_30130003",
+      "field_3": "talent_node_desc_30130003",
+      "field_4": 60,
+      "field_5": 2,
+      "field_6": [
+        10,
+        1
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1013.心眼"
+      ],
+      "field_10": 10,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1016/T_1016_0803_UI.T_1016_0803_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30130004,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 30130004,
+      "field_1": 1016,
+      "field_2": "talent_node_name_30130004",
+      "field_3": "talent_node_desc_30130004",
+      "field_4": 100,
+      "field_5": 3,
+      "field_7": 10160901,
+      "field_10": 180,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1016/T_1016_0804_UI.T_1016_0804_UI",
+      "field_12": 0,
+      "field_13": "/Game/Aki/Movies/RoleSkill/1016/Role1016_Ember.Role1016_Ember"
+    }
+  },
+  {
+    "SkillId": 30140010,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 30140010,
+      "field_1": 1014,
+      "field_2": "talent_node_name_30130013",
+      "field_3": "talent_node_desc_30130013",
+      "field_4": [],
+      "field_5": 1,
+      "field_6": [
+        7
+      ],
+      "field_8": [
+        12
+      ],
+      "field_10": "talent_node_desc_30130013",
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1014/T_1014_0801_UI.T_1014_0801_UI",
+      "field_12": 0,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30140011,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 30140011,
+      "field_1": 1014,
+      "field_2": "talent_node_name_30130014",
+      "field_3": "talent_node_desc_30130014",
+      "field_4": 40,
+      "field_5": 2,
+      "field_6": [
+        16
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1014.相杀"
+      ],
+      "field_10": 10,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1014/T_1014_0802_UI.T_1014_0802_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30140012,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 30140012,
+      "field_1": 1014,
+      "field_2": "talent_node_name_30130015",
+      "field_3": "talent_node_desc_30130015",
+      "field_4": 60,
+      "field_5": 2,
+      "field_6": [
+        3
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1014.压缩炮弹"
+      ],
+      "field_10": 10,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1014/T_1014_0803_UI.T_1014_0803_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30140013,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 30140013,
+      "field_1": 1014,
+      "field_2": "talent_node_name_30130016",
+      "field_3": "talent_node_desc_30130016",
+      "field_4": 100,
+      "field_5": 3,
+      "field_6": [
+        7
+      ],
+      "field_7": 10140901,
+      "field_10": 180,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1014/T_1014_0804_UI.T_1014_0804_UI",
+      "field_12": 0,
+      "field_13": "/Game/Aki/Movies/RoleSkill/1014/Role1014_Ember_1.Role1014_Ember_1"
+    }
+  },
+  {
+    "SkillId": 30150003,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 30150003,
+      "field_1": 1015,
+      "field_2": "talent_node_name_30130005",
+      "field_3": "talent_node_desc_30130005",
+      "field_4": [],
+      "field_5": 1,
+      "field_8": [
+        12
+      ],
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1015/T_1015_0801_UI.T_1015_0801_UI",
+      "field_12": 0,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30150004,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 30150004,
+      "field_1": 1015,
+      "field_2": "talent_node_name_30130006",
+      "field_3": "talent_node_desc_30130006",
+      "field_4": 40,
+      "field_5": 2,
+      "field_6": [
+        "talent_node_desc_30130006"
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1015.充沛活力"
+      ],
+      "field_10": 10,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1015/T_1015_0802_UI.T_1015_0802_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30150005,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 30150005,
+      "field_1": 1015,
+      "field_2": "talent_node_name_30130007",
+      "field_3": "talent_node_desc_30130007",
+      "field_4": 60,
+      "field_5": 2,
+      "field_6": [
+        "talent_node_desc_30130007"
+      ],
+      "field_8": [
+        12
+      ],
+      "field_9": [
+        "角色.Common.技能组Tag.残火技能组.R1015.空战引擎"
+      ],
+      "field_10": 10,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1015/T_1015_0803_UI.T_1015_0803_UI",
+      "field_12": 40,
+      "field_13": []
+    }
+  },
+  {
+    "SkillId": 30150006,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 30150006,
+      "field_1": 1015,
+      "field_2": "talent_node_name_30130008",
+      "field_3": "talent_node_desc_30130008",
+      "field_4": 100,
+      "field_5": 3,
+      "field_7": 10150901,
+      "field_10": 180,
+      "field_11": "/Game/Aki/UI/UIResources/UiRoleSkill/Image/EmberSkill/R1015/T_1015_0804_UI.T_1015_0804_UI",
+      "field_12": 0,
+      "field_13": "/Game/Aki/Movies/RoleSkill/1015/Role1015_Ember.Role1015_Ember"
+    }
+  }
+]

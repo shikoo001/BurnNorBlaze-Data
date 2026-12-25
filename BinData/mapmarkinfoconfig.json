@@ -1,0 +1,1773 @@
+[
+  {
+    "EntityId": 507000744,
+    "BinData": {
+      "field_0": 507000744,
+      "field_1": "{\"EntityId\":507000744,\"MarkVector\":{\"X\":44800,\"Y\":11850,\"Z\":-230.37},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507000745,
+    "BinData": {
+      "field_0": 507000745,
+      "field_1": "{\"EntityId\":507000745,\"MarkVector\":{\"X\":44800,\"Y\":12700,\"Z\":-230.37},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":true,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000746,
+    "BinData": {
+      "field_0": 507000746,
+      "field_1": "{\"EntityId\":507000746,\"MarkVector\":{\"X\":44800,\"Y\":13550,\"Z\":-230.37},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507000747,
+    "BinData": {
+      "field_0": 507000747,
+      "field_1": "{\"EntityId\":507000747,\"MarkVector\":{\"X\":26750,\"Y\":11850,\"Z\":2250},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000748,
+    "BinData": {
+      "field_0": 507000748,
+      "field_1": "{\"EntityId\":507000748,\"MarkVector\":{\"X\":32300,\"Y\":7800,\"Z\":1613.62},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000749,
+    "BinData": {
+      "field_0": 507000749,
+      "field_1": "{\"EntityId\":507000749,\"MarkVector\":{\"X\":29450,\"Y\":14400,\"Z\":500},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000750,
+    "BinData": {
+      "field_0": 507000750,
+      "field_1": "{\"EntityId\":507000750,\"MarkVector\":{\"X\":29750,\"Y\":15700,\"Z\":-1900},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000751,
+    "BinData": {
+      "field_0": 507000751,
+      "field_1": "{\"EntityId\":507000751,\"MarkVector\":{\"X\":35600,\"Y\":7950,\"Z\":2550},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000752,
+    "BinData": {
+      "field_0": 507000752,
+      "field_1": "{\"EntityId\":507000752,\"MarkVector\":{\"X\":14800,\"Y\":18000,\"Z\":350},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000753,
+    "BinData": {
+      "field_0": 507000753,
+      "field_1": "{\"EntityId\":507000753,\"MarkVector\":{\"X\":21600,\"Y\":15750,\"Z\":-550},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000754,
+    "BinData": {
+      "field_0": 507000754,
+      "field_1": "{\"EntityId\":507000754,\"MarkVector\":{\"X\":11850,\"Y\":11050,\"Z\":-1400},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000755,
+    "BinData": {
+      "field_0": 507000755,
+      "field_1": "{\"EntityId\":507000755,\"MarkVector\":{\"X\":9850,\"Y\":14500,\"Z\":-1250},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000756,
+    "BinData": {
+      "field_0": 507000756,
+      "field_1": "{\"EntityId\":507000756,\"MarkVector\":{\"X\":16950,\"Y\":10400,\"Z\":2300},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000757,
+    "BinData": {
+      "field_0": 507000757,
+      "field_1": "{\"EntityId\":507000757,\"MarkVector\":{\"X\":18750,\"Y\":13250,\"Z\":2300},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000758,
+    "BinData": {
+      "field_0": 507000758,
+      "field_1": "{\"EntityId\":507000758,\"MarkVector\":{\"X\":21900,\"Y\":3950,\"Z\":1384.28},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000759,
+    "BinData": {
+      "field_0": 507000759,
+      "field_1": "{\"EntityId\":507000759,\"MarkVector\":{\"X\":21950,\"Y\":-550,\"Z\":1350},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000760,
+    "BinData": {
+      "field_0": 507000760,
+      "field_1": "{\"EntityId\":507000760,\"MarkVector\":{\"X\":22850,\"Y\":-3850,\"Z\":1158.08},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000761,
+    "BinData": {
+      "field_0": 507000761,
+      "field_1": "{\"EntityId\":507000761,\"MarkVector\":{\"X\":32500,\"Y\":2700,\"Z\":1400},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 513000456,
+    "BinData": {
+      "field_0": 513000456,
+      "field_1": "{\"EntityId\":513000456,\"MarkVector\":{\"X\":41490,\"Y\":-2545,\"Z\":-3065},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 510001122,
+    "BinData": {
+      "field_0": 510001122,
+      "field_1": "{\"EntityId\":510001122,\"MarkVector\":{\"X\":40691,\"Y\":-5435,\"Z\":-1737},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 540000927,
+    "BinData": {
+      "field_0": 540000927,
+      "field_1": "{\"EntityId\":540000927,\"MarkVector\":{\"X\":98286.45,\"Y\":58160.75,\"Z\":14320},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 113000068,
+    "BinData": {
+      "field_0": 113000068,
+      "field_1": "{\"EntityId\":113000068,\"MarkVector\":{\"X\":-4230,\"Y\":370,\"Z\":1050},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 113000069,
+    "BinData": {
+      "field_0": 113000069,
+      "field_1": "{\"EntityId\":113000069,\"MarkVector\":{\"X\":-2880,\"Y\":-1570,\"Z\":910},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 113000095,
+    "BinData": {
+      "field_0": 113000095,
+      "field_1": "{\"EntityId\":113000095,\"MarkVector\":{\"X\":-2440,\"Y\":1710,\"Z\":1040},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 113000143,
+    "BinData": {
+      "field_0": 113000143,
+      "field_1": "{\"EntityId\":113000143,\"MarkVector\":{\"X\":-3870,\"Y\":-5870,\"Z\":1050},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 113000157,
+    "BinData": {
+      "field_0": 113000157,
+      "field_1": "{\"EntityId\":113000157,\"MarkVector\":{\"X\":-2560,\"Y\":-1190,\"Z\":910},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 116000042,
+    "BinData": {
+      "field_0": 116000042,
+      "field_1": "{\"EntityId\":116000042,\"MarkVector\":{\"X\":3560,\"Y\":-4950,\"Z\":910},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 116000043,
+    "BinData": {
+      "field_0": 116000043,
+      "field_1": "{\"EntityId\":116000043,\"MarkVector\":{\"X\":3020,\"Y\":-5020,\"Z\":910},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514002301,
+    "BinData": {
+      "field_0": 514002301,
+      "field_1": "{\"EntityId\":514002301,\"MarkVector\":{\"X\":748.27,\"Y\":55508.68,\"Z\":936.65},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 138000618,
+    "BinData": {
+      "field_0": 138000618,
+      "field_1": "{\"EntityId\":138000618,\"MarkVector\":{\"X\":-122048.46,\"Y\":-21871.78,\"Z\":-11248.65},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001778,
+    "BinData": {
+      "field_0": 519001778,
+      "field_1": "{\"EntityId\":519001778,\"MarkVector\":{\"X\":-1039.31,\"Y\":31711,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001779,
+    "BinData": {
+      "field_0": 519001779,
+      "field_1": "{\"EntityId\":519001779,\"MarkVector\":{\"X\":-740.68,\"Y\":31711,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001780,
+    "BinData": {
+      "field_0": 519001780,
+      "field_1": "{\"EntityId\":519001780,\"MarkVector\":{\"X\":-447.14,\"Y\":31711,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001781,
+    "BinData": {
+      "field_0": 519001781,
+      "field_1": "{\"EntityId\":519001781,\"MarkVector\":{\"X\":-143.47,\"Y\":31711,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001782,
+    "BinData": {
+      "field_0": 519001782,
+      "field_1": "{\"EntityId\":519001782,\"MarkVector\":{\"X\":149.88,\"Y\":31711,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001783,
+    "BinData": {
+      "field_0": 519001783,
+      "field_1": "{\"EntityId\":519001783,\"MarkVector\":{\"X\":-1039.31,\"Y\":31404.99,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001784,
+    "BinData": {
+      "field_0": 519001784,
+      "field_1": "{\"EntityId\":519001784,\"MarkVector\":{\"X\":-740.68,\"Y\":31404.99,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001785,
+    "BinData": {
+      "field_0": 519001785,
+      "field_1": "{\"EntityId\":519001785,\"MarkVector\":{\"X\":-447.14,\"Y\":31404.99,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001786,
+    "BinData": {
+      "field_0": 519001786,
+      "field_1": "{\"EntityId\":519001786,\"MarkVector\":{\"X\":-143.47,\"Y\":31404.99,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001787,
+    "BinData": {
+      "field_0": 519001787,
+      "field_1": "{\"EntityId\":519001787,\"MarkVector\":{\"X\":149.88,\"Y\":31404.99,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001789,
+    "BinData": {
+      "field_0": 519001789,
+      "field_1": "{\"EntityId\":519001789,\"MarkVector\":{\"X\":-446.31,\"Y\":32086.39,\"Z\":-70.96},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 501004168,
+    "BinData": {
+      "field_0": 501004168,
+      "field_1": "{\"EntityId\":501004168,\"MarkVector\":{\"X\":66630,\"Y\":243560,\"Z\":5430},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 501004167,
+    "BinData": {
+      "field_0": 501004167,
+      "field_1": "{\"EntityId\":501004167,\"MarkVector\":{\"X\":66600,\"Y\":243570,\"Z\":5430},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 501004169,
+    "BinData": {
+      "field_0": 501004169,
+      "field_1": "{\"EntityId\":501004169,\"MarkVector\":{\"X\":66670,\"Y\":243550,\"Z\":5430},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 501004170,
+    "BinData": {
+      "field_0": 501004170,
+      "field_1": "{\"EntityId\":501004170,\"MarkVector\":{\"X\":66650,\"Y\":243560,\"Z\":5430},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001954,
+    "BinData": {
+      "field_0": 519001954,
+      "field_1": "{\"EntityId\":519001954,\"MarkVector\":{\"X\":32419.16,\"Y\":-413365.6,\"Z\":4449.52},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001955,
+    "BinData": {
+      "field_0": 519001955,
+      "field_1": "{\"EntityId\":519001955,\"MarkVector\":{\"X\":32351.63,\"Y\":-411829.03,\"Z\":4449.52},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519001938,
+    "BinData": {
+      "field_0": 519001938,
+      "field_1": "{\"EntityId\":519001938,\"MarkVector\":{\"X\":-408.36,\"Y\":385945.1,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001939,
+    "BinData": {
+      "field_0": 519001939,
+      "field_1": "{\"EntityId\":519001939,\"MarkVector\":{\"X\":2167.05,\"Y\":386441.21,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001940,
+    "BinData": {
+      "field_0": 519001940,
+      "field_1": "{\"EntityId\":519001940,\"MarkVector\":{\"X\":-408.56,\"Y\":386993.49,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001941,
+    "BinData": {
+      "field_0": 519001941,
+      "field_1": "{\"EntityId\":519001941,\"MarkVector\":{\"X\":-11475.71,\"Y\":386446.88,\"Z\":8692.39},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001942,
+    "BinData": {
+      "field_0": 519001942,
+      "field_1": "{\"EntityId\":519001942,\"MarkVector\":{\"X\":-172.84,\"Y\":385418.18,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519002041,
+    "BinData": {
+      "field_0": 519002041,
+      "field_1": "{\"EntityId\":519002041,\"MarkVector\":{\"X\":-172.35,\"Y\":387552.03,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519002042,
+    "BinData": {
+      "field_0": 519002042,
+      "field_1": "{\"EntityId\":519002042,\"MarkVector\":{\"X\":-191.15,\"Y\":386444.85,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519002044,
+    "BinData": {
+      "field_0": 519002044,
+      "field_1": "{\"EntityId\":519002044,\"MarkVector\":{\"X\":788.95,\"Y\":386443.83,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519002045,
+    "BinData": {
+      "field_0": 519002045,
+      "field_1": "{\"EntityId\":519002045,\"MarkVector\":{\"X\":1962.11,\"Y\":386442,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 506000261,
+    "BinData": {
+      "field_0": 506000261,
+      "field_1": "{\"EntityId\":506000261,\"MarkVector\":{\"X\":-4953.18,\"Y\":7610.93,\"Z\":47802.46},\"MapMarkInfo\":{\"MarkType\":4,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 513000615,
+    "BinData": {
+      "field_0": 513000615,
+      "field_1": "{\"EntityId\":513000615,\"MarkVector\":{\"X\":-11186.11,\"Y\":17951.95,\"Z\":47241.99},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 541000002,
+    "BinData": {
+      "field_0": 541000002,
+      "field_1": "{\"EntityId\":541000002,\"MarkVector\":{\"X\":-5288.66,\"Y\":15363.93,\"Z\":48080.74},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000000,
+    "BinData": {
+      "field_0": 552000000,
+      "field_1": "{\"EntityId\":552000000,\"MarkVector\":{\"X\":-19690,\"Y\":17950,\"Z\":47250},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000001,
+    "BinData": {
+      "field_0": 552000001,
+      "field_1": "{\"EntityId\":552000001,\"MarkVector\":{\"X\":-9190,\"Y\":17957,\"Z\":47490},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000002,
+    "BinData": {
+      "field_0": 552000002,
+      "field_1": "{\"EntityId\":552000002,\"MarkVector\":{\"X\":-8260,\"Y\":18460,\"Z\":48520},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000003,
+    "BinData": {
+      "field_0": 552000003,
+      "field_1": "{\"EntityId\":552000003,\"MarkVector\":{\"X\":-9530,\"Y\":14960,\"Z\":48410},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000004,
+    "BinData": {
+      "field_0": 552000004,
+      "field_1": "{\"EntityId\":552000004,\"MarkVector\":{\"X\":-5690,\"Y\":15510,\"Z\":48523},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000005,
+    "BinData": {
+      "field_0": 552000005,
+      "field_1": "{\"EntityId\":552000005,\"MarkVector\":{\"X\":-5082.04,\"Y\":19351.45,\"Z\":48425},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000006,
+    "BinData": {
+      "field_0": 552000006,
+      "field_1": "{\"EntityId\":552000006,\"MarkVector\":{\"X\":170,\"Y\":7590,\"Z\":49970},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000007,
+    "BinData": {
+      "field_0": 552000007,
+      "field_1": "{\"EntityId\":552000007,\"MarkVector\":{\"X\":-280,\"Y\":25660,\"Z\":48210},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000008,
+    "BinData": {
+      "field_0": 552000008,
+      "field_1": "{\"EntityId\":552000008,\"MarkVector\":{\"X\":-5220,\"Y\":21040,\"Z\":47554},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000009,
+    "BinData": {
+      "field_0": 552000009,
+      "field_1": "{\"EntityId\":552000009,\"MarkVector\":{\"X\":-6780,\"Y\":20360,\"Z\":47993},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000010,
+    "BinData": {
+      "field_0": 552000010,
+      "field_1": "{\"EntityId\":552000010,\"MarkVector\":{\"X\":-110,\"Y\":23300,\"Z\":47983},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000011,
+    "BinData": {
+      "field_0": 552000011,
+      "field_1": "{\"EntityId\":552000011,\"MarkVector\":{\"X\":2890,\"Y\":19670,\"Z\":47997},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000012,
+    "BinData": {
+      "field_0": 552000012,
+      "field_1": "{\"EntityId\":552000012,\"MarkVector\":{\"X\":-40,\"Y\":20280,\"Z\":47989},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000013,
+    "BinData": {
+      "field_0": 552000013,
+      "field_1": "{\"EntityId\":552000013,\"MarkVector\":{\"X\":-9030,\"Y\":20540,\"Z\":47247},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000014,
+    "BinData": {
+      "field_0": 552000014,
+      "field_1": "{\"EntityId\":552000014,\"MarkVector\":{\"X\":-5860,\"Y\":18390,\"Z\":48451},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000015,
+    "BinData": {
+      "field_0": 552000015,
+      "field_1": "{\"EntityId\":552000015,\"MarkVector\":{\"X\":-7410,\"Y\":15870,\"Z\":47999},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000016,
+    "BinData": {
+      "field_0": 552000016,
+      "field_1": "{\"EntityId\":552000016,\"MarkVector\":{\"X\":-2940,\"Y\":9580,\"Z\":49430},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000017,
+    "BinData": {
+      "field_0": 552000017,
+      "field_1": "{\"EntityId\":552000017,\"MarkVector\":{\"X\":1260,\"Y\":10370,\"Z\":50290},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000018,
+    "BinData": {
+      "field_0": 552000018,
+      "field_1": "{\"EntityId\":552000018,\"MarkVector\":{\"X\":-1950,\"Y\":13500,\"Z\":50359},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000019,
+    "BinData": {
+      "field_0": 552000019,
+      "field_1": "{\"EntityId\":552000019,\"MarkVector\":{\"X\":-480,\"Y\":12070,\"Z\":52839},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000020,
+    "BinData": {
+      "field_0": 552000020,
+      "field_1": "{\"EntityId\":552000020,\"MarkVector\":{\"X\":-4780,\"Y\":9250,\"Z\":47809},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000021,
+    "BinData": {
+      "field_0": 552000021,
+      "field_1": "{\"EntityId\":552000021,\"MarkVector\":{\"X\":-2190,\"Y\":11990,\"Z\":48159},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000022,
+    "BinData": {
+      "field_0": 552000022,
+      "field_1": "{\"EntityId\":552000022,\"MarkVector\":{\"X\":1510,\"Y\":8280,\"Z\":47983},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000023,
+    "BinData": {
+      "field_0": 552000023,
+      "field_1": "{\"EntityId\":552000023,\"MarkVector\":{\"X\":1550,\"Y\":12850,\"Z\":48153},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000024,
+    "BinData": {
+      "field_0": 552000024,
+      "field_1": "{\"EntityId\":552000024,\"MarkVector\":{\"X\":350,\"Y\":13680,\"Z\":49535},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000025,
+    "BinData": {
+      "field_0": 552000025,
+      "field_1": "{\"EntityId\":552000025,\"MarkVector\":{\"X\":-900,\"Y\":12490,\"Z\":49303},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000026,
+    "BinData": {
+      "field_0": 552000026,
+      "field_1": "{\"EntityId\":552000026,\"MarkVector\":{\"X\":-2230,\"Y\":12520,\"Z\":49535},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000027,
+    "BinData": {
+      "field_0": 552000027,
+      "field_1": "{\"EntityId\":552000027,\"MarkVector\":{\"X\":740,\"Y\":10870,\"Z\":51021},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000028,
+    "BinData": {
+      "field_0": 552000028,
+      "field_1": "{\"EntityId\":552000028,\"MarkVector\":{\"X\":-14730,\"Y\":19570,\"Z\":47795},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 552000029,
+    "BinData": {
+      "field_0": 552000029,
+      "field_1": "{\"EntityId\":552000029,\"MarkVector\":{\"X\":-12616.36,\"Y\":19009.34,\"Z\":47234},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001989,
+    "BinData": {
+      "field_0": 519001989,
+      "field_1": "{\"EntityId\":519001989,\"MarkVector\":{\"X\":-4521.97,\"Y\":17801.74,\"Z\":48087.67},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001990,
+    "BinData": {
+      "field_0": 519001990,
+      "field_1": "{\"EntityId\":519001990,\"MarkVector\":{\"X\":-4760.96,\"Y\":18543.54,\"Z\":48085.41},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001991,
+    "BinData": {
+      "field_0": 519001991,
+      "field_1": "{\"EntityId\":519001991,\"MarkVector\":{\"X\":-5931.4,\"Y\":16484.02,\"Z\":48086.09},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001993,
+    "BinData": {
+      "field_0": 519001993,
+      "field_1": "{\"EntityId\":519001993,\"MarkVector\":{\"X\":-5593.27,\"Y\":18136.91,\"Z\":48142.61},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 519001994,
+    "BinData": {
+      "field_0": 519001994,
+      "field_1": "{\"EntityId\":519001994,\"MarkVector\":{\"X\":-5122.81,\"Y\":17237.52,\"Z\":48088.04},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 506000202,
+    "BinData": {
+      "field_0": 506000202,
+      "field_1": "{\"EntityId\":506000202,\"MarkVector\":{\"X\":-24286.34,\"Y\":-52209.42,\"Z\":13920.89},\"MapMarkInfo\":{\"MarkType\":14,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 544000449,
+    "BinData": {
+      "field_0": 544000449,
+      "field_1": "{\"EntityId\":544000449,\"MarkVector\":{\"X\":-23403.63,\"Y\":-52476.95,\"Z\":13894.68},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514001546,
+    "BinData": {
+      "field_0": 514001546,
+      "field_1": "{\"EntityId\":514001546,\"MarkVector\":{\"X\":-20167.61,\"Y\":-49886.44,\"Z\":13584.32},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507001383,
+    "BinData": {
+      "field_0": 507001383,
+      "field_1": "{\"EntityId\":507001383,\"MarkVector\":{\"X\":-20770.98,\"Y\":45618.3,\"Z\":99.34},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507001384,
+    "BinData": {
+      "field_0": 507001384,
+      "field_1": "{\"EntityId\":507001384,\"MarkVector\":{\"X\":-9170,\"Y\":-13200,\"Z\":7579.57},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507002218,
+    "BinData": {
+      "field_0": 507002218,
+      "field_1": "{\"EntityId\":507002218,\"MarkVector\":{\"X\":-5330,\"Y\":-1800,\"Z\":1230},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507002488,
+    "BinData": {
+      "field_0": 507002488,
+      "field_1": "{\"EntityId\":507002488,\"MarkVector\":{\"X\":-17260,\"Y\":49680,\"Z\":810},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002489,
+    "BinData": {
+      "field_0": 507002489,
+      "field_1": "{\"EntityId\":507002489,\"MarkVector\":{\"X\":-19012.36,\"Y\":56226.68,\"Z\":2870},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002490,
+    "BinData": {
+      "field_0": 507002490,
+      "field_1": "{\"EntityId\":507002490,\"MarkVector\":{\"X\":-15375.33,\"Y\":67395.17,\"Z\":2520.82},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002491,
+    "BinData": {
+      "field_0": 507002491,
+      "field_1": "{\"EntityId\":507002491,\"MarkVector\":{\"X\":-8390,\"Y\":28790,\"Z\":1120.29},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002492,
+    "BinData": {
+      "field_0": 507002492,
+      "field_1": "{\"EntityId\":507002492,\"MarkVector\":{\"X\":-7180,\"Y\":23380,\"Z\":50.63},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002513,
+    "BinData": {
+      "field_0": 507002513,
+      "field_1": "{\"EntityId\":507002513,\"MarkVector\":{\"X\":3570.18,\"Y\":17789.23,\"Z\":1343.72},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002514,
+    "BinData": {
+      "field_0": 507002514,
+      "field_1": "{\"EntityId\":507002514,\"MarkVector\":{\"X\":2720,\"Y\":21245.1,\"Z\":479.48},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002515,
+    "BinData": {
+      "field_0": 507002515,
+      "field_1": "{\"EntityId\":507002515,\"MarkVector\":{\"X\":-14988.04,\"Y\":21750.93,\"Z\":1000.94},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002521,
+    "BinData": {
+      "field_0": 507002521,
+      "field_1": "{\"EntityId\":507002521,\"MarkVector\":{\"X\":-5068.83,\"Y\":10606.84,\"Z\":1539.25},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002522,
+    "BinData": {
+      "field_0": 507002522,
+      "field_1": "{\"EntityId\":507002522,\"MarkVector\":{\"X\":-2068.53,\"Y\":9463.51,\"Z\":2185.61},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002523,
+    "BinData": {
+      "field_0": 507002523,
+      "field_1": "{\"EntityId\":507002523,\"MarkVector\":{\"X\":-7777.27,\"Y\":11835.69,\"Z\":2547.51},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002529,
+    "BinData": {
+      "field_0": 507002529,
+      "field_1": "{\"EntityId\":507002529,\"MarkVector\":{\"X\":-1766.09,\"Y\":7449.39,\"Z\":1597.64},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002533,
+    "BinData": {
+      "field_0": 507002533,
+      "field_1": "{\"EntityId\":507002533,\"MarkVector\":{\"X\":-1660,\"Y\":20890,\"Z\":83.82},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002543,
+    "BinData": {
+      "field_0": 507002543,
+      "field_1": "{\"EntityId\":507002543,\"MarkVector\":{\"X\":-8042.37,\"Y\":34816.69,\"Z\":1905.66},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002548,
+    "BinData": {
+      "field_0": 507002548,
+      "field_1": "{\"EntityId\":507002548,\"MarkVector\":{\"X\":4662.32,\"Y\":15824.67,\"Z\":2083.72},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002553,
+    "BinData": {
+      "field_0": 507002553,
+      "field_1": "{\"EntityId\":507002553,\"MarkVector\":{\"X\":-6064.55,\"Y\":5127.6,\"Z\":2735.61},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002556,
+    "BinData": {
+      "field_0": 507002556,
+      "field_1": "{\"EntityId\":507002556,\"MarkVector\":{\"X\":9632.47,\"Y\":5002.79,\"Z\":1311.91},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002559,
+    "BinData": {
+      "field_0": 507002559,
+      "field_1": "{\"EntityId\":507002559,\"MarkVector\":{\"X\":12220.48,\"Y\":1552.11,\"Z\":1661.64},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002567,
+    "BinData": {
+      "field_0": 507002567,
+      "field_1": "{\"EntityId\":507002567,\"MarkVector\":{\"X\":-15323.44,\"Y\":68903.72,\"Z\":6560},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002569,
+    "BinData": {
+      "field_0": 507002569,
+      "field_1": "{\"EntityId\":507002569,\"MarkVector\":{\"X\":-19100.55,\"Y\":66405.75,\"Z\":6813.74},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002586,
+    "BinData": {
+      "field_0": 507002586,
+      "field_1": "{\"EntityId\":507002586,\"MarkVector\":{\"X\":31008.31,\"Y\":229.82,\"Z\":87.3},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002589,
+    "BinData": {
+      "field_0": 507002589,
+      "field_1": "{\"EntityId\":507002589,\"MarkVector\":{\"X\":17997.55,\"Y\":-4140.1,\"Z\":4823.77},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002593,
+    "BinData": {
+      "field_0": 507002593,
+      "field_1": "{\"EntityId\":507002593,\"MarkVector\":{\"X\":16333.73,\"Y\":-808.4,\"Z\":883.77},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002597,
+    "BinData": {
+      "field_0": 507002597,
+      "field_1": "{\"EntityId\":507002597,\"MarkVector\":{\"X\":20649.4,\"Y\":-2653.43,\"Z\":583.92},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002598,
+    "BinData": {
+      "field_0": 507002598,
+      "field_1": "{\"EntityId\":507002598,\"MarkVector\":{\"X\":25023.27,\"Y\":-1737.67,\"Z\":194.18},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002621,
+    "BinData": {
+      "field_0": 507002621,
+      "field_1": "{\"EntityId\":507002621,\"MarkVector\":{\"X\":-23150,\"Y\":47540,\"Z\":48.41},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002623,
+    "BinData": {
+      "field_0": 507002623,
+      "field_1": "{\"EntityId\":507002623,\"MarkVector\":{\"X\":-15943.2,\"Y\":22576.66,\"Z\":4428.75},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002624,
+    "BinData": {
+      "field_0": 507002624,
+      "field_1": "{\"EntityId\":507002624,\"MarkVector\":{\"X\":-12025.95,\"Y\":18196.33,\"Z\":7034.68},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002663,
+    "BinData": {
+      "field_0": 507002663,
+      "field_1": "{\"EntityId\":507002663,\"MarkVector\":{\"X\":-21047.84,\"Y\":1869.96,\"Z\":647.62},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002664,
+    "BinData": {
+      "field_0": 507002664,
+      "field_1": "{\"EntityId\":507002664,\"MarkVector\":{\"X\":-16299.06,\"Y\":-4104.91,\"Z\":638.33},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002665,
+    "BinData": {
+      "field_0": 507002665,
+      "field_1": "{\"EntityId\":507002665,\"MarkVector\":{\"X\":-19607.43,\"Y\":-4735.17,\"Z\":3376.15},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002666,
+    "BinData": {
+      "field_0": 507002666,
+      "field_1": "{\"EntityId\":507002666,\"MarkVector\":{\"X\":-13591.04,\"Y\":-4660.52,\"Z\":7535.39},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002667,
+    "BinData": {
+      "field_0": 507002667,
+      "field_1": "{\"EntityId\":507002667,\"MarkVector\":{\"X\":-10443.04,\"Y\":-2778.99,\"Z\":6670.07},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002668,
+    "BinData": {
+      "field_0": 507002668,
+      "field_1": "{\"EntityId\":507002668,\"MarkVector\":{\"X\":-10057.59,\"Y\":1420.58,\"Z\":6129.86},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002671,
+    "BinData": {
+      "field_0": 507002671,
+      "field_1": "{\"EntityId\":507002671,\"MarkVector\":{\"X\":15201.34,\"Y\":-14789.64,\"Z\":3334.22},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002672,
+    "BinData": {
+      "field_0": 507002672,
+      "field_1": "{\"EntityId\":507002672,\"MarkVector\":{\"X\":3579.63,\"Y\":-18238.88,\"Z\":5599.9},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002673,
+    "BinData": {
+      "field_0": 507002673,
+      "field_1": "{\"EntityId\":507002673,\"MarkVector\":{\"X\":-1773.22,\"Y\":-20867.47,\"Z\":2781.23},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002674,
+    "BinData": {
+      "field_0": 507002674,
+      "field_1": "{\"EntityId\":507002674,\"MarkVector\":{\"X\":-372.52,\"Y\":-15093.56,\"Z\":3334.11},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002675,
+    "BinData": {
+      "field_0": 507002675,
+      "field_1": "{\"EntityId\":507002675,\"MarkVector\":{\"X\":-4815.21,\"Y\":-14598.6,\"Z\":3880.73},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002676,
+    "BinData": {
+      "field_0": 507002676,
+      "field_1": "{\"EntityId\":507002676,\"MarkVector\":{\"X\":-17916.9,\"Y\":5199.98,\"Z\":5313.5},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002677,
+    "BinData": {
+      "field_0": 507002677,
+      "field_1": "{\"EntityId\":507002677,\"MarkVector\":{\"X\":19064.07,\"Y\":465.07,\"Z\":6854.51},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002678,
+    "BinData": {
+      "field_0": 507002678,
+      "field_1": "{\"EntityId\":507002678,\"MarkVector\":{\"X\":13052.24,\"Y\":8645.4,\"Z\":6276.78},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002679,
+    "BinData": {
+      "field_0": 507002679,
+      "field_1": "{\"EntityId\":507002679,\"MarkVector\":{\"X\":9388.67,\"Y\":2904.25,\"Z\":5062.54},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002680,
+    "BinData": {
+      "field_0": 507002680,
+      "field_1": "{\"EntityId\":507002680,\"MarkVector\":{\"X\":-38730.52,\"Y\":2726.54,\"Z\":138.02},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002681,
+    "BinData": {
+      "field_0": 507002681,
+      "field_1": "{\"EntityId\":507002681,\"MarkVector\":{\"X\":-34121.23,\"Y\":5689.54,\"Z\":4035.62},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002682,
+    "BinData": {
+      "field_0": 507002682,
+      "field_1": "{\"EntityId\":507002682,\"MarkVector\":{\"X\":-27595.02,\"Y\":-4078.83,\"Z\":1730.26},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002683,
+    "BinData": {
+      "field_0": 507002683,
+      "field_1": "{\"EntityId\":507002683,\"MarkVector\":{\"X\":-37053.25,\"Y\":-3250.02,\"Z\":31.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002684,
+    "BinData": {
+      "field_0": 507002684,
+      "field_1": "{\"EntityId\":507002684,\"MarkVector\":{\"X\":-31447.98,\"Y\":-20276.28,\"Z\":102.53},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002685,
+    "BinData": {
+      "field_0": 507002685,
+      "field_1": "{\"EntityId\":507002685,\"MarkVector\":{\"X\":-26347.34,\"Y\":-8587.25,\"Z\":1514.64},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002686,
+    "BinData": {
+      "field_0": 507002686,
+      "field_1": "{\"EntityId\":507002686,\"MarkVector\":{\"X\":-5782.49,\"Y\":-3150.33,\"Z\":1226.61},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002687,
+    "BinData": {
+      "field_0": 507002687,
+      "field_1": "{\"EntityId\":507002687,\"MarkVector\":{\"X\":3832.94,\"Y\":-4156.83,\"Z\":12846.06},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002688,
+    "BinData": {
+      "field_0": 507002688,
+      "field_1": "{\"EntityId\":507002688,\"MarkVector\":{\"X\":12602.03,\"Y\":4038.63,\"Z\":12147.66},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 540000331,
+    "BinData": {
+      "field_0": 540000331,
+      "field_1": "{\"EntityId\":540000331,\"MarkVector\":{\"X\":-18091.53,\"Y\":13096.5,\"Z\":4341.27},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 540000369,
+    "BinData": {
+      "field_0": 540000369,
+      "field_1": "{\"EntityId\":540000369,\"MarkVector\":{\"X\":-9913.03,\"Y\":-36709.32,\"Z\":12353.82},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507001544,
+    "BinData": {
+      "field_0": 507001544,
+      "field_1": "{\"EntityId\":507001544,\"MarkVector\":{\"X\":-33050,\"Y\":-102010,\"Z\":15827.28},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 544000115,
+    "BinData": {
+      "field_0": 544000115,
+      "field_1": "{\"EntityId\":544000115,\"MarkVector\":{\"X\":-16515.4,\"Y\":-112690.52,\"Z\":11445.6},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 544000117,
+    "BinData": {
+      "field_0": 544000117,
+      "field_1": "{\"EntityId\":544000117,\"MarkVector\":{\"X\":-14767.48,\"Y\":-94150.78,\"Z\":12236.91},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 544000119,
+    "BinData": {
+      "field_0": 544000119,
+      "field_1": "{\"EntityId\":544000119,\"MarkVector\":{\"X\":-24613.97,\"Y\":-107690.23,\"Z\":9754.54},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 544000120,
+    "BinData": {
+      "field_0": 544000120,
+      "field_1": "{\"EntityId\":544000120,\"MarkVector\":{\"X\":-2486.81,\"Y\":-81189.33,\"Z\":13112.12},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 544000121,
+    "BinData": {
+      "field_0": 544000121,
+      "field_1": "{\"EntityId\":544000121,\"MarkVector\":{\"X\":10887.85,\"Y\":-105963.45,\"Z\":16906.07},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001949,
+    "BinData": {
+      "field_0": 514001949,
+      "field_1": "{\"EntityId\":514001949,\"MarkVector\":{\"X\":-25115.56,\"Y\":-67144.32,\"Z\":14383.25},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001950,
+    "BinData": {
+      "field_0": 514001950,
+      "field_1": "{\"EntityId\":514001950,\"MarkVector\":{\"X\":-26818.22,\"Y\":-63064.36,\"Z\":12907.52},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001951,
+    "BinData": {
+      "field_0": 514001951,
+      "field_1": "{\"EntityId\":514001951,\"MarkVector\":{\"X\":-30801.48,\"Y\":-61837.6,\"Z\":13332.74},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001953,
+    "BinData": {
+      "field_0": 514001953,
+      "field_1": "{\"EntityId\":514001953,\"MarkVector\":{\"X\":-13051.71,\"Y\":-58111.97,\"Z\":12704.83},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001954,
+    "BinData": {
+      "field_0": 514001954,
+      "field_1": "{\"EntityId\":514001954,\"MarkVector\":{\"X\":-11409.78,\"Y\":-63634.74,\"Z\":13596.3},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001955,
+    "BinData": {
+      "field_0": 514001955,
+      "field_1": "{\"EntityId\":514001955,\"MarkVector\":{\"X\":-2269.72,\"Y\":-62393,\"Z\":12413.94},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001956,
+    "BinData": {
+      "field_0": 514001956,
+      "field_1": "{\"EntityId\":514001956,\"MarkVector\":{\"X\":-4412.14,\"Y\":-58284.46,\"Z\":13322.64},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001957,
+    "BinData": {
+      "field_0": 514001957,
+      "field_1": "{\"EntityId\":514001957,\"MarkVector\":{\"X\":-10698.14,\"Y\":-68529.92,\"Z\":13499.08},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001958,
+    "BinData": {
+      "field_0": 514001958,
+      "field_1": "{\"EntityId\":514001958,\"MarkVector\":{\"X\":5647.09,\"Y\":-72570.39,\"Z\":17285.61},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001959,
+    "BinData": {
+      "field_0": 514001959,
+      "field_1": "{\"EntityId\":514001959,\"MarkVector\":{\"X\":-1543.93,\"Y\":-76256.67,\"Z\":13817.72},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001960,
+    "BinData": {
+      "field_0": 514001960,
+      "field_1": "{\"EntityId\":514001960,\"MarkVector\":{\"X\":-7833.45,\"Y\":-77753.4,\"Z\":10687.18},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001961,
+    "BinData": {
+      "field_0": 514001961,
+      "field_1": "{\"EntityId\":514001961,\"MarkVector\":{\"X\":8331.16,\"Y\":-88407.77,\"Z\":12306.08},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001963,
+    "BinData": {
+      "field_0": 514001963,
+      "field_1": "{\"EntityId\":514001963,\"MarkVector\":{\"X\":6182.05,\"Y\":-102826.56,\"Z\":13227.52},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001964,
+    "BinData": {
+      "field_0": 514001964,
+      "field_1": "{\"EntityId\":514001964,\"MarkVector\":{\"X\":658.22,\"Y\":-101731.57,\"Z\":10355.1},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001965,
+    "BinData": {
+      "field_0": 514001965,
+      "field_1": "{\"EntityId\":514001965,\"MarkVector\":{\"X\":-3355.26,\"Y\":-103057.14,\"Z\":9767.32},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001967,
+    "BinData": {
+      "field_0": 514001967,
+      "field_1": "{\"EntityId\":514001967,\"MarkVector\":{\"X\":5235.95,\"Y\":-109421.82,\"Z\":12013.07},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001968,
+    "BinData": {
+      "field_0": 514001968,
+      "field_1": "{\"EntityId\":514001968,\"MarkVector\":{\"X\":5617.51,\"Y\":-112376.9,\"Z\":12343.05},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001969,
+    "BinData": {
+      "field_0": 514001969,
+      "field_1": "{\"EntityId\":514001969,\"MarkVector\":{\"X\":9795.76,\"Y\":-114211.97,\"Z\":9710.53},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001970,
+    "BinData": {
+      "field_0": 514001970,
+      "field_1": "{\"EntityId\":514001970,\"MarkVector\":{\"X\":16900.85,\"Y\":-105092.16,\"Z\":20895.24},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001971,
+    "BinData": {
+      "field_0": 514001971,
+      "field_1": "{\"EntityId\":514001971,\"MarkVector\":{\"X\":9928.43,\"Y\":-120227.08,\"Z\":8773.51},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001972,
+    "BinData": {
+      "field_0": 514001972,
+      "field_1": "{\"EntityId\":514001972,\"MarkVector\":{\"X\":8070.73,\"Y\":-124641.87,\"Z\":7749.15},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001973,
+    "BinData": {
+      "field_0": 514001973,
+      "field_1": "{\"EntityId\":514001973,\"MarkVector\":{\"X\":7908.12,\"Y\":-123562.46,\"Z\":12187.47},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001974,
+    "BinData": {
+      "field_0": 514001974,
+      "field_1": "{\"EntityId\":514001974,\"MarkVector\":{\"X\":-7034.13,\"Y\":-117321.72,\"Z\":11767.39},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001975,
+    "BinData": {
+      "field_0": 514001975,
+      "field_1": "{\"EntityId\":514001975,\"MarkVector\":{\"X\":-10184.14,\"Y\":-117044.63,\"Z\":6922.76},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001976,
+    "BinData": {
+      "field_0": 514001976,
+      "field_1": "{\"EntityId\":514001976,\"MarkVector\":{\"X\":-9892.58,\"Y\":-121245.54,\"Z\":7427.09},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001977,
+    "BinData": {
+      "field_0": 514001977,
+      "field_1": "{\"EntityId\":514001977,\"MarkVector\":{\"X\":-14656.81,\"Y\":-118818.42,\"Z\":12565.74},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001978,
+    "BinData": {
+      "field_0": 514001978,
+      "field_1": "{\"EntityId\":514001978,\"MarkVector\":{\"X\":-13845.84,\"Y\":-117508.28,\"Z\":8891.04},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001979,
+    "BinData": {
+      "field_0": 514001979,
+      "field_1": "{\"EntityId\":514001979,\"MarkVector\":{\"X\":-14904.54,\"Y\":-123292.56,\"Z\":6512.83},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001980,
+    "BinData": {
+      "field_0": 514001980,
+      "field_1": "{\"EntityId\":514001980,\"MarkVector\":{\"X\":-17191.16,\"Y\":-117466.06,\"Z\":6947.09},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001981,
+    "BinData": {
+      "field_0": 514001981,
+      "field_1": "{\"EntityId\":514001981,\"MarkVector\":{\"X\":-31550.5,\"Y\":-123375.53,\"Z\":11998.56},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001984,
+    "BinData": {
+      "field_0": 514001984,
+      "field_1": "{\"EntityId\":514001984,\"MarkVector\":{\"X\":-29943.71,\"Y\":-114554.06,\"Z\":9361.03},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001985,
+    "BinData": {
+      "field_0": 514001985,
+      "field_1": "{\"EntityId\":514001985,\"MarkVector\":{\"X\":-19909.79,\"Y\":-103979.05,\"Z\":6301.94},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001987,
+    "BinData": {
+      "field_0": 514001987,
+      "field_1": "{\"EntityId\":514001987,\"MarkVector\":{\"X\":-20930.01,\"Y\":-104202.29,\"Z\":8563.42},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001991,
+    "BinData": {
+      "field_0": 514001991,
+      "field_1": "{\"EntityId\":514001991,\"MarkVector\":{\"X\":-40836.18,\"Y\":-91998.94,\"Z\":13530.92},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001992,
+    "BinData": {
+      "field_0": 514001992,
+      "field_1": "{\"EntityId\":514001992,\"MarkVector\":{\"X\":-40171.78,\"Y\":-85195.91,\"Z\":18602.62},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001993,
+    "BinData": {
+      "field_0": 514001993,
+      "field_1": "{\"EntityId\":514001993,\"MarkVector\":{\"X\":-29050.85,\"Y\":-82952.17,\"Z\":14608.56},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001994,
+    "BinData": {
+      "field_0": 514001994,
+      "field_1": "{\"EntityId\":514001994,\"MarkVector\":{\"X\":-40462.09,\"Y\":-87708,\"Z\":15631.03},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514001998,
+    "BinData": {
+      "field_0": 514001998,
+      "field_1": "{\"EntityId\":514001998,\"MarkVector\":{\"X\":-36909.63,\"Y\":-78112.64,\"Z\":15852.8},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002004,
+    "BinData": {
+      "field_0": 514002004,
+      "field_1": "{\"EntityId\":514002004,\"MarkVector\":{\"X\":-45058.96,\"Y\":-58348.38,\"Z\":16959.09},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002005,
+    "BinData": {
+      "field_0": 514002005,
+      "field_1": "{\"EntityId\":514002005,\"MarkVector\":{\"X\":-34256.52,\"Y\":-58131.75,\"Z\":24304.19},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002006,
+    "BinData": {
+      "field_0": 514002006,
+      "field_1": "{\"EntityId\":514002006,\"MarkVector\":{\"X\":-44425.49,\"Y\":-68437.3,\"Z\":17124.19},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002010,
+    "BinData": {
+      "field_0": 514002010,
+      "field_1": "{\"EntityId\":514002010,\"MarkVector\":{\"X\":-26895.56,\"Y\":-89372.66,\"Z\":12843.93},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002011,
+    "BinData": {
+      "field_0": 514002011,
+      "field_1": "{\"EntityId\":514002011,\"MarkVector\":{\"X\":-21395.61,\"Y\":-88544.94,\"Z\":17236.61},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002013,
+    "BinData": {
+      "field_0": 514002013,
+      "field_1": "{\"EntityId\":514002013,\"MarkVector\":{\"X\":-15643.62,\"Y\":-88999.87,\"Z\":12913.17},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002014,
+    "BinData": {
+      "field_0": 514002014,
+      "field_1": "{\"EntityId\":514002014,\"MarkVector\":{\"X\":-14789.66,\"Y\":-88634.85,\"Z\":12394.43},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002015,
+    "BinData": {
+      "field_0": 514002015,
+      "field_1": "{\"EntityId\":514002015,\"MarkVector\":{\"X\":-9849.08,\"Y\":-74875.96,\"Z\":10900.62},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002075,
+    "BinData": {
+      "field_0": 514002075,
+      "field_1": "{\"EntityId\":514002075,\"MarkVector\":{\"X\":-8310.2,\"Y\":-108338.49,\"Z\":7771.57},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002076,
+    "BinData": {
+      "field_0": 514002076,
+      "field_1": "{\"EntityId\":514002076,\"MarkVector\":{\"X\":-6016.19,\"Y\":-119941.14,\"Z\":8767.15},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002077,
+    "BinData": {
+      "field_0": 514002077,
+      "field_1": "{\"EntityId\":514002077,\"MarkVector\":{\"X\":-12820.7,\"Y\":-104054.23,\"Z\":10652.81},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002078,
+    "BinData": {
+      "field_0": 514002078,
+      "field_1": "{\"EntityId\":514002078,\"MarkVector\":{\"X\":-21705.31,\"Y\":-122510.26,\"Z\":6259.19},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002085,
+    "BinData": {
+      "field_0": 514002085,
+      "field_1": "{\"EntityId\":514002085,\"MarkVector\":{\"X\":-13186.28,\"Y\":-90547.46,\"Z\":10698.89},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002088,
+    "BinData": {
+      "field_0": 514002088,
+      "field_1": "{\"EntityId\":514002088,\"MarkVector\":{\"X\":-4044.66,\"Y\":-71117.89,\"Z\":12301.13},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002089,
+    "BinData": {
+      "field_0": 514002089,
+      "field_1": "{\"EntityId\":514002089,\"MarkVector\":{\"X\":-27617.73,\"Y\":-76840.18,\"Z\":13018.24},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002359,
+    "BinData": {
+      "field_0": 514002359,
+      "field_1": "{\"EntityId\":514002359,\"MarkVector\":{\"X\":-37426.35,\"Y\":-85621.8,\"Z\":13917.93},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514002360,
+    "BinData": {
+      "field_0": 514002360,
+      "field_1": "{\"EntityId\":514002360,\"MarkVector\":{\"X\":-20216.43,\"Y\":-119785.83,\"Z\":6107.25},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514002361,
+    "BinData": {
+      "field_0": 514002361,
+      "field_1": "{\"EntityId\":514002361,\"MarkVector\":{\"X\":-21876.59,\"Y\":-137537.9,\"Z\":7327.5},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514002362,
+    "BinData": {
+      "field_0": 514002362,
+      "field_1": "{\"EntityId\":514002362,\"MarkVector\":{\"X\":-1225.4,\"Y\":-108481.73,\"Z\":8463.64},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514002363,
+    "BinData": {
+      "field_0": 514002363,
+      "field_1": "{\"EntityId\":514002363,\"MarkVector\":{\"X\":-42863.47,\"Y\":-63629.59,\"Z\":16197.09},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 514002588,
+    "BinData": {
+      "field_0": 514002588,
+      "field_1": "{\"EntityId\":514002588,\"MarkVector\":{\"X\":-23501.44,\"Y\":-82951.93,\"Z\":12953.23},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002592,
+    "BinData": {
+      "field_0": 514002592,
+      "field_1": "{\"EntityId\":514002592,\"MarkVector\":{\"X\":-18131.61,\"Y\":-105835.22,\"Z\":11922.95},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002606,
+    "BinData": {
+      "field_0": 514002606,
+      "field_1": "{\"EntityId\":514002606,\"MarkVector\":{\"X\":2025.59,\"Y\":-101104.59,\"Z\":12410.65},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002607,
+    "BinData": {
+      "field_0": 514002607,
+      "field_1": "{\"EntityId\":514002607,\"MarkVector\":{\"X\":-1664.81,\"Y\":-104674.39,\"Z\":16757.07},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002608,
+    "BinData": {
+      "field_0": 514002608,
+      "field_1": "{\"EntityId\":514002608,\"MarkVector\":{\"X\":4490.38,\"Y\":-88632.05,\"Z\":15394},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002609,
+    "BinData": {
+      "field_0": 514002609,
+      "field_1": "{\"EntityId\":514002609,\"MarkVector\":{\"X\":-23475.05,\"Y\":-103912.72,\"Z\":9539.58},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002610,
+    "BinData": {
+      "field_0": 514002610,
+      "field_1": "{\"EntityId\":514002610,\"MarkVector\":{\"X\":-18628.2,\"Y\":-100389.87,\"Z\":9624.93},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002611,
+    "BinData": {
+      "field_0": 514002611,
+      "field_1": "{\"EntityId\":514002611,\"MarkVector\":{\"X\":-22820.75,\"Y\":-101618.86,\"Z\":8407.11},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002612,
+    "BinData": {
+      "field_0": 514002612,
+      "field_1": "{\"EntityId\":514002612,\"MarkVector\":{\"X\":-20892.39,\"Y\":-104229.43,\"Z\":7075.39},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002613,
+    "BinData": {
+      "field_0": 514002613,
+      "field_1": "{\"EntityId\":514002613,\"MarkVector\":{\"X\":-23710.8,\"Y\":-99634.48,\"Z\":12863.95},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002614,
+    "BinData": {
+      "field_0": 514002614,
+      "field_1": "{\"EntityId\":514002614,\"MarkVector\":{\"X\":-18647.76,\"Y\":-94132.23,\"Z\":12609.49},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002875,
+    "BinData": {
+      "field_0": 514002875,
+      "field_1": "{\"EntityId\":514002875,\"MarkVector\":{\"X\":-14350.03,\"Y\":-112683.38,\"Z\":11355.47},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 514002887,
+    "BinData": {
+      "field_0": 514002887,
+      "field_1": "{\"EntityId\":514002887,\"MarkVector\":{\"X\":-18838.3,\"Y\":-76323.03,\"Z\":10417.63},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507001387,
+    "BinData": {
+      "field_0": 507001387,
+      "field_1": "{\"EntityId\":507001387,\"MarkVector\":{\"X\":-53050,\"Y\":-111830,\"Z\":18569.36},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507001388,
+    "BinData": {
+      "field_0": 507001388,
+      "field_1": "{\"EntityId\":507001388,\"MarkVector\":{\"X\":-84340,\"Y\":-99480,\"Z\":16918.02},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507001389,
+    "BinData": {
+      "field_0": 507001389,
+      "field_1": "{\"EntityId\":507001389,\"MarkVector\":{\"X\":-81600,\"Y\":-54500,\"Z\":2656.9},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 507001390,
+    "BinData": {
+      "field_0": 507001390,
+      "field_1": "{\"EntityId\":507001390,\"MarkVector\":{\"X\":-102490,\"Y\":-16390,\"Z\":-3762.14},\"MapMarkInfo\":{\"MarkType\":2,\"IsTeleport\":true,\"IsTrack\":true}}"
+    }
+  },
+  {
+    "EntityId": 527002299,
+    "BinData": {
+      "field_0": 527002299,
+      "field_1": "{\"EntityId\":527002299,\"MarkVector\":{\"X\":-98079.16,\"Y\":-96092.24,\"Z\":13440.85},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507002806,
+    "BinData": {
+      "field_0": 507002806,
+      "field_1": "{\"EntityId\":507002806,\"MarkVector\":{\"X\":-121480,\"Y\":49140,\"Z\":-17546.91},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 540000872,
+    "BinData": {
+      "field_0": 540000872,
+      "field_1": "{\"EntityId\":540000872,\"MarkVector\":{\"X\":-27504.6,\"Y\":8279.54,\"Z\":8079.15},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 527001588,
+    "BinData": {
+      "field_0": 527001588,
+      "field_1": "{\"EntityId\":527001588,\"MarkVector\":{\"X\":-122048.46,\"Y\":-21871.78,\"Z\":-11248.65},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 519004030,
+    "BinData": {
+      "field_0": 519004030,
+      "field_1": "{\"EntityId\":519004030,\"MarkVector\":{\"X\":478.74,\"Y\":386396.21,\"Z\":8704.88},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 527002478,
+    "BinData": {
+      "field_0": 527002478,
+      "field_1": "{\"EntityId\":527002478,\"MarkVector\":{\"X\":-117404.02,\"Y\":47550.44,\"Z\":-17503.7},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 553000022,
+    "BinData": {
+      "field_0": 553000022,
+      "field_1": "{\"EntityId\":553000022,\"MarkVector\":{\"X\":127750,\"Y\":3300,\"Z\":900},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 553000033,
+    "BinData": {
+      "field_0": 553000033,
+      "field_1": "{\"EntityId\":553000033,\"MarkVector\":{\"X\":127770,\"Y\":-5763,\"Z\":3615},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 553000043,
+    "BinData": {
+      "field_0": 553000043,
+      "field_1": "{\"EntityId\":553000043,\"MarkVector\":{\"X\":124270,\"Y\":-2363,\"Z\":2465},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 553000045,
+    "BinData": {
+      "field_0": 553000045,
+      "field_1": "{\"EntityId\":553000045,\"MarkVector\":{\"X\":130820,\"Y\":-9463,\"Z\":1965},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000979,
+    "BinData": {
+      "field_0": 507000979,
+      "field_1": "{\"EntityId\":507000979,\"MarkVector\":{\"X\":24431.42,\"Y\":6130.59,\"Z\":1671.94},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000980,
+    "BinData": {
+      "field_0": 507000980,
+      "field_1": "{\"EntityId\":507000980,\"MarkVector\":{\"X\":14936.26,\"Y\":-15569.79,\"Z\":1680.68},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000985,
+    "BinData": {
+      "field_0": 507000985,
+      "field_1": "{\"EntityId\":507000985,\"MarkVector\":{\"X\":12352.16,\"Y\":1683.97,\"Z\":1663.7},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000987,
+    "BinData": {
+      "field_0": 507000987,
+      "field_1": "{\"EntityId\":507000987,\"MarkVector\":{\"X\":-4423,\"Y\":10682.73,\"Z\":1438.73},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000988,
+    "BinData": {
+      "field_0": 507000988,
+      "field_1": "{\"EntityId\":507000988,\"MarkVector\":{\"X\":-13835.58,\"Y\":7938.13,\"Z\":2734.37},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507000989,
+    "BinData": {
+      "field_0": 507000989,
+      "field_1": "{\"EntityId\":507000989,\"MarkVector\":{\"X\":-17875.03,\"Y\":-3959.35,\"Z\":3503.89},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 507001083,
+    "BinData": {
+      "field_0": 507001083,
+      "field_1": "{\"EntityId\":507001083,\"MarkVector\":{\"X\":2570,\"Y\":16190,\"Z\":1130.07},\"MapMarkInfo\":{\"MarkType\":6,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  },
+  {
+    "EntityId": 527002538,
+    "BinData": {
+      "field_0": 527002538,
+      "field_1": "{\"EntityId\":527002538,\"MarkVector\":{\"X\":-38820,\"Y\":-131840,\"Z\":1810},\"MapMarkInfo\":{\"MarkType\":0,\"IsTeleport\":false,\"IsTrack\":false}}"
+    }
+  }
+]

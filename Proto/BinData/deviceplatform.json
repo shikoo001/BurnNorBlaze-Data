@@ -1,0 +1,110 @@
+[
+  {
+    "Id": 1,
+    "PidAndVid": "vid_045e&pid_0b12",
+    "BinData": {
+      "field_0": 1,
+      "field_1": "vid_045e&pid_0b12",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 2,
+    "PidAndVid": "vid_054c&pid_0ce6",
+    "BinData": {
+      "field_0": 2,
+      "field_1": "vid_054c&pid_0ce6",
+      "field_2": 7
+    }
+  },
+  {
+    "Id": 3,
+    "PidAndVid": "vid_045e&pid_0b00",
+    "BinData": {
+      "field_0": 3,
+      "field_1": "vid_045e&pid_0b00",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 4,
+    "PidAndVid": "vid_045e&pid_02dd",
+    "BinData": {
+      "field_0": "vid_045e&pid_02dd",
+      "field_1": "vid_045e&pid_02dd",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 5,
+    "PidAndVid": "vid_045e&pid_02e0",
+    "BinData": {
+      "field_0": 5,
+      "field_1": "vid_045e&pid_02e0",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 6,
+    "PidAndVid": "vid_045e&pid_02e3",
+    "BinData": {
+      "field_0": 6,
+      "field_1": "vid_045e&pid_02e3",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 7,
+    "PidAndVid": "vid_045e&pid_02ea",
+    "BinData": {
+      "field_0": 7,
+      "field_1": "vid_045e&pid_02ea",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 8,
+    "PidAndVid": "vid_045e&pid_02fd",
+    "BinData": {
+      "field_0": 8,
+      "field_1": "vid_045e&pid_02fd",
+      "field_2": 6
+    }
+  },
+  {
+    "Id": 9,
+    "PidAndVid": "vid_054c&pid_0df2",
+    "BinData": {
+      "field_0": 9,
+      "field_1": "vid_054c&pid_0df2",
+      "field_2": 7
+    }
+  },
+  {
+    "Id": 10,
+    "PidAndVid": "vid_054c&pid_05c4",
+    "BinData": {
+      "field_0": 10,
+      "field_1": "vid_054c&pid_05c4",
+      "field_2": 7
+    }
+  },
+  {
+    "Id": 11,
+    "PidAndVid": "vid_054c&pid_09cc",
+    "BinData": {
+      "field_0": 11,
+      "field_1": "vid_054c&pid_09cc",
+      "field_2": 7
+    }
+  },
+  {
+    "Id": 12,
+    "PidAndVid": "vid_045e&pid_02fe",
+    "BinData": {
+      "field_0": 12,
+      "field_1": "vid_045e&pid_02fe",
+      "field_2": 6
+    }
+  }
+]

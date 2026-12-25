@@ -1,0 +1,89 @@
+[
+  {
+    "TypeId": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "TowerTaskTypeReg_10",
+      "field_4": []
+    }
+  },
+  {
+    "TypeId": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "TowerTaskTypeReg_20",
+      "field_4": []
+    }
+  },
+  {
+    "TypeId": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_1": "TowerTaskTypeReg_1001",
+      "field_4": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComBeginner.SP_ComBeginner"
+    }
+  },
+  {
+    "TypeId": 1002,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": "TowerTaskTypeReg_1002",
+      "field_3": 1,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComOffense.SP_ComOffense"
+    }
+  },
+  {
+    "TypeId": 1003,
+    "BinData": {
+      "field_0": 1003,
+      "field_1": "TowerTaskTypeReg_1003",
+      "field_3": 2,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComTreatment.SP_ComTreatment"
+    }
+  },
+  {
+    "TypeId": 1004,
+    "BinData": {
+      "field_0": 1004,
+      "field_1": "TowerTaskTypeReg_1004",
+      "field_3": 3,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComPain.SP_ComPain"
+    }
+  },
+  {
+    "TypeId": 2001,
+    "BinData": {
+      "field_0": 2001,
+      "field_1": "TowerTaskTypeReg_2001",
+      "field_2": 1016,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1016_256_UI.T_Head1016_256_UI"
+    }
+  },
+  {
+    "TypeId": 2002,
+    "BinData": {
+      "field_0": 2002,
+      "field_1": "TowerTaskTypeReg_2002",
+      "field_2": 1015,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1015_256_UI.T_Head1015_256_UI"
+    }
+  },
+  {
+    "TypeId": 2003,
+    "BinData": {
+      "field_0": 2003,
+      "field_1": "TowerTaskTypeReg_2003",
+      "field_2": 1014,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1014_256_UI.T_Head1014_256_UI"
+    }
+  },
+  {
+    "TypeId": 2004,
+    "BinData": {
+      "field_0": 2004,
+      "field_1": "TowerTaskTypeReg_2004",
+      "field_2": 1012,
+      "field_4": "/Game/Aki/UI/UIResources/Common/Image/RoleHead256/T_Head1012_256_UI.T_Head1012_256_UI"
+    }
+  }
+]

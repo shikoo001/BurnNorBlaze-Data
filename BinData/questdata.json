@@ -1,0 +1,1094 @@
+[
+  {
+    "QuestId": 501000026,
+    "BinData": {
+      "field_0": 501000026,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000026,\"LevelId\":0,\"Type\":5,\"RegionId\":1,\"Key\":\"新手流程\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000026_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000026_QuestDesc_501_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_20006201_501003737\",\"e_20006201_501003762\",\"e_20006201_501003738\",\"e_20006201_501003739\",\"e_20006201_501003740\",\"e_20006201_501003741\",\"e_20006201_501003753\",\"e_20006203_501003726\",\"e_20006203_501003727\",\"e_20006203_501003728\",\"e_20006203_501003729\",\"e_20006203_501003700\",\"e_20006202_501003800\",\"e_20006202_501003801\",\"e_20006202_501003802\",\"e_20006202_501003803\",\"e_20006202_501003809\"]}"
+    }
+  },
+  {
+    "QuestId": 501000001,
+    "BinData": {
+      "field_0": 501000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000001,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"场景物件显示测试任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000001_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000001_QuestDesc_501_1\",\"RewardId\":3001,\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000003}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000003\"]}"
+    }
+  },
+  {
+    "QuestId": 501000003,
+    "BinData": {
+      "field_0": 501000003,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000003,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"第一教学任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000003_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000003_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000001}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000001\"]}"
+    }
+  },
+  {
+    "QuestId": 501000005,
+    "BinData": {
+      "field_0": 501000005,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000005,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"第二教学任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000005_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000005_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000003}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000003\"]}"
+    }
+  },
+  {
+    "QuestId": 501000007,
+    "BinData": {
+      "field_0": 501000007,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000007,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"第三教学任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000007_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000007_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000005}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000005\"]}"
+    }
+  },
+  {
+    "QuestId": 501000013,
+    "BinData": {
+      "field_0": 501000013,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000013,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"第四教学任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000013_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000013_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000007}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000007\"]}"
+    }
+  },
+  {
+    "QuestId": 501000009,
+    "BinData": {
+      "field_0": 501000009,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000009,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"BOSS战任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000009_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000009_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000011}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000011\"]}"
+    }
+  },
+  {
+    "QuestId": 501000011,
+    "BinData": {
+      "field_0": 501000011,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000011,\"LevelId\":9004,\"Type\":1,\"RegionId\":1,\"Key\":\"多人BOSS战\",\"EdTidName\":\"\",\"TidName\":\"Quest_501000011_QuestName_501_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_501000011_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000009}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000009\"]}"
+    }
+  },
+  {
+    "QuestId": 501000017,
+    "BinData": {
+      "field_0": 501000017,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000017,\"LevelId\":20005311,\"Type\":2,\"RegionId\":1,\"Key\":\"初级\",\"EdTidName\":\"爆燃试炼·海岸·初级\",\"TidName\":\"Quest_501000017_QuestName_501_1\",\"EdTidDesc\":\"通过【爆燃试炼·海岸】- 初级\",\"TidDesc\":\"Quest_501000017_QuestDesc_501_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"ConditionFalse\"}]},\"DistributeType\":{\"Conditions\":[{\"Type\":\"ConditionFalse\"}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 501000019,
+    "BinData": {
+      "field_0": 501000019,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000019,\"LevelId\":20005311,\"Type\":2,\"RegionId\":1,\"Key\":\"普通\",\"EdTidName\":\"爆燃试炼·海岸·普通\",\"TidName\":\"Quest_501000019_QuestName_501_1\",\"EdTidDesc\":\"通过【爆燃试炼·海岸】- 普通\",\"TidDesc\":\"Quest_501000019_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000017}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000017\"],\"IsAutoTrack\":false}"
+    }
+  },
+  {
+    "QuestId": 501000021,
+    "BinData": {
+      "field_0": 501000021,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000021,\"LevelId\":20005311,\"Type\":2,\"RegionId\":1,\"Key\":\"困难\",\"EdTidName\":\"爆燃试炼·海岸·困难\",\"TidName\":\"Quest_501000021_QuestName_501_1\",\"EdTidDesc\":\"通过【爆燃试炼·海岸】- 困难\",\"TidDesc\":\"Quest_501000021_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000019}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000019\"],\"IsAutoTrack\":false}"
+    }
+  },
+  {
+    "QuestId": 501000023,
+    "BinData": {
+      "field_0": 501000023,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000023,\"LevelId\":9004,\"Type\":5,\"RegionId\":1,\"Key\":\"第四层挑战\",\"EdTidName\":\"牛刀小试 · 四\",\"TidName\":\"Quest_501000023_QuestName_501_1\",\"EdTidDesc\":\"敬请期待后续版本\",\"TidDesc\":\"Quest_501000023_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000025}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000025\"],\"IsAutoTrack\":false,\"UnlockDelayTime\":{\"Day\":360,\"Hour\":0,\"Minute\":0}}"
+    }
+  },
+  {
+    "QuestId": 501000025,
+    "BinData": {
+      "field_0": 501000025,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":501000025,\"LevelId\":9004,\"Type\":5,\"RegionId\":1,\"Key\":\"第五层挑战\",\"EdTidName\":\"牛刀小试 · 五\",\"TidName\":\"Quest_501000025_QuestName_501_1\",\"EdTidDesc\":\"敬请期待后续版本\",\"TidDesc\":\"Quest_501000025_QuestDesc_501_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000023}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000023\"],\"IsAutoTrack\":false,\"UnlockDelayTime\":{\"Day\":360,\"Hour\":0,\"Minute\":0}}"
+    }
+  },
+  {
+    "QuestId": 526000000,
+    "BinData": {
+      "field_0": 526000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":526000000,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"爬塔玩法解锁引导\",\"EdTidName\":\"试炼之塔\",\"TidName\":\"Quest_526000000_QuestName_526_1\",\"EdTidDesc\":\"卢娜发现了形似高塔的天然试炼场，邀请你前往商议。\",\"TidDesc\":\"Quest_526000000_QuestDesc_526_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000289}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001996\",\"q_513000289\"]}"
+    }
+  },
+  {
+    "QuestId": 541000000,
+    "BinData": {
+      "field_0": 541000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":541000000,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"炉火初燃\",\"EdTidName\":\"炉火初燃\",\"TidName\":\"Quest_541000000_QuestName_541_1\",\"EdTidDesc\":\"只有足够精良的装备，才能从容应对未来可能出现的危机。戈萨克似乎很乐意传授锻造的技巧，快去找他请教一番吧！\",\"TidDesc\":\"Quest_541000000_QuestDesc_541_1\",\"RewardId\":3051,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":1,\"TreeId\":519000000,\"NodeId\":34},\"Compare\":\"Eq\",\"NodeState\":\"Finish\"}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001993\"]}"
+    }
+  },
+  {
+    "QuestId": 541000001,
+    "BinData": {
+      "field_0": 541000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":541000001,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"生产协会大爆单\",\"EdTidName\":\"生产协会大爆单\",\"TidName\":\"Quest_541000001_QuestName_541_1\",\"EdTidDesc\":\"恩培利安生产协会似乎很缺人手，去找负责招募新人的艾德聊聊，看看能不能帮上忙……\",\"TidDesc\":\"Quest_541000001_QuestDesc_541_1\",\"RewardId\":3051,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":1,\"TreeId\":519000000,\"NodeId\":34},\"Compare\":\"Eq\",\"NodeState\":\"Finish\"}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001992\"]}"
+    }
+  },
+  {
+    "QuestId": 506000000,
+    "BinData": {
+      "field_0": 506000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000000,\"LevelId\":10100111,\"Type\":1,\"RegionId\":1,\"Key\":\"支线_BBB_不同寻常的物资\",\"EdTidName\":\"不同寻常的物资\",\"TidName\":\"Quest_506000000_QuestName_506_1\",\"EdTidDesc\":\"卡尔科正在找你，似乎是爆徒们又有了什么新的动静。\",\"TidDesc\":\"Quest_506000000_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"ConditionFalse\"}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":506000000},{\"Type\":\"DoInteractNew\",\"EntityId\":513001527,\"Guid\":\"9ab3ef2c95da4880baf8425deb544e5e\",\"LevelId\":10100111},{\"Type\":\"CheckCurrentRoleLevel\",\"Compare\":\"Ge\",\"Level\":1}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"q_506000000\"],\"PreClaimTrackTargets\":[{\"TrackDesc\":\"与卡尔科交谈\",\"TrackTarget\":{\"TrackType\":{\"Type\":\"Entities\",\"EntityIds\":[513001527]}}}],\"RewardId\":3018}"
+    }
+  },
+  {
+    "QuestId": 506000001,
+    "BinData": {
+      "field_0": 506000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000001,\"LevelId\":40065100,\"Type\":1,\"RegionId\":1,\"Key\":\"支线_BBB_调查爆徒的可疑行为\",\"EdTidName\":\"调查爆徒的可疑行为\",\"TidName\":\"Quest_506000001_QuestName_506_1\",\"EdTidDesc\":\"爆徒们的藏身处颇为隐蔽，好在你已经知道方位。依照地图指引前往目标地点开始调查。\",\"TidDesc\":\"Quest_506000001_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000000}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":true,\"Conditions\":[{\"Type\":\"CheckCurrentRoleLevel\",\"Compare\":\"Ge\",\"Level\":20}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065100_506000181\",\"e_40065100_506000003\",\"q_506000000\"]}"
+    }
+  },
+  {
+    "QuestId": 506000009,
+    "BinData": {
+      "field_0": 506000009,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000009,\"LevelId\":40065100,\"Type\":1,\"RegionId\":1,\"Key\":\"支线_BBB_寻找开关\",\"EdTidName\":\"寻找开关\",\"TidName\":\"Quest_506000009_QuestName_506_1\",\"EdTidDesc\":\"洞窟大门的开关应该就在附近，四下搜寻一下吧。\",\"TidDesc\":\"Quest_506000009_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000001}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065100_506000011\",\"q_506000001\"]}"
+    }
+  },
+  {
+    "QuestId": 506000013,
+    "BinData": {
+      "field_0": 506000013,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000013,\"LevelId\":40065100,\"Type\":1,\"RegionId\":1,\"Key\":\"支线_BBB_开启大门\",\"EdTidName\":\"开启大门\",\"TidName\":\"Quest_506000013_QuestName_506_1\",\"EdTidDesc\":\"使用机关，开启大门。\",\"TidDesc\":\"Quest_506000013_QuestDesc_506_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000009}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065100_506000023\",\"q_506000009\"]}"
+    }
+  },
+  {
+    "QuestId": 513000273,
+    "BinData": {
+      "field_0": 513000273,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000273,\"LevelId\":10100111,\"Type\":1,\"RegionId\":1,\"Key\":\"主线_BBB_完成爆烈洞窟\",\"EdTidName\":\"完成爆烈洞窟\",\"TidName\":\"Quest_513000273_QuestName_513_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_513000273_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"ConditionFalse\"}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\"]}"
+    }
+  },
+  {
+    "QuestId": 513000277,
+    "BinData": {
+      "field_0": 513000277,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000277,\"LevelId\":40065008,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务00\",\"EdTidName\":\"主线任务-爆炎于天穹坠落\",\"TidName\":\"Quest_513000277_QuestName_513_1\",\"EdTidDesc\":\"新增0811\",\"TidDesc\":\"Quest_513000277_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":540000007}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_540000007\"],\"IsAutoTrack\":true,\"RewardId\":3022,\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 513000255,
+    "BinData": {
+      "field_0": 513000255,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000255,\"LevelId\":10100101,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1-B.B.B主线_N任务05\",\"EdTidName\":\"主线任务-爆炎于天穹坠落\",\"TidName\":\"Quest_513000255_QuestName_513_1\",\"EdTidDesc\":\"一伙盘踞在附近海域的爆徒日益猖獗，严重威胁我方探路人的行动安全。希尔德希望你深入敌人所在的岛屿，找到并击败他们的头目，以此打击他们的嚣张气焰。然而，爆徒们的巢穴遍布危险。这将是一次艰险重重的斩首行动。\",\"TidDesc\":\"Quest_513000255_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":519000000}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065007_513002226\",\"e_40065007_513002237\",\"e_40065007_513002253\",\"e_40065007_513002251\",\"e_10100111_514001546\",\"e_10100101_519002351\",\"q_519000000\"],\"IsAutoTrack\":true,\"RewardId\":3024,\"CrossWpEntityList\":[{\"EntityId\":519002351,\"LevelId\":10100101}],\"RewardDisplayType\":1,\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\"}"
+    }
+  },
+  {
+    "QuestId": 513000279,
+    "BinData": {
+      "field_0": 513000279,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000279,\"LevelId\":10100101,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务06\",\"EdTidName\":\"CBT1_B.B.B主线_N任务06\",\"TidName\":\"Quest_513000279_QuestName_513_1\",\"EdTidDesc\":\"Quest06_10\",\"TidDesc\":\"Quest_513000279_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000255}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_514002660\",\"e_10100101_513000615\",\"q_513000255\"],\"CrossWpEntityList\":[{\"EntityId\":513000615,\"LevelId\":10100101}],\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000281,
+    "BinData": {
+      "field_0": 513000281,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000281,\"LevelId\":30100112,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务07\",\"EdTidName\":\"CBT1_B.B.B主线_N任务07\",\"TidName\":\"Quest_513000281_QuestName_513_1\",\"EdTidDesc\":\"07新增0811\",\"TidDesc\":\"Quest_513000281_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000279}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_513000279\"],\"RewardDisplayType\":1,\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000283,
+    "BinData": {
+      "field_0": 513000283,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000283,\"LevelId\":0,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务08\",\"EdTidName\":\"CBT1_B.B.B主线_N任务08\",\"TidName\":\"Quest_513000283_QuestName_513_1\",\"EdTidDesc\":\"08新增0811\",\"TidDesc\":\"Quest_513000283_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000281}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"e_40065012_513004010\",\"e_40065017_513004014\",\"e_10100111_514001546\",\"q_513000281\"],\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true,\"CrossWpEntityList\":[{\"EntityId\":514001546,\"LevelId\":10100111}]}"
+    }
+  },
+  {
+    "QuestId": 513000244,
+    "BinData": {
+      "field_0": 513000244,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000244,\"LevelId\":30100112,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务09\",\"EdTidName\":\"CBT1_B.B.B主线_N任务09\",\"TidName\":\"Quest_513000244_QuestName_513_1\",\"EdTidDesc\":\"CBT1_B.B.B主线_N任务09\",\"TidDesc\":\"Quest_513000244_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000297}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"e_30100112_513002539\",\"e_30100112_513001297\",\"e_30100112_513002496\",\"e_30100112_513001301\",\"e_30100112_513002553\",\"e_30100112_513001302\",\"e_30100112_513002554\",\"q_513000297\"],\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000285,
+    "BinData": {
+      "field_0": 513000285,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000285,\"LevelId\":0,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务10\",\"EdTidName\":\"CBT1_B.B.B主线_N任务10\",\"TidName\":\"Quest_513000285_QuestName_513_1\",\"EdTidDesc\":\"10新增0811\",\"TidDesc\":\"Quest_513000285_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000244}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"q_513000244\"],\"RewardDisplayType\":1,\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000287,
+    "BinData": {
+      "field_0": 513000287,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000287,\"LevelId\":0,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务11\",\"EdTidName\":\"CBT1_B.B.B主线_N任务11\",\"TidName\":\"Quest_513000287_QuestName_513_1\",\"EdTidDesc\":\"11新增0811\",\"TidDesc\":\"Quest_513000287_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000285}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_513000285\"],\"RewardDisplayType\":1,\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000289,
+    "BinData": {
+      "field_0": 513000289,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000289,\"LevelId\":0,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务12\",\"EdTidName\":\"12新增0811\",\"TidName\":\"Quest_513000289_QuestName_513_1\",\"EdTidDesc\":\"12新增0811\",\"TidDesc\":\"Quest_513000289_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000287}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_513000287\"],\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true,\"RewardId\":3030,\"ActiveActions\":[]}"
+    }
+  },
+  {
+    "QuestId": 513000291,
+    "BinData": {
+      "field_0": 513000291,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000291,\"LevelId\":10100101,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务13\",\"EdTidName\":\"CBT1_B.B.B主线_N任务13\",\"TidName\":\"Quest_513000291_QuestName_513_1\",\"EdTidDesc\":\"13新增0811\",\"TidDesc\":\"Quest_513000291_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000293}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_506000258\",\"q_513000293\"],\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true,\"RewardId\":3032}"
+    }
+  },
+  {
+    "QuestId": 513000293,
+    "BinData": {
+      "field_0": 513000293,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000293,\"LevelId\":10100111,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务14\",\"EdTidName\":\"CBT1_B.B.B主线_N任务14\",\"TidName\":\"Quest_513000293_QuestName_513_1\",\"EdTidDesc\":\"14新增0811\",\"TidDesc\":\"Quest_513000293_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000289}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513002513\",\"q_513000289\"],\"FinishView\":\"QuestTipsViewBeetle\",\"StartView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true,\"CrossWpEntityList\":[{\"EntityId\":513002513}],\"RewardId\":3031}"
+    }
+  },
+  {
+    "QuestId": 513000295,
+    "BinData": {
+      "field_0": 513000295,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000295,\"LevelId\":10100111,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务15A\",\"EdTidName\":\"CBT1_B.B.B主线_N任务15\",\"TidName\":\"Quest_513000295_QuestName_513_1\",\"EdTidDesc\":\"15新增0811\",\"TidDesc\":\"Quest_513000295_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000283}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065016_513002503\",\"e_10100111_513002513\",\"q_513000283\"],\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\",\"RewardDisplayType\":1,\"IsAutoTrack\":true,\"CrossWpEntityList\":[{\"EntityId\":513002513}]}"
+    }
+  },
+  {
+    "QuestId": 513000297,
+    "BinData": {
+      "field_0": 513000297,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000297,\"LevelId\":40065016,\"Type\":1,\"RegionId\":1,\"Key\":\"CBT1_B.B.B主线_N任务15B\",\"EdTidName\":\"15新增0811\",\"TidName\":\"Quest_513000297_QuestName_513_1\",\"EdTidDesc\":\"15新增0811\",\"TidDesc\":\"Quest_513000297_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000295}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1,\"RewardId\":3027,\"Reference\":[\"q_513000295\"],\"IsAutoTrack\":true,\"StartView\":\"QuestTipsViewBeetle\",\"FinishView\":\"QuestTipsViewBeetle\"}"
+    }
+  },
+  {
+    "QuestId": 513000299,
+    "BinData": {
+      "field_0": 513000299,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000299,\"LevelId\":10100111,\"Type\":5,\"RegionId\":1,\"Key\":\"海岛剧情后日谈检测条件\",\"EdTidName\":\"\",\"TidName\":\"Quest_513000299_QuestName_513_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_513000299_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000289}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"q_513000289\"]}"
+    }
+  },
+  {
+    "QuestId": 506000090,
+    "BinData": {
+      "field_0": 506000090,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000090,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"q1_海岛声望引入支线1\",\"EdTidName\":\"新火营地\",\"TidName\":\"Quest_506000090_QuestName_506_1\",\"EdTidDesc\":\"卡尔科正在筹备建设营地，向你索要“报酬”。前往卡尔科的藏身处，开启营地建设。<b>完成此任务可解锁功能【声望·新火营地】</b>\",\"TidDesc\":\"Quest_506000090_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000244}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":506000090}]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"e_10100111_506000201\",\"q_513000244\",\"q_506000090\"],\"PreClaimTrackTargets\":[{\"TrackDesc\":\"开启新火营地\",\"TrackTarget\":{\"TrackType\":{\"Type\":\"Locations\",\"Locations\":[{\"X\":-24071.88,\"Y\":-51913.31,\"Z\":14142.28}]},\"ViewRangeMax\":75}}],\"RewardId\":3042,\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000098,
+    "BinData": {
+      "field_0": 506000098,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000098,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"q2_海岛声望引入支线2\",\"EdTidName\":\"新火营地\",\"TidName\":\"Quest_506000098_QuestName_506_1\",\"EdTidDesc\":\"新火营地的建设正式启动，最终它会被建成什么样子呢……\",\"TidDesc\":\"Quest_506000098_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000090}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000202\",\"e_10100111_506000201\",\"q_506000090\"],\"PreClaimTrackTargets\":[],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000092,
+    "BinData": {
+      "field_0": 506000092,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000092,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"海岛声望关键剧情\",\"EdTidName\":\"新火奠基\",\"TidName\":\"Quest_506000092_QuestName_506_1\",\"EdTidDesc\":\"经过这段时间的努力，新火营地建设已渐有起色，卡尔科邀请你前往查看营地的变化。\",\"TidDesc\":\"Quest_506000092_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationExp\",\"AreaId\":1001,\"Compare\":\"Eq\",\"Exp\":600}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_513001527\",\"e_10100111_506000208\"],\"RewardId\":3043,\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000054,
+    "BinData": {
+      "field_0": 506000054,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000054,\"LevelId\":30100112,\"Type\":6,\"RegionId\":1,\"Key\":\"悬赏任务_重锤百夫长\",\"EdTidName\":\"请锤入瓮\",\"TidName\":\"Quest_506000054_QuestName_506_1\",\"EdTidDesc\":\"\\\"一个挥舞着巨锤的“绞肉机”在营地建设区横冲直撞，变形的重锤连炸弹金属都能砸得粉碎。趁事情变得更麻烦前，解决这个威胁。\\\"\",\"TidDesc\":\"Quest_506000054_QuestDesc_506_1\",\"RewardId\":3038,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_506000231\",\"e_30100112_506000157\"],\"BountyWildEventId\":506000000,\"FirstRewardId\":3039,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000112,
+    "BinData": {
+      "field_0": 506000112,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000112,\"LevelId\":30100112,\"Type\":6,\"RegionId\":1,\"Key\":\"悬赏任务_长枪精英\",\"EdTidName\":\"火力请绕行\",\"TidName\":\"Quest_506000112_QuestName_506_2\",\"EdTidDesc\":\"\\\"重枪队长披着一身长进血肉里的铠甲，像移动的火力堡垒般封锁了营地运输线，补给物资寸步难行。击败他，清出补给路线。\\\"\",\"TidDesc\":\"Quest_506000112_QuestDesc_506_2\",\"RewardId\":3038,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_506000229\",\"e_30100112_506000223\"],\"BountyWildEventId\":506000003,\"FirstRewardId\":3039,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 544000000,
+    "BinData": {
+      "field_0": 544000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":544000000,\"LevelId\":10100111,\"Type\":5,\"RegionId\":1,\"Key\":\"引导对话\",\"EdTidName\":\"\",\"TidName\":\"Quest_544000000_QuestName_544_1\",\"EdTidDesc\":\"玩家第一次试图开启上锁宝箱时触发\",\"TidDesc\":\"Quest_544000000_QuestDesc_544_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_544000449\"]}"
+    }
+  },
+  {
+    "QuestId": 544000001,
+    "BinData": {
+      "field_0": 544000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":544000001,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"上锁宝箱支线任务\",\"EdTidName\":\"上锁宝箱支线\",\"TidName\":\"Quest_544000001_QuestName_544_1\",\"EdTidDesc\":\"获得一把钥匙\",\"TidDesc\":\"Quest_544000001_QuestDesc_544_1\",\"RewardId\":3100,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":544000000}]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_544000449\",\"q_544000000\"],\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 114000001,
+    "BinData": {
+      "field_0": 114000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":114000001,\"LevelId\":9999,\"Type\":2,\"RegionId\":1,\"Key\":\"任务2\",\"EdTidName\":\"\",\"TidName\":\"Quest_114000001_QuestName_114_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_114000001_QuestDesc_114_1\",\"RewardId\":3001,\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000025}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_9999_114000406\",\"q_501000025\"]}"
+    }
+  },
+  {
+    "QuestId": 138000005,
+    "BinData": {
+      "field_0": 138000005,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":138000005,\"LevelId\":9999,\"Type\":2,\"RegionId\":1,\"Key\":\"同地图追踪测试\",\"EdTidName\":\"同地图追踪测试\",\"TidName\":\"Quest_138000005_QuestName_138_2\",\"EdTidDesc\":\"同地图追踪测试\",\"TidDesc\":\"Quest_138000005_QuestDesc_138_2\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":138000005}]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_9999_138000028\",\"q_138000005\"]}"
+    }
+  },
+  {
+    "QuestId": 523000000,
+    "BinData": {
+      "field_0": 523000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":523000000,\"LevelId\":30065001,\"Type\":1,\"RegionId\":0,\"Key\":\"希尔德事件前中后\",\"EdTidName\":\"（占位）序章野外-希尔德\",\"TidName\":\"Quest_523000000_QuestName_523_1\",\"EdTidDesc\":\"（占位）玩家协助希尔德正面战场发挥了中坚力量，接下来应前往卢娜所在\",\"TidDesc\":\"Quest_523000000_QuestDesc_523_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40065002,\"RangeEntities\":[523000149]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065002_523000149\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 540000000,
+    "BinData": {
+      "field_0": 540000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":540000000,\"LevelId\":30065002,\"Type\":1,\"RegionId\":0,\"Key\":\"牛头事件\",\"EdTidName\":\"战胜牛头\",\"TidName\":\"Quest_540000000_QuestName_540_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_540000000_QuestDesc_540_1\",\"ProvideType\":{\"LogicOpType\":\"OR\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40065003,\"RangeEntities\":[523000303]},{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":4,\"TreeId\":531000000,\"NodeId\":9},\"Compare\":\"Eq\",\"NodeState\":\"InActive\"},{\"Type\":\"PreQuest\",\"PreQuest\":540000005}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065003_523000303\",\"q_540000005\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 540000001,
+    "BinData": {
+      "field_0": 540000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":540000001,\"LevelId\":40065002,\"Type\":1,\"RegionId\":0,\"Key\":\"序章第一幕\",\"EdTidName\":\"序章任务\",\"TidName\":\"Quest_540000001_QuestName_540_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_540000001_QuestDesc_540_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 540000005,
+    "BinData": {
+      "field_0": 540000005,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":540000005,\"LevelId\":40065003,\"Type\":1,\"RegionId\":0,\"Key\":\"序章第二幕\",\"EdTidName\":\"序章第二幕\",\"TidName\":\"Quest_540000005_QuestName_540_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_540000005_QuestDesc_540_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":523000000}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"IsAutoTrack\":true,\"Reference\":[\"q_523000000\"]}"
+    }
+  },
+  {
+    "QuestId": 540000007,
+    "BinData": {
+      "field_0": 540000007,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":540000007,\"LevelId\":40065004,\"Type\":1,\"RegionId\":0,\"Key\":\"序章灰域\",\"EdTidName\":\"序章灰域\",\"TidName\":\"Quest_540000007_QuestName_540_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_540000007_QuestDesc_540_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":540000000}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_540000000\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000126,
+    "BinData": {
+      "field_0": 506000126,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000126,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"完成麦克斯普通难度\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000126_QuestName_506_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000126_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 506000138,
+    "BinData": {
+      "field_0": 506000138,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000138,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"完成麦克斯困难难度\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000138_QuestName_506_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000138_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 506000140,
+    "BinData": {
+      "field_0": 506000140,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000140,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"完成巴斯蒂洛普通难度\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000140_QuestName_506_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000140_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 506000142,
+    "BinData": {
+      "field_0": 506000142,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000142,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"完成巴斯蒂洛困难难度\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000142_QuestName_506_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000142_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 506000144,
+    "BinData": {
+      "field_0": 506000144,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000144,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"完成爆烈洞窟普通难度\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000144_QuestName_506_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000144_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 506000146,
+    "BinData": {
+      "field_0": 506000146,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000146,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"完成爆烈洞窟困难难度\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000146_QuestName_506_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000146_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 506000152,
+    "BinData": {
+      "field_0": 506000152,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000152,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"完成牛头副本\",\"EdTidName\":\"完成牛头副本\",\"TidName\":\"Quest_506000152_QuestName_506_1\",\"EdTidDesc\":\"获取玩家当前等级，到达等级完成任务，解锁牛头副本交互\",\"TidDesc\":\"Quest_506000152_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":501000026}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_501000026\"]}"
+    }
+  },
+  {
+    "QuestId": 506000163,
+    "BinData": {
+      "field_0": 506000163,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000163,\"LevelId\":0,\"Type\":2,\"RegionId\":1,\"Key\":\"开启【梦魇尽头】副本\",\"EdTidName\":\"开启【梦魇尽头】副本\",\"TidName\":\"Quest_506000163_QuestName_506_1\",\"EdTidDesc\":\"开启梦魇尽头（游戏开始第二天解锁）\",\"TidDesc\":\"Quest_506000163_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000120}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"IsAutoTrack\":true,\"Reference\":[\"q_506000120\"]}"
+    }
+  },
+  {
+    "QuestId": 506000165,
+    "BinData": {
+      "field_0": 506000165,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000165,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"进入【梦魇尽头】副本\",\"EdTidName\":\"进入【梦魇尽头】副本\",\"TidName\":\"Quest_506000165_QuestName_506_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000165_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000163}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_506000163\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506004000,
+    "BinData": {
+      "field_0": 506004000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506004000,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"宝箱任务1\",\"EdTidName\":\"恩培利安的秘藏\",\"TidName\":\"Quest_506004000_QuestName_506_1\",\"EdTidDesc\":\"为培养野火团成员们的探寻精神，希尔德在恩培利安内随机放置了一批“秘藏”，里面似乎放了不错的东西。\",\"TidDesc\":\"Quest_506004000_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000277}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"Reference\":[\"e_10100101_552000029\",\"q_513000277\"],\"RewardDisplayType\":1,\"RewardId\":3100}"
+    }
+  },
+  {
+    "QuestId": 506000120,
+    "BinData": {
+      "field_0": 506000120,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000120,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"副本入口解锁\",\"EdTidName\":\"再临！昔日之战\",\"TidName\":\"Quest_506000120_QuestName_506_1\",\"EdTidDesc\":\"希尔德用燧火技术模拟复现了曾经的战斗。为了训练和选拔野火团最优秀的战士，她似乎将模拟设计得更具挑战性，并邀请你前往一试。\",\"TidDesc\":\"Quest_506000120_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000291}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_506000258\",\"e_10100101_506000260\",\"q_513000291\"],\"IsAutoTrack\":true,\"RewardDisplayType\":1,\"RewardId\":3045}"
+    }
+  },
+  {
+    "QuestId": 506000122,
+    "BinData": {
+      "field_0": 506000122,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000122,\"LevelId\":10100101,\"Type\":2,\"RegionId\":1,\"Key\":\"完成所有副本\",\"EdTidName\":\"鏖战！历火重炼\",\"TidName\":\"Quest_506000122_QuestName_506_1\",\"EdTidDesc\":\"完成希尔德的首轮战斗模拟后，为了确保训练和选拔野火团最优秀的战士，希尔德似乎还有极具挑战性的邀请等你与其他执火人一同体验。\",\"TidDesc\":\"Quest_506000122_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000165}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_506000165\"],\"IsAutoTrack\":true,\"RewardDisplayType\":1,\"RewardId\":3045}"
+    }
+  },
+  {
+    "QuestId": 506000156,
+    "BinData": {
+      "field_0": 506000156,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000156,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"主城_最高点成就任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000156_QuestName_506_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000156_QuestDesc_506_1\",\"RewardId\":3049,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 513000200,
+    "BinData": {
+      "field_0": 513000200,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000200,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"检测刷怪器列表剩余敌人功能测试\",\"EdTidName\":\"检测刷怪器列表剩余敌人功能测试\",\"TidName\":\"Quest_513000200_QuestName_513_1\",\"EdTidDesc\":\"检测刷怪器列表剩余敌人功能测试\",\"TidDesc\":\"Quest_513000200_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001006,\"Guid\":\"9ea489ec85e84d80b8312e3671ce395b\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001006\",\"e_40100107_513000989\",\"e_40100107_513000992\",\"e_40100107_513000990\",\"e_40100107_513000993\",\"e_40100107_513000991\",\"e_40100107_513001048\"],\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000202,
+    "BinData": {
+      "field_0": 513000202,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000202,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"检测刷怪器列表击杀敌人功能测试\",\"EdTidName\":\"检测刷怪器列表击杀敌人功能测试\",\"TidName\":\"Quest_513000202_QuestName_513_1\",\"EdTidDesc\":\"检测刷怪器列表击杀敌人功能测试\",\"TidDesc\":\"Quest_513000202_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001006,\"Guid\":\"c6127d1648364d4a8792082881a00b34\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001006\",\"e_40100107_513000989\",\"e_40100107_513000990\",\"e_40100107_513000993\",\"e_40100107_513000991\",\"e_40100107_513000992\"],\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000203,
+    "BinData": {
+      "field_0": 513000203,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000203,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"事件激活条件功能测试\",\"EdTidName\":\"事件激活条件功能测试\",\"TidName\":\"Quest_513000203_QuestName_513_1\",\"EdTidDesc\":\"事件激活条件功能测试\",\"TidDesc\":\"Quest_513000203_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001006,\"Guid\":\"a765280b582c44a6ab245fdc983158d3\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001006\"],\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000205,
+    "BinData": {
+      "field_0": 513000205,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000205,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"任务条件测试-角色等级到达XX\",\"EdTidName\":\"任务条件测试-角色等级到达XX\",\"TidName\":\"Quest_513000205_QuestName_513_1\",\"EdTidDesc\":\"任务条件测试-角色等级到达XX\",\"TidDesc\":\"Quest_513000205_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]},{\"Type\":\"CheckSpecificRoleLevel\",\"RoleId\":1013,\"Compare\":\"Ge\",\"Level\":10}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckSpecificRoleLevel\",\"RoleId\":1013,\"Compare\":\"Ge\",\"Level\":20},{\"Type\":\"DoInteractNew\",\"EntityId\":513001006,\"Guid\":\"597ebde66c7247dfb520a7095325ff63\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001006\"],\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000207,
+    "BinData": {
+      "field_0": 513000207,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000207,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"追踪条件配置功能测试\",\"EdTidName\":\"追踪条件配置功能测试\",\"TidName\":\"Quest_513000207_QuestName_513_1\",\"EdTidDesc\":\"追踪条件配置功能测试\",\"TidDesc\":\"Quest_513000207_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001006,\"Guid\":\"6ce0c917e3be4569bd843eb23e7b345f\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001006\",\"e_40100107_513000989\",\"e_40100107_513000992\",\"e_40100107_513000991\",\"e_40100107_513000990\",\"e_40100107_513000993\"],\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000209,
+    "BinData": {
+      "field_0": 513000209,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000209,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"任务条件测试-指定行为树节点\",\"EdTidName\":\"任务条件测试-指定行为树节点\",\"TidName\":\"Quest_513000209_QuestName_513_1\",\"EdTidDesc\":\"任务条件测试-指定行为树节点\",\"TidDesc\":\"Quest_513000209_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":1,\"TreeId\":513000200,\"NodeId\":2},\"Compare\":\"Eq\",\"NodeState\":\"Finish\"},{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":1,\"TreeId\":513000202,\"NodeId\":2},\"Compare\":\"Ne\",\"NodeState\":\"Finish\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\"],\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000211,
+    "BinData": {
+      "field_0": 513000211,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000211,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"任务条件测试-角色技能解锁\",\"EdTidName\":\"任务条件测试-角色技能解锁\",\"TidName\":\"Quest_513000211_QuestName_513_1\",\"EdTidDesc\":\"任务条件测试-角色技能解锁\",\"TidDesc\":\"Quest_513000211_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]},{\"Type\":\"RoleSkillUnlock\",\"RoleId\":1013,\"SkillId\":10130506,\"Unlock\":true}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RoleSkillUnlock\",\"RoleId\":1013,\"SkillId\":10130504,\"Unlock\":true},{\"Type\":\"DoInteractNew\",\"EntityId\":513001006,\"Guid\":\"75a7a0e0aae34358883361bb18eb0918\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001006\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000213,
+    "BinData": {
+      "field_0": 513000213,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000213,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"任务条件测试-任务弹窗接取任务&交付任务弹窗\",\"EdTidName\":\"任务条件测试-任务弹窗接取任务&交付任务弹窗\",\"TidName\":\"Quest_513000213_QuestName_513_1\",\"EdTidDesc\":\"任务条件测试-任务弹窗接取任务&交付任务弹窗\",\"TidDesc\":\"Quest_513000213_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":513000213}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"q_513000213\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000214,
+    "BinData": {
+      "field_0": 513000214,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000214,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"追踪测试任务A\",\"EdTidName\":\"追踪测试任务A\",\"TidName\":\"Quest_513000214_QuestName_513_1\",\"EdTidDesc\":\"追踪测试任务A\",\"TidDesc\":\"Quest_513000214_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001037,\"Guid\":\"72b61a13505b438284408a01fbafc467\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001037\"],\"PreClaimTrackTargets\":[{\"TrackDesc\":\"领取任务\",\"TrackTarget\":{\"TrackType\":{\"Type\":\"Entities\",\"EntityIds\":[513001037]},\"MarkConfigId\":99900001,\"ViewRangeMax\":50}}],\"StartView\":\"QuestTipsView\",\"IsAutoTrack\":true,\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000216,
+    "BinData": {
+      "field_0": 513000216,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000216,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"追踪测试任务B\",\"EdTidName\":\"追踪测试任务B\",\"TidName\":\"Quest_513000216_QuestName_513_1\",\"EdTidDesc\":\"追踪测试任务B\",\"TidDesc\":\"Quest_513000216_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001037,\"Guid\":\"2709b4f2a1d740c6a9b247cdfc5f58c9\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001037\",\"e_40100107_513001048\"],\"PreClaimTrackTargets\":[{\"TrackDesc\":\"领取任务\",\"TrackTarget\":{\"TrackType\":{\"Type\":\"Entities\",\"EntityIds\":[513001037]},\"ViewRangeMax\":50,\"MarkConfigId\":99900001}}],\"IsAutoTrack\":true,\"StartView\":\"QuestTipsView\",\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000218,
+    "BinData": {
+      "field_0": 513000218,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000218,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"支线任务显示测试A\",\"EdTidName\":\"支线任务显示测试A\",\"TidName\":\"Quest_513000218_QuestName_513_1\",\"EdTidDesc\":\"支线任务显示测试A\",\"TidDesc\":\"Quest_513000218_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001037,\"Guid\":\"b84c6b5bae564fedb52db4635961df95\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001037\",\"e_40100107_513001048\"],\"PreClaimTrackTargets\":[{\"TrackDesc\":\"支线任务显示测试A\",\"TrackTarget\":{\"TrackType\":{\"Type\":\"Entities\",\"EntityIds\":[513001037]},\"MarkConfigId\":99900001,\"ViewRangeMax\":3000,\"ViewRangeMin\":30}}],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000220,
+    "BinData": {
+      "field_0": 513000220,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000220,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"支线任务显示测试B\",\"EdTidName\":\"支线任务显示测试B\",\"TidName\":\"Quest_513000220_QuestName_513_1\",\"EdTidDesc\":\"支线任务显示测试B\",\"TidDesc\":\"Quest_513000220_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001037,\"Guid\":\"bbe6df31385a48eb8271f5110282938a\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001037\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000221,
+    "BinData": {
+      "field_0": 513000221,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000221,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"最高角色等级测试\",\"EdTidName\":\"最高角色等级测试\",\"TidName\":\"Quest_513000221_QuestName_513_1\",\"EdTidDesc\":\"最高角色等级测试\",\"TidDesc\":\"Quest_513000221_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAnyRoleLevel\",\"Compare\":\"Ge\",\"Level\":10}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAnyRoleLevel\",\"Compare\":\"Ge\",\"Level\":15},{\"Type\":\"DoInteractNew\",\"EntityId\":513001027,\"Guid\":\"5286ff6c2b2e4bc9900803576f2964eb\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001027\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000223,
+    "BinData": {
+      "field_0": 513000223,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000223,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"当前角色等级测试\",\"EdTidName\":\"当前角色等级测试\",\"TidName\":\"Quest_513000223_QuestName_513_1\",\"EdTidDesc\":\"当前角色等级测试\",\"TidDesc\":\"Quest_513000223_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckCurrentRoleLevel\",\"Compare\":\"Ge\",\"Level\":10}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckCurrentRoleLevel\",\"Compare\":\"Ge\",\"Level\":15},{\"Type\":\"DoInteractNew\",\"EntityId\":513001027,\"Guid\":\"20c5f7a1194a4e1aa7a0bb1181ed8857\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001027\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000225,
+    "BinData": {
+      "field_0": 513000225,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000225,\"LevelId\":40100107,\"Type\":1,\"RegionId\":1,\"Key\":\"传送关卡测试\",\"EdTidName\":\"传送关卡测试\",\"TidName\":\"Quest_513000225_QuestName_513_1\",\"EdTidDesc\":\"传送关卡测试\",\"TidDesc\":\"Quest_513000225_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001040,\"Guid\":\"f65047904eb94eb7b7e819779603ed70\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001040\",\"e_40100109_513001044\",\"e_40100111_513001045\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000229,
+    "BinData": {
+      "field_0": 513000229,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000229,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"支线任务追踪显示测试C\",\"EdTidName\":\"支线任务追踪显示测试C\",\"TidName\":\"Quest_513000229_QuestName_513_1\",\"EdTidDesc\":\"支线任务追踪显示测试C\",\"TidDesc\":\"Quest_513000229_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":513000229},{\"Type\":\"DoInteractNew\",\"EntityId\":513001048,\"Guid\":\"df355526a71d40ce9ab5ee50dae6fd94\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"e_40100107_513001048\",\"q_513000229\"],\"PreClaimTrackTargets\":[{\"TrackTarget\":{\"TrackType\":{\"Type\":\"Entities\",\"EntityIds\":[513001048]},\"MarkConfigId\":99900001},\"TrackDesc\":\"任务接取\"}],\"IsAutoTrack\":true,\"StartView\":\"QuestTipsView\",\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000230,
+    "BinData": {
+      "field_0": 513000230,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000230,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"任务运行条件功能测试\",\"EdTidName\":\"任务运行条件功能测试\",\"TidName\":\"Quest_513000230_QuestName_513_1\",\"EdTidDesc\":\"任务运行条件功能测试\",\"TidDesc\":\"Quest_513000230_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":40100107,\"RangeEntities\":[114000611]}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":513000230},{\"Type\":\"CheckCurRole\",\"Compare\":\"Eq\",\"RoleId\":1013}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_114000611\",\"q_513000230\"],\"ExecuteConditions\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckCurRole\",\"Compare\":\"Eq\",\"RoleId\":1013}]},\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000240,
+    "BinData": {
+      "field_0": 513000240,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000240,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"传送功能测试-问题查找 \",\"EdTidName\":\"传送功能测试-问题查找 \",\"TidName\":\"Quest_513000240_QuestName_513_1\",\"EdTidDesc\":\"传送功能测试-问题查找 \",\"TidDesc\":\"Quest_513000240_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"DoInteractNew\",\"EntityId\":513001181,\"Guid\":\"ee5d2d018605431abc4d53ede12acf62\"}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100107_513001181\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000247,
+    "BinData": {
+      "field_0": 513000247,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000247,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"任务位面存档测试任务01\",\"EdTidName\":\"任务位面存档测试任务01\",\"TidName\":\"Quest_513000247_QuestName_513_1\",\"EdTidDesc\":\"任务位面存档测试任务01\",\"TidDesc\":\"Quest_513000247_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":513000247}]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100109_513001471\",\"q_513000247\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000249,
+    "BinData": {
+      "field_0": 513000249,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000249,\"LevelId\":40100109,\"Type\":2,\"RegionId\":1,\"Key\":\"任务位面存档测试任务02\",\"EdTidName\":\"任务位面存档测试任务02\",\"TidName\":\"Quest_513000249_QuestName_513_1\",\"EdTidDesc\":\"任务位面存档测试任务02\",\"TidDesc\":\"Quest_513000249_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000247}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_513000247\"],\"ShowInAcceptList\":false}"
+    }
+  },
+  {
+    "QuestId": 513000300,
+    "BinData": {
+      "field_0": 513000300,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000300,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"动态交互测试任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_513000300_QuestName_513_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_513000300_QuestDesc_513_1\",\"RewardId\":3001,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":513000300}]},\"ShowInAcceptList\":false,\"Reference\":[\"e_40100107_513001070\",\"e_40100107_513001544\",\"e_40100109_513001044\",\"e_40100107_513001027\",\"q_513000300\"]}"
+    }
+  },
+  {
+    "QuestId": 513004000,
+    "BinData": {
+      "field_0": 513004000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513004000,\"LevelId\":40100107,\"Type\":2,\"RegionId\":1,\"Key\":\"返回任务关卡保底功能测试任务\",\"EdTidName\":\"\",\"TidName\":\"Quest_513004000_QuestName_513_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_513004000_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":513004000}]},\"ShowInAcceptList\":false,\"Reference\":[\"q_513004000\"]}"
+    }
+  },
+  {
+    "QuestId": 506000058,
+    "BinData": {
+      "field_0": 506000058,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000058,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_完成事件1\",\"EdTidName\":\"“火”车大劫案\",\"TidName\":\"Quest_506000058_QuestName_506_1\",\"EdTidDesc\":\"卡尔科发现了爆徒们的一处炸药库，使用导弹运输艇摧毁据点，切断爆徒的炸药供应来源。\",\"TidDesc\":\"Quest_506000058_QuestDesc_506_1\",\"RewardId\":3035,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 506000060,
+    "BinData": {
+      "field_0": 506000060,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000060,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_完成事件2\",\"EdTidName\":\"炸“鱼”行动\",\"TidName\":\"Quest_506000060_QuestName_506_1\",\"EdTidDesc\":\"爆徒们到处乱丢爆桶，对营地物资的采集与运输造成极大阻碍……\",\"TidDesc\":\"Quest_506000060_QuestDesc_506_1\",\"RewardId\":3035,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 506000102,
+    "BinData": {
+      "field_0": 506000102,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000102,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_完成事件3\",\"EdTidName\":\"飞越“疯人”院\",\"TidName\":\"Quest_506000102_QuestName_506_2\",\"EdTidDesc\":\"一群爆徒劫掠了营地建设的物资，快去将物资夺回来！\",\"TidDesc\":\"Quest_506000102_QuestDesc_506_2\",\"RewardId\":3035,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 506000104,
+    "BinData": {
+      "field_0": 506000104,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000104,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_完成事件4\",\"EdTidName\":\"死亡竞技场\",\"TidName\":\"Quest_506000104_QuestName_506_2\",\"EdTidDesc\":\"疯狂的爆徒正在举办死亡竞技，前往参与比赛，剿灭爆徒。\",\"TidDesc\":\"Quest_506000104_QuestDesc_506_2\",\"RewardId\":3035,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 506000110,
+    "BinData": {
+      "field_0": 506000110,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000110,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_完成事件5\",\"EdTidName\":\"盗火熔炉\",\"TidName\":\"Quest_506000110_QuestName_506_2\",\"EdTidDesc\":\"卡尔科最近发现了一种新型材料，但需要利用帝国熔炉淬炼。突破爆徒把守，淬炼材料。\",\"TidDesc\":\"Quest_506000110_QuestDesc_506_2\",\"RewardId\":3035,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 506000066,
+    "BinData": {
+      "field_0": 506000066,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000066,\"LevelId\":10100111,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_采集任务1\",\"EdTidName\":\"采花大盗\",\"TidName\":\"Quest_506000066_QuestName_506_1\",\"EdTidDesc\":\"爆徒狂轰乱炸后地面散落了不少弹雨花。营地加固正缺金属材料，去把这些“花”采回来吧。\",\"TidDesc\":\"Quest_506000066_QuestDesc_506_1\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000211\",\"e_10100111_513001527\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000074,
+    "BinData": {
+      "field_0": 506000074,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000074,\"LevelId\":10100111,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_采集任务2\",\"EdTidName\":\"茧壳回收计划\",\"TidName\":\"Quest_506000074_QuestName_506_1\",\"EdTidDesc\":\"营地扩建需要耐热材料，裸露地面的熔茧正好能派上用场。\",\"TidDesc\":\"Quest_506000074_QuestDesc_506_1\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000211\",\"e_10100111_513001527\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000076,
+    "BinData": {
+      "field_0": 506000076,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000076,\"LevelId\":10100111,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_采集任务3\",\"EdTidName\":\"“蜥蜥”相关\",\"TidName\":\"Quest_506000076_QuestName_506_1\",\"EdTidDesc\":\"昨夜营地多处线路短路，维修急需火蜥皮提供燧火能量。营地供电稳定，与它“蜥蜥”相关。\",\"TidDesc\":\"Quest_506000076_QuestDesc_506_1\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000211\",\"e_10100111_513001527\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000108,
+    "BinData": {
+      "field_0": 506000108,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000108,\"LevelId\":10100111,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_采集任务4\",\"EdTidName\":\"晶石告急\",\"TidName\":\"Quest_506000108_QuestName_506_2\",\"EdTidDesc\":\"营地储备晶石已经见底。采集水解晶，缓解卡尔科燃眉之急。\",\"TidDesc\":\"Quest_506000108_QuestDesc_506_2\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000211\",\"e_10100111_513001527\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000068,
+    "BinData": {
+      "field_0": 506000068,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000068,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_挑战精英1\",\"EdTidName\":\"炸弹扩张危机\",\"TidName\":\"Quest_506000068_QuestName_506_1\",\"EdTidDesc\":\"榴弹爆徒乱丢炸弹的范围正在不断扩大，已经波及营地附近，前往阻止他。\",\"TidDesc\":\"Quest_506000068_QuestDesc_506_1\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_514000977\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000070,
+    "BinData": {
+      "field_0": 506000070,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000070,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_挑战精英2\",\"EdTidName\":\"重锤威胁\",\"TidName\":\"Quest_506000070_QuestName_506_1\",\"EdTidDesc\":\"重锤爆徒在物资运输路径附近横冲直撞，卡尔科委托你去解决这个麻烦。\",\"TidDesc\":\"Quest_506000070_QuestDesc_506_1\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_514002066\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000072,
+    "BinData": {
+      "field_0": 506000072,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000072,\"LevelId\":30100112,\"Type\":8,\"RegionId\":1,\"Key\":\"海岛声望_挑战精英3\",\"EdTidName\":\"作乱的烈拳\",\"TidName\":\"Quest_506000072_QuestName_506_1\",\"EdTidDesc\":\"烈拳爆徒点燃了营地一批的木料，建设进度被迫中断……\",\"TidDesc\":\"Quest_506000072_QuestDesc_506_1\",\"RewardId\":3036,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckAreaReputationLevel\",\"AreaId\":1001,\"Compare\":\"Ge\",\"Level\":1}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_514000410\"],\"RewardDisplayType\":1,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000038,
+    "BinData": {
+      "field_0": 506000038,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000038,\"LevelId\":30100112,\"Type\":2,\"RegionId\":1,\"Key\":\"q1跳动坟墓\",\"EdTidName\":\"跳动的坟墓\",\"TidName\":\"Quest_506000038_QuestName_506_1\",\"EdTidDesc\":\"一个正在不断跳动的坟墓，你确定你没看走眼。是的，你没有，它在跳，像在表演迪斯科。里面埋着的可能不是一个死者，而是一个挣扎的舞者，去看一下吧。\",\"TidDesc\":\"Quest_506000038_QuestDesc_506_1\",\"RewardId\":3046,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RangeTrigger\",\"Level\":30100112,\"RangeEntities\":[506000174]}]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_506000174\",\"e_30100112_506000171\",\"e_30100112_506000170\",\"e_30100112_506000175\",\"e_30100112_506000172\"],\"RewardDisplayType\":1}"
+    }
+  },
+  {
+    "QuestId": 506000040,
+    "BinData": {
+      "field_0": 506000040,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000040,\"LevelId\":30100112,\"Type\":5,\"RegionId\":1,\"Key\":\"q2跳动坟墓后日谈\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000040_QuestName_506_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000040_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000038}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_506000174\",\"q_506000038\"]}"
+    }
+  },
+  {
+    "QuestId": 506000016,
+    "BinData": {
+      "field_0": 506000016,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000016,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"第一次喝酒\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000016_QuestName_506_1\",\"EdTidDesc\":\"爆徒查理正在吧台处调试着什么东西，去查看一下。\",\"TidDesc\":\"Quest_506000016_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000281}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"RequestAcceptQuest\",\"QuestId\":506000016},{\"Type\":\"DoInteractNew\",\"EntityId\":506000114,\"Guid\":\"df919106407d4071adbf53522febb905\"}]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000114\",\"e_10100111_506000026\",\"e_10100111_506000150\",\"e_10100111_506000031\",\"q_513000281\",\"q_506000016\"],\"RewardDisplayType\":1,\"RewardId\":3047,\"PreClaimTrackTargets\":[{\"TrackDesc\":\"\",\"TrackTarget\":{\"TrackType\":{\"Type\":\"Entities\",\"EntityIds\":[506000114]},\"ViewRangeMax\":100}}],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000048,
+    "BinData": {
+      "field_0": 506000048,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000048,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"奇怪的炸弹\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000048_QuestName_506_2\",\"EdTidDesc\":\"你喝下了查理的炸弹特调酒，面前的查理变成了一个巨型炸弹，看看发生了什么事。\",\"TidDesc\":\"Quest_506000048_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000016}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40070102_506000073\",\"e_40070102_506000115\",\"e_10100111_506000114\",\"e_10100111_506000030\",\"q_506000016\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000020,
+    "BinData": {
+      "field_0": 506000020,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000020,\"LevelId\":30100112,\"Type\":2,\"RegionId\":1,\"Key\":\"收集余烬原料\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000020_QuestName_506_1\",\"EdTidDesc\":\"查理正在研究一款新的炸弹特调配方，他请求你帮忙收集一些原料，去他所说的爆炸实验坑洞找找原料。\",\"TidDesc\":\"Quest_506000020_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000048}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_506000107\",\"e_30100112_506000146\",\"e_30100112_506000148\",\"e_30100112_506000049\",\"e_30100112_506000045\",\"q_506000048\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000022,
+    "BinData": {
+      "field_0": 506000022,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000022,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"第二次喝酒\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000022_QuestName_506_1\",\"EdTidDesc\":\"查理用你收集到的火药余烬调了一款新的炸弹特调，尝尝特调的味道。\",\"TidDesc\":\"Quest_506000022_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000020}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000076\",\"e_10100111_506000150\",\"e_10100111_506000033\",\"e_10100111_506000114\",\"e_10100111_506000081\",\"q_506000020\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000024,
+    "BinData": {
+      "field_0": 506000024,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000024,\"LevelId\":30100112,\"Type\":2,\"RegionId\":1,\"Key\":\"收集帝国风格余烬\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000024_QuestName_506_1\",\"EdTidDesc\":\"查理想要调出来的味道，是他小时候喝过的一瓶酒。那瓶酒是在被帝国轰炸的战场中捡回来的，酒里混杂着帝国炸弹的火药余烬。查理拜托你再去收集帝国炸弹的火药余烬，去他所说的帝国熔炉区域找找看。\",\"TidDesc\":\"Quest_506000024_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000022}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100112_506000059\",\"e_30100112_506000060\",\"q_506000022\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000026,
+    "BinData": {
+      "field_0": 506000026,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000026,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"第三次喝酒\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000026_QuestName_506_1\",\"EdTidDesc\":\"查理用帝国炸弹的火药余烬制作了新的炸弹特调，尝尝这杯特调的味道。\",\"TidDesc\":\"Quest_506000026_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000024}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000084\",\"e_10100111_506000150\",\"e_10100111_506000034\",\"q_506000024\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000046,
+    "BinData": {
+      "field_0": 506000046,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000046,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"忧伤的查理(进入位面）\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000046_QuestName_506_2\",\"EdTidDesc\":\"喝下这杯炸弹特调后，查理的神情变得很忧伤，没有再像之前一样眉飞色舞了。和他聊聊，看看发生了什么？\",\"TidDesc\":\"Quest_506000046_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000026}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065101_506000116\",\"e_40065101_506000064\",\"q_506000026\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000028,
+    "BinData": {
+      "field_0": 506000028,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000028,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"尝试不同温度\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000028_QuestName_506_1\",\"EdTidDesc\":\"现在这杯炸弹特调和查理小时候喝过的味道很相像了，但查理认为还缺了最后一点，这最后一点应该是温度。查理小时候喝过的那个酒是温热的，但查理不记得具体温度和加热的方式了，这些都会影响酒的风味，帮查理找到那个温度。\",\"TidDesc\":\"Quest_506000028_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000046}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000114\",\"e_10100111_506000082\",\"e_10100111_506000039\",\"e_10100111_506000040\",\"e_10100111_506000065\",\"e_10100111_506000041\",\"q_506000046\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000030,
+    "BinData": {
+      "field_0": 506000030,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000030,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"第四次喝酒\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000030_QuestName_506_1\",\"EdTidDesc\":\"你帮查理找到了最后的味道，他成功调出来了最顶级的“炸弹特调”。尝尝这杯特调的味道。\",\"TidDesc\":\"Quest_506000030_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000028}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000150\",\"e_10100111_506000035\",\"q_506000028\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000042,
+    "BinData": {
+      "field_0": 506000042,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000042,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"查理的回忆(进入位面）\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000042_QuestName_506_2\",\"EdTidDesc\":\"你喝下了这杯炸弹特调，某种回忆开始涌入你的脑海，你察觉到这段回忆来自数十年前一个遥远的小镇，那个小镇正在被帝国的炮火摧残。一个小男孩被炸弹的破片刮伤了脸部，脸部的伤口深可见肉，如果不及时处理，就会逐渐溃烂。你需要找到一个东西，为伤口消毒清创，你需要……一瓶酒，并把酒带回到男孩身边……\",\"TidDesc\":\"Quest_506000042_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000030}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40070101_506000124\",\"e_40070101_506000248\",\"q_506000030\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000044,
+    "BinData": {
+      "field_0": 506000044,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000044,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"和醉醺醺的查理对话\",\"EdTidName\":\"炸弹特调师\",\"TidName\":\"Quest_506000044_QuestName_506_2\",\"EdTidDesc\":\"炸弹特调的酒效逐渐消退，你回到了现实。但查理已经喝得醉醺醺的了，嘴里还自言自语着什么，和他聊聊，了解他的故事。\",\"TidDesc\":\"Quest_506000044_QuestDesc_506_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000042}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000114\",\"e_10100111_506000127\",\"q_506000042\"],\"RewardId\":3044,\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 506000032,
+    "BinData": {
+      "field_0": 506000032,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":506000032,\"LevelId\":10100111,\"Type\":5,\"RegionId\":1,\"Key\":\"后日谈\",\"EdTidName\":\"\",\"TidName\":\"Quest_506000032_QuestName_506_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_506000032_QuestDesc_506_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":506000044}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_506000137\",\"q_506000044\"]}"
+    }
+  },
+  {
+    "QuestId": 513000113,
+    "BinData": {
+      "field_0": 513000113,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000113,\"LevelId\":40100001,\"Type\":1,\"RegionId\":1,\"Key\":\"深入敌营\",\"EdTidName\":\"深入敌营\",\"TidName\":\"Quest_513000113_QuestName_513_1\",\"EdTidDesc\":\"前往腹地\",\"TidDesc\":\"Quest_513000113_QuestDesc_513_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000115}]},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40100001_513000370\",\"e_40100001_513000292\",\"e_40100001_513000372\",\"e_40100001_513000297\",\"e_40100001_513000310\",\"e_40100001_513000374\",\"e_40100001_513000375\",\"e_40100001_513000378\",\"e_40100001_513000376\",\"e_40100001_513000379\",\"e_40100001_513000381\",\"e_40100001_513000333\",\"e_40100001_513000398\",\"e_40100001_513000400\",\"e_40100001_513000401\",\"e_40100001_513000402\",\"e_40100001_513000340\",\"e_40100001_513000355\",\"e_40100001_513000356\",\"e_40100001_513000407\",\"e_40100001_513000408\",\"e_40100001_513000409\",\"e_40100001_513000410\",\"e_40100001_513000411\",\"e_40100001_513000413\",\"e_40100001_513000432\",\"e_40100001_513000434\",\"e_40100001_513000436\",\"e_40100001_513000438\",\"e_40100001_513000440\",\"e_40100001_513000442\",\"q_513000115\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000115,
+    "BinData": {
+      "field_0": 513000115,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000115,\"LevelId\":0,\"Type\":1,\"RegionId\":1,\"Key\":\"全面燃烧\",\"EdTidName\":\"全面燃烧\",\"TidName\":\"Quest_513000115_QuestName_513_1\",\"EdTidDesc\":\"捣毁光盗加工设施\",\"TidDesc\":\"Quest_513000115_QuestDesc_513_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000137}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"q_513000137\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 513000137,
+    "BinData": {
+      "field_0": 513000137,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":513000137,\"LevelId\":30100102,\"Type\":1,\"RegionId\":1,\"Key\":\"余火不息\",\"EdTidName\":\"余火不息\",\"TidName\":\"Quest_513000137_QuestName_513_1\",\"EdTidDesc\":\"在解决了道格后，你和音无打算先返回“萤火号”。\",\"TidDesc\":\"Quest_513000137_QuestDesc_513_1\",\"ProvideType\":{\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":513000115}],\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"Conditions\":[],\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_30100102_513000502\",\"q_513000115\"],\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 138000006,
+    "BinData": {
+      "field_0": 138000006,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":138000006,\"LevelId\":8888,\"Type\":5,\"RegionId\":1,\"Key\":\"自动化冒烟测试\",\"EdTidName\":\"自动化冒烟测试\",\"TidName\":\"Quest_138000006_QuestName_138_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_138000006_QuestDesc_138_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_8888_138000032\"]}"
+    }
+  },
+  {
+    "QuestId": 519000000,
+    "BinData": {
+      "field_0": 519000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000000,\"LevelId\":10100101,\"Type\":1,\"RegionId\":1,\"Key\":\"初到恩培利安\",\"EdTidName\":\"初到恩培利安\",\"TidName\":\"Quest_519000000_QuestName_519_1\",\"EdTidDesc\":\"你来到野火团的据点“恩培利安”——一座云端之上的工业小镇。找到野火团的领袖希尔德，了解自己此刻的使命。\",\"TidDesc\":\"Quest_519000000_QuestDesc_519_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckCurrentRoleLevel\",\"Compare\":\"Ge\",\"Level\":1},{\"Type\":\"PreQuest\",\"PreQuest\":513000277}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CheckCurrentRoleLevel\",\"Compare\":\"Ge\",\"Level\":1},{\"Type\":\"PreQuest\",\"PreQuest\":513000277}]},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002351\",\"e_10100101_519002340\",\"e_10100101_519002344\",\"e_10100101_519002345\",\"e_10100101_519002296\",\"e_10100101_519002346\",\"q_513000277\"],\"StartView\":\"QuestTipsView\",\"IsAutoTrack\":true}"
+    }
+  },
+  {
+    "QuestId": 519000007,
+    "BinData": {
+      "field_0": 519000007,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000007,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"商业区-拍卖师\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000007_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000007_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001989\"]}"
+    }
+  },
+  {
+    "QuestId": 519000009,
+    "BinData": {
+      "field_0": 519000009,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000009,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"商业区-商店店员\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000009_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000009_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001990\"]}"
+    }
+  },
+  {
+    "QuestId": 519000011,
+    "BinData": {
+      "field_0": 519000011,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000011,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"生活职业区-烹饪\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000011_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000011_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001994\"]}"
+    }
+  },
+  {
+    "QuestId": 519000013,
+    "BinData": {
+      "field_0": 519000013,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000013,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"生活职业区-锻造\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000013_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000013_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001993\"]}"
+    }
+  },
+  {
+    "QuestId": 519000017,
+    "BinData": {
+      "field_0": 519000017,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000017,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"生活职业区-订单板\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000017_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000017_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"ShowInAcceptList\":false,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001992\"]}"
+    }
+  },
+  {
+    "QuestId": 519000023,
+    "BinData": {
+      "field_0": 519000023,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000023,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"发装备奖励（已废弃）\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000023_QuestName_519_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000023_QuestDesc_519_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000025,
+    "BinData": {
+      "field_0": 519000025,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000025,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"巴斯蒂洛讨伐战&爆裂洞窟（已废弃）\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000025_QuestName_519_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000025_QuestDesc_519_1\",\"RewardId\":3021,\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000005,
+    "BinData": {
+      "field_0": 519000005,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000005,\"LevelId\":10100111,\"Type\":2,\"RegionId\":1,\"Key\":\"第二角色教学关\",\"EdTidName\":\"第二次角色战斗训练\",\"TidName\":\"Quest_519000005_QuestName_519_2\",\"EdTidDesc\":\"完成第二次战斗训练，掌握角色基础玩法\",\"TidDesc\":\"Quest_519000005_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":1,\"TreeId\":519000003,\"NodeId\":19},\"Compare\":\"Eq\",\"NodeState\":\"Finish\"},{\"Type\":\"PreQuest\",\"PreQuest\":513000295}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"CrossBehaviorTreeNode\",\"NodeInfo\":{\"BehaviorTreeType\":1,\"TreeId\":519000003,\"NodeId\":19},\"Compare\":\"Eq\",\"NodeState\":\"Finish\"},{\"Type\":\"PreQuest\",\"PreQuest\":513000295}]},\"ShowInAcceptList\":true,\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100111_514001546\",\"q_513000295\",\"q_519000003\"],\"RewardId\":3026}"
+    }
+  },
+  {
+    "QuestId": 519000003,
+    "BinData": {
+      "field_0": 519000003,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000003,\"LevelId\":10100111,\"Type\":5,\"RegionId\":1,\"Key\":\"记录第二角色\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000003_QuestName_519_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000003_QuestDesc_519_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_40065016_513002503\"]}"
+    }
+  },
+  {
+    "QuestId": 519000031,
+    "BinData": {
+      "field_0": 519000031,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000031,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"01-01-环表广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000031_QuestName_519_1\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000031_QuestDesc_519_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519001999\"]}"
+    }
+  },
+  {
+    "QuestId": 519000033,
+    "BinData": {
+      "field_0": 519000033,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000033,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"02-01-环表广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000033_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000033_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002000\",\"e_10100101_519002001\",\"e_10100101_519002002\"]}"
+    }
+  },
+  {
+    "QuestId": 519000035,
+    "BinData": {
+      "field_0": 519000035,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000035,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"03-01-环表广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000035_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000035_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002003\"]}"
+    }
+  },
+  {
+    "QuestId": 519000037,
+    "BinData": {
+      "field_0": 519000037,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000037,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"04-01-环表广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000037_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000037_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002004\"]}"
+    }
+  },
+  {
+    "QuestId": 519000039,
+    "BinData": {
+      "field_0": 519000039,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000039,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"05-01-环表广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000039_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000039_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002005\",\"e_10100101_519002255\"]}"
+    }
+  },
+  {
+    "QuestId": 519000041,
+    "BinData": {
+      "field_0": 519000041,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000041,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"06-01-环表广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000041_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000041_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000043,
+    "BinData": {
+      "field_0": 519000043,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000043,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"07-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000043_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000043_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000045,
+    "BinData": {
+      "field_0": 519000045,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000045,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"08-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000045_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000045_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002012\",\"e_10100101_519002018\"]}"
+    }
+  },
+  {
+    "QuestId": 519000049,
+    "BinData": {
+      "field_0": 519000049,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000049,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"12-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000049_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000049_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000051,
+    "BinData": {
+      "field_0": 519000051,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000051,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"13-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000051_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000051_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002015\"]}"
+    }
+  },
+  {
+    "QuestId": 519000053,
+    "BinData": {
+      "field_0": 519000053,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000053,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"14-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000053_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000053_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000055,
+    "BinData": {
+      "field_0": 519000055,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000055,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"15-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000055_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000055_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002018\",\"e_10100101_519002012\"]}"
+    }
+  },
+  {
+    "QuestId": 519000057,
+    "BinData": {
+      "field_0": 519000057,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000057,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"19-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000057_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000057_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002019\"]}"
+    }
+  },
+  {
+    "QuestId": 519000059,
+    "BinData": {
+      "field_0": 519000059,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000059,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"20-01-功能广场\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000059_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000059_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000061,
+    "BinData": {
+      "field_0": 519000061,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000061,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"21-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000061_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000061_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002021\"]}"
+    }
+  },
+  {
+    "QuestId": 519000063,
+    "BinData": {
+      "field_0": 519000063,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000063,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"25-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000063_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000063_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000065,
+    "BinData": {
+      "field_0": 519000065,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000065,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"26-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000065_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000065_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000067,
+    "BinData": {
+      "field_0": 519000067,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000067,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"26-02-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000067_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000067_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002024\",\"e_10100101_519002078\"]}"
+    }
+  },
+  {
+    "QuestId": 519000069,
+    "BinData": {
+      "field_0": 519000069,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000069,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"29-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000069_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000069_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000071,
+    "BinData": {
+      "field_0": 519000071,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000071,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"30-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000071_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000071_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000073,
+    "BinData": {
+      "field_0": 519000073,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000073,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"31-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000073_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000073_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002030\"]}"
+    }
+  },
+  {
+    "QuestId": 519000075,
+    "BinData": {
+      "field_0": 519000075,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000075,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"34-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000075_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000075_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002031\",\"e_10100101_519002032\",\"e_10100101_519002076\"]}"
+    }
+  },
+  {
+    "QuestId": 519000077,
+    "BinData": {
+      "field_0": 519000077,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000077,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"35-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000077_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000077_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000079,
+    "BinData": {
+      "field_0": 519000079,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000079,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"35-02-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000079_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000079_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002033\",\"e_10100101_519002034\",\"e_10100101_519002079\"]}"
+    }
+  },
+  {
+    "QuestId": 519000081,
+    "BinData": {
+      "field_0": 519000081,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000081,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"37-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000081_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000081_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002035\"]}"
+    }
+  },
+  {
+    "QuestId": 519000083,
+    "BinData": {
+      "field_0": 519000083,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000083,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"38-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000083_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000083_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\"}"
+    }
+  },
+  {
+    "QuestId": 519000085,
+    "BinData": {
+      "field_0": 519000085,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":519000085,\"LevelId\":10100101,\"Type\":7,\"RegionId\":1,\"Key\":\"39-01-任务大厅\",\"EdTidName\":\"\",\"TidName\":\"Quest_519000085_QuestName_519_2\",\"EdTidDesc\":\"\",\"TidDesc\":\"Quest_519000085_QuestDesc_519_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"EdPlannedBranch\":\"development\",\"Reference\":[\"e_10100101_519002037\",\"e_10100101_519002038\"]}"
+    }
+  },
+  {
+    "QuestId": 547000000,
+    "BinData": {
+      "field_0": 547000000,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":547000000,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"无名_是\",\"EdTidName\":\"无名第一次交互判定\",\"TidName\":\"Quest_547000000_QuestName_547_1\",\"EdTidDesc\":\"无名第一次交互判定\",\"TidDesc\":\"Quest_547000000_QuestDesc_547_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":540000007}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"Reference\":[\"e_10100101_547000212\",\"q_540000007\"]}"
+    }
+  },
+  {
+    "QuestId": 547000001,
+    "BinData": {
+      "field_0": 547000001,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":547000001,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"罔理_是\",\"EdTidName\":\"无名第一次交互判定\",\"TidName\":\"Quest_547000001_QuestName_547_2\",\"EdTidDesc\":\"无名第一次交互判定\",\"TidDesc\":\"Quest_547000001_QuestDesc_547_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":540000007}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"Reference\":[\"e_10100101_547000210\",\"q_540000007\"]}"
+    }
+  },
+  {
+    "QuestId": 547000002,
+    "BinData": {
+      "field_0": 547000002,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":547000002,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"无名_非\",\"EdTidName\":\"无名第一次交互判定\",\"TidName\":\"Quest_547000002_QuestName_547_2\",\"EdTidDesc\":\"无名第一次交互判定\",\"TidDesc\":\"Quest_547000002_QuestDesc_547_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":540000007}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"Reference\":[\"e_10100101_547000212\",\"q_540000007\"]}"
+    }
+  },
+  {
+    "QuestId": 547000004,
+    "BinData": {
+      "field_0": 547000004,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":547000004,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"罔理_非\",\"EdTidName\":\"无名第一次交互判定\",\"TidName\":\"Quest_547000004_QuestName_547_2\",\"EdTidDesc\":\"无名第一次交互判定\",\"TidDesc\":\"Quest_547000004_QuestDesc_547_2\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[{\"Type\":\"PreQuest\",\"PreQuest\":540000007}]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":false,\"Reference\":[\"e_10100101_547000210\",\"q_540000007\"]}"
+    }
+  },
+  {
+    "QuestId": 547000008,
+    "BinData": {
+      "field_0": 547000008,
+      "field_1": "{\"ObjType\":\"Quest\",\"Id\":547000008,\"LevelId\":10100101,\"Type\":5,\"RegionId\":1,\"Key\":\"未能送达的礼物\",\"EdTidName\":\"未能送达的礼物\",\"TidName\":\"Quest_547000008_QuestName_547_1\",\"EdTidDesc\":\"未能送达的礼物\",\"TidDesc\":\"Quest_547000008_QuestDesc_547_1\",\"ProvideType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"DistributeType\":{\"LogicOpType\":\"AND\",\"Reverse\":false,\"Conditions\":[]},\"ShowInAcceptList\":true,\"Reference\":[\"e_10100101_506000347\",\"e_10100101_547000163\",\"e_10100101_547004002\"]}"
+    }
+  }
+]

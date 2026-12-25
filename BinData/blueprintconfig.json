@@ -1,0 +1,2592 @@
+[
+  {
+    "Id": 1,
+    "BlueprintType": "北境预研_月卵",
+    "BinData": {
+      "field_0": [],
+      "field_1": "北境预研_月卵",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 2,
+    "BlueprintType": "AudioEntity1",
+    "BinData": {
+      "field_0": [],
+      "field_1": "AudioEntity1",
+      "field_2": "Audio",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 3,
+    "BlueprintType": "BornPoint",
+    "BinData": {
+      "field_0": [],
+      "field_1": "BornPoint",
+      "field_2": "BornPoint",
+      "field_3": "ClientOnly"
+    }
+  },
+  {
+    "Id": 4,
+    "BlueprintType": "CharacterSummon1",
+    "BinData": {
+      "field_0": [],
+      "field_1": "CharacterSummon1",
+      "field_2": "CharacterSummon",
+      "field_3": "CharacterSummon"
+    }
+  },
+  {
+    "Id": 5,
+    "BlueprintType": "CombatItem1",
+    "BinData": {
+      "field_0": 5,
+      "field_1": "CombatItem1",
+      "field_2": "CombatItem",
+      "field_3": "CombatItem"
+    }
+  },
+  {
+    "Id": 6,
+    "BlueprintType": "EntityTemplateGroup",
+    "BinData": {
+      "field_0": 6,
+      "field_1": "EntityTemplateGroup",
+      "field_2": "EntityTemplateGroup",
+      "field_3": "ClientOnly"
+    }
+  },
+  {
+    "Id": 7,
+    "BlueprintType": "GamePlayRoot",
+    "BinData": {
+      "field_0": 7,
+      "field_1": "GamePlayRoot",
+      "field_2": "GameplayRootActor",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 8,
+    "BlueprintType": "LifeCollectionSpawnPoint",
+    "BinData": {
+      "field_0": [],
+      "field_1": "LifeCollectionSpawnPoint",
+      "field_2": "LifeCollection",
+      "field_3": "ClientOnly"
+    }
+  },
+  {
+    "Id": 9,
+    "BlueprintType": "Monster_Spawn",
+    "BinData": {
+      "field_0": 9,
+      "field_1": "Monster_Spawn",
+      "field_2": "Monster",
+      "field_3": "Monster"
+    }
+  },
+  {
+    "Id": 10,
+    "BlueprintType": "Monster_Squad",
+    "BinData": {
+      "field_0": 10,
+      "field_1": "Monster_Squad",
+      "field_2": "MonsterSquad",
+      "field_3": "MonsterSquad"
+    }
+  },
+  {
+    "Id": 11,
+    "BlueprintType": "Monster9",
+    "BinData": {
+      "field_0": 11,
+      "field_1": "Monster9",
+      "field_2": "Monster",
+      "field_3": "Monster"
+    }
+  },
+  {
+    "Id": 12,
+    "BlueprintType": "NPC1",
+    "BinData": {
+      "field_0": "Npc",
+      "field_1": "NPC1",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 13,
+    "BlueprintType": "NPC10",
+    "BinData": {
+      "field_0": 13,
+      "field_1": "NPC10",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 14,
+    "BlueprintType": "NPC11",
+    "BinData": {
+      "field_0": 14,
+      "field_1": "NPC11",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 15,
+    "BlueprintType": "NPC12",
+    "BinData": {
+      "field_0": 15,
+      "field_1": "NPC12",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 16,
+    "BlueprintType": "NPC13",
+    "BinData": {
+      "field_0": 16,
+      "field_1": "NPC13",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 17,
+    "BlueprintType": "NPC14",
+    "BinData": {
+      "field_0": 17,
+      "field_1": "NPC14",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 18,
+    "BlueprintType": "NPC15",
+    "BinData": {
+      "field_0": 18,
+      "field_1": "NPC15",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 19,
+    "BlueprintType": "NPC16",
+    "BinData": {
+      "field_0": 19,
+      "field_1": "NPC16",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 20,
+    "BlueprintType": "NPC17",
+    "BinData": {
+      "field_0": "Npc",
+      "field_1": "NPC17",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 21,
+    "BlueprintType": "NPC2",
+    "BinData": {
+      "field_0": 21,
+      "field_1": "NPC2",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 22,
+    "BlueprintType": "NPC3",
+    "BinData": {
+      "field_0": 22,
+      "field_1": "NPC3",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 23,
+    "BlueprintType": "NPC4",
+    "BinData": {
+      "field_0": 23,
+      "field_1": "NPC4",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 24,
+    "BlueprintType": "NPC5",
+    "BinData": {
+      "field_0": 24,
+      "field_1": "NPC5",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 25,
+    "BlueprintType": "NPC6",
+    "BinData": {
+      "field_0": 25,
+      "field_1": "NPC6",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 26,
+    "BlueprintType": "NPC7",
+    "BinData": {
+      "field_0": 26,
+      "field_1": "NPC7",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 27,
+    "BlueprintType": "NPC8",
+    "BinData": {
+      "field_0": 27,
+      "field_1": "NPC8",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 28,
+    "BlueprintType": "NPC9",
+    "BinData": {
+      "field_0": "NPC9",
+      "field_1": "NPC9",
+      "field_2": "Npc",
+      "field_3": "Npc"
+    }
+  },
+  {
+    "Id": 29,
+    "BlueprintType": "SceneItem",
+    "BinData": {
+      "field_0": 29,
+      "field_1": "SceneItem",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 30,
+    "BlueprintType": "SceneItem_Airdrop1",
+    "BinData": {
+      "field_0": 30,
+      "field_1": "SceneItem_Airdrop1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 31,
+    "BlueprintType": "SceneItem_Airdrop2",
+    "BinData": {
+      "field_0": 31,
+      "field_1": "SceneItem_Airdrop2",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 32,
+    "BlueprintType": "SceneItem_Airdrop3",
+    "BinData": {
+      "field_0": 32,
+      "field_1": "SceneItem_Airdrop3",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 33,
+    "BlueprintType": "SceneItem_AshRift1",
+    "BinData": {
+      "field_0": 33,
+      "field_1": "SceneItem_AshRift1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 34,
+    "BlueprintType": "SceneItem_BastieloDungeon_GameplayItem1",
+    "BinData": {
+      "field_0": 34,
+      "field_1": "SceneItem_BastieloDungeon_GameplayItem1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 35,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem/Group1",
+    "BinData": {
+      "field_0": 35,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem/Group1",
+      "field_2": "EntityTemplateGroup",
+      "field_3": "ClientOnly"
+    }
+  },
+  {
+    "Id": 36,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem/Group2",
+    "BinData": {
+      "field_0": 36,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem/Group2",
+      "field_2": "EntityTemplateGroup",
+      "field_3": "ClientOnly"
+    }
+  },
+  {
+    "Id": 37,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem/Group3",
+    "BinData": {
+      "field_0": 37,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem/Group3",
+      "field_2": "EntityTemplateGroup",
+      "field_3": "ClientOnly"
+    }
+  },
+  {
+    "Id": 38,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem1",
+    "BinData": {
+      "field_0": 38,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem1",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 39,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem10",
+    "BinData": {
+      "field_0": 39,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem10",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 40,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem11",
+    "BinData": {
+      "field_0": 40,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem11",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 41,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem12",
+    "BinData": {
+      "field_0": 41,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem12",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 42,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem13",
+    "BinData": {
+      "field_0": 42,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem13",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 43,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem14",
+    "BinData": {
+      "field_0": 43,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem14",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 44,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem15",
+    "BinData": {
+      "field_0": 44,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem15",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 45,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem16",
+    "BinData": {
+      "field_0": 45,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem16",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 46,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem17",
+    "BinData": {
+      "field_0": 46,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem17",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 47,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem2",
+    "BinData": {
+      "field_0": 47,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem2",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 48,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem3",
+    "BinData": {
+      "field_0": [],
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem3",
+      "field_2": "RotateSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 49,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem4",
+    "BinData": {
+      "field_0": 49,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem4",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 50,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem5",
+    "BinData": {
+      "field_0": 50,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem5",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 51,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem6",
+    "BinData": {
+      "field_0": 51,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem6",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 52,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem7",
+    "BinData": {
+      "field_0": 52,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem7",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 53,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem8",
+    "BinData": {
+      "field_0": 53,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem8",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 54,
+    "BlueprintType": "SceneItem_BBBUndergroundDungeon_GameplayItem9",
+    "BinData": {
+      "field_0": 54,
+      "field_1": "SceneItem_BBBUndergroundDungeon_GameplayItem9",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 55,
+    "BlueprintType": "SceneItem_Bomb",
+    "BinData": {
+      "field_0": 55,
+      "field_1": "SceneItem_Bomb",
+      "field_2": "BombEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 56,
+    "BlueprintType": "SceneItem_BombDestructible",
+    "BinData": {
+      "field_0": 56,
+      "field_1": "SceneItem_BombDestructible",
+      "field_2": "BombDestructibleEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 57,
+    "BlueprintType": "SceneItem_BrokenAirdrop1",
+    "BinData": {
+      "field_0": 57,
+      "field_1": "SceneItem_BrokenAirdrop1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 58,
+    "BlueprintType": "SceneItem_BrokenAirdrop2",
+    "BinData": {
+      "field_0": 58,
+      "field_1": "SceneItem_BrokenAirdrop2",
+      "field_2": "SceneItemCarryReceive",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 59,
+    "BlueprintType": "SceneItem_CarryItemReceive",
+    "BinData": {
+      "field_0": 59,
+      "field_1": "SceneItem_CarryItemReceive",
+      "field_2": "SceneItemCarryReceive",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 60,
+    "BlueprintType": "SceneItem_CarryItemTransfer",
+    "BinData": {
+      "field_0": 60,
+      "field_1": "SceneItem_CarryItemTransfer",
+      "field_2": "SceneItemCarryTransfer",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 61,
+    "BlueprintType": "SceneItem_CharacterMove",
+    "BinData": {
+      "field_0": 61,
+      "field_1": "SceneItem_CharacterMove",
+      "field_2": "PhyForceTrigger",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 62,
+    "BlueprintType": "SceneItem_Common1",
+    "BinData": {
+      "field_0": 62,
+      "field_1": "SceneItem_Common1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 63,
+    "BlueprintType": "SceneItem_CommonSwitch1",
+    "BinData": {
+      "field_0": 63,
+      "field_1": "SceneItem_CommonSwitch1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 64,
+    "BlueprintType": "SceneItem_CommonTreasureChest",
+    "BinData": {
+      "field_0": 64,
+      "field_1": "SceneItem_CommonTreasureChest",
+      "field_2": "CommonTreasureChest",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 65,
+    "BlueprintType": "SceneItem_Destructible1",
+    "BinData": {
+      "field_0": 65,
+      "field_1": "SceneItem_Destructible1",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 66,
+    "BlueprintType": "SceneItem_Destructible10",
+    "BinData": {
+      "field_0": 66,
+      "field_1": "SceneItem_Destructible10",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 67,
+    "BlueprintType": "SceneItem_Destructible11",
+    "BinData": {
+      "field_0": 67,
+      "field_1": "SceneItem_Destructible11",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 68,
+    "BlueprintType": "SceneItem_Destructible12",
+    "BinData": {
+      "field_0": [],
+      "field_1": "SceneItem_Destructible12",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 69,
+    "BlueprintType": "SceneItem_Destructible13",
+    "BinData": {
+      "field_0": 69,
+      "field_1": "SceneItem_Destructible13",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 70,
+    "BlueprintType": "SceneItem_Destructible14",
+    "BinData": {
+      "field_0": 70,
+      "field_1": "SceneItem_Destructible14",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 71,
+    "BlueprintType": "SceneItem_Destructible15",
+    "BinData": {
+      "field_0": 71,
+      "field_1": "SceneItem_Destructible15",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 72,
+    "BlueprintType": "SceneItem_Destructible16",
+    "BinData": {
+      "field_0": 72,
+      "field_1": "SceneItem_Destructible16",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 73,
+    "BlueprintType": "SceneItem_Destructible17",
+    "BinData": {
+      "field_0": 73,
+      "field_1": "SceneItem_Destructible17",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 74,
+    "BlueprintType": "SceneItem_Destructible18",
+    "BinData": {
+      "field_0": 74,
+      "field_1": "SceneItem_Destructible18",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 75,
+    "BlueprintType": "SceneItem_Destructible19",
+    "BinData": {
+      "field_0": 75,
+      "field_1": "SceneItem_Destructible19",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 76,
+    "BlueprintType": "SceneItem_Destructible2",
+    "BinData": {
+      "field_0": 76,
+      "field_1": "SceneItem_Destructible2",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 77,
+    "BlueprintType": "SceneItem_Destructible20",
+    "BinData": {
+      "field_0": 77,
+      "field_1": "SceneItem_Destructible20",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 78,
+    "BlueprintType": "SceneItem_Destructible3",
+    "BinData": {
+      "field_0": 78,
+      "field_1": "SceneItem_Destructible3",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 79,
+    "BlueprintType": "SceneItem_Destructible4",
+    "BinData": {
+      "field_0": 79,
+      "field_1": "SceneItem_Destructible4",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 80,
+    "BlueprintType": "SceneItem_Destructible5",
+    "BinData": {
+      "field_0": 80,
+      "field_1": "SceneItem_Destructible5",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 81,
+    "BlueprintType": "SceneItem_Destructible6",
+    "BinData": {
+      "field_0": 81,
+      "field_1": "SceneItem_Destructible6",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 82,
+    "BlueprintType": "SceneItem_Destructible7",
+    "BinData": {
+      "field_0": 82,
+      "field_1": "SceneItem_Destructible7",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 83,
+    "BlueprintType": "SceneItem_Destructible8",
+    "BinData": {
+      "field_0": 83,
+      "field_1": "SceneItem_Destructible8",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 84,
+    "BlueprintType": "SceneItem_Destructible9",
+    "BinData": {
+      "field_0": 84,
+      "field_1": "SceneItem_Destructible9",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 85,
+    "BlueprintType": "SceneItem_Door_Event",
+    "BinData": {
+      "field_0": 85,
+      "field_1": "SceneItem_Door_Event",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 86,
+    "BlueprintType": "SceneItem_DungeonGateway1",
+    "BinData": {
+      "field_0": 86,
+      "field_1": "SceneItem_DungeonGateway1",
+      "field_2": "SimpleInteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 87,
+    "BlueprintType": "SceneItem_DungeonGateway2",
+    "BinData": {
+      "field_0": 87,
+      "field_1": "SceneItem_DungeonGateway2",
+      "field_2": "SimpleInteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 88,
+    "BlueprintType": "SceneItem_DungeonGateway3",
+    "BinData": {
+      "field_0": 88,
+      "field_1": "SceneItem_DungeonGateway3",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 89,
+    "BlueprintType": "SceneItem_DungeonGateway6",
+    "BinData": {
+      "field_0": 89,
+      "field_1": "SceneItem_DungeonGateway6",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 90,
+    "BlueprintType": "SceneItem_DungeonGateway7",
+    "BinData": {
+      "field_0": 90,
+      "field_1": "SceneItem_DungeonGateway7",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 91,
+    "BlueprintType": "SceneItem_DynamicNavItem",
+    "BinData": {
+      "field_0": 91,
+      "field_1": "SceneItem_DynamicNavItem",
+      "field_2": "DynamicNavSwitch",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 92,
+    "BlueprintType": "SceneItem_FastTrack",
+    "BinData": {
+      "field_0": 92,
+      "field_1": "SceneItem_FastTrack",
+      "field_2": "FastTrack",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 93,
+    "BlueprintType": "SceneItem_FitrOreProcess1",
+    "BinData": {
+      "field_0": 93,
+      "field_1": "SceneItem_FitrOreProcess1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 94,
+    "BlueprintType": "SceneItem_Flamethrower1",
+    "BinData": {
+      "field_0": 94,
+      "field_1": "SceneItem_Flamethrower1",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 95,
+    "BlueprintType": "SceneItem_Flamethrower2",
+    "BinData": {
+      "field_0": 95,
+      "field_1": "SceneItem_Flamethrower2",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 96,
+    "BlueprintType": "SceneItem_FlameTransportPipe",
+    "BinData": {
+      "field_0": 96,
+      "field_1": "SceneItem_FlameTransportPipe",
+      "field_2": "FlameTransportPipe",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 97,
+    "BlueprintType": "SceneItem_GamePlayEntity1",
+    "BinData": {
+      "field_0": 97,
+      "field_1": "SceneItem_GamePlayEntity1",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 98,
+    "BlueprintType": "SceneItem_GamePlayEntity10",
+    "BinData": {
+      "field_0": 98,
+      "field_1": "SceneItem_GamePlayEntity10",
+      "field_2": "HelixHook",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 99,
+    "BlueprintType": "SceneItem_GamePlayEntity11",
+    "BinData": {
+      "field_0": 99,
+      "field_1": "SceneItem_GamePlayEntity11",
+      "field_2": "ChargedCatapult",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 100,
+    "BlueprintType": "SceneItem_GamePlayEntity3",
+    "BinData": {
+      "field_0": 100,
+      "field_1": "SceneItem_GamePlayEntity3",
+      "field_2": "FlameJumpPoint",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 101,
+    "BlueprintType": "SceneItem_GamePlayEntity4",
+    "BinData": {
+      "field_0": 101,
+      "field_1": "SceneItem_GamePlayEntity4",
+      "field_2": "FlowingFountain",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 102,
+    "BlueprintType": "SceneItem_GamePlayEntity5",
+    "BinData": {
+      "field_0": 102,
+      "field_1": "SceneItem_GamePlayEntity5",
+      "field_2": "ChargedCatapult",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 103,
+    "BlueprintType": "SceneItem_GamePlayEntity6",
+    "BinData": {
+      "field_0": 103,
+      "field_1": "SceneItem_GamePlayEntity6",
+      "field_2": "HelixHook",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 104,
+    "BlueprintType": "SceneItem_GamePlayEntity7",
+    "BinData": {
+      "field_0": 104,
+      "field_1": "SceneItem_GamePlayEntity7",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 105,
+    "BlueprintType": "SceneItem_GamePlayEntity8",
+    "BinData": {
+      "field_0": 105,
+      "field_1": "SceneItem_GamePlayEntity8",
+      "field_2": "TroopCannon",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 106,
+    "BlueprintType": "SceneItem_GamePlayEntity9",
+    "BinData": {
+      "field_0": 106,
+      "field_1": "SceneItem_GamePlayEntity9",
+      "field_2": "HelixHook",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 107,
+    "BlueprintType": "SceneItem_Gather1",
+    "BinData": {
+      "field_0": 107,
+      "field_1": "SceneItem_Gather1",
+      "field_2": "DungeonGather",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 108,
+    "BlueprintType": "SceneItem_GatherFlag1",
+    "BinData": {
+      "field_0": 108,
+      "field_1": "SceneItem_GatherFlag1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 109,
+    "BlueprintType": "SceneItem_GeneralMove1",
+    "BinData": {
+      "field_0": 109,
+      "field_1": "SceneItem_GeneralMove1",
+      "field_2": "GeneralMoveEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 110,
+    "BlueprintType": "SceneItem_GoddessField002",
+    "BinData": {
+      "field_0": 110,
+      "field_1": "SceneItem_GoddessField002",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 111,
+    "BlueprintType": "SceneItem_GoddessField003",
+    "BinData": {
+      "field_0": 111,
+      "field_1": "SceneItem_GoddessField003",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 112,
+    "BlueprintType": "SceneItem_GoddessField004",
+    "BinData": {
+      "field_0": 112,
+      "field_1": "SceneItem_GoddessField004",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 113,
+    "BlueprintType": "SceneItem_GoddessField005",
+    "BinData": {
+      "field_0": 113,
+      "field_1": "SceneItem_GoddessField005",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 114,
+    "BlueprintType": "SceneItem_Group",
+    "BinData": {
+      "field_0": 114,
+      "field_1": "SceneItem_Group",
+      "field_2": "EntityGroup",
+      "field_3": "EntityGroup"
+    }
+  },
+  {
+    "Id": 115,
+    "BlueprintType": "SceneItem_InteractableGate1",
+    "BinData": {
+      "field_0": 115,
+      "field_1": "SceneItem_InteractableGate1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 116,
+    "BlueprintType": "SceneItem_InteractableGate2",
+    "BinData": {
+      "field_0": 116,
+      "field_1": "SceneItem_InteractableGate2",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 117,
+    "BlueprintType": "SceneItem_Island002",
+    "BinData": {
+      "field_0": 117,
+      "field_1": "SceneItem_Island002",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 118,
+    "BlueprintType": "SceneItem_Island003",
+    "BinData": {
+      "field_0": 118,
+      "field_1": "SceneItem_Island003",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 119,
+    "BlueprintType": "SceneItem_Island004",
+    "BinData": {
+      "field_0": 119,
+      "field_1": "SceneItem_Island004",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 120,
+    "BlueprintType": "SceneItem_Island005",
+    "BinData": {
+      "field_0": 120,
+      "field_1": "SceneItem_Island005",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 121,
+    "BlueprintType": "SceneItem_Island006",
+    "BinData": {
+      "field_0": 121,
+      "field_1": "SceneItem_Island006",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 122,
+    "BlueprintType": "SceneItem_Island007",
+    "BinData": {
+      "field_0": 122,
+      "field_1": "SceneItem_Island007",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 123,
+    "BlueprintType": "SceneItem_Island008",
+    "BinData": {
+      "field_0": 123,
+      "field_1": "SceneItem_Island008",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 124,
+    "BlueprintType": "SceneItem_LevelQTE",
+    "BinData": {
+      "field_0": 124,
+      "field_1": "SceneItem_LevelQTE",
+      "field_2": "LevelQteEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 125,
+    "BlueprintType": "SceneItem_MonopolyInteract",
+    "BinData": {
+      "field_0": 125,
+      "field_1": "SceneItem_MonopolyInteract",
+      "field_2": "MonopolyInteractEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 126,
+    "BlueprintType": "SceneItem_Movable1",
+    "BinData": {
+      "field_0": 126,
+      "field_1": "SceneItem_Movable1",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 127,
+    "BlueprintType": "SceneItem_Movable2",
+    "BinData": {
+      "field_0": 127,
+      "field_1": "SceneItem_Movable2",
+      "field_2": "RotateSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 128,
+    "BlueprintType": "SceneItem_Movable3",
+    "BinData": {
+      "field_0": 128,
+      "field_1": "SceneItem_Movable3",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 129,
+    "BlueprintType": "SceneItem_Movable4",
+    "BinData": {
+      "field_0": 129,
+      "field_1": "SceneItem_Movable4",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 130,
+    "BlueprintType": "SceneItem_Movable7",
+    "BinData": {
+      "field_0": 130,
+      "field_1": "SceneItem_Movable7",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 131,
+    "BlueprintType": "SceneItem_Movable8",
+    "BinData": {
+      "field_0": 131,
+      "field_1": "SceneItem_Movable8",
+      "field_2": "RotateSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 132,
+    "BlueprintType": "SceneItem_MovableWithState1",
+    "BinData": {
+      "field_0": 132,
+      "field_1": "SceneItem_MovableWithState1",
+      "field_2": "RotateSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 133,
+    "BlueprintType": "SceneItem_MovementTrigger",
+    "BinData": {
+      "field_0": 133,
+      "field_1": "SceneItem_MovementTrigger",
+      "field_2": "EntityMovementTrigger",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 134,
+    "BlueprintType": "SceneItem_Omni1",
+    "BinData": {
+      "field_0": 134,
+      "field_1": "SceneItem_Omni1",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 135,
+    "BlueprintType": "SceneItem_Omni2",
+    "BinData": {
+      "field_0": 135,
+      "field_1": "SceneItem_Omni2",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 136,
+    "BlueprintType": "SceneItem_Omni3",
+    "BinData": {
+      "field_0": 136,
+      "field_1": "SceneItem_Omni3",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 137,
+    "BlueprintType": "SceneItem_P41",
+    "BinData": {
+      "field_0": 137,
+      "field_1": "SceneItem_P41",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 138,
+    "BlueprintType": "SceneItem_P42",
+    "BinData": {
+      "field_0": 138,
+      "field_1": "SceneItem_P42",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 139,
+    "BlueprintType": "SceneItem_P43",
+    "BinData": {
+      "field_0": 139,
+      "field_1": "SceneItem_P43",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 140,
+    "BlueprintType": "SceneItem_P44",
+    "BinData": {
+      "field_0": 140,
+      "field_1": "SceneItem_P44",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 141,
+    "BlueprintType": "SceneItem_P45",
+    "BinData": {
+      "field_0": 141,
+      "field_1": "SceneItem_P45",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 142,
+    "BlueprintType": "SceneItem_PositionMove1",
+    "BinData": {
+      "field_0": 142,
+      "field_1": "SceneItem_PositionMove1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 143,
+    "BlueprintType": "SceneItem_QTE1",
+    "BinData": {
+      "field_0": 143,
+      "field_1": "SceneItem_QTE1",
+      "field_2": "QteTimeScale",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 144,
+    "BlueprintType": "SceneItem_RescueTeaching1",
+    "BinData": {
+      "field_0": 144,
+      "field_1": "SceneItem_RescueTeaching1",
+      "field_2": "RescueTeaching",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 145,
+    "BlueprintType": "SceneItem_Respawn1",
+    "BinData": {
+      "field_0": 145,
+      "field_1": "SceneItem_Respawn1",
+      "field_2": "BoundaryRespawn",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 146,
+    "BlueprintType": "SceneItem_SceneAura1",
+    "BinData": {
+      "field_0": 146,
+      "field_1": "SceneItem_SceneAura1",
+      "field_2": "SceneAura",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 147,
+    "BlueprintType": "SceneItem_ScenePostProcess",
+    "BinData": {
+      "field_0": 147,
+      "field_1": "SceneItem_ScenePostProcess",
+      "field_2": "ScenePostProcess",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 148,
+    "BlueprintType": "SceneItem_SideQuestEntity1",
+    "BinData": {
+      "field_0": 148,
+      "field_1": "SceneItem_SideQuestEntity1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 149,
+    "BlueprintType": "SceneItem_SideQuestEntity2",
+    "BinData": {
+      "field_0": 149,
+      "field_1": "SceneItem_SideQuestEntity2",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 150,
+    "BlueprintType": "SceneItem_SideQuestEntity3",
+    "BinData": {
+      "field_0": 150,
+      "field_1": "SceneItem_SideQuestEntity3",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 151,
+    "BlueprintType": "SceneItem_SideQuestEntity4",
+    "BinData": {
+      "field_0": 151,
+      "field_1": "SceneItem_SideQuestEntity4",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 152,
+    "BlueprintType": "SceneItem_SideQuestEntity5",
+    "BinData": {
+      "field_0": 152,
+      "field_1": "SceneItem_SideQuestEntity5",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 153,
+    "BlueprintType": "SceneItem_SideQuestEntity6",
+    "BinData": {
+      "field_0": 153,
+      "field_1": "SceneItem_SideQuestEntity6",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 154,
+    "BlueprintType": "SceneItem_SpecialArea1",
+    "BinData": {
+      "field_0": 154,
+      "field_1": "SceneItem_SpecialArea1",
+      "field_2": "SafeZone",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 155,
+    "BlueprintType": "SceneItem_SpecialArea10",
+    "BinData": {
+      "field_0": 155,
+      "field_1": "SceneItem_SpecialArea10",
+      "field_2": "SafeZone",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 156,
+    "BlueprintType": "SceneItem_SpecialArea2",
+    "BinData": {
+      "field_0": 156,
+      "field_1": "SceneItem_SpecialArea2",
+      "field_2": "AccelerateArea",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 157,
+    "BlueprintType": "SceneItem_SpecialArea3",
+    "BinData": {
+      "field_0": 157,
+      "field_1": "SceneItem_SpecialArea3",
+      "field_2": "AoiWhiteListArea",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 158,
+    "BlueprintType": "SceneItem_SpecialArea6",
+    "BinData": {
+      "field_0": 158,
+      "field_1": "SceneItem_SpecialArea6",
+      "field_2": "SafeZone",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 159,
+    "BlueprintType": "SceneItem_SpecialArea7",
+    "BinData": {
+      "field_0": 159,
+      "field_1": "SceneItem_SpecialArea7",
+      "field_2": "SafeZone",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 160,
+    "BlueprintType": "SceneItem_SpecialArea8",
+    "BinData": {
+      "field_0": 160,
+      "field_1": "SceneItem_SpecialArea8",
+      "field_2": "BattleArea",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 161,
+    "BlueprintType": "SceneItem_SpineMove",
+    "BinData": {
+      "field_0": 161,
+      "field_1": "SceneItem_SpineMove",
+      "field_2": "SplineMove",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 162,
+    "BlueprintType": "SceneItem_StateSequencerPlayer",
+    "BinData": {
+      "field_0": 162,
+      "field_1": "SceneItem_StateSequencerPlayer",
+      "field_2": "StateSequencerPlayer",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 163,
+    "BlueprintType": "SceneItem_Story",
+    "BinData": {
+      "field_0": 163,
+      "field_1": "SceneItem_Story",
+      "field_2": "StoryTrigger",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 164,
+    "BlueprintType": "SceneItem_Streaming1",
+    "BinData": {
+      "field_0": 164,
+      "field_1": "SceneItem_Streaming1",
+      "field_2": "StreamingRegion",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 165,
+    "BlueprintType": "SceneItem_SuperCannon",
+    "BinData": {
+      "field_0": 165,
+      "field_1": "SceneItem_SuperCannon",
+      "field_2": "SuperCannon",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 166,
+    "BlueprintType": "SceneItem_Teleporter1",
+    "BinData": {
+      "field_0": 166,
+      "field_1": "SceneItem_Teleporter1",
+      "field_2": "TeleporterEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 167,
+    "BlueprintType": "SceneItem_Transporter1",
+    "BinData": {
+      "field_0": 167,
+      "field_1": "SceneItem_Transporter1",
+      "field_2": "Transporter",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 168,
+    "BlueprintType": "SceneItem_Trap1",
+    "BinData": {
+      "field_0": 168,
+      "field_1": "SceneItem_Trap1",
+      "field_2": "TrapWithEffect",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 169,
+    "BlueprintType": "SceneItem_TreasureBox2",
+    "BinData": {
+      "field_0": 169,
+      "field_1": "SceneItem_TreasureBox2",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 170,
+    "BlueprintType": "SceneItem_Trigger1",
+    "BinData": {
+      "field_0": 170,
+      "field_1": "SceneItem_Trigger1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 171,
+    "BlueprintType": "SceneItem_TroopCannon",
+    "BinData": {
+      "field_0": 171,
+      "field_1": "SceneItem_TroopCannon",
+      "field_2": "TroopCannon",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 172,
+    "BlueprintType": "SceneItem_Watchtower1",
+    "BinData": {
+      "field_0": 172,
+      "field_1": "SceneItem_Watchtower1",
+      "field_2": "Watchtower",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 173,
+    "BlueprintType": "SceneItem1",
+    "BinData": {
+      "field_0": 173,
+      "field_1": "SceneItem1",
+      "field_2": "Spline",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 174,
+    "BlueprintType": "SceneItem10",
+    "BinData": {
+      "field_0": 174,
+      "field_1": "SceneItem10",
+      "field_2": "TriggerLevelCameraRange",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 175,
+    "BlueprintType": "SceneItem11",
+    "BinData": {
+      "field_0": 175,
+      "field_1": "SceneItem11",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 176,
+    "BlueprintType": "SceneItem12",
+    "BinData": {
+      "field_0": 176,
+      "field_1": "SceneItem12",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 177,
+    "BlueprintType": "SceneItem13",
+    "BinData": {
+      "field_0": 177,
+      "field_1": "SceneItem13",
+      "field_2": "SimpleEffectItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 178,
+    "BlueprintType": "SceneItem14",
+    "BinData": {
+      "field_0": 178,
+      "field_1": "SceneItem14",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 179,
+    "BlueprintType": "SceneItem15",
+    "BinData": {
+      "field_0": 179,
+      "field_1": "SceneItem15",
+      "field_2": "ProgressGameplay",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 180,
+    "BlueprintType": "SceneItem16",
+    "BinData": {
+      "field_0": 180,
+      "field_1": "SceneItem16",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 181,
+    "BlueprintType": "SceneItem17",
+    "BinData": {
+      "field_0": 181,
+      "field_1": "SceneItem17",
+      "field_2": "LevelLocationEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 182,
+    "BlueprintType": "SceneItem2",
+    "BinData": {
+      "field_0": 182,
+      "field_1": "SceneItem2",
+      "field_2": "AiSpawnerWithState",
+      "field_3": "AiSpawnerMgr"
+    }
+  },
+  {
+    "Id": 183,
+    "BlueprintType": "SceneItem3",
+    "BinData": {
+      "field_0": 183,
+      "field_1": "SceneItem3",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 184,
+    "BlueprintType": "SceneItem4",
+    "BinData": {
+      "field_0": 184,
+      "field_1": "SceneItem4",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 185,
+    "BlueprintType": "SceneItem5",
+    "BinData": {
+      "field_0": 185,
+      "field_1": "SceneItem5",
+      "field_2": "EntityLinkEffectSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 186,
+    "BlueprintType": "SceneItem6",
+    "BinData": {
+      "field_0": 186,
+      "field_1": "SceneItem6",
+      "field_2": "AiSpawnerWithState",
+      "field_3": "AiSpawnerMgr"
+    }
+  },
+  {
+    "Id": 187,
+    "BlueprintType": "SceneItem7",
+    "BinData": {
+      "field_0": 187,
+      "field_1": "SceneItem7",
+      "field_2": "BeChasedWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 188,
+    "BlueprintType": "SceneItem8",
+    "BinData": {
+      "field_0": 188,
+      "field_1": "SceneItem8",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 189,
+    "BlueprintType": "SceneItem9",
+    "BinData": {
+      "field_0": 189,
+      "field_1": "SceneItem9",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 190,
+    "BlueprintType": "SeatActor",
+    "BinData": {
+      "field_0": 190,
+      "field_1": "SeatActor",
+      "field_2": "SeatEntity",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 191,
+    "BlueprintType": "TestEntity_NPC1",
+    "BinData": {
+      "field_0": 191,
+      "field_1": "TestEntity_NPC1",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 192,
+    "BlueprintType": "TestEntity_NPC2",
+    "BinData": {
+      "field_0": 192,
+      "field_1": "TestEntity_NPC2",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 193,
+    "BlueprintType": "TestEntity_SceneItem",
+    "BinData": {
+      "field_0": 193,
+      "field_1": "TestEntity_SceneItem",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 194,
+    "BlueprintType": "TestEntity_SceneItem/Nothern/BrokenIce1",
+    "BinData": {
+      "field_0": 194,
+      "field_1": "TestEntity_SceneItem/Nothern/BrokenIce1",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 195,
+    "BlueprintType": "TestEntity_SceneItem/Nothern/ChaseAnimal1",
+    "BinData": {
+      "field_0": 195,
+      "field_1": "TestEntity_SceneItem/Nothern/ChaseAnimal1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 196,
+    "BlueprintType": "TestEntity_SceneItem/Nothern/RockPlatform1",
+    "BinData": {
+      "field_0": 196,
+      "field_1": "TestEntity_SceneItem/Nothern/RockPlatform1",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 197,
+    "BlueprintType": "TestEntity_SceneItem/Nothern/TimeSpaceGate1",
+    "BinData": {
+      "field_0": 197,
+      "field_1": "TestEntity_SceneItem/Nothern/TimeSpaceGate1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 198,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan1",
+    "BinData": {
+      "field_0": 198,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 199,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan10",
+    "BinData": {
+      "field_0": 199,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan10",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 200,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan11",
+    "BinData": {
+      "field_0": 200,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan11",
+      "field_2": "RotateSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 201,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan12",
+    "BinData": {
+      "field_0": 201,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan12",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 202,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan2",
+    "BinData": {
+      "field_0": 202,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan2",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 203,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan3",
+    "BinData": {
+      "field_0": 203,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan3",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 204,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan4",
+    "BinData": {
+      "field_0": 204,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan4",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 205,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan5",
+    "BinData": {
+      "field_0": 205,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan5",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 206,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan6",
+    "BinData": {
+      "field_0": 206,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan6",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 207,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan7",
+    "BinData": {
+      "field_0": 207,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan7",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 208,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan8",
+    "BinData": {
+      "field_0": 208,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan8",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 209,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Fubingyuan9",
+    "BinData": {
+      "field_0": 209,
+      "field_1": "TestEntity_SceneItem/TestEntity_Fubingyuan9",
+      "field_2": "MoveSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 210,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_GuDingYin/Test_LiftingPlatform1",
+    "BinData": {
+      "field_0": 210,
+      "field_1": "TestEntity_SceneItem/TestEntity_GuDingYin/Test_LiftingPlatform1",
+      "field_2": "SimpleInteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 211,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_GuDingYin/Test_LiftingPlatform2",
+    "BinData": {
+      "field_0": 211,
+      "field_1": "TestEntity_SceneItem/TestEntity_GuDingYin/Test_LiftingPlatform2",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 212,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu1",
+    "BinData": {
+      "field_0": 212,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu1",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 213,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu10",
+    "BinData": {
+      "field_0": 213,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu10",
+      "field_2": "SceneItemCarryTransfer",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 214,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu11",
+    "BinData": {
+      "field_0": 214,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu11",
+      "field_2": "SceneItemCarryTransfer",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 215,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu12",
+    "BinData": {
+      "field_0": 215,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu12",
+      "field_2": "SceneItemCarryTransfer",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 216,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu2",
+    "BinData": {
+      "field_0": 216,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu2",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 217,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu3",
+    "BinData": {
+      "field_0": 217,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu3",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 218,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu4",
+    "BinData": {
+      "field_0": 218,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu4",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 219,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu5",
+    "BinData": {
+      "field_0": 219,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu5",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 220,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu6",
+    "BinData": {
+      "field_0": 220,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu6",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 221,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu7",
+    "BinData": {
+      "field_0": 221,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu7",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 222,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu8",
+    "BinData": {
+      "field_0": 222,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu8",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 223,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Hezhenyu9",
+    "BinData": {
+      "field_0": 223,
+      "field_1": "TestEntity_SceneItem/TestEntity_Hezhenyu9",
+      "field_2": "SceneItemCarryTransfer",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 224,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei1",
+    "BinData": {
+      "field_0": 224,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 225,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei2",
+    "BinData": {
+      "field_0": 225,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei2",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 226,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei3",
+    "BinData": {
+      "field_0": 226,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei3",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 227,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei4",
+    "BinData": {
+      "field_0": 227,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei4",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 228,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei5",
+    "BinData": {
+      "field_0": 228,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei5",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 229,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei6",
+    "BinData": {
+      "field_0": 229,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei6",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 230,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Huangrenpei7",
+    "BinData": {
+      "field_0": 230,
+      "field_1": "TestEntity_SceneItem/TestEntity_Huangrenpei7",
+      "field_2": "OmniSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 231,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_TroopShip_1",
+    "BinData": {
+      "field_0": 231,
+      "field_1": "TestEntity_SceneItem/TestEntity_TroopShip_1",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 232,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng1",
+    "BinData": {
+      "field_0": 232,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng1",
+      "field_2": "MoveSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 233,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng10",
+    "BinData": {
+      "field_0": 233,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng10",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 234,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng11",
+    "BinData": {
+      "field_0": 234,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng11",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 235,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng12",
+    "BinData": {
+      "field_0": 235,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng12",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 236,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng13",
+    "BinData": {
+      "field_0": 236,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng13",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 237,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng14",
+    "BinData": {
+      "field_0": 237,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng14",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 238,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng15",
+    "BinData": {
+      "field_0": 238,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng15",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 239,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng16",
+    "BinData": {
+      "field_0": 239,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng16",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 240,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng17",
+    "BinData": {
+      "field_0": 240,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng17",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 241,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng2",
+    "BinData": {
+      "field_0": 241,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng2",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 242,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng3",
+    "BinData": {
+      "field_0": 242,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng3",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 243,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng4",
+    "BinData": {
+      "field_0": 243,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng4",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 244,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng5",
+    "BinData": {
+      "field_0": 244,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng5",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 245,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng6",
+    "BinData": {
+      "field_0": 245,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng6",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 246,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng7",
+    "BinData": {
+      "field_0": 246,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng7",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 247,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng8",
+    "BinData": {
+      "field_0": 247,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng8",
+      "field_2": "RangeWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 248,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zengzhuofeng9",
+    "BinData": {
+      "field_0": 248,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zengzhuofeng9",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 249,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zhangsuli1",
+    "BinData": {
+      "field_0": 249,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zhangsuli1",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 250,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zhangsuli2",
+    "BinData": {
+      "field_0": 250,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zhangsuli2",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 251,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zhangsuli3",
+    "BinData": {
+      "field_0": 251,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zhangsuli3",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 252,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zhangsuli4",
+    "BinData": {
+      "field_0": 252,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zhangsuli4",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 253,
+    "BlueprintType": "TestEntity_SceneItem/TestEntity_Zhangsuli5",
+    "BinData": {
+      "field_0": 253,
+      "field_1": "TestEntity_SceneItem/TestEntity_Zhangsuli5",
+      "field_2": "InteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 254,
+    "BlueprintType": "TestEntity_SceneItem1",
+    "BinData": {
+      "field_0": 254,
+      "field_1": "TestEntity_SceneItem1",
+      "field_2": "RotateSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 255,
+    "BlueprintType": "TestEntity_SceneItem2",
+    "BinData": {
+      "field_0": 255,
+      "field_1": "TestEntity_SceneItem2",
+      "field_2": "BeHitSceneItem",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 256,
+    "BlueprintType": "TestEntity_SceneItem3",
+    "BinData": {
+      "field_0": 256,
+      "field_1": "TestEntity_SceneItem3",
+      "field_2": "RotateSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 257,
+    "BlueprintType": "TestEntity_SceneItem4",
+    "BinData": {
+      "field_0": 257,
+      "field_1": "TestEntity_SceneItem4",
+      "field_2": "RotateSceneItemWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 258,
+    "BlueprintType": "TestEntity_SceneItem5",
+    "BinData": {
+      "field_0": 258,
+      "field_1": "TestEntity_SceneItem5",
+      "field_2": "SimpleInteractWithState",
+      "field_3": "Item"
+    }
+  },
+  {
+    "Id": 259,
+    "BlueprintType": "Ts_P40_Missile",
+    "BinData": {
+      "field_0": 259,
+      "field_1": "Ts_P40_Missile",
+      "field_2": "SceneItem",
+      "field_3": "Item"
+    }
+  }
+]

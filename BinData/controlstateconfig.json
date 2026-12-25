@@ -1,0 +1,39 @@
+[
+  {
+    "ElementId": 0,
+    "BinData": {}
+  },
+  {
+    "ElementId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 111000073,
+      "field_2": 1013010,
+      "field_3": 2
+    }
+  },
+  {
+    "ElementId": 2,
+    "BinData": {
+      "field_0": 2
+    }
+  },
+  {
+    "ElementId": 3,
+    "BinData": {
+      "field_0": 3
+    }
+  },
+  {
+    "ElementId": 4,
+    "BinData": {
+      "field_0": 4
+    }
+  },
+  {
+    "ElementId": 5,
+    "BinData": {
+      "field_0": 5
+    }
+  }
+]

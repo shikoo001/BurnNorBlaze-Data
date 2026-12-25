@@ -1,0 +1,5921 @@
+[
+  {
+    "Id": 1,
+    "SkillUpId": 10050101,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 10050101,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 2,
+    "SkillUpId": 10050101,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 10050101,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 3,
+    "SkillUpId": 10050101,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 10050101,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 4,
+    "SkillUpId": 10050101,
+    "BinData": {
+      "field_0": [
+        8,
+        24
+      ],
+      "field_1": 10050101,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 5,
+    "SkillUpId": 10050101,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 10050101,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 10,
+    "SkillUpId": 10050201,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10050201,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 11,
+    "SkillUpId": 10050201,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 10050201,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 12,
+    "SkillUpId": 10050201,
+    "BinData": {
+      "field_0": [
+        244,
+        255,
+        255,
+        255,
+        32,
+        28,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_1": 10050201,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 13,
+    "SkillUpId": 10050201,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 10050201,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 14,
+    "SkillUpId": 10050201,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 10050201,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 19,
+    "SkillUpId": 10050301,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 10050301,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 20,
+    "SkillUpId": 10050301,
+    "BinData": {
+      "field_0": [
+        192,
+        18,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "field_1": 10050301,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 21,
+    "SkillUpId": 10050301,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 10050301,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 22,
+    "SkillUpId": 10050301,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 10050301,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 23,
+    "SkillUpId": 10050301,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 10050301,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 28,
+    "SkillUpId": 10050401,
+    "BinData": {
+      "field_0": [
+        0,
+        0
+      ],
+      "field_1": 10050401,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 29,
+    "SkillUpId": 10050401,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10050401,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 30,
+    "SkillUpId": 10050401,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 10050401,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 31,
+    "SkillUpId": 10050401,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 10050401,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 32,
+    "SkillUpId": 10050401,
+    "BinData": {
+      "field_0": [
+        244,
+        255,
+        255,
+        255,
+        12,
+        48,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_1": 10050401,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 37,
+    "SkillUpId": 10050501,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 10050501,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 38,
+    "SkillUpId": 10050501,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 10050501,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 39,
+    "SkillUpId": 10050501,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 10050501,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 40,
+    "SkillUpId": 10050501,
+    "BinData": {
+      "field_0": [
+        10000010,
+        0,
+        0
+      ],
+      "field_1": 10050501,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 41,
+    "SkillUpId": 10050501,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 10050501,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 46,
+    "SkillUpId": 10050502,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 10050502,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 47,
+    "SkillUpId": 10050502,
+    "BinData": {
+      "field_0": 47,
+      "field_1": 10050502,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 48,
+    "SkillUpId": 10050502,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10050502,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 49,
+    "SkillUpId": 10050502,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10050502,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 50,
+    "SkillUpId": 10050502,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 10050502,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 55,
+    "SkillUpId": 10050503,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 10050503,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 56,
+    "SkillUpId": 10050503,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 10050503,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 57,
+    "SkillUpId": 10050503,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 10050503,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 58,
+    "SkillUpId": 10050503,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 10050503,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 59,
+    "SkillUpId": 10050503,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 10050503,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 64,
+    "SkillUpId": 10050504,
+    "BinData": {
+      "field_0": 64,
+      "field_1": 10050504,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 65,
+    "SkillUpId": 10050504,
+    "BinData": {
+      "field_0": 65,
+      "field_1": 10050504,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 66,
+    "SkillUpId": 10050504,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 10050504,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 67,
+    "SkillUpId": 10050504,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 10050504,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 68,
+    "SkillUpId": 10050504,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10050504,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 73,
+    "SkillUpId": 10050505,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 10050505,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 74,
+    "SkillUpId": 10050505,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 10050505,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 75,
+    "SkillUpId": 10050505,
+    "BinData": {
+      "field_0": 75,
+      "field_1": 10050505,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 76,
+    "SkillUpId": 10050505,
+    "BinData": {
+      "field_0": 76,
+      "field_1": 10050505,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 77,
+    "SkillUpId": 10050505,
+    "BinData": {
+      "field_0": 77,
+      "field_1": 10050505,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 82,
+    "SkillUpId": 10050506,
+    "BinData": {
+      "field_0": 82,
+      "field_1": 10050506,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 83,
+    "SkillUpId": 10050506,
+    "BinData": {
+      "field_0": 83,
+      "field_1": 10050506,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 84,
+    "SkillUpId": 10050506,
+    "BinData": {
+      "field_0": 84,
+      "field_1": 10050506,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 85,
+    "SkillUpId": 10050506,
+    "BinData": {
+      "field_0": 85,
+      "field_1": 10050506,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 86,
+    "SkillUpId": 10050506,
+    "BinData": {
+      "field_0": 86,
+      "field_1": 10050506,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 91,
+    "SkillUpId": 10050602,
+    "BinData": {
+      "field_0": 91,
+      "field_1": 10050602,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 92,
+    "SkillUpId": 10050602,
+    "BinData": {
+      "field_0": 92,
+      "field_1": 10050602,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 93,
+    "SkillUpId": 10050602,
+    "BinData": {
+      "field_0": 93,
+      "field_1": 10050602,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 94,
+    "SkillUpId": 10050602,
+    "BinData": {
+      "field_0": 94,
+      "field_1": 10050602,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 95,
+    "SkillUpId": 10050602,
+    "BinData": {
+      "field_0": 95,
+      "field_1": 10050602,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 100,
+    "SkillUpId": 10050603,
+    "BinData": {
+      "field_0": 100,
+      "field_1": 10050603,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 101,
+    "SkillUpId": 10050603,
+    "BinData": {
+      "field_0": 101,
+      "field_1": 10050603,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 102,
+    "SkillUpId": 10050603,
+    "BinData": {
+      "field_0": 102,
+      "field_1": 10050603,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 103,
+    "SkillUpId": 10050603,
+    "BinData": {
+      "field_0": 103,
+      "field_1": 10050603,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 104,
+    "SkillUpId": 10050603,
+    "BinData": {
+      "field_0": 104,
+      "field_1": 10050603,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 109,
+    "SkillUpId": 10050604,
+    "BinData": {
+      "field_0": 109,
+      "field_1": 10050604,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 110,
+    "SkillUpId": 10050604,
+    "BinData": {
+      "field_0": 110,
+      "field_1": 10050604,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 111,
+    "SkillUpId": 10050604,
+    "BinData": {
+      "field_0": 111,
+      "field_1": 10050604,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 112,
+    "SkillUpId": 10050604,
+    "BinData": {
+      "field_0": 112,
+      "field_1": 10050604,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 113,
+    "SkillUpId": 10050604,
+    "BinData": {
+      "field_0": 113,
+      "field_1": 10050604,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 118,
+    "SkillUpId": 10130101,
+    "BinData": {
+      "field_0": 118,
+      "field_1": 10130101,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 119,
+    "SkillUpId": 10130101,
+    "BinData": {
+      "field_0": 119,
+      "field_1": 10130101,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 120,
+    "SkillUpId": 10130101,
+    "BinData": {
+      "field_0": 120,
+      "field_1": 10130101,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 121,
+    "SkillUpId": 10130101,
+    "BinData": {
+      "field_0": 121,
+      "field_1": 10130101,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 122,
+    "SkillUpId": 10130101,
+    "BinData": {
+      "field_0": 122,
+      "field_1": 10130101,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 127,
+    "SkillUpId": 10130201,
+    "BinData": {
+      "field_0": 127,
+      "field_1": 10130201,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 128,
+    "SkillUpId": 10130201,
+    "BinData": {
+      "field_0": 128,
+      "field_1": 10130201,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 129,
+    "SkillUpId": 10130201,
+    "BinData": {
+      "field_0": 129,
+      "field_1": 10130201,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 130,
+    "SkillUpId": 10130201,
+    "BinData": {
+      "field_0": 130,
+      "field_1": 10130201,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 131,
+    "SkillUpId": 10130201,
+    "BinData": {
+      "field_0": 131,
+      "field_1": 10130201,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 136,
+    "SkillUpId": 10130301,
+    "BinData": {
+      "field_0": 136,
+      "field_1": 10130301,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 137,
+    "SkillUpId": 10130301,
+    "BinData": {
+      "field_0": 137,
+      "field_1": 10130301,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 138,
+    "SkillUpId": 10130301,
+    "BinData": {
+      "field_0": 138,
+      "field_1": 10130301,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 139,
+    "SkillUpId": 10130301,
+    "BinData": {
+      "field_0": 139,
+      "field_1": 10130301,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 140,
+    "SkillUpId": 10130301,
+    "BinData": {
+      "field_0": 140,
+      "field_1": 10130301,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 145,
+    "SkillUpId": 10130401,
+    "BinData": {
+      "field_0": 145,
+      "field_1": 10130401,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 146,
+    "SkillUpId": 10130401,
+    "BinData": {
+      "field_0": 146,
+      "field_1": 10130401,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 147,
+    "SkillUpId": 10130401,
+    "BinData": {
+      "field_0": 147,
+      "field_1": 10130401,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 148,
+    "SkillUpId": 10130401,
+    "BinData": {
+      "field_0": 148,
+      "field_1": 10130401,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 149,
+    "SkillUpId": 10130401,
+    "BinData": {
+      "field_0": 149,
+      "field_1": 10130401,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 154,
+    "SkillUpId": 10130501,
+    "BinData": {
+      "field_0": 154,
+      "field_1": 10130501,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 155,
+    "SkillUpId": 10130501,
+    "BinData": {
+      "field_0": 155,
+      "field_1": 10130501,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 156,
+    "SkillUpId": 10130501,
+    "BinData": {
+      "field_0": 156,
+      "field_1": 10130501,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 157,
+    "SkillUpId": 10130501,
+    "BinData": {
+      "field_0": 157,
+      "field_1": 10130501,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 158,
+    "SkillUpId": 10130501,
+    "BinData": {
+      "field_0": 158,
+      "field_1": 10130501,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 163,
+    "SkillUpId": 10130502,
+    "BinData": {
+      "field_0": 163,
+      "field_1": 10130502,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 164,
+    "SkillUpId": 10130502,
+    "BinData": {
+      "field_0": 164,
+      "field_1": 10130502,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 165,
+    "SkillUpId": 10130502,
+    "BinData": {
+      "field_0": 165,
+      "field_1": 10130502,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 166,
+    "SkillUpId": 10130502,
+    "BinData": {
+      "field_0": 166,
+      "field_1": 10130502,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 167,
+    "SkillUpId": 10130502,
+    "BinData": {
+      "field_0": 167,
+      "field_1": 10130502,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 172,
+    "SkillUpId": 10130503,
+    "BinData": {
+      "field_0": 172,
+      "field_1": 10130503,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 173,
+    "SkillUpId": 10130503,
+    "BinData": {
+      "field_0": 173,
+      "field_1": 10130503,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 174,
+    "SkillUpId": 10130503,
+    "BinData": {
+      "field_0": 174,
+      "field_1": 10130503,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 175,
+    "SkillUpId": 10130503,
+    "BinData": {
+      "field_0": 175,
+      "field_1": 10130503,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 176,
+    "SkillUpId": 10130503,
+    "BinData": {
+      "field_0": 176,
+      "field_1": 10130503,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 181,
+    "SkillUpId": 10130504,
+    "BinData": {
+      "field_0": 181,
+      "field_1": 10130504,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 182,
+    "SkillUpId": 10130504,
+    "BinData": {
+      "field_0": 182,
+      "field_1": 10130504,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 183,
+    "SkillUpId": 10130504,
+    "BinData": {
+      "field_0": 183,
+      "field_1": 10130504,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 184,
+    "SkillUpId": 10130504,
+    "BinData": {
+      "field_0": 184,
+      "field_1": 10130504,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 185,
+    "SkillUpId": 10130504,
+    "BinData": {
+      "field_0": 185,
+      "field_1": 10130504,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 190,
+    "SkillUpId": 10130505,
+    "BinData": {
+      "field_0": 190,
+      "field_1": 10130505,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 191,
+    "SkillUpId": 10130505,
+    "BinData": {
+      "field_0": 191,
+      "field_1": 10130505,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 192,
+    "SkillUpId": 10130505,
+    "BinData": {
+      "field_0": 192,
+      "field_1": 10130505,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 193,
+    "SkillUpId": 10130505,
+    "BinData": {
+      "field_0": 193,
+      "field_1": 10130505,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 194,
+    "SkillUpId": 10130505,
+    "BinData": {
+      "field_0": 194,
+      "field_1": 10130505,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 199,
+    "SkillUpId": 10130506,
+    "BinData": {
+      "field_0": 199,
+      "field_1": 10130506,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 200,
+    "SkillUpId": 10130506,
+    "BinData": {
+      "field_0": 200,
+      "field_1": 10130506,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 201,
+    "SkillUpId": 10130506,
+    "BinData": {
+      "field_0": 201,
+      "field_1": 10130506,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 202,
+    "SkillUpId": 10130506,
+    "BinData": {
+      "field_0": 202,
+      "field_1": 10130506,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 203,
+    "SkillUpId": 10130506,
+    "BinData": {
+      "field_0": 203,
+      "field_1": 10130506,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 208,
+    "SkillUpId": 10130801,
+    "BinData": {
+      "field_0": 208,
+      "field_1": 10130801,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 209,
+    "SkillUpId": 10130801,
+    "BinData": {
+      "field_0": 209,
+      "field_1": 10130801,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 210,
+    "SkillUpId": 10130801,
+    "BinData": {
+      "field_0": 210,
+      "field_1": 10130801,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 211,
+    "SkillUpId": 10130801,
+    "BinData": {
+      "field_0": 211,
+      "field_1": 10130801,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 212,
+    "SkillUpId": 10130801,
+    "BinData": {
+      "field_0": 212,
+      "field_1": 10130801,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 217,
+    "SkillUpId": 10140001,
+    "BinData": {
+      "field_0": 217,
+      "field_1": 10140001,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 218,
+    "SkillUpId": 10140001,
+    "BinData": {
+      "field_0": 218,
+      "field_1": 10140001,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 219,
+    "SkillUpId": 10140001,
+    "BinData": {
+      "field_0": 219,
+      "field_1": 10140001,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 220,
+    "SkillUpId": 10140001,
+    "BinData": {
+      "field_0": 220,
+      "field_1": 10140001,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 221,
+    "SkillUpId": 10140001,
+    "BinData": {
+      "field_0": 221,
+      "field_1": 10140001,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 226,
+    "SkillUpId": 10140002,
+    "BinData": {
+      "field_0": 226,
+      "field_1": 10140002,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 227,
+    "SkillUpId": 10140002,
+    "BinData": {
+      "field_0": 227,
+      "field_1": 10140002,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 228,
+    "SkillUpId": 10140002,
+    "BinData": {
+      "field_0": 228,
+      "field_1": 10140002,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 229,
+    "SkillUpId": 10140002,
+    "BinData": {
+      "field_0": 229,
+      "field_1": 10140002,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 230,
+    "SkillUpId": 10140002,
+    "BinData": {
+      "field_0": 230,
+      "field_1": 10140002,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 235,
+    "SkillUpId": 10140101,
+    "BinData": {
+      "field_0": 235,
+      "field_1": 10140101,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 236,
+    "SkillUpId": 10140101,
+    "BinData": {
+      "field_0": 236,
+      "field_1": 10140101,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 237,
+    "SkillUpId": 10140101,
+    "BinData": {
+      "field_0": 237,
+      "field_1": 10140101,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 238,
+    "SkillUpId": 10140101,
+    "BinData": {
+      "field_0": 238,
+      "field_1": 10140101,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 239,
+    "SkillUpId": 10140101,
+    "BinData": {
+      "field_0": 239,
+      "field_1": 10140101,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 244,
+    "SkillUpId": 10140201,
+    "BinData": {
+      "field_0": 244,
+      "field_1": 10140201,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 245,
+    "SkillUpId": 10140201,
+    "BinData": {
+      "field_0": 245,
+      "field_1": 10140201,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 246,
+    "SkillUpId": 10140201,
+    "BinData": {
+      "field_0": 246,
+      "field_1": 10140201,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 247,
+    "SkillUpId": 10140201,
+    "BinData": {
+      "field_0": 247,
+      "field_1": 10140201,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 248,
+    "SkillUpId": 10140201,
+    "BinData": {
+      "field_0": 248,
+      "field_1": 10140201,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 253,
+    "SkillUpId": 10140301,
+    "BinData": {
+      "field_0": 253,
+      "field_1": 10140301,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 254,
+    "SkillUpId": 10140301,
+    "BinData": {
+      "field_0": 254,
+      "field_1": 10140301,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 255,
+    "SkillUpId": 10140301,
+    "BinData": {
+      "field_0": 255,
+      "field_1": 10140301,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 256,
+    "SkillUpId": 10140301,
+    "BinData": {
+      "field_0": 256,
+      "field_1": 10140301,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 257,
+    "SkillUpId": 10140301,
+    "BinData": {
+      "field_0": 257,
+      "field_1": 10140301,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 262,
+    "SkillUpId": 10140401,
+    "BinData": {
+      "field_0": 262,
+      "field_1": 10140401,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 263,
+    "SkillUpId": 10140401,
+    "BinData": {
+      "field_0": 263,
+      "field_1": 10140401,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 264,
+    "SkillUpId": 10140401,
+    "BinData": {
+      "field_0": 264,
+      "field_1": 10140401,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 265,
+    "SkillUpId": 10140401,
+    "BinData": {
+      "field_0": 265,
+      "field_1": 10140401,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 266,
+    "SkillUpId": 10140401,
+    "BinData": {
+      "field_0": 266,
+      "field_1": 10140401,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 271,
+    "SkillUpId": 10140501,
+    "BinData": {
+      "field_0": 271,
+      "field_1": 10140501,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 272,
+    "SkillUpId": 10140501,
+    "BinData": {
+      "field_0": 272,
+      "field_1": 10140501,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 273,
+    "SkillUpId": 10140501,
+    "BinData": {
+      "field_0": 273,
+      "field_1": 10140501,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 274,
+    "SkillUpId": 10140501,
+    "BinData": {
+      "field_0": 274,
+      "field_1": 10140501,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 275,
+    "SkillUpId": 10140501,
+    "BinData": {
+      "field_0": 275,
+      "field_1": 10140501,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 280,
+    "SkillUpId": 10140502,
+    "BinData": {
+      "field_0": 280,
+      "field_1": 10140502,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 281,
+    "SkillUpId": 10140502,
+    "BinData": {
+      "field_0": 281,
+      "field_1": 10140502,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 282,
+    "SkillUpId": 10140502,
+    "BinData": {
+      "field_0": 282,
+      "field_1": 10140502,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 283,
+    "SkillUpId": 10140502,
+    "BinData": {
+      "field_0": 283,
+      "field_1": 10140502,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 284,
+    "SkillUpId": 10140502,
+    "BinData": {
+      "field_0": 284,
+      "field_1": 10140502,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 289,
+    "SkillUpId": 10140503,
+    "BinData": {
+      "field_0": 289,
+      "field_1": 10140503,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 290,
+    "SkillUpId": 10140503,
+    "BinData": {
+      "field_0": 290,
+      "field_1": 10140503,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 291,
+    "SkillUpId": 10140503,
+    "BinData": {
+      "field_0": 291,
+      "field_1": 10140503,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 292,
+    "SkillUpId": 10140503,
+    "BinData": {
+      "field_0": 292,
+      "field_1": 10140503,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 293,
+    "SkillUpId": 10140503,
+    "BinData": {
+      "field_0": 293,
+      "field_1": 10140503,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 298,
+    "SkillUpId": 10140504,
+    "BinData": {
+      "field_0": 298,
+      "field_1": 10140504,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 299,
+    "SkillUpId": 10140504,
+    "BinData": {
+      "field_0": 299,
+      "field_1": 10140504,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 300,
+    "SkillUpId": 10140504,
+    "BinData": {
+      "field_0": 300,
+      "field_1": 10140504,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 301,
+    "SkillUpId": 10140504,
+    "BinData": {
+      "field_0": 301,
+      "field_1": 10140504,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 302,
+    "SkillUpId": 10140504,
+    "BinData": {
+      "field_0": 302,
+      "field_1": 10140504,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 307,
+    "SkillUpId": 10140505,
+    "BinData": {
+      "field_0": 307,
+      "field_1": 10140505,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 308,
+    "SkillUpId": 10140505,
+    "BinData": {
+      "field_0": 308,
+      "field_1": 10140505,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 309,
+    "SkillUpId": 10140505,
+    "BinData": {
+      "field_0": 309,
+      "field_1": 10140505,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 310,
+    "SkillUpId": 10140505,
+    "BinData": {
+      "field_0": 310,
+      "field_1": 10140505,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 311,
+    "SkillUpId": 10140505,
+    "BinData": {
+      "field_0": 311,
+      "field_1": 10140505,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 316,
+    "SkillUpId": 10140506,
+    "BinData": {
+      "field_0": 316,
+      "field_1": 10140506,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 317,
+    "SkillUpId": 10140506,
+    "BinData": {
+      "field_0": 317,
+      "field_1": 10140506,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 318,
+    "SkillUpId": 10140506,
+    "BinData": {
+      "field_0": 318,
+      "field_1": 10140506,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 319,
+    "SkillUpId": 10140506,
+    "BinData": {
+      "field_0": 319,
+      "field_1": 10140506,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 320,
+    "SkillUpId": 10140506,
+    "BinData": {
+      "field_0": 320,
+      "field_1": 10140506,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 325,
+    "SkillUpId": 10140602,
+    "BinData": {
+      "field_0": 325,
+      "field_1": 10140602,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 326,
+    "SkillUpId": 10140602,
+    "BinData": {
+      "field_0": 326,
+      "field_1": 10140602,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 327,
+    "SkillUpId": 10140602,
+    "BinData": {
+      "field_0": 327,
+      "field_1": 10140602,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 328,
+    "SkillUpId": 10140602,
+    "BinData": {
+      "field_0": 328,
+      "field_1": 10140602,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 329,
+    "SkillUpId": 10140602,
+    "BinData": {
+      "field_0": 329,
+      "field_1": 10140602,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 334,
+    "SkillUpId": 10140603,
+    "BinData": {
+      "field_0": 334,
+      "field_1": 10140603,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 335,
+    "SkillUpId": 10140603,
+    "BinData": {
+      "field_0": 335,
+      "field_1": 10140603,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 336,
+    "SkillUpId": 10140603,
+    "BinData": {
+      "field_0": 336,
+      "field_1": 10140603,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 337,
+    "SkillUpId": 10140603,
+    "BinData": {
+      "field_0": 337,
+      "field_1": 10140603,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 338,
+    "SkillUpId": 10140603,
+    "BinData": {
+      "field_0": 338,
+      "field_1": 10140603,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 343,
+    "SkillUpId": 10140801,
+    "BinData": {
+      "field_0": 343,
+      "field_1": 10140801,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 344,
+    "SkillUpId": 10140801,
+    "BinData": {
+      "field_0": 344,
+      "field_1": 10140801,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 345,
+    "SkillUpId": 10140801,
+    "BinData": {
+      "field_0": 345,
+      "field_1": 10140801,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 346,
+    "SkillUpId": 10140801,
+    "BinData": {
+      "field_0": 346,
+      "field_1": 10140801,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 347,
+    "SkillUpId": 10140801,
+    "BinData": {
+      "field_0": 347,
+      "field_1": 10140801,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 352,
+    "SkillUpId": 10120101,
+    "BinData": {
+      "field_0": 352,
+      "field_1": 10120101,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 353,
+    "SkillUpId": 10120101,
+    "BinData": {
+      "field_0": 353,
+      "field_1": 10120101,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 354,
+    "SkillUpId": 10120101,
+    "BinData": {
+      "field_0": 354,
+      "field_1": 10120101,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 355,
+    "SkillUpId": 10120101,
+    "BinData": {
+      "field_0": 355,
+      "field_1": 10120101,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 356,
+    "SkillUpId": 10120101,
+    "BinData": {
+      "field_0": 356,
+      "field_1": 10120101,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 361,
+    "SkillUpId": 10120301,
+    "BinData": {
+      "field_0": 361,
+      "field_1": 10120301,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 362,
+    "SkillUpId": 10120301,
+    "BinData": {
+      "field_0": 362,
+      "field_1": 10120301,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 363,
+    "SkillUpId": 10120301,
+    "BinData": {
+      "field_0": 363,
+      "field_1": 10120301,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 364,
+    "SkillUpId": 10120301,
+    "BinData": {
+      "field_0": 364,
+      "field_1": 10120301,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 365,
+    "SkillUpId": 10120301,
+    "BinData": {
+      "field_0": 365,
+      "field_1": 10120301,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 370,
+    "SkillUpId": 10120401,
+    "BinData": {
+      "field_0": 370,
+      "field_1": 10120401,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 371,
+    "SkillUpId": 10120401,
+    "BinData": {
+      "field_0": 371,
+      "field_1": 10120401,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 372,
+    "SkillUpId": 10120401,
+    "BinData": {
+      "field_0": 372,
+      "field_1": 10120401,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 373,
+    "SkillUpId": 10120401,
+    "BinData": {
+      "field_0": 373,
+      "field_1": 10120401,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 374,
+    "SkillUpId": 10120401,
+    "BinData": {
+      "field_0": 374,
+      "field_1": 10120401,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 379,
+    "SkillUpId": 10120501,
+    "BinData": {
+      "field_0": 379,
+      "field_1": 10120501,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 380,
+    "SkillUpId": 10120501,
+    "BinData": {
+      "field_0": 380,
+      "field_1": 10120501,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 381,
+    "SkillUpId": 10120501,
+    "BinData": {
+      "field_0": 381,
+      "field_1": 10120501,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 382,
+    "SkillUpId": 10120501,
+    "BinData": {
+      "field_0": 382,
+      "field_1": 10120501,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 383,
+    "SkillUpId": 10120501,
+    "BinData": {
+      "field_0": 383,
+      "field_1": 10120501,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 388,
+    "SkillUpId": 10120502,
+    "BinData": {
+      "field_0": 388,
+      "field_1": 10120502,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 389,
+    "SkillUpId": 10120502,
+    "BinData": {
+      "field_0": 389,
+      "field_1": 10120502,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 390,
+    "SkillUpId": 10120502,
+    "BinData": {
+      "field_0": 390,
+      "field_1": 10120502,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 391,
+    "SkillUpId": 10120502,
+    "BinData": {
+      "field_0": 391,
+      "field_1": 10120502,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 392,
+    "SkillUpId": 10120502,
+    "BinData": {
+      "field_0": 392,
+      "field_1": 10120502,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 397,
+    "SkillUpId": 10120503,
+    "BinData": {
+      "field_0": 397,
+      "field_1": 10120503,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 398,
+    "SkillUpId": 10120503,
+    "BinData": {
+      "field_0": 398,
+      "field_1": 10120503,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 399,
+    "SkillUpId": 10120503,
+    "BinData": {
+      "field_0": 399,
+      "field_1": 10120503,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 400,
+    "SkillUpId": 10120503,
+    "BinData": {
+      "field_0": 400,
+      "field_1": 10120503,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 401,
+    "SkillUpId": 10120503,
+    "BinData": {
+      "field_0": 401,
+      "field_1": 10120503,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 406,
+    "SkillUpId": 10120504,
+    "BinData": {
+      "field_0": 406,
+      "field_1": 10120504,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 407,
+    "SkillUpId": 10120504,
+    "BinData": {
+      "field_0": 407,
+      "field_1": 10120504,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 408,
+    "SkillUpId": 10120504,
+    "BinData": {
+      "field_0": 408,
+      "field_1": 10120504,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 409,
+    "SkillUpId": 10120504,
+    "BinData": {
+      "field_0": 409,
+      "field_1": 10120504,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 410,
+    "SkillUpId": 10120504,
+    "BinData": {
+      "field_0": 410,
+      "field_1": 10120504,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 415,
+    "SkillUpId": 10120505,
+    "BinData": {
+      "field_0": 415,
+      "field_1": 10120505,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 416,
+    "SkillUpId": 10120505,
+    "BinData": {
+      "field_0": 416,
+      "field_1": 10120505,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 417,
+    "SkillUpId": 10120505,
+    "BinData": {
+      "field_0": 417,
+      "field_1": 10120505,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 418,
+    "SkillUpId": 10120505,
+    "BinData": {
+      "field_0": 418,
+      "field_1": 10120505,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 419,
+    "SkillUpId": 10120505,
+    "BinData": {
+      "field_0": 419,
+      "field_1": 10120505,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 424,
+    "SkillUpId": 10120506,
+    "BinData": {
+      "field_0": 424,
+      "field_1": 10120506,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 425,
+    "SkillUpId": 10120506,
+    "BinData": {
+      "field_0": 425,
+      "field_1": 10120506,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 426,
+    "SkillUpId": 10120506,
+    "BinData": {
+      "field_0": 426,
+      "field_1": 10120506,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 427,
+    "SkillUpId": 10120506,
+    "BinData": {
+      "field_0": 427,
+      "field_1": 10120506,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 428,
+    "SkillUpId": 10120506,
+    "BinData": {
+      "field_0": 428,
+      "field_1": 10120506,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 433,
+    "SkillUpId": 10120601,
+    "BinData": {
+      "field_0": 433,
+      "field_1": 10120601,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 434,
+    "SkillUpId": 10120601,
+    "BinData": {
+      "field_0": 434,
+      "field_1": 10120601,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 435,
+    "SkillUpId": 10120601,
+    "BinData": {
+      "field_0": 435,
+      "field_1": 10120601,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 436,
+    "SkillUpId": 10120601,
+    "BinData": {
+      "field_0": 436,
+      "field_1": 10120601,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 437,
+    "SkillUpId": 10120601,
+    "BinData": {
+      "field_0": 437,
+      "field_1": 10120601,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 442,
+    "SkillUpId": 10120801,
+    "BinData": {
+      "field_0": 442,
+      "field_1": 10120801,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 443,
+    "SkillUpId": 10120801,
+    "BinData": {
+      "field_0": 443,
+      "field_1": 10120801,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 444,
+    "SkillUpId": 10120801,
+    "BinData": {
+      "field_0": 444,
+      "field_1": 10120801,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 445,
+    "SkillUpId": 10120801,
+    "BinData": {
+      "field_0": 445,
+      "field_1": 10120801,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 446,
+    "SkillUpId": 10120801,
+    "BinData": {
+      "field_0": 446,
+      "field_1": 10120801,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 451,
+    "SkillUpId": 10150101,
+    "BinData": {
+      "field_0": 451,
+      "field_1": 10150101,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 452,
+    "SkillUpId": 10150101,
+    "BinData": {
+      "field_0": 452,
+      "field_1": 10150101,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 453,
+    "SkillUpId": 10150101,
+    "BinData": {
+      "field_0": 453,
+      "field_1": 10150101,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 454,
+    "SkillUpId": 10150101,
+    "BinData": {
+      "field_0": 454,
+      "field_1": 10150101,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 455,
+    "SkillUpId": 10150101,
+    "BinData": {
+      "field_0": 455,
+      "field_1": 10150101,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 460,
+    "SkillUpId": 10150201,
+    "BinData": {
+      "field_0": 460,
+      "field_1": 10150201,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 461,
+    "SkillUpId": 10150201,
+    "BinData": {
+      "field_0": 461,
+      "field_1": 10150201,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 462,
+    "SkillUpId": 10150201,
+    "BinData": {
+      "field_0": 462,
+      "field_1": 10150201,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 463,
+    "SkillUpId": 10150201,
+    "BinData": {
+      "field_0": 463,
+      "field_1": 10150201,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 464,
+    "SkillUpId": 10150201,
+    "BinData": {
+      "field_0": 464,
+      "field_1": 10150201,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 469,
+    "SkillUpId": 10150301,
+    "BinData": {
+      "field_0": 469,
+      "field_1": 10150301,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 470,
+    "SkillUpId": 10150301,
+    "BinData": {
+      "field_0": 470,
+      "field_1": 10150301,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 471,
+    "SkillUpId": 10150301,
+    "BinData": {
+      "field_0": 471,
+      "field_1": 10150301,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 472,
+    "SkillUpId": 10150301,
+    "BinData": {
+      "field_0": 472,
+      "field_1": 10150301,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 473,
+    "SkillUpId": 10150301,
+    "BinData": {
+      "field_0": 473,
+      "field_1": 10150301,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 478,
+    "SkillUpId": 10150401,
+    "BinData": {
+      "field_0": 478,
+      "field_1": 10150401,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 479,
+    "SkillUpId": 10150401,
+    "BinData": {
+      "field_0": 479,
+      "field_1": 10150401,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 480,
+    "SkillUpId": 10150401,
+    "BinData": {
+      "field_0": 480,
+      "field_1": 10150401,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 481,
+    "SkillUpId": 10150401,
+    "BinData": {
+      "field_0": 481,
+      "field_1": 10150401,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 482,
+    "SkillUpId": 10150401,
+    "BinData": {
+      "field_0": 482,
+      "field_1": 10150401,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 487,
+    "SkillUpId": 10150501,
+    "BinData": {
+      "field_0": 487,
+      "field_1": 10150501,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 488,
+    "SkillUpId": 10150501,
+    "BinData": {
+      "field_0": 488,
+      "field_1": 10150501,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 489,
+    "SkillUpId": 10150501,
+    "BinData": {
+      "field_0": 489,
+      "field_1": 10150501,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 490,
+    "SkillUpId": 10150501,
+    "BinData": {
+      "field_0": 490,
+      "field_1": 10150501,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 491,
+    "SkillUpId": 10150501,
+    "BinData": {
+      "field_0": 491,
+      "field_1": 10150501,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 496,
+    "SkillUpId": 10150502,
+    "BinData": {
+      "field_0": 496,
+      "field_1": 10150502,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 497,
+    "SkillUpId": 10150502,
+    "BinData": {
+      "field_0": 497,
+      "field_1": 10150502,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 498,
+    "SkillUpId": 10150502,
+    "BinData": {
+      "field_0": 498,
+      "field_1": 10150502,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 499,
+    "SkillUpId": 10150502,
+    "BinData": {
+      "field_0": 499,
+      "field_1": 10150502,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 500,
+    "SkillUpId": 10150502,
+    "BinData": {
+      "field_0": 500,
+      "field_1": 10150502,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 505,
+    "SkillUpId": 10150503,
+    "BinData": {
+      "field_0": 505,
+      "field_1": 10150503,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 506,
+    "SkillUpId": 10150503,
+    "BinData": {
+      "field_0": 506,
+      "field_1": 10150503,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 507,
+    "SkillUpId": 10150503,
+    "BinData": {
+      "field_0": 507,
+      "field_1": 10150503,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 508,
+    "SkillUpId": 10150503,
+    "BinData": {
+      "field_0": 508,
+      "field_1": 10150503,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 509,
+    "SkillUpId": 10150503,
+    "BinData": {
+      "field_0": 509,
+      "field_1": 10150503,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 514,
+    "SkillUpId": 10150504,
+    "BinData": {
+      "field_0": 514,
+      "field_1": 10150504,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 515,
+    "SkillUpId": 10150504,
+    "BinData": {
+      "field_0": 515,
+      "field_1": 10150504,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 516,
+    "SkillUpId": 10150504,
+    "BinData": {
+      "field_0": 516,
+      "field_1": 10150504,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 517,
+    "SkillUpId": 10150504,
+    "BinData": {
+      "field_0": 517,
+      "field_1": 10150504,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 518,
+    "SkillUpId": 10150504,
+    "BinData": {
+      "field_0": 518,
+      "field_1": 10150504,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 523,
+    "SkillUpId": 10150505,
+    "BinData": {
+      "field_0": 523,
+      "field_1": 10150505,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 524,
+    "SkillUpId": 10150505,
+    "BinData": {
+      "field_0": 524,
+      "field_1": 10150505,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 525,
+    "SkillUpId": 10150505,
+    "BinData": {
+      "field_0": 525,
+      "field_1": 10150505,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 526,
+    "SkillUpId": 10150505,
+    "BinData": {
+      "field_0": 526,
+      "field_1": 10150505,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 527,
+    "SkillUpId": 10150505,
+    "BinData": {
+      "field_0": 527,
+      "field_1": 10150505,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 532,
+    "SkillUpId": 10150506,
+    "BinData": {
+      "field_0": 532,
+      "field_1": 10150506,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 533,
+    "SkillUpId": 10150506,
+    "BinData": {
+      "field_0": 533,
+      "field_1": 10150506,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 534,
+    "SkillUpId": 10150506,
+    "BinData": {
+      "field_0": 534,
+      "field_1": 10150506,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 535,
+    "SkillUpId": 10150506,
+    "BinData": {
+      "field_0": 535,
+      "field_1": 10150506,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 536,
+    "SkillUpId": 10150506,
+    "BinData": {
+      "field_0": 536,
+      "field_1": 10150506,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 541,
+    "SkillUpId": 10150601,
+    "BinData": {
+      "field_0": 541,
+      "field_1": 10150601,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 542,
+    "SkillUpId": 10150601,
+    "BinData": {
+      "field_0": 542,
+      "field_1": 10150601,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 543,
+    "SkillUpId": 10150601,
+    "BinData": {
+      "field_0": 543,
+      "field_1": 10150601,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 544,
+    "SkillUpId": 10150601,
+    "BinData": {
+      "field_0": 544,
+      "field_1": 10150601,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 545,
+    "SkillUpId": 10150601,
+    "BinData": {
+      "field_0": 545,
+      "field_1": 10150601,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 550,
+    "SkillUpId": 10150801,
+    "BinData": {
+      "field_0": 550,
+      "field_1": 10150801,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 551,
+    "SkillUpId": 10150801,
+    "BinData": {
+      "field_0": 551,
+      "field_1": 10150801,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 552,
+    "SkillUpId": 10150801,
+    "BinData": {
+      "field_0": 552,
+      "field_1": 10150801,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 553,
+    "SkillUpId": 10150801,
+    "BinData": {
+      "field_0": 553,
+      "field_1": 10150801,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 554,
+    "SkillUpId": 10150801,
+    "BinData": {
+      "field_0": 554,
+      "field_1": 10150801,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 586,
+    "SkillUpId": 10160101,
+    "BinData": {
+      "field_0": 586,
+      "field_1": 10160101,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 587,
+    "SkillUpId": 10160101,
+    "BinData": {
+      "field_0": 587,
+      "field_1": 10160101,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 588,
+    "SkillUpId": 10160101,
+    "BinData": {
+      "field_0": 588,
+      "field_1": 10160101,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 589,
+    "SkillUpId": 10160101,
+    "BinData": {
+      "field_0": 589,
+      "field_1": 10160101,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 590,
+    "SkillUpId": 10160101,
+    "BinData": {
+      "field_0": 590,
+      "field_1": 10160101,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 595,
+    "SkillUpId": 10160201,
+    "BinData": {
+      "field_0": 595,
+      "field_1": 10160201,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 596,
+    "SkillUpId": 10160201,
+    "BinData": {
+      "field_0": 596,
+      "field_1": 10160201,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 597,
+    "SkillUpId": 10160201,
+    "BinData": {
+      "field_0": 597,
+      "field_1": 10160201,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 598,
+    "SkillUpId": 10160201,
+    "BinData": {
+      "field_0": 598,
+      "field_1": 10160201,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 599,
+    "SkillUpId": 10160201,
+    "BinData": {
+      "field_0": 599,
+      "field_1": 10160201,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 604,
+    "SkillUpId": 10160301,
+    "BinData": {
+      "field_0": 604,
+      "field_1": 10160301,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 605,
+    "SkillUpId": 10160301,
+    "BinData": {
+      "field_0": 605,
+      "field_1": 10160301,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 606,
+    "SkillUpId": 10160301,
+    "BinData": {
+      "field_0": 606,
+      "field_1": 10160301,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 607,
+    "SkillUpId": 10160301,
+    "BinData": {
+      "field_0": 607,
+      "field_1": 10160301,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 608,
+    "SkillUpId": 10160301,
+    "BinData": {
+      "field_0": 608,
+      "field_1": 10160301,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 613,
+    "SkillUpId": 10160401,
+    "BinData": {
+      "field_0": 613,
+      "field_1": 10160401,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 614,
+    "SkillUpId": 10160401,
+    "BinData": {
+      "field_0": 614,
+      "field_1": 10160401,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 615,
+    "SkillUpId": 10160401,
+    "BinData": {
+      "field_0": 615,
+      "field_1": 10160401,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 616,
+    "SkillUpId": 10160401,
+    "BinData": {
+      "field_0": 616,
+      "field_1": 10160401,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 617,
+    "SkillUpId": 10160401,
+    "BinData": {
+      "field_0": 617,
+      "field_1": 10160401,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 622,
+    "SkillUpId": 10160402,
+    "BinData": {
+      "field_0": 622,
+      "field_1": 10160402,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 623,
+    "SkillUpId": 10160402,
+    "BinData": {
+      "field_0": 623,
+      "field_1": 10160402,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 624,
+    "SkillUpId": 10160402,
+    "BinData": {
+      "field_0": 624,
+      "field_1": 10160402,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 625,
+    "SkillUpId": 10160402,
+    "BinData": {
+      "field_0": 625,
+      "field_1": 10160402,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 626,
+    "SkillUpId": 10160402,
+    "BinData": {
+      "field_0": 626,
+      "field_1": 10160402,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 631,
+    "SkillUpId": 10160501,
+    "BinData": {
+      "field_0": 631,
+      "field_1": 10160501,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 632,
+    "SkillUpId": 10160501,
+    "BinData": {
+      "field_0": 632,
+      "field_1": 10160501,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 633,
+    "SkillUpId": 10160501,
+    "BinData": {
+      "field_0": 633,
+      "field_1": 10160501,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 634,
+    "SkillUpId": 10160501,
+    "BinData": {
+      "field_0": 634,
+      "field_1": 10160501,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 635,
+    "SkillUpId": 10160501,
+    "BinData": {
+      "field_0": 635,
+      "field_1": 10160501,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 640,
+    "SkillUpId": 10160502,
+    "BinData": {
+      "field_0": 640,
+      "field_1": 10160502,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 641,
+    "SkillUpId": 10160502,
+    "BinData": {
+      "field_0": 641,
+      "field_1": 10160502,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 642,
+    "SkillUpId": 10160502,
+    "BinData": {
+      "field_0": 642,
+      "field_1": 10160502,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 643,
+    "SkillUpId": 10160502,
+    "BinData": {
+      "field_0": 643,
+      "field_1": 10160502,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 644,
+    "SkillUpId": 10160502,
+    "BinData": {
+      "field_0": 644,
+      "field_1": 10160502,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 649,
+    "SkillUpId": 10160503,
+    "BinData": {
+      "field_0": 649,
+      "field_1": 10160503,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 650,
+    "SkillUpId": 10160503,
+    "BinData": {
+      "field_0": 650,
+      "field_1": 10160503,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 651,
+    "SkillUpId": 10160503,
+    "BinData": {
+      "field_0": 651,
+      "field_1": 10160503,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 652,
+    "SkillUpId": 10160503,
+    "BinData": {
+      "field_0": 652,
+      "field_1": 10160503,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 653,
+    "SkillUpId": 10160503,
+    "BinData": {
+      "field_0": 653,
+      "field_1": 10160503,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 658,
+    "SkillUpId": 10160504,
+    "BinData": {
+      "field_0": 658,
+      "field_1": 10160504,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 659,
+    "SkillUpId": 10160504,
+    "BinData": {
+      "field_0": 659,
+      "field_1": 10160504,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 660,
+    "SkillUpId": 10160504,
+    "BinData": {
+      "field_0": 660,
+      "field_1": 10160504,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 661,
+    "SkillUpId": 10160504,
+    "BinData": {
+      "field_0": 661,
+      "field_1": 10160504,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 662,
+    "SkillUpId": 10160504,
+    "BinData": {
+      "field_0": 662,
+      "field_1": 10160504,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 667,
+    "SkillUpId": 10160505,
+    "BinData": {
+      "field_0": 667,
+      "field_1": 10160505,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 668,
+    "SkillUpId": 10160505,
+    "BinData": {
+      "field_0": 668,
+      "field_1": 10160505,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 669,
+    "SkillUpId": 10160505,
+    "BinData": {
+      "field_0": 669,
+      "field_1": 10160505,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 670,
+    "SkillUpId": 10160505,
+    "BinData": {
+      "field_0": 670,
+      "field_1": 10160505,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 671,
+    "SkillUpId": 10160505,
+    "BinData": {
+      "field_0": 671,
+      "field_1": 10160505,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 676,
+    "SkillUpId": 10160506,
+    "BinData": {
+      "field_0": 676,
+      "field_1": 10160506,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 677,
+    "SkillUpId": 10160506,
+    "BinData": {
+      "field_0": 677,
+      "field_1": 10160506,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 678,
+    "SkillUpId": 10160506,
+    "BinData": {
+      "field_0": 678,
+      "field_1": 10160506,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 679,
+    "SkillUpId": 10160506,
+    "BinData": {
+      "field_0": 679,
+      "field_1": 10160506,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 680,
+    "SkillUpId": 10160506,
+    "BinData": {
+      "field_0": 680,
+      "field_1": 10160506,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 685,
+    "SkillUpId": 10160601,
+    "BinData": {
+      "field_0": 685,
+      "field_1": 10160601,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 686,
+    "SkillUpId": 10160601,
+    "BinData": {
+      "field_0": 686,
+      "field_1": 10160601,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 687,
+    "SkillUpId": 10160601,
+    "BinData": {
+      "field_0": 687,
+      "field_1": 10160601,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 688,
+    "SkillUpId": 10160601,
+    "BinData": {
+      "field_0": 688,
+      "field_1": 10160601,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 689,
+    "SkillUpId": 10160601,
+    "BinData": {
+      "field_0": 689,
+      "field_1": 10160601,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  },
+  {
+    "Id": 694,
+    "SkillUpId": 10160801,
+    "BinData": {
+      "field_0": 694,
+      "field_1": 10160801,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": 5,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 695,
+    "SkillUpId": 10160801,
+    "BinData": {
+      "field_0": 695,
+      "field_1": 10160801,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": 7,
+      "field_5": [
+        12
+      ]
+    }
+  },
+  {
+    "Id": 696,
+    "SkillUpId": 10160801,
+    "BinData": {
+      "field_0": 696,
+      "field_1": 10160801,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": 10,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 697,
+    "SkillUpId": 10160801,
+    "BinData": {
+      "field_0": 697,
+      "field_1": 10160801,
+      "field_2": 4,
+      "field_3": [],
+      "field_4": 15,
+      "field_5": [
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "Id": 698,
+    "SkillUpId": 10160801,
+    "BinData": {
+      "field_0": 698,
+      "field_1": 10160801,
+      "field_2": 5,
+      "field_3": [],
+      "field_4": [
+        4
+      ],
+      "field_5": [
+        8,
+        24
+      ],
+      "field_6": [
+        4
+      ]
+    }
+  }
+]

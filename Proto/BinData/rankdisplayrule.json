@@ -1,0 +1,71 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1,
+      "field_3": 100,
+      "field_4": "PataRank_ShowRank_1"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1,
+      "field_2": 101,
+      "field_3": 300,
+      "field_4": "PataRank_ShowRank_2"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1,
+      "field_2": 301,
+      "field_3": 500,
+      "field_4": "PataRank_ShowRank_3"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "PataRank_ShowRank_4",
+      "field_1": 1,
+      "field_2": 501,
+      "field_3": 1500,
+      "field_4": "PataRank_ShowRank_4"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1,
+      "field_2": 1501,
+      "field_3": 3000,
+      "field_4": "PataRank_ShowRank_5"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1,
+      "field_2": 3001,
+      "field_3": 6000,
+      "field_4": "PataRank_ShowRank_6"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1,
+      "field_2": 6001,
+      "field_3": 10000,
+      "field_4": "PataRank_ShowRank_7"
+    }
+  }
+]

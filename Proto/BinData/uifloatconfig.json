@@ -1,0 +1,63 @@
+[
+  {
+    "ViewName": "DefaultView",
+    "BinData": {
+      "field_0": "DefaultView",
+      "field_1": [],
+      "field_4": 0
+    }
+  },
+  {
+    "ViewName": "DialogueMiniStageView",
+    "BinData": {
+      "field_0": "DialogueMiniStageView",
+      "field_1": [],
+      "field_3": 1
+    }
+  },
+  {
+    "ViewName": "FloatInfoContainerView",
+    "BinData": {
+      "field_0": "FloatInfoContainerView",
+      "field_1": [],
+      "field_4": 2
+    }
+  },
+  {
+    "ViewName": "DropItemRollView",
+    "BinData": {
+      "field_0": "DropItemRollView",
+      "field_1": [],
+      "field_3": 1,
+      "field_4": 0
+    }
+  },
+  {
+    "ViewName": "DropItemRollGiveupPop",
+    "BinData": {
+      "field_0": "DropItemRollGiveupPop",
+      "field_1": [],
+      "field_3": 1,
+      "field_4": 0
+    }
+  },
+  {
+    "ViewName": "MatchInstanceTipsView",
+    "BinData": {
+      "field_0": "MatchInstanceTipsView",
+      "field_1": [],
+      "field_3": 1,
+      "field_4": 0
+    }
+  },
+  {
+    "ViewName": "MarqueeView",
+    "BinData": {
+      "field_0": "MarqueeView",
+      "field_1": [],
+      "field_2": 100,
+      "field_4": 0,
+      "field_5": 0
+    }
+  }
+]

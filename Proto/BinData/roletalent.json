@@ -1,0 +1,605 @@
+[
+  {
+    "Id": 100401,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100401,
+      "field_1": 1004,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100402,
+    "RoleId": 1004,
+    "BinData": {
+      "field_0": 100402,
+      "field_1": 1004,
+      "field_2": "talent_name_100402",
+      "field_3": 9,
+      "field_4": "重装甲/高防御",
+      "field_5": [
+        3,
+        13,
+        101
+      ],
+      "field_6": [
+        12,
+        20,
+        36
+      ],
+      "field_7": "使用快速结印配合场地控制敌人。",
+      "field_8": "talent_desc_100402",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100501,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100501,
+      "field_1": 1005,
+      "field_2": "talent_name_100501",
+      "field_3": 9,
+      "field_4": "6LL3专精1描述",
+      "field_5": [
+        2,
+        12,
+        102
+      ],
+      "field_6": [
+        20,
+        24,
+        40
+      ],
+      "field_7": "使用高气压缩技术水泡射击。",
+      "field_8": "talent_desc_100501",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_6LL3",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_17": [
+        20050101
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100502,
+    "RoleId": 1005,
+    "BinData": {
+      "field_0": 100502,
+      "field_1": 1005,
+      "field_2": "talent_name_100502",
+      "field_3": 10,
+      "field_4": "6LL3专精2描述",
+      "field_5": [
+        2,
+        13,
+        102
+      ],
+      "field_6": [
+        12,
+        24,
+        40
+      ],
+      "field_7": "使用液态冷冻技术控制敌人。",
+      "field_8": "talent_desc_100502",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_6LL3",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 101301,
+    "RoleId": 1013,
+    "BinData": {
+      "field_0": 101301,
+      "field_1": 1013,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_17": [
+        20130101
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 101302,
+    "RoleId": 1013,
+    "BinData": {
+      "field_0": 101302,
+      "field_1": 1013,
+      "field_2": "talent_name_100402",
+      "field_3": 9,
+      "field_4": "重装甲/高防御",
+      "field_5": [
+        3,
+        13,
+        101
+      ],
+      "field_6": [
+        12,
+        20,
+        36
+      ],
+      "field_7": "使用快速结印配合场地控制敌人。",
+      "field_8": "talent_desc_100402",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100101,
+    "RoleId": 1001,
+    "BinData": {
+      "field_0": 100101,
+      "field_1": 1001,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100201,
+    "RoleId": 1002,
+    "BinData": {
+      "field_0": 100201,
+      "field_1": 1002,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100601,
+    "RoleId": 1006,
+    "BinData": {
+      "field_0": 100601,
+      "field_1": 1006,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 100801,
+    "RoleId": 1008,
+    "BinData": {
+      "field_0": 100801,
+      "field_1": 1008,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 101201,
+    "RoleId": 1012,
+    "BinData": {
+      "field_0": 101201,
+      "field_1": 1012,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_17": [
+        20120101
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 101401,
+    "RoleId": 1014,
+    "BinData": {
+      "field_0": 101401,
+      "field_1": 1014,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_17": [
+        20140101
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 101501,
+    "RoleId": 1015,
+    "BinData": {
+      "field_0": 101501,
+      "field_1": 1015,
+      "field_2": "talent_name_100501",
+      "field_3": 9,
+      "field_4": "6LL3专精1描述",
+      "field_5": [
+        2,
+        12,
+        102
+      ],
+      "field_6": [
+        20,
+        24,
+        40
+      ],
+      "field_7": "使用高气压缩技术水泡射击。",
+      "field_8": "talent_desc_100501",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_6LL3",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_18": []
+    }
+  },
+  {
+    "Id": 101601,
+    "RoleId": 1016,
+    "BinData": {
+      "field_0": 101601,
+      "field_1": 1016,
+      "field_2": "talent_name_100401",
+      "field_3": 9,
+      "field_4": "高攻速/高伤害",
+      "field_5": [
+        1,
+        11,
+        101
+      ],
+      "field_6": [
+        20,
+        36,
+        48
+      ],
+      "field_7": "使用精湛的太刀技法打击敌人。",
+      "field_8": "talent_desc_100401",
+      "field_9": [],
+      "field_10": [],
+      "field_11": "UiItem_Talent_Liangzi1",
+      "field_12": [
+        112,
+        113
+      ],
+      "field_13": [],
+      "field_14": [],
+      "field_15": [
+        35,
+        36,
+        112,
+        113
+      ],
+      "field_16": [
+        30011001
+      ],
+      "field_17": [
+        20130101
+      ],
+      "field_18": []
+    }
+  }
+]

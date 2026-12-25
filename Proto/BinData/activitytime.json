@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "RegionName": 1,
+    "BinData": {
+      "field_0": 1
+    }
+  },
+  {
+    "Id": 2,
+    "RegionName": 1,
+    "BinData": {
+      "field_0": 2
+    }
+  }
+]

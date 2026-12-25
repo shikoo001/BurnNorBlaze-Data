@@ -1,0 +1,299 @@
+[
+  {
+    "Id": 1,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1001,
+      "field_2": 506000058,
+      "field_3": "Npc_Name_10024",
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg_Ui.T_ReputationQuestBg_Ui"
+    }
+  },
+  {
+    "Id": 2,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1001,
+      "field_2": 506000060,
+      "field_3": "Npc_Name_10024",
+      "field_4": 1,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg14_Ui.T_ReputationQuestBg14_Ui"
+    }
+  },
+  {
+    "Id": 3,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1001,
+      "field_2": 506000102,
+      "field_3": "Npc_Name_10024",
+      "field_4": 2,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg07_Ui.T_ReputationQuestBg07_Ui"
+    }
+  },
+  {
+    "Id": 4,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg08_Ui.T_ReputationQuestBg08_Ui",
+      "field_1": 1001,
+      "field_2": 506000104,
+      "field_3": "Npc_Name_10024",
+      "field_4": 3,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg08_Ui.T_ReputationQuestBg08_Ui"
+    }
+  },
+  {
+    "Id": 5,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1001,
+      "field_2": 506000110,
+      "field_3": "Npc_Name_10024",
+      "field_4": [
+        238,
+        242,
+        40,
+        30,
+        233,
+        3,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        93,
+        0,
+        0,
+        0,
+        47,
+        71,
+        97,
+        109,
+        101,
+        47,
+        65,
+        107,
+        105,
+        47,
+        85,
+        73,
+        47,
+        85,
+        73,
+        82,
+        101,
+        115,
+        111,
+        117,
+        114,
+        99,
+        101,
+        115,
+        47,
+        85,
+        105,
+        82,
+        101,
+        112,
+        117,
+        116,
+        97,
+        116,
+        105,
+        111,
+        110,
+        47,
+        73,
+        109,
+        97,
+        103,
+        101,
+        47,
+        84,
+        95,
+        82,
+        101,
+        112,
+        117,
+        116,
+        97,
+        116,
+        105,
+        111,
+        110,
+        81,
+        117,
+        101,
+        115,
+        116,
+        66,
+        103,
+        48,
+        54,
+        95,
+        85,
+        105,
+        46,
+        84,
+        95,
+        82,
+        101,
+        112,
+        117,
+        116,
+        97,
+        116,
+        105,
+        111,
+        110,
+        81,
+        117,
+        101,
+        115,
+        116,
+        66,
+        103,
+        48,
+        54,
+        95,
+        85,
+        105,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0
+      ],
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg06_Ui.T_ReputationQuestBg06_Ui"
+    }
+  },
+  {
+    "Id": 6,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1001,
+      "field_2": 506000066,
+      "field_3": "Npc_Name_10024",
+      "field_4": 5,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg02_Ui.T_ReputationQuestBg02_Ui"
+    }
+  },
+  {
+    "Id": 7,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1001,
+      "field_2": 506000074,
+      "field_3": "Npc_Name_10024",
+      "field_4": 6,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg04_Ui.T_ReputationQuestBg04_Ui"
+    }
+  },
+  {
+    "Id": 8,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 1001,
+      "field_2": 506000076,
+      "field_3": "Npc_Name_10024",
+      "field_4": 7,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg03_Ui.T_ReputationQuestBg03_Ui"
+    }
+  },
+  {
+    "Id": 9,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 1001,
+      "field_2": 506000108,
+      "field_3": "Npc_Name_10024",
+      "field_4": 8,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg05_Ui.T_ReputationQuestBg05_Ui"
+    }
+  },
+  {
+    "Id": 10,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 1001,
+      "field_2": 506000068,
+      "field_3": "Npc_Name_10024",
+      "field_4": 9,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg09_Ui.T_ReputationQuestBg09_Ui"
+    }
+  },
+  {
+    "Id": 11,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 1001,
+      "field_2": 506000070,
+      "field_3": "Npc_Name_10024",
+      "field_4": 10,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg10_Ui.T_ReputationQuestBg10_Ui"
+    }
+  },
+  {
+    "Id": 12,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 1001,
+      "field_2": 506000072,
+      "field_3": "Npc_Name_10024",
+      "field_4": 11,
+      "field_5": 1,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg11_Ui.T_ReputationQuestBg11_Ui"
+    }
+  },
+  {
+    "Id": 13,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 1001,
+      "field_2": 506000054,
+      "field_3": "Npc_Name_10024",
+      "field_5": 3,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg13_Ui.T_ReputationQuestBg13_Ui"
+    }
+  },
+  {
+    "Id": 14,
+    "AreaId": 1001,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 1001,
+      "field_2": 506000112,
+      "field_3": "Npc_Name_10024",
+      "field_4": 1,
+      "field_5": 3,
+      "field_6": "/Game/Aki/UI/UIResources/UiReputation/Image/T_ReputationQuestBg12_Ui.T_ReputationQuestBg12_Ui"
+    }
+  }
+]

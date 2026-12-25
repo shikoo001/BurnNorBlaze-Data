@@ -1,0 +1,525 @@
+[
+  {
+    "Id": 1,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 30100111,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 2,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 30100112,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island02_Title",
+      "field_4": "LoadingView_Island02_Des"
+    }
+  },
+  {
+    "Id": 3,
+    "LevelId": 30100113,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 30100113,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 4,
+    "LevelId": 30100114,
+    "BinData": {
+      "field_0": "LoadingView_Island02_Des",
+      "field_1": 30100114,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island02_Title",
+      "field_4": "LoadingView_Island02_Des"
+    }
+  },
+  {
+    "Id": 5,
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 40100108,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg007_UI.T_LoadingBg007_UI",
+      "field_3": "LoadingView_Dungeon_BlastCavern_Title",
+      "field_4": "LoadingView_Dungeon_BlastCavern_Des"
+    }
+  },
+  {
+    "Id": 6,
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 40100108,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg006_UI.T_LoadingBg006_UI",
+      "field_3": "LoadingView_Dungeon_BlastCavern_Title",
+      "field_4": "LoadingView_Dungeon_BlastCavern_Des"
+    }
+  },
+  {
+    "Id": 7,
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 40100108,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg005_UI.T_LoadingBg005_UI",
+      "field_3": "LoadingView_Dungeon_BlastCavern_Title",
+      "field_4": "LoadingView_Dungeon_BlastCavern_Des"
+    }
+  },
+  {
+    "Id": 8,
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 40100108,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg004_UI.T_LoadingBg004_UI",
+      "field_3": "LoadingView_Dungeon_BlastCavern_Title",
+      "field_4": "LoadingView_Dungeon_BlastCavern_Des"
+    }
+  },
+  {
+    "Id": 9,
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 40100108,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg003_UI.T_LoadingBg003_UI",
+      "field_3": "LoadingView_Dungeon_BlastCavern_Title",
+      "field_4": "LoadingView_Dungeon_BlastCavern_Des"
+    }
+  },
+  {
+    "Id": 10,
+    "LevelId": 40100108,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 40100108,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg002_UI.T_LoadingBg002_UI",
+      "field_3": "LoadingView_Dungeon_BlastCavern_Title",
+      "field_4": "LoadingView_Dungeon_BlastCavern_Des"
+    }
+  },
+  {
+    "Id": 11,
+    "LevelId": 20100203,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 20100203,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg009_UI.T_LoadingBg009_UI",
+      "field_3": "LoadingView_Dungeon_Max_Title",
+      "field_4": "LoadingView_Dungeon_Max_Des"
+    }
+  },
+  {
+    "Id": 12,
+    "LevelId": 20100303,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 20100303,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg010_UI.T_LoadingBg010_UI",
+      "field_3": "LoadingView_Dungeon_P40_Title",
+      "field_4": "LoadingView_Dungeon_P40_Des"
+    }
+  },
+  {
+    "Id": 13,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 10100101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg012_UI.T_LoadingBg012_UI",
+      "field_3": "LoadingView_MainCity_Title",
+      "field_4": "LoadingView_MainCity_Des"
+    }
+  },
+  {
+    "Id": 14,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 10100101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg013_UI.T_LoadingBg013_UI",
+      "field_3": "LoadingView_MainCity_Title",
+      "field_4": "LoadingView_MainCity_Des"
+    }
+  },
+  {
+    "Id": 15,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 10100101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg014_UI.T_LoadingBg014_UI",
+      "field_3": "LoadingView_MainCity_Title",
+      "field_4": "LoadingView_MainCity_Des"
+    }
+  },
+  {
+    "Id": 16,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 10100101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg015_UI.T_LoadingBg015_UI",
+      "field_3": "LoadingView_MainCity_Title",
+      "field_4": "LoadingView_MainCity_Des"
+    }
+  },
+  {
+    "Id": 17,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 10100101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg016_UI.T_LoadingBg016_UI",
+      "field_3": "LoadingView_MainCity_Title",
+      "field_4": "LoadingView_MainCity_Des"
+    }
+  },
+  {
+    "Id": 18,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 10100101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg017_UI.T_LoadingBg017_UI",
+      "field_3": "LoadingView_MainCity_Title",
+      "field_4": "LoadingView_MainCity_Des"
+    }
+  },
+  {
+    "Id": 19,
+    "LevelId": 40065002,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 40065002,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg021_UI.T_LoadingBg021_UI",
+      "field_3": "LoadingView_Prologue_Title",
+      "field_4": "LoadingView_Prologue_Des"
+    }
+  },
+  {
+    "Id": 20,
+    "LevelId": 30065001,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 30065001,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg024_UI.T_LoadingBg024_UI",
+      "field_3": "LoadingView_Prologue_Title",
+      "field_4": "LoadingView_Prologue_Des"
+    }
+  },
+  {
+    "Id": 21,
+    "LevelId": 40065003,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 40065003,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg023_UI.T_LoadingBg023_UI",
+      "field_3": "LoadingView_Prologue_Title",
+      "field_4": "LoadingView_Prologue_Des"
+    }
+  },
+  {
+    "Id": 24,
+    "LevelId": 40065005,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 40065005,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 25,
+    "LevelId": 40065006,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 40065006,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island02_Title",
+      "field_4": "LoadingView_Island02_Des"
+    }
+  },
+  {
+    "Id": 26,
+    "LevelId": 40065007,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 40065007,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 27,
+    "LevelId": 40065008,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 40065008,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_FlintfireRealm_Title",
+      "field_4": "LoadingView_FlintfireRealm_Des"
+    }
+  },
+  {
+    "Id": 28,
+    "LevelId": 10100201,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 10100201,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_FlintfireRealm_Title",
+      "field_4": "LoadingView_FlintfireRealm_Des"
+    }
+  },
+  {
+    "Id": 29,
+    "LevelId": 40065009,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 40065009,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 30,
+    "LevelId": 40065010,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 40065010,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island02_Title",
+      "field_4": "LoadingView_Island02_Des"
+    }
+  },
+  {
+    "Id": 31,
+    "LevelId": 40065011,
+    "BinData": {
+      "field_0": [
+        0,
+        26,
+        0,
+        0,
+        0,
+        76,
+        111,
+        97,
+        100,
+        105,
+        110,
+        103,
+        86,
+        105,
+        101,
+        119,
+        95,
+        73,
+        115,
+        108,
+        97,
+        110,
+        100,
+        48,
+        49,
+        95,
+        84,
+        105,
+        116,
+        108,
+        101,
+        0,
+        0,
+        91,
+        0,
+        0,
+        0,
+        47,
+        71,
+        97,
+        109,
+        101,
+        47,
+        65,
+        107,
+        105,
+        47,
+        85,
+        73,
+        47,
+        85,
+        73,
+        82,
+        101,
+        115,
+        111,
+        117,
+        114,
+        99,
+        101,
+        115,
+        47,
+        85,
+        105,
+        76,
+        111,
+        97,
+        100,
+        105,
+        110,
+        103,
+        47,
+        73,
+        109,
+        97,
+        103,
+        101,
+        47,
+        76,
+        111,
+        97,
+        100,
+        105,
+        110,
+        103,
+        84,
+        101,
+        120,
+        116,
+        117,
+        114,
+        101,
+        47,
+        84,
+        95,
+        76,
+        111,
+        97,
+        100,
+        105,
+        110,
+        103,
+        66,
+        103,
+        48,
+        48,
+        56,
+        95,
+        85,
+        73,
+        46,
+        84,
+        95,
+        76,
+        111
+      ],
+      "field_1": 40065011,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 32,
+    "LevelId": 40065012,
+    "BinData": {
+      "field_0": [],
+      "field_1": 40065012,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island02_Title",
+      "field_4": "LoadingView_Island02_Des"
+    }
+  },
+  {
+    "Id": 33,
+    "LevelId": 40065013,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 40065013,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island01_Title",
+      "field_4": "LoadingView_Island01_Des"
+    }
+  },
+  {
+    "Id": 34,
+    "LevelId": 40065014,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 40065014,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg008_UI.T_LoadingBg008_UI",
+      "field_3": "LoadingView_Island02_Title",
+      "field_4": "LoadingView_Island02_Des"
+    }
+  },
+  {
+    "Id": 36,
+    "LevelId": 80070001,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 80070001,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_DefaultTitle",
+      "field_4": "LoadingView_DefaultDes"
+    }
+  },
+  {
+    "Id": 37,
+    "LevelId": 80070002,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 80070002,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_DefaultTitle",
+      "field_4": "LoadingView_DefaultDes"
+    }
+  },
+  {
+    "Id": 38,
+    "LevelId": 80070003,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 80070003,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_DefaultTitle",
+      "field_4": "LoadingView_DefaultDes"
+    }
+  },
+  {
+    "Id": 39,
+    "LevelId": 80070004,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 80070004,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_DefaultTitle",
+      "field_4": "LoadingView_DefaultDes"
+    }
+  },
+  {
+    "Id": 40,
+    "LevelId": 80070101,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 80070101,
+      "field_2": "/Game/Aki/UI/UIResources/UiLoading/Image/LoadingTexture/T_LoadingBg020_UI.T_LoadingBg020_UI",
+      "field_3": "LoadingView_DefaultTitle",
+      "field_4": "LoadingView_DefaultDes"
+    }
+  }
+]

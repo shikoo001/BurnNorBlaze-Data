@@ -1,0 +1,778 @@
+[
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": "ConfirmBox_1_Title",
+      "field_2": "ConfirmBox_30_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_30_ButtonText_0",
+        "ConfirmBox_30_ButtonText_1"
+      ],
+      "field_5": 15,
+      "field_6": 2,
+      "field_7": 0
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": "ConfirmBox_33_Title",
+      "field_2": "ConfirmBox_33_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_38_ButtonText_0"
+      ],
+      "field_7": 0
+    }
+  },
+  {
+    "Id": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": "ConfirmBox_38_Title",
+      "field_2": "ConfirmBox_38_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_38_ButtonText_0"
+      ],
+      "field_7": 0,
+      "field_9": 0
+    }
+  },
+  {
+    "Id": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_51_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 52,
+    "BinData": {
+      "field_0": 52,
+      "field_1": "ConfirmBox_52_Title",
+      "field_2": "ConfirmBox_52_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ],
+      "field_7": 0
+    }
+  },
+  {
+    "Id": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": "ConfirmBox_53_Title",
+      "field_2": "ConfirmBox_53_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ],
+      "field_7": 0
+    }
+  },
+  {
+    "Id": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": "ConfirmBox_54_Title",
+      "field_2": "ConfirmBox_54_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": "ConfirmBox_55_Title",
+      "field_2": "ConfirmBox_55_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ],
+      "field_8": 1
+    }
+  },
+  {
+    "Id": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": "ConfirmBox_56_Title",
+      "field_2": "ConfirmBox_56_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 57,
+    "BinData": {
+      "field_0": 57,
+      "field_1": "ConfirmBox_57_Title",
+      "field_2": "ConfirmBox_57_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 58,
+    "BinData": {
+      "field_0": 58,
+      "field_1": "ConfirmBox_58_Title",
+      "field_2": "ConfirmBox_58_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 59,
+    "BinData": {
+      "field_0": 59,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_59_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 60,
+    "BinData": {
+      "field_0": 60,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_60_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 61,
+    "BinData": {
+      "field_0": 61,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_61_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 62,
+    "BinData": {
+      "field_0": 62,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "Equip_Enchant_Replace",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 63,
+    "BinData": {
+      "field_0": 63,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "Equip_Socket_Replace",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 64,
+    "BinData": {
+      "field_0": 64,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "Shop_ConfirmPurchase",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 65,
+    "BinData": {
+      "field_0": 65,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "Keep_Recruit_Info",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 66,
+    "BinData": {
+      "field_0": 66,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "Recruit_Apply_Member",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 67,
+    "BinData": {
+      "field_0": 67,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "Recruit_Apply_Leader",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 68,
+    "BinData": {
+      "field_0": 68,
+      "field_1": "ConfirmBox_68_Title",
+      "field_2": "ConfirmBox_68_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 69,
+    "BinData": {
+      "field_0": 69,
+      "field_1": "ConfirmBox_69_Title",
+      "field_2": "ConfirmBox_69_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 70,
+    "BinData": {
+      "field_0": 70,
+      "field_1": "ConfirmBox_70_Title",
+      "field_2": "ConfirmBox_70_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 71,
+    "BinData": {
+      "field_0": 71,
+      "field_1": "ConfirmBox_Title_Share",
+      "field_2": "ConfirmBox_Content_Share",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 72,
+    "BinData": {
+      "field_0": 72,
+      "field_1": "ConfirmBox_55_Title",
+      "field_2": "ConfirmBox_72_CanelNode",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 73,
+    "BinData": {
+      "field_0": 73,
+      "field_1": "ConfirmBox_73_Title",
+      "field_2": "ConfirmBox_73_DelPlan",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 74,
+    "BinData": {
+      "field_0": 74,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_74_DelCustomMark",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 75,
+    "BinData": {
+      "field_0": 75,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_75_TeleportNearPoint",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 76,
+    "BinData": {
+      "field_0": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        67,
+        111,
+        110,
+        102,
+        105,
+        114,
+        109,
+        66,
+        111,
+        120,
+        95,
+        55,
+        54,
+        95,
+        84,
+        114,
+        97,
+        100,
+        101,
+        66,
+        117,
+        121,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        67,
+        111,
+        110,
+        102,
+        105,
+        114,
+        109,
+        66,
+        111
+      ],
+      "field_1": "ConfirmBox_76_Title",
+      "field_2": "ConfirmBox_76_TradeBuy",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 77,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ConfirmBox_77_Title",
+      "field_2": "ConfirmBox_77_TradeSell",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 78,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_78_ExtendItemUse",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 79,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ConfirmBox_79_Title",
+      "field_2": "ConfirmBox_79_TradeDelist",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 80,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Friend_UI32",
+      "field_2": "Friend_UI32",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 81,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Friend_UI21",
+      "field_2": "Friend_UI25",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 82,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ConfirmBox_80_Title",
+      "field_2": "ConfirmBox_80_CloseSetting",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_82_ButtonText_0",
+        "ConfirmBox_82_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 83,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_83_RecommondTalent",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 84,
+    "BinData": {
+      "field_0": [],
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_84_NewPlanUse",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 85,
+    "BinData": {
+      "field_0": 85,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_85_TalentNodeNumLimit",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 86,
+    "BinData": {
+      "field_0": 86,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_86_TalentStartOnlyOne",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 87,
+    "BinData": {
+      "field_0": 87,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_87_CoverTalentData",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 88,
+    "BinData": {
+      "field_0": "ConfirmBox_88_CoverAvatarSuit",
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_88_CoverAvatarSuit",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 89,
+    "BinData": {
+      "field_0": 89,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_89_CoverAvatarCloth",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 90,
+    "BinData": {
+      "field_0": 90,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_90_SaveFashionPreset",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_90_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 91,
+    "BinData": {
+      "field_0": 91,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_91_UnsaveFashionPreset",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 92,
+    "BinData": {
+      "field_0": 92,
+      "field_1": "ConfirmBox_92_Title",
+      "field_2": "ConfirmBox_92_DismantleItem",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 93,
+    "BinData": {
+      "field_0": 93,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_93_UnlockSlot",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 94,
+    "BinData": {
+      "field_0": 94,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_94_TakeOut",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 95,
+    "BinData": {
+      "field_0": 95,
+      "field_1": "ConfirmBox_59_Title",
+      "field_2": "ConfirmBox_95_PutIn",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 96,
+    "BinData": {
+      "field_0": 96,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_96_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 97,
+    "BinData": {
+      "field_0": 97,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_97_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 98,
+    "BinData": {
+      "field_0": 98,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_98_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ]
+    }
+  },
+  {
+    "Id": 99,
+    "BinData": {
+      "field_0": 99,
+      "field_1": "ConfirmBox_51_Title",
+      "field_2": "ConfirmBox_99_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_52_ButtonText_0",
+        "ConfirmBox_38_ButtonText_0"
+      ]
+    }
+  },
+  {
+    "Id": 101,
+    "BinData": {
+      "field_0": 101,
+      "field_1": "ConfirmBox_52_Title",
+      "field_2": "ConfirmBox_101_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ],
+      "field_7": 0
+    }
+  },
+  {
+    "Id": 102,
+    "BinData": {
+      "field_0": 102,
+      "field_1": "ConfirmBox_102_Title",
+      "field_2": "ConfirmBox_102_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_1_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ],
+      "field_7": 0
+    }
+  },
+  {
+    "Id": 103,
+    "BinData": {
+      "field_0": 103,
+      "field_1": "ConfirmBox_52_Title",
+      "field_2": "ConfirmBox_103_Content",
+      "field_3": [],
+      "field_4": [
+        "ConfirmBox_103_ButtonText_0",
+        "ConfirmBox_1_ButtonText_1"
+      ],
+      "field_7": 0,
+      "field_8": []
+    }
+  }
+]

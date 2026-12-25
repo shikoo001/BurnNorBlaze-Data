@@ -1,0 +1,123 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1001,
+      "field_2": 1,
+      "field_3": 5,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1001,
+      "field_2": 6,
+      "field_3": 10,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1002,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_1.BP_TestCarryItem_1_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_1": 1002,
+      "field_2": 2,
+      "field_3": 10,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_2.BP_TestCarryItem_2_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1010,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_1.BP_TestCarryItem_1_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 1012,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_1.BP_TestCarryItem_1_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 1017,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_1.BP_TestCarryItem_1_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 1013,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_CarryItem_Injector.BP_CarryItem_Injector_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 1011,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_Beacon.BP_TestCarryItem_Beacon_C",
+      "field_5": []
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 1014,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_FireOre_Unprocessed.BP_TestCarryItem_FireOre_Unprocessed_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 1015,
+      "field_2": 1,
+      "field_3": 1,
+      "field_4": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem_FireOre_Processed.BP_TestCarryItem_FireOre_Processed_C",
+      "field_5": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect"
+    }
+  }
+]

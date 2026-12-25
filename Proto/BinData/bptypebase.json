@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1,
+      "field_2": 1,
+      "field_3": 30
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 30
+    }
+  }
+]

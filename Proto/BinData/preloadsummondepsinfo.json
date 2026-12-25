@@ -1,0 +1,6453 @@
+[
+  {
+    "Id": -1700460958,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1700460958,
+      "field_1": 1015001,
+      "field_3": "/Game/Aki/Data/Audio/Entity/Buff/DT_AudioBuff_Common.DT_AudioBuff_Common",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 243022989,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 243022989,
+      "field_1": 1015001,
+      "field_2": 1,
+      "field_3": "/Game/Aki/Data/Battle/AbnormalState/DT_AbnormalState_Common.DT_AbnormalState_Common",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -1284236806,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1284236806,
+      "field_1": 1015001,
+      "field_2": 2,
+      "field_3": "/Game/Aki/Data/Battle/DT_CommonDetectBox.DT_CommonDetectBox",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 1461034921,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1461034921,
+      "field_1": 1015001,
+      "field_2": 3,
+      "field_3": "/Game/Aki/Data/Bullet/CDT_CommonBulletActors.CDT_CommonBulletActors",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 588509987,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 588509987,
+      "field_1": 1015001,
+      "field_2": 4,
+      "field_3": "/Game/Aki/Data/Bullet/ConditionTask/CTDA_Bullet_Common.CTDA_Bullet_Common",
+      "field_4": 703
+    }
+  },
+  {
+    "Id": 1794983668,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1794983668,
+      "field_1": 1015001,
+      "field_2": 5,
+      "field_3": "/Game/Aki/Data/Bullet/Emitter/CDT_CommonBulletEmitters.CDT_CommonBulletEmitters",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 1937767965,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1937767965,
+      "field_1": 1015001,
+      "field_2": 6,
+      "field_3": "/Game/Aki/Data/Bullet/SubBullet/CDT_CommonSubBullets.CDT_CommonSubBullets",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 957110966,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 957110966,
+      "field_1": 1015001,
+      "field_2": 7,
+      "field_3": "/Game/Aki/Data/Camera/Condition/CDA_Camera_Common.CDA_Camera_Common",
+      "field_4": 703
+    }
+  },
+  {
+    "Id": -309295439,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -309295439,
+      "field_1": 1015001,
+      "field_2": 8,
+      "field_3": "/Game/Aki/Data/Camera/DT_Common_CameraSpecialState.DT_Common_CameraSpecialState",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -698077834,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -698077834,
+      "field_1": 1015001,
+      "field_2": 9,
+      "field_3": "/Game/Aki/Data/Camera/DT_Common_DesignCameraConfig.DT_Common_DesignCameraConfig",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -1513943880,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1513943880,
+      "field_1": 1015001,
+      "field_2": 10,
+      "field_3": "/Game/Aki/Data/CharacterConfig/CDT_CharacterConfig.CDT_CharacterConfig",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 1956123711,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1956123711,
+      "field_1": 1015001,
+      "field_2": 11,
+      "field_3": "/Game/Aki/Data/Common/DT_ReboundConfig.DT_ReboundConfig",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 425796834,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 425796834,
+      "field_1": 1015001,
+      "field_2": "/Game/Aki/Data/Common/ModelFx/DT_CharModelFx_Common.DT_CharModelFx_Common",
+      "field_3": "/Game/Aki/Data/Common/ModelFx/DT_CharModelFx_Common.DT_CharModelFx_Common",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -9683165,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -9683165,
+      "field_1": 1015001,
+      "field_2": 13,
+      "field_3": "/Game/Aki/Data/Const/DT_BattleConstFloat.DT_BattleConstFloat",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -1054941386,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1054941386,
+      "field_1": 1015001,
+      "field_2": 14,
+      "field_3": "/Game/Aki/Data/Const/DT_BattleConstInt.DT_BattleConstInt",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -69884365,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -69884365,
+      "field_1": 1015001,
+      "field_2": 15,
+      "field_3": "/Game/Aki/Data/Const/DT_BattleConstString.DT_BattleConstString",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 711213025,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 711213025,
+      "field_1": 1015001,
+      "field_2": 16,
+      "field_3": "/Game/Aki/Effects/MaterialController/Char/R1015/DA_MCTRL_R1015_LiquidBottle.DA_MCTRL_R1015_LiquidBottle",
+      "field_4": 703
+    }
+  },
+  {
+    "Id": -2013556948,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2013556948,
+      "field_1": 1015001,
+      "field_2": 17,
+      "field_3": "/Game/Aki/Effects/MaterialController/Combat/KillingSkill/DA_MCTRL_All_KillingSkill.DA_MCTRL_All_KillingSkill",
+      "field_4": 703
+    }
+  },
+  {
+    "Id": -455062352,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -455062352,
+      "field_1": 1015001,
+      "field_2": 18,
+      "field_3": "/Game/Aki/Effects/MaterialController/Combat/OverDrive/DA_MCTRL_All_OverDrive.DA_MCTRL_All_OverDrive",
+      "field_4": 703
+    }
+  },
+  {
+    "Id": 984461743,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 984461743,
+      "field_1": 1015001,
+      "field_2": 19,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/DT_CameraShake_R101201A.DT_CameraShake_R101201A"
+    }
+  },
+  {
+    "Id": -1808904322,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1808904322,
+      "field_1": 1015001,
+      "field_2": 20,
+      "field_3": "/Game/Aki/Data/Battle/DT_CommonHitBackConfig.DT_CommonHitBackConfig"
+    }
+  },
+  {
+    "Id": -976991067,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -976991067,
+      "field_1": 1015001,
+      "field_2": 21,
+      "field_3": "/Game/Aki/Data/Bullet/DT_CommonBulletActor.DT_CommonBulletActor",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -30279647,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -30279647,
+      "field_1": 1015001,
+      "field_2": 22,
+      "field_3": "/Game/Aki/Data/Bullet/Emitter/DT_CommonBulletEmitter.DT_CommonBulletEmitter",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 484446914,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 484446914,
+      "field_1": 1015001,
+      "field_2": 23,
+      "field_3": "/Game/Aki/Data/Bullet/SubBullet/DT_CommonSubBullet.DT_CommonSubBullet",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -1872170145,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1872170145,
+      "field_1": 1015001,
+      "field_2": 24,
+      "field_3": "/Game/Aki/Data/CharacterConfig/DT_CharacterConfig_Summon.DT_CharacterConfig_Summon",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -935478895,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -935478895,
+      "field_1": 1015001,
+      "field_2": 25,
+      "field_3": "/Game/Aki/Effect/DataAsset/Ghost/Combat/DA_Fx_Ghost_01_Dodge.DA_Fx_Ghost_01_Dodge"
+    }
+  },
+  {
+    "Id": -935421396,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -935421396,
+      "field_1": 1015001,
+      "field_2": 26,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1004/01/DA_Fx_NS_NAtkHurt_Lv1_M_Slash_R100401A.DA_Fx_NS_NAtkHurt_Lv1_M_Slash_R100401A"
+    }
+  },
+  {
+    "Id": 2075472619,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2075472619,
+      "field_1": 1015001,
+      "field_2": 27,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_Buff_Healing_Loop_R100501A.DA_FX_NS_Buff_Healing_Loop_R100501A"
+    }
+  },
+  {
+    "Id": 1952968592,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1952968592,
+      "field_1": 1015001,
+      "field_2": 28,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1013/01/DA_FX_NS_HAtkHurt_L_Slash_R101301A.DA_FX_NS_HAtkHurt_L_Slash_R101301A"
+    }
+  },
+  {
+    "Id": -28203827,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -28203827,
+      "field_1": 1015001,
+      "field_2": 29,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1013/01/DA_FX_NS_NAtkHurt_L_Random_Slash_R101301A.DA_FX_NS_NAtkHurt_L_Random_Slash_R101301A"
+    }
+  },
+  {
+    "Id": 2001036457,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2001036457,
+      "field_1": 1015001,
+      "field_2": 30,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1013/01/DA_FX_NS_NAtkHurt_L_Slash_R101301A.DA_FX_NS_NAtkHurt_L_Slash_R101301A"
+    }
+  },
+  {
+    "Id": -1115136394,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1115136394,
+      "field_1": 1015001,
+      "field_2": 31,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/01/DA_FX_NS_HealingBurst_01_R101501A.DA_FX_NS_HealingBurst_01_R101501A"
+    }
+  },
+  {
+    "Id": -170869123,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -170869123,
+      "field_1": 1015001,
+      "field_2": 32,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/01/DA_FX_NS_HealingBurst_02_Loop_R101501A.DA_FX_NS_HealingBurst_02_Loop_R101501A"
+    }
+  },
+  {
+    "Id": -934195770,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -934195770,
+      "field_1": 1015001,
+      "field_2": 33,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/DA_Fx_NS_Combat_Break_01.DA_Fx_NS_Combat_Break_01"
+    }
+  },
+  {
+    "Id": 1235964925,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1235964925,
+      "field_1": 1015001,
+      "field_2": 34,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/KillingSkill/DA_FX_NS_Buff_Strength_Human_Loop_02_H_KillingSkill.DA_FX_NS_Buff_Strength_Human_Loop_02_H_KillingSkill"
+    }
+  },
+  {
+    "Id": 1004623086,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1004623086,
+      "field_1": 1015001,
+      "field_2": 35,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/KillingSkill/DA_FX_NS_Buff_Strength_Human_Loop_02_KillingSkill.DA_FX_NS_Buff_Strength_Human_Loop_02_KillingSkill"
+    }
+  },
+  {
+    "Id": -1799535161,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1799535161,
+      "field_1": 1015001,
+      "field_2": 36,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/KillingSkill/DA_FX_NS_Buff_Strength_Human_Loop_02_L_KillingSkill.DA_FX_NS_Buff_Strength_Human_Loop_02_L_KillingSkill"
+    }
+  },
+  {
+    "Id": -270835684,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -270835684,
+      "field_1": 1015001,
+      "field_2": 37,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/KillingSkill/DA_FX_NS_Buff_Strength_Human_Loop_02_Mini_KillingSkill.DA_FX_NS_Buff_Strength_Human_Loop_02_Mini_KillingSkill"
+    }
+  },
+  {
+    "Id": -404354142,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -404354142,
+      "field_1": 1015001,
+      "field_2": 38,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/OverDrive/DA_FX_NS_Combat_OverDrive_Buff_Loop.DA_FX_NS_Combat_OverDrive_Buff_Loop"
+    }
+  },
+  {
+    "Id": -647457203,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -647457203,
+      "field_1": 1015001,
+      "field_2": 39,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/OverDrive/DA_FX_NS_Combat_OverDrive_Buff_Loop_H.DA_FX_NS_Combat_OverDrive_Buff_Loop_H"
+    }
+  },
+  {
+    "Id": -422655739,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -422655739,
+      "field_1": 1015001,
+      "field_2": 40,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/OverDrive/DA_FX_NS_Combat_OverDrive_Buff_Loop_L.DA_FX_NS_Combat_OverDrive_Buff_Loop_L"
+    }
+  },
+  {
+    "Id": 593267198,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 593267198,
+      "field_1": 1015001,
+      "field_2": 41,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/OverDrive/DA_FX_NS_Combat_OverDrive_Lightning.DA_FX_NS_Combat_OverDrive_Lightning"
+    }
+  },
+  {
+    "Id": 1679367735,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1679367735,
+      "field_1": 1015001,
+      "field_2": 42,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/DA_FX_NS_Common_L_FreezeHurt.DA_FX_NS_Common_L_FreezeHurt"
+    }
+  },
+  {
+    "Id": -209745304,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -209745304,
+      "field_1": 1015001,
+      "field_2": 43,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/DA_FX_NS_Common_L_Skeletal_Freeze.DA_FX_NS_Common_L_Skeletal_Freeze"
+    }
+  },
+  {
+    "Id": 223391409,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 223391409,
+      "field_1": 1015001,
+      "field_2": 44,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/DA_FX_NS_Common_L_Skeletal_FreezeEnd.DA_FX_NS_Common_L_Skeletal_FreezeEnd"
+    }
+  },
+  {
+    "Id": 465841682,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 465841682,
+      "field_1": 1015001,
+      "field_2": 45,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/DA_FX_NS_Common_L_Skeletal_Frostbite.DA_FX_NS_Common_L_Skeletal_Frostbite"
+    }
+  },
+  {
+    "Id": -1472590290,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1472590290,
+      "field_1": 1015001,
+      "field_2": 46,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Death/DA_FX_NS_Common_Burst_M_CharacterDeath.DA_FX_NS_Common_Burst_M_CharacterDeath"
+    }
+  },
+  {
+    "Id": -99202952,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -99202952,
+      "field_1": 1015001,
+      "field_2": 47,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Deflagration01/DA_FX_NS_FireStatus_B0003_Deflagration01.DA_FX_NS_FireStatus_B0003_Deflagration01"
+    }
+  },
+  {
+    "Id": 433534269,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 433534269,
+      "field_1": 1015001,
+      "field_2": 48,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Deflagration01/DA_FX_NS_FireStatus_Trigger_B0004_Deflagration01.DA_FX_NS_FireStatus_Trigger_B0004_Deflagration01"
+    }
+  },
+  {
+    "Id": 199289644,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 199289644,
+      "field_1": 1015001,
+      "field_2": 49,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Deflagration01/DA_FX_NS_PickUp_B0000_Deflagration01.DA_FX_NS_PickUp_B0000_Deflagration01"
+    }
+  },
+  {
+    "Id": 1974406246,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1974406246,
+      "field_1": 1015001,
+      "field_2": 50,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Gokui/DA_Fx_NS_DodgeLimit_Successful_V2_H_D0002.DA_Fx_NS_DodgeLimit_Successful_V2_H_D0002"
+    }
+  },
+  {
+    "Id": -556328675,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -556328675,
+      "field_1": 1015001,
+      "field_2": 51,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_Arrow_Indicator.DA_FX_NS_Arrow_Indicator"
+    }
+  },
+  {
+    "Id": 1244642732,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1244642732,
+      "field_1": 1015001,
+      "field_2": 52,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_Cube_Indicator.DA_FX_NS_Cube_Indicator"
+    }
+  },
+  {
+    "Id": -224155049,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -224155049,
+      "field_1": 1015001,
+      "field_2": 53,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_Cylinder_Indicator.DA_FX_NS_Cylinder_Indicator"
+    }
+  },
+  {
+    "Id": -1681931058,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1681931058,
+      "field_1": 1015001,
+      "field_2": 54,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_Disc_Indicator.DA_FX_NS_Disc_Indicator"
+    }
+  },
+  {
+    "Id": 1578660883,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1578660883,
+      "field_1": 1015001,
+      "field_2": 55,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_Plane_Indicator.DA_FX_NS_Plane_Indicator"
+    }
+  },
+  {
+    "Id": 233282448,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 233282448,
+      "field_1": 1015001,
+      "field_2": 56,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_Sphere_Indicator.DA_FX_NS_Sphere_Indicator"
+    }
+  },
+  {
+    "Id": 2028591395,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2028591395,
+      "field_1": 1015001,
+      "field_2": 57,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/Indicator/DA_FX_NS_VerticalCube_Indicator.DA_FX_NS_VerticalCube_Indicator"
+    }
+  },
+  {
+    "Id": 1007466919,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1007466919,
+      "field_1": 1015001,
+      "field_2": 58,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Common/RedNameMonster/DA_FX_NS_Common_RedNameMonster_01.DA_FX_NS_Common_RedNameMonster_01"
+    }
+  },
+  {
+    "Id": -932994882,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -932994882,
+      "field_1": 1015001,
+      "field_2": 59,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Enemy/M200201A/DA_FX_NS_Hit02_1_M200201A.DA_FX_NS_Hit02_1_M200201A"
+    }
+  },
+  {
+    "Id": -1130846648,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1130846648,
+      "field_1": 1015001,
+      "field_2": 60,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Enemy/M7005/01/DA_FX_NS_Slash_S_02_M700501A.DA_FX_NS_Slash_S_02_M700501A"
+    }
+  },
+  {
+    "Id": -593260436,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -593260436,
+      "field_1": 1015001,
+      "field_2": 61,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/FireworksFountain/DA_FX_NS_Scene_Loop_FireworksFountain.DA_FX_NS_Scene_Loop_FireworksFountain"
+    }
+  },
+  {
+    "Id": -1817932381,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1817932381,
+      "field_1": 1015001,
+      "field_2": 62,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/FlameJumpEntity/DA_FX_NS_Scene_Fire_0003_Loop_FlameJumpEntity.DA_FX_NS_Scene_Fire_0003_Loop_FlameJumpEntity"
+    }
+  },
+  {
+    "Id": -900657460,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -900657460,
+      "field_1": 1015001,
+      "field_2": 63,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Scene/HS01/DA_Fx_NS_CollectableCoinRed_AssS01a1_BombTest.DA_Fx_NS_CollectableCoinRed_AssS01a1_BombTest"
+    }
+  },
+  {
+    "Id": -161359712,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -161359712,
+      "field_1": 1015001,
+      "field_2": 64,
+      "field_3": "/Game/Aki/Effect/DataAsset/PostProcess/Combat/DA_FX_Post_FX_Combat_Dodge.DA_FX_Post_FX_Combat_Dodge"
+    }
+  },
+  {
+    "Id": -616812312,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -616812312,
+      "field_1": 1015001,
+      "field_2": 65,
+      "field_3": "/Game/Aki/Effect/DataAsset/PostProcess/Common/DA_Fx_Post_RadialBlur_sprint.DA_Fx_Post_RadialBlur_sprint"
+    }
+  },
+  {
+    "Id": -1432388128,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1432388128,
+      "field_1": 1015001,
+      "field_2": 66,
+      "field_3": "/Game/Aki/Effects/MaterialController/Combat/DA_MCTRL_Combat_Dodge.DA_MCTRL_Combat_Dodge"
+    }
+  },
+  {
+    "Id": 781082507,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 781082507,
+      "field_1": 1015001,
+      "field_2": 67,
+      "field_3": "/Game/Aki/Effects/MaterialController/Combat/KillingSkill/v1/DA_MCTRL_Buff_KillingSkill.DA_MCTRL_Buff_KillingSkill"
+    }
+  },
+  {
+    "Id": -755640771,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -755640771,
+      "field_1": 1015001,
+      "field_2": 68,
+      "field_3": "/Game/Aki/Effects/MaterialController/Common/DA_MCTRL_Common_Body_Freeze.DA_MCTRL_Common_Body_Freeze"
+    }
+  },
+  {
+    "Id": 1162358030,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1162358030,
+      "field_1": 1015001,
+      "field_2": 69,
+      "field_3": "/Game/Aki/Effects/MaterialController/Common/DA_MCTRL_Common_Body_Frostbite.DA_MCTRL_Common_Body_Frostbite"
+    }
+  },
+  {
+    "Id": 749721357,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 749721357,
+      "field_1": 1015001,
+      "field_2": 70,
+      "field_3": "/Game/Aki/Render/MaterialInstance/Nami/SkinnedDecal/MI_DrawSkinnedDecal_2RT.MI_DrawSkinnedDecal_2RT"
+    }
+  },
+  {
+    "Id": 119879155,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 119879155,
+      "field_1": 1015001,
+      "field_2": 71,
+      "field_3": "/Game/Aki/Scene/InteractionLevel/Prefab/TestLevelPrefab/Huangrenpei_TestLevel/Test_Soul/test_hidden50.test_hidden50"
+    }
+  },
+  {
+    "Id": -1905821554,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1905821554,
+      "field_1": 1015001,
+      "field_2": 72,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Gameplay/S0/BombMixologist/Buff/Play_SFX_Gameplay_S0_BombMixologist_Buff_FireworkEffect.Play_SFX_Gameplay_S0_BombMixologist_Buff_FireworkEffect"
+    }
+  },
+  {
+    "Id": 134098168,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 134098168,
+      "field_1": 1015001,
+      "field_2": 73,
+      "field_3": "/Game/Aki/Character/Monster/M6003/Logic/Battle/DT_DetectBox_M6003.DT_DetectBox_M6003"
+    }
+  },
+  {
+    "Id": 1902117461,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1902117461,
+      "field_1": 1015001,
+      "field_2": 74,
+      "field_3": "/Game/Aki/Character/Monster/M6003/Logic/Battle/DT_DetectBox_M6003_Copy.DT_DetectBox_M6003_Copy"
+    }
+  },
+  {
+    "Id": -806116911,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -806116911,
+      "field_1": 1015001,
+      "field_2": 75,
+      "field_3": "/Game/Aki/Character/Role/R1005/Logic/DT_DetectBox_R100501A.DT_DetectBox_R100501A"
+    }
+  },
+  {
+    "Id": 1738832905,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1738832905,
+      "field_1": 1015001,
+      "field_2": 76,
+      "field_3": "/Game/Aki/Character/Role/R1008/Logic/DT_DetectBox_R100801B.DT_DetectBox_R100801B"
+    }
+  },
+  {
+    "Id": 224430254,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 224430254,
+      "field_1": 1015001,
+      "field_2": 77,
+      "field_3": "/Game/Aki/Character/Role/R1012/01/Anim/Weapon/Blade/WeaponLoop.WeaponLoop"
+    }
+  },
+  {
+    "Id": 651931993,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 651931993,
+      "field_1": 1015001,
+      "field_2": 78,
+      "field_3": "/Game/Aki/Character/Role/R1012/01/Model/Sk_R101201A_Weapon01_Lod0.SK_R101201A_Weapon01_Lod0"
+    }
+  },
+  {
+    "Id": 286167957,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 286167957,
+      "field_1": 1015001,
+      "field_2": 79,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/DT_DetectBox_R101201A.DT_DetectBox_R101201A"
+    }
+  },
+  {
+    "Id": -152341448,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -152341448,
+      "field_1": 1015001,
+      "field_2": 80,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/BHT_S101501_Wait.BHT_S101501_Wait"
+    }
+  },
+  {
+    "Id": -1592188701,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1592188701,
+      "field_1": 1015001,
+      "field_2": 81,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/DT_ActiveCastSkill_R101501A_Summon01.DT_ActiveCastSkill_R101501A_Summon01"
+    }
+  },
+  {
+    "Id": 459859862,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 459859862,
+      "field_1": 1015001,
+      "field_2": 82,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/DT_Bullet_R101501A_Summon01.DT_Bullet_R101501A_Summon01"
+    }
+  },
+  {
+    "Id": -285526971,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -285526971,
+      "field_1": 1015001,
+      "field_2": 83,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/DT_DetectBox_R101501A_Summon01.DT_DetectBox_R101501A_Summon01"
+    }
+  },
+  {
+    "Id": 112640574,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 112640574,
+      "field_1": 1015001,
+      "field_2": 84,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/DT_Skill_R101501A_Summon01.DT_Skill_R101501A_Summon01"
+    }
+  },
+  {
+    "Id": -393017524,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -393017524,
+      "field_1": 1015001,
+      "field_2": 85,
+      "field_3": "/Game/Aki/Data/CharacterConfig/CharacterModels/CDT_ModelConfig.CDT_ModelConfig",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 187542285,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 187542285,
+      "field_1": 1015001,
+      "field_2": 86,
+      "field_3": "/Game/Aki/Data/CharacterConfig/DT_LocoConfig_Role.DT_LocoConfig_Role",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 1309265833,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1309265833,
+      "field_1": 1015001,
+      "field_2": 87,
+      "field_3": "/Game/Aki/Data/CharacterConfig/Death/DT_RoleDeathConfig.DT_RoleDeathConfig",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": 66275925,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 66275925,
+      "field_1": 1015001,
+      "field_2": 88,
+      "field_3": "/Game/Aki/Effect/DataAsset/Group/Char/R1005/01/DA_FX_Group_FAtk02_Mother_R100501A_Temp3.DA_FX_Group_FAtk02_Mother_R100501A_Temp3"
+    }
+  },
+  {
+    "Id": 1719513552,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1719513552,
+      "field_1": 1015001,
+      "field_2": 89,
+      "field_3": "/Game/Aki/Effect/DataAsset/Group/Combat/Bnb/Fire/Temp/DA_FX_Group_LV1_Fire_Bnb.DA_FX_Group_LV1_Fire_Bnb"
+    }
+  },
+  {
+    "Id": 85375544,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 85375544,
+      "field_1": 1015001,
+      "field_2": 90,
+      "field_3": "/Game/Aki/Effect/DataAsset/Group/Combat/Bnb/Fire/Temp/DA_FX_Group_LV2_Fire_Bnb.DA_FX_Group_LV2_Fire_Bnb"
+    }
+  },
+  {
+    "Id": 184830621,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 184830621,
+      "field_1": 1015001,
+      "field_2": 91,
+      "field_3": "/Game/Aki/Effect/DataAsset/Group/Combat/Bnb/Fire/Temp/DA_FX_Group_LV3_Fire_Bnb.DA_FX_Group_LV3_Fire_Bnb"
+    }
+  },
+  {
+    "Id": -1454946752,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1454946752,
+      "field_1": 1015001,
+      "field_2": 92,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_Bullet_L_Loop_R100501A.DA_Fx_NS_Bullet_L_Loop_R100501A"
+    }
+  },
+  {
+    "Id": -1838192177,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1838192177,
+      "field_1": 1015001,
+      "field_2": 93,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_Hatk01Hold_Charge_Loop_R100501A.DA_Fx_NS_Hatk01Hold_Charge_Loop_R100501A"
+    }
+  },
+  {
+    "Id": -1636165855,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1636165855,
+      "field_1": 1015001,
+      "field_2": 94,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R100601/B/01/DA_Fx_NS_NAtk_0005_R100601B.DA_Fx_NS_NAtk_0005_R100601B"
+    }
+  },
+  {
+    "Id": 2044954466,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2044954466,
+      "field_1": 1015001,
+      "field_2": 95,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1012/01/ShuRiKen_RoundLow/DA_FX_NS_ShuRiKen_RoundLow_V2_LV01_02_Trail_Loop_R101201A.DA_FX_NS_ShuRiKen_RoundLow_V2_LV01_02_Trail_Loop_R101201A"
+    }
+  },
+  {
+    "Id": -1321765496,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1321765496,
+      "field_1": 1015001,
+      "field_2": 96,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1013/Temp/DA_FX_NS_SAtk06B_01_R101301A.DA_FX_NS_SAtk06B_01_R101301A"
+    }
+  },
+  {
+    "Id": -1650596538,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1650596538,
+      "field_1": 1015001,
+      "field_2": 97,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06A_Summon_Charge_R101501A.DA_FX_NS_SAtk06A_Summon_Charge_R101501A"
+    }
+  },
+  {
+    "Id": 587993950,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 587993950,
+      "field_1": 1015001,
+      "field_2": 98,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1016/01/EAtk/DA_FX_NS_EAtk03_Ring_R101601A.DA_FX_NS_EAtk03_Ring_R101601A"
+    }
+  },
+  {
+    "Id": 2091737073,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2091737073,
+      "field_1": 1015001,
+      "field_2": 99,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/CameraShake/CS_Hold.CS_Hold_C"
+    }
+  },
+  {
+    "Id": -710405910,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -710405910,
+      "field_1": 1015001,
+      "field_2": 100,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/CameraShake/CS_ShuRiKen_Cut.CS_ShuRiKen_Cut_C"
+    }
+  },
+  {
+    "Id": 2133959993,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2133959993,
+      "field_1": 1015001,
+      "field_2": 101,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/CameraShake/CameraShake_Light_101201.CameraShake_Light_101201_C"
+    }
+  },
+  {
+    "Id": 1361904674,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1361904674,
+      "field_1": 1015001,
+      "field_2": 102,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/CameraShake/CameraShake_Light_101202.CameraShake_Light_101202_C"
+    }
+  },
+  {
+    "Id": -2066025577,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2066025577,
+      "field_1": 1015001,
+      "field_2": 103,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/CameraShake/CameraShake_Light_101203.CameraShake_Light_101203_C"
+    }
+  },
+  {
+    "Id": 1050077678,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1050077678,
+      "field_1": 1015001,
+      "field_2": 104,
+      "field_3": "/Game/Aki/Character/Role/R1012/Logic/CameraShake/EAtk/CameraShake_Light_1012Eatk.CameraShake_Light_1012Eatk_C"
+    }
+  },
+  {
+    "Id": 407372356,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 407372356,
+      "field_1": 1015001,
+      "field_2": 105,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A"
+    }
+  },
+  {
+    "Id": 1321616501,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1321616501,
+      "field_1": 1015001,
+      "field_2": 106,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B"
+    }
+  },
+  {
+    "Id": 1883233066,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1883233066,
+      "field_1": 1015001,
+      "field_2": 107,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A"
+    }
+  },
+  {
+    "Id": 790146231,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 790146231,
+      "field_1": 1015001,
+      "field_2": 108,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B"
+    }
+  },
+  {
+    "Id": -1804996125,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1804996125,
+      "field_1": 1015001,
+      "field_2": 109,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear"
+    }
+  },
+  {
+    "Id": -479500514,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -479500514,
+      "field_1": 1015001,
+      "field_2": 110,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01"
+    }
+  },
+  {
+    "Id": 118113302,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 118113302,
+      "field_1": 1015001,
+      "field_2": 111,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A"
+    }
+  },
+  {
+    "Id": 1889034011,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1889034011,
+      "field_1": 1015001,
+      "field_2": 112,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B"
+    }
+  },
+  {
+    "Id": -834080851,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -834080851,
+      "field_1": 1015001,
+      "field_2": 113,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA"
+    }
+  },
+  {
+    "Id": -1420045150,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1420045150,
+      "field_1": 1015001,
+      "field_2": 114,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB"
+    }
+  },
+  {
+    "Id": 1940305981,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1940305981,
+      "field_1": 1015001,
+      "field_2": 115,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA"
+    }
+  },
+  {
+    "Id": -152503822,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -152503822,
+      "field_1": 1015001,
+      "field_2": 116,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB"
+    }
+  },
+  {
+    "Id": -13068187,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -13068187,
+      "field_1": 1015001,
+      "field_2": 117,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01"
+    }
+  },
+  {
+    "Id": 255300034,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 255300034,
+      "field_1": 1015001,
+      "field_2": 118,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02"
+    }
+  },
+  {
+    "Id": 1021595567,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1021595567,
+      "field_1": 1015001,
+      "field_2": 119,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03"
+    }
+  },
+  {
+    "Id": 1002513553,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1002513553,
+      "field_1": 1015001,
+      "field_2": 120,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash"
+    }
+  },
+  {
+    "Id": -938574462,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -938574462,
+      "field_1": 1015001,
+      "field_2": 121,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport"
+    }
+  },
+  {
+    "Id": -484920173,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -484920173,
+      "field_1": 1015001,
+      "field_2": 122,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport"
+    }
+  },
+  {
+    "Id": -858588364,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -858588364,
+      "field_1": 1015001,
+      "field_2": 123,
+      "field_3": "/Game/Aki/Core/Camera/CameraShake/CameraShake_Heavy2.CameraShake_Heavy2_C"
+    }
+  },
+  {
+    "Id": 1059096451,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1059096451,
+      "field_1": 1015001,
+      "field_2": 124,
+      "field_3": "/Game/Aki/Core/Camera/CameraShake/CameraShake_Slight_10.CameraShake_Slight_10_C"
+    }
+  },
+  {
+    "Id": 359238199,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 359238199,
+      "field_1": 1015001,
+      "field_2": 125,
+      "field_3": "/Game/Aki/Data/Battle/RoleSearch/DT_RoleSearchConfig.DT_RoleSearchConfig"
+    }
+  },
+  {
+    "Id": 1143797150,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1143797150,
+      "field_1": 1015001,
+      "field_2": 126,
+      "field_3": "/Game/Aki/Data/CharacterConfig/CharacterModels/DT_ModelConfig_Summon.DT_ModelConfig_Summon",
+      "field_4": 701
+    }
+  },
+  {
+    "Id": -3355733,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -3355733,
+      "field_1": 1015001,
+      "field_2": 127,
+      "field_3": "/Game/Aki/Data/Skill/DT_TargetingSkillEffectConfig.DT_TargetingSkillEffectConfig"
+    }
+  },
+  {
+    "Id": 45248303,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 45248303,
+      "field_1": 1015001,
+      "field_2": 128,
+      "field_3": "/Game/Aki/Effect/DataAsset/Group/Char/R1005/01/Temp/DA_FX_Group_NS_SAtk03_Rind_01_Hit_R100501A.DA_FX_Group_NS_SAtk03_Rind_01_Hit_R100501A"
+    }
+  },
+  {
+    "Id": -845864314,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -845864314,
+      "field_1": 1015001,
+      "field_2": 129,
+      "field_3": "/Game/Aki/Effect/DataAsset/Group/Char/R1005/01/Temp/DA_FX_Group_NS_SAtk06_Hit_R100501A.DA_FX_Group_NS_SAtk06_Hit_R100501A"
+    }
+  },
+  {
+    "Id": 1529792404,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1529792404,
+      "field_1": 1015001,
+      "field_2": 130,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1004/01/DA_Fx_NS_NAtkHurt_L_Impact_R100401A.DA_Fx_NS_NAtkHurt_L_Impact_R100401A"
+    }
+  },
+  {
+    "Id": -48083361,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -48083361,
+      "field_1": 1015001,
+      "field_2": 131,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1004/01/DA_Fx_NS_NAtkHurt_Lv3_M_Slash_R100401A.DA_Fx_NS_NAtkHurt_Lv3_M_Slash_R100401A"
+    }
+  },
+  {
+    "Id": 2040707221,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2040707221,
+      "field_1": 1015001,
+      "field_2": 132,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_Bullet_Hit_L_R100501A.DA_Fx_NS_Bullet_Hit_L_R100501A"
+    }
+  },
+  {
+    "Id": 999419228,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 999419228,
+      "field_1": 1015001,
+      "field_2": 133,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_HAtk01_Long40_Hit_R100501A.DA_Fx_NS_HAtk01_Long40_Hit_R100501A"
+    }
+  },
+  {
+    "Id": 484020539,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 484020539,
+      "field_1": 1015001,
+      "field_2": 134,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_SAtk01_Hit_H_R100501A.DA_Fx_NS_SAtk01_Hit_H_R100501A"
+    }
+  },
+  {
+    "Id": -1184339398,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1184339398,
+      "field_1": 1015001,
+      "field_2": 135,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_SAtk01_Hit_M_R100501A.DA_Fx_NS_SAtk01_Hit_M_R100501A"
+    }
+  },
+  {
+    "Id": 1484083516,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1484083516,
+      "field_1": 1015001,
+      "field_2": 136,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_SAtk01_Hit_L_R100501A.DA_FX_NS_SAtk01_Hit_L_R100501A"
+    }
+  },
+  {
+    "Id": 1375024043,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1375024043,
+      "field_1": 1015001,
+      "field_2": 137,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_SAtk02_Hit_R100501A.DA_FX_NS_SAtk02_Hit_R100501A"
+    }
+  },
+  {
+    "Id": -1806488358,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1806488358,
+      "field_1": 1015001,
+      "field_2": 138,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_SAtk05_Blast_M_R100501A.DA_FX_NS_SAtk05_Blast_M_R100501A"
+    }
+  },
+  {
+    "Id": 971314015,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 971314015,
+      "field_1": 1015001,
+      "field_2": 139,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_Satk04_Bullet_Hit_R100501A.DA_FX_NS_Satk04_Bullet_Hit_R100501A"
+    }
+  },
+  {
+    "Id": 1237685075,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1237685075,
+      "field_1": 1015001,
+      "field_2": 140,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_Satk05_Bullet_Hit_M_R100501A.DA_FX_NS_Satk05_Bullet_Hit_M_R100501A"
+    }
+  },
+  {
+    "Id": 686373896,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 686373896,
+      "field_1": 1015001,
+      "field_2": 141,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1008/01/DA_Fx_NS_CAtkHurt_H_Bullet_R100801A.DA_Fx_NS_CAtkHurt_H_Bullet_R100801A"
+    }
+  },
+  {
+    "Id": -102925179,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -102925179,
+      "field_1": 1015001,
+      "field_2": 142,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1008/01/DA_Fx_NS_CAtkHurt_M_Bullet_R100801A.DA_Fx_NS_CAtkHurt_M_Bullet_R100801A"
+    }
+  },
+  {
+    "Id": 2097356610,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2097356610,
+      "field_1": 1015001,
+      "field_2": 143,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1008/01/DA_Fx_NS_CAtkHurt_M_impact_R100801A.DA_Fx_NS_CAtkHurt_M_impact_R100801A"
+    }
+  },
+  {
+    "Id": 1069717179,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1069717179,
+      "field_1": 1015001,
+      "field_2": 144,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1008/01/DA_Fx_NS_NAtkHurt_L_Bullet_R100801A.DA_Fx_NS_NAtkHurt_L_Bullet_R100801A"
+    }
+  },
+  {
+    "Id": 1698969576,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1698969576,
+      "field_1": 1015001,
+      "field_2": 145,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1008/01/DA_Fx_NS_NAtkHurt_L_impact_R100801A.DA_Fx_NS_NAtkHurt_L_impact_R100801A"
+    }
+  },
+  {
+    "Id": 2136418569,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2136418569,
+      "field_1": 1015001,
+      "field_2": 146,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1008/01/DA_Fx_NS_NAtkHurt_M_Bullet_R100801A.DA_Fx_NS_NAtkHurt_M_Bullet_R100801A"
+    }
+  },
+  {
+    "Id": -2055203773,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2055203773,
+      "field_1": 1015001,
+      "field_2": 147,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1012/01/Hit/V1/DA_FX_NS_Hit_V1_01_R101201A.DA_FX_NS_Hit_V1_01_R101201A"
+    }
+  },
+  {
+    "Id": 1758053854,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1758053854,
+      "field_1": 1015001,
+      "field_2": 148,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1012/01/Hit/V1/DA_FX_NS_Hit_V1_02_R101201A.DA_FX_NS_Hit_V1_02_R101201A"
+    }
+  },
+  {
+    "Id": 435242681,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 435242681,
+      "field_1": 1015001,
+      "field_2": 149,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1012/01/Hit/V1/DA_FX_NS_Hit_V1_03_R101201A.DA_FX_NS_Hit_V1_03_R101201A"
+    }
+  },
+  {
+    "Id": 1738543281,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1738543281,
+      "field_1": 1015001,
+      "field_2": 150,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1012/01/Hit/V1/DA_FX_NS_Hit_V1_04_Length_R101201A.DA_FX_NS_Hit_V1_04_Length_R101201A"
+    }
+  },
+  {
+    "Id": -223316966,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -223316966,
+      "field_1": 1015001,
+      "field_2": 151,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1012/01/Satk/V1/DA_FX_NS_Satk01_V1_02_Slash_R101201A.DA_FX_NS_Satk01_V1_02_Slash_R101201A"
+    }
+  },
+  {
+    "Id": -182159128,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -182159128,
+      "field_1": 1015001,
+      "field_2": 152,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1013/01/DA_FX_NS_HAtkHurt_L_Random_Slash_R101301A1.DA_FX_NS_HAtkHurt_L_Random_Slash_R101301A1"
+    }
+  },
+  {
+    "Id": 66444787,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 66444787,
+      "field_1": 1015001,
+      "field_2": 153,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1013/01/DA_FX_NS_HAtkHurt_M_Slash_R101301A.DA_FX_NS_HAtkHurt_M_Slash_R101301A"
+    }
+  },
+  {
+    "Id": 1398920645,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1398920645,
+      "field_1": 1015001,
+      "field_2": 154,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1014/01/DA_FX_NS_Hit_R101401A.DA_FX_NS_Hit_R101401A"
+    }
+  },
+  {
+    "Id": 632649984,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 632649984,
+      "field_1": 1015001,
+      "field_2": 155,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1Kaja/Base/DA_FX_Niagara_Caja_Hit02_A.DA_FX_Niagara_Caja_Hit02_A"
+    }
+  },
+  {
+    "Id": 1495690872,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1495690872,
+      "field_1": 1015001,
+      "field_2": 156,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Enemy/M200201A/DA_FX_NS_Hurt02_M200201A.DA_FX_NS_Hurt02_M200201A"
+    }
+  },
+  {
+    "Id": 603362987,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 603362987,
+      "field_1": 1015001,
+      "field_2": 157,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -930955777,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -930955777,
+      "field_1": 1015001,
+      "field_2": 158,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 183446483,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 183446483,
+      "field_1": 1015001,
+      "field_2": 159,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1701620934,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1701620934,
+      "field_1": 1015001,
+      "field_2": 160,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1141571106,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1141571106,
+      "field_1": 1015001,
+      "field_2": 161,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -558241820,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -558241820,
+      "field_1": 1015001,
+      "field_2": 162,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 939199166,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 939199166,
+      "field_1": 1015001,
+      "field_2": 163,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -289621432,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -289621432,
+      "field_1": 1015001,
+      "field_2": 164,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1246613018,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1246613018,
+      "field_1": 1015001,
+      "field_2": 165,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NANS_AddNormalHitBox_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 105831634,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 105831634,
+      "field_1": 1015001,
+      "field_2": 166,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NANS_Combat_Turn_Yaw_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1866092411,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1866092411,
+      "field_1": 1015001,
+      "field_2": 167,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1505261593,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1505261593,
+      "field_1": 1015001,
+      "field_2": 168,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -692652810,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -692652810,
+      "field_1": 1015001,
+      "field_2": 169,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NAN_Loco_ResetPitchMesh_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 413044531,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 413044531,
+      "field_1": 1015001,
+      "field_2": 170,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01A.EAtk01A:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1434153760,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1434153760,
+      "field_1": 1015001,
+      "field_2": 171,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:ANS_AudioNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 510957959,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 510957959,
+      "field_1": 1015001,
+      "field_2": 172,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -284539105,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -284539105,
+      "field_1": 1015001,
+      "field_2": 173,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2128039499,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2128039499,
+      "field_1": 1015001,
+      "field_2": 174,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1623992389,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1623992389,
+      "field_1": 1015001,
+      "field_2": 175,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1510142413,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1510142413,
+      "field_1": 1015001,
+      "field_2": 176,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 948736395,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 948736395,
+      "field_1": 1015001,
+      "field_2": 177,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -334133603,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -334133603,
+      "field_1": 1015001,
+      "field_2": 178,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1462999297,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1462999297,
+      "field_1": 1015001,
+      "field_2": 179,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NANS_AddNormalHitBox_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1026197142,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1026197142,
+      "field_1": 1015001,
+      "field_2": 180,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NANS_Combat_Turn_Yaw_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -806761617,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -806761617,
+      "field_1": 1015001,
+      "field_2": 181,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1522801501,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1522801501,
+      "field_1": 1015001,
+      "field_2": 182,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -436401974,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -436401974,
+      "field_1": 1015001,
+      "field_2": 183,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NAN_Loco_ResetPitchMesh_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -296144160,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -296144160,
+      "field_1": 1015001,
+      "field_2": 184,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk01B.EAtk01B:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 154057555,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 154057555,
+      "field_1": 1015001,
+      "field_2": 185,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:ANS_AudioNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1645155536,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1645155536,
+      "field_1": 1015001,
+      "field_2": 186,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2054574168,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2054574168,
+      "field_1": 1015001,
+      "field_2": 187,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1573418557,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1573418557,
+      "field_1": 1015001,
+      "field_2": 188,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1011626923,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1011626923,
+      "field_1": 1015001,
+      "field_2": 189,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1140017789,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1140017789,
+      "field_1": 1015001,
+      "field_2": 190,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 533443727,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 533443727,
+      "field_1": 1015001,
+      "field_2": 191,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1351095289,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1351095289,
+      "field_1": 1015001,
+      "field_2": 192,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1454288433,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1454288433,
+      "field_1": 1015001,
+      "field_2": 193,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2055984957,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2055984957,
+      "field_1": 1015001,
+      "field_2": 194,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -127574393,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -127574393,
+      "field_1": 1015001,
+      "field_2": 195,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_4",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 749908041,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 749908041,
+      "field_1": 1015001,
+      "field_2": 196,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 432548343,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 432548343,
+      "field_1": 1015001,
+      "field_2": 197,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_AddNormalHitBox_C_6",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1815914063,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1815914063,
+      "field_1": 1015001,
+      "field_2": 198,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NANS_Combat_Turn_Yaw_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1813129694,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1813129694,
+      "field_1": 1015001,
+      "field_2": 199,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 2032443480,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2032443480,
+      "field_1": 1015001,
+      "field_2": 200,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 599631925,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 599631925,
+      "field_1": 1015001,
+      "field_2": 201,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NAN_Loco_ResetPitchMesh_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 388600599,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 388600599,
+      "field_1": 1015001,
+      "field_2": 202,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02A.EAtk02A:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1030663720,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1030663720,
+      "field_1": 1015001,
+      "field_2": 203,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:ANS_AudioNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1956708833,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1956708833,
+      "field_1": 1015001,
+      "field_2": 204,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1769448393,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1769448393,
+      "field_1": 1015001,
+      "field_2": 205,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 655338760,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 655338760,
+      "field_1": 1015001,
+      "field_2": 206,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -706894798,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -706894798,
+      "field_1": 1015001,
+      "field_2": 207,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -684078471,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -684078471,
+      "field_1": 1015001,
+      "field_2": 208,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 31853547,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 31853547,
+      "field_1": 1015001,
+      "field_2": 209,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -39139502,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -39139502,
+      "field_1": 1015001,
+      "field_2": 210,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -779642856,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -779642856,
+      "field_1": 1015001,
+      "field_2": 211,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 58985474,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 58985474,
+      "field_1": 1015001,
+      "field_2": 212,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -642485276,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -642485276,
+      "field_1": 1015001,
+      "field_2": 213,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_4",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -897150382,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -897150382,
+      "field_1": 1015001,
+      "field_2": 214,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -310013536,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -310013536,
+      "field_1": 1015001,
+      "field_2": 215,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_AddNormalHitBox_C_6",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1147294596,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1147294596,
+      "field_1": 1015001,
+      "field_2": 216,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NANS_Combat_Turn_Yaw_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 162703965,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 162703965,
+      "field_1": 1015001,
+      "field_2": 217,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2095692123,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2095692123,
+      "field_1": 1015001,
+      "field_2": 218,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -615610484,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -615610484,
+      "field_1": 1015001,
+      "field_2": 219,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NAN_Loco_ResetPitchMesh_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 66816011,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 66816011,
+      "field_1": 1015001,
+      "field_2": 220,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/E/Summon/EAtk02B.EAtk02B:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 984851511,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 984851511,
+      "field_1": 1015001,
+      "field_2": 221,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1852797937,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1852797937,
+      "field_1": 1015001,
+      "field_2": 222,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -646183082,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -646183082,
+      "field_1": 1015001,
+      "field_2": 223,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:AN_EffectNotify_C_9",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -386812392,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -386812392,
+      "field_1": 1015001,
+      "field_2": 224,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 281287430,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 281287430,
+      "field_1": 1015001,
+      "field_2": 225,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_Combat_CameraShakeRange_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -622376988,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -622376988,
+      "field_1": 1015001,
+      "field_2": 226,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_Combat_Turn_Pitch_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1522788912,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1522788912,
+      "field_1": 1015001,
+      "field_2": 227,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1935467647,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1935467647,
+      "field_1": 1015001,
+      "field_2": 228,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1299232037,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1299232037,
+      "field_1": 1015001,
+      "field_2": 229,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_Combat_Turn_Yaw_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -2070783810,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2070783810,
+      "field_1": 1015001,
+      "field_2": 230,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1726612967,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1726612967,
+      "field_1": 1015001,
+      "field_2": 231,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1720026581,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1720026581,
+      "field_1": 1015001,
+      "field_2": 232,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NANS_MoveToLoc_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2073639989,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2073639989,
+      "field_1": 1015001,
+      "field_2": 233,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NAN_Ability_EndMoveRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 2110290496,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2110290496,
+      "field_1": 1015001,
+      "field_2": 234,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 630561112,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 630561112,
+      "field_1": 1015001,
+      "field_2": 235,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/N/Summon/NAtk_Appear.NAtk_Appear:NAN_PostCastDelay_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1632071010,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1632071010,
+      "field_1": 1015001,
+      "field_2": 236,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1651799319,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1651799319,
+      "field_1": 1015001,
+      "field_2": 237,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:ANS_EffectNotifyState_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1681194721,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1681194721,
+      "field_1": 1015001,
+      "field_2": 238,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1862009272,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1862009272,
+      "field_1": 1015001,
+      "field_2": 239,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:AN_EffectNotify_C_10",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1589838061,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1589838061,
+      "field_1": 1015001,
+      "field_2": 240,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 479313494,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 479313494,
+      "field_1": 1015001,
+      "field_2": 241,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:AN_EffectNotify_C_8",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1740896152,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1740896152,
+      "field_1": 1015001,
+      "field_2": 242,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:AN_EffectNotify_C_9",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1916588694,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1916588694,
+      "field_1": 1015001,
+      "field_2": 243,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_AddNormalHitBox_C_5",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 901884723,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 901884723,
+      "field_1": 1015001,
+      "field_2": 244,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_Combat_Turn_Pitch_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -521411330,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -521411330,
+      "field_1": 1015001,
+      "field_2": 245,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_Combat_Turn_Pitch_C_4",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 372563636,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 372563636,
+      "field_1": 1015001,
+      "field_2": 246,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_Combat_Turn_Yaw_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2010692669,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2010692669,
+      "field_1": 1015001,
+      "field_2": 247,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_Combat_Turn_Yaw_C_4",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -210842548,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -210842548,
+      "field_1": 1015001,
+      "field_2": 248,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1439544182,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1439544182,
+      "field_1": 1015001,
+      "field_2": 249,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NANS_MoveToLoc_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1285240785,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1285240785,
+      "field_1": 1015001,
+      "field_2": 250,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NAN_Ability_EndJumpRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -677577945,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -677577945,
+      "field_1": 1015001,
+      "field_2": 251,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -170061116,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -170061116,
+      "field_1": 1015001,
+      "field_2": 252,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NAN_Ability_EndSkillRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 121598205,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 121598205,
+      "field_1": 1015001,
+      "field_2": 253,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NAN_Combat_CameraShake_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1357601338,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1357601338,
+      "field_1": 1015001,
+      "field_2": 254,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NAN_Loco_MoveControl_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1593421751,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1593421751,
+      "field_1": 1015001,
+      "field_2": 255,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Q/Summon/QAtk01.QAtk01:NAN_Loco_ResetPitchMesh_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1903745742,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1903745742,
+      "field_1": 1015001,
+      "field_2": 256,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_AudioNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 989183002,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 989183002,
+      "field_1": 1015001,
+      "field_2": 257,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_AudioNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 397711227,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 397711227,
+      "field_1": 1015001,
+      "field_2": 258,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1174434073,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1174434073,
+      "field_1": 1015001,
+      "field_2": 259,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1645719914,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1645719914,
+      "field_1": 1015001,
+      "field_2": 260,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1618686542,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1618686542,
+      "field_1": 1015001,
+      "field_2": 261,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1498049730,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1498049730,
+      "field_1": 1015001,
+      "field_2": 262,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2004067026,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2004067026,
+      "field_1": 1015001,
+      "field_2": 263,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:AN_EffectNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1264834741,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1264834741,
+      "field_1": 1015001,
+      "field_2": 264,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1697547103,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1697547103,
+      "field_1": 1015001,
+      "field_2": 265,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_Combat_CameraShakeRange_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1593972887,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1593972887,
+      "field_1": 1015001,
+      "field_2": 266,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_Combat_CameraShakeRange_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 546417946,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 546417946,
+      "field_1": 1015001,
+      "field_2": 267,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -2010035628,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2010035628,
+      "field_1": 1015001,
+      "field_2": 268,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_Combat_Turn_Yaw_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2074242540,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2074242540,
+      "field_1": 1015001,
+      "field_2": 269,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_FallingMoveCorrection_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 201913114,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 201913114,
+      "field_1": 1015001,
+      "field_2": 270,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -922272038,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -922272038,
+      "field_1": 1015001,
+      "field_2": 271,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NANS_MoveToLoc_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 425212422,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 425212422,
+      "field_1": 1015001,
+      "field_2": 272,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NAN_Ability_EndMoveRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1405912697,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1405912697,
+      "field_1": 1015001,
+      "field_2": 273,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 472703029,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 472703029,
+      "field_1": 1015001,
+      "field_2": 274,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NAN_Loco_ResetPitchMesh_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -582740334,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -582740334,
+      "field_1": 1015001,
+      "field_2": 275,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05A.SAtk05A:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1104538076,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1104538076,
+      "field_1": 1015001,
+      "field_2": 276,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_AudioNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1731878092,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1731878092,
+      "field_1": 1015001,
+      "field_2": 277,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_AudioNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -761391120,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -761391120,
+      "field_1": 1015001,
+      "field_2": 278,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_AudioNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -622448952,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -622448952,
+      "field_1": 1015001,
+      "field_2": 279,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_AudioNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -138714715,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -138714715,
+      "field_1": 1015001,
+      "field_2": 280,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_AudioNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1964743967,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1964743967,
+      "field_1": 1015001,
+      "field_2": 281,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -844795957,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -844795957,
+      "field_1": 1015001,
+      "field_2": 282,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1852821445,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1852821445,
+      "field_1": 1015001,
+      "field_2": 283,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1916196443,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1916196443,
+      "field_1": 1015001,
+      "field_2": 284,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1747161409,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1747161409,
+      "field_1": 1015001,
+      "field_2": 285,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 722237211,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 722237211,
+      "field_1": 1015001,
+      "field_2": 286,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1449914019,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1449914019,
+      "field_1": 1015001,
+      "field_2": 287,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:AN_EffectNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -241028967,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -241028967,
+      "field_1": 1015001,
+      "field_2": 288,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1394532215,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1394532215,
+      "field_1": 1015001,
+      "field_2": 289,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1708040482,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1708040482,
+      "field_1": 1015001,
+      "field_2": 290,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_AddNormalHitBox_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 443524418,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 443524418,
+      "field_1": 1015001,
+      "field_2": 291,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_AddNormalHitBox_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 448381013,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 448381013,
+      "field_1": 1015001,
+      "field_2": 292,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_CameraShakeRange_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 376974489,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 376974489,
+      "field_1": 1015001,
+      "field_2": 293,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_CameraShakeRange_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1443549473,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1443549473,
+      "field_1": 1015001,
+      "field_2": 294,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_CameraShakeRange_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -739512971,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -739512971,
+      "field_1": 1015001,
+      "field_2": 295,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_CameraShakeRange_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1934794957,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1934794957,
+      "field_1": 1015001,
+      "field_2": 296,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_CameraShakeRange_C_4",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1157045679,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1157045679,
+      "field_1": 1015001,
+      "field_2": 297,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -2122192357,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2122192357,
+      "field_1": 1015001,
+      "field_2": 298,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_Combat_Turn_Yaw_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1276601955,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1276601955,
+      "field_1": 1015001,
+      "field_2": 299,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_FallingMoveCorrection_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1904101282,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1904101282,
+      "field_1": 1015001,
+      "field_2": 300,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1128401982,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1128401982,
+      "field_1": 1015001,
+      "field_2": 301,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NANS_MoveToLoc_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1335533890,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1335533890,
+      "field_1": 1015001,
+      "field_2": 302,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NAN_Ability_EndMoveRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2015012347,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2015012347,
+      "field_1": 1015001,
+      "field_2": 303,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1546610427,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1546610427,
+      "field_1": 1015001,
+      "field_2": 304,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NAN_Loco_ResetPitchMesh_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -946197998,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -946197998,
+      "field_1": 1015001,
+      "field_2": 305,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk05/Summon/SAtk05B.SAtk05B:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1163381206,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1163381206,
+      "field_1": 1015001,
+      "field_2": 306,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 939308926,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 939308926,
+      "field_1": 1015001,
+      "field_2": 307,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1442601890,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1442601890,
+      "field_1": 1015001,
+      "field_2": 308,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1641161146,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1641161146,
+      "field_1": 1015001,
+      "field_2": 309,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_AddNormalHitBox_C_8",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 759572983,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 759572983,
+      "field_1": 1015001,
+      "field_2": 310,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_Combat_CameraShakeRange_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -978556245,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -978556245,
+      "field_1": 1015001,
+      "field_2": 311,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_Combat_CameraShakeRange_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 892380764,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 892380764,
+      "field_1": 1015001,
+      "field_2": 312,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1418415857,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1418415857,
+      "field_1": 1015001,
+      "field_2": 313,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 259529884,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 259529884,
+      "field_1": 1015001,
+      "field_2": 314,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -403867793,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -403867793,
+      "field_1": 1015001,
+      "field_2": 315,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1915070555,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1915070555,
+      "field_1": 1015001,
+      "field_2": 316,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1322715622,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1322715622,
+      "field_1": 1015001,
+      "field_2": 317,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NAN_Ability_EndSkillRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1968693545,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1968693545,
+      "field_1": 1015001,
+      "field_2": 318,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndA.SAtk06EndA:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1549124646,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1549124646,
+      "field_1": 1015001,
+      "field_2": 319,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 984019121,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 984019121,
+      "field_1": 1015001,
+      "field_2": 320,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -261796845,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -261796845,
+      "field_1": 1015001,
+      "field_2": 321,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -916329411,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -916329411,
+      "field_1": 1015001,
+      "field_2": 322,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1392417337,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1392417337,
+      "field_1": 1015001,
+      "field_2": 323,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 964393061,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 964393061,
+      "field_1": 1015001,
+      "field_2": 324,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1488857555,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1488857555,
+      "field_1": 1015001,
+      "field_2": 325,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_Combat_CameraShakeRange_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -136525197,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -136525197,
+      "field_1": 1015001,
+      "field_2": 326,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_Combat_CameraShakeRange_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -395069154,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -395069154,
+      "field_1": 1015001,
+      "field_2": 327,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -2097257983,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2097257983,
+      "field_1": 1015001,
+      "field_2": 328,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -34386378,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -34386378,
+      "field_1": 1015001,
+      "field_2": 329,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 496005183,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 496005183,
+      "field_1": 1015001,
+      "field_2": 330,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NANS_MoveToLoc_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1833458764,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1833458764,
+      "field_1": 1015001,
+      "field_2": 331,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NAN_Ability_EndMoveRigid_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -680014817,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -680014817,
+      "field_1": 1015001,
+      "field_2": 332,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NAN_Ability_EndSkillRigid_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -77297475,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -77297475,
+      "field_1": 1015001,
+      "field_2": 333,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06EndB.SAtk06EndB:NAN_PostCastDelay_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1433155463,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1433155463,
+      "field_1": 1015001,
+      "field_2": 334,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 613520453,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 613520453,
+      "field_1": 1015001,
+      "field_2": 335,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1984941318,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1984941318,
+      "field_1": 1015001,
+      "field_2": 336,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1527849082,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1527849082,
+      "field_1": 1015001,
+      "field_2": 337,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_Combat_CameraShakeRange_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1055603246,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1055603246,
+      "field_1": 1015001,
+      "field_2": 338,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 655283699,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 655283699,
+      "field_1": 1015001,
+      "field_2": 339,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1130603657,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1130603657,
+      "field_1": 1015001,
+      "field_2": 340,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_ConditionTask_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1773117148,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1773117148,
+      "field_1": 1015001,
+      "field_2": 341,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -688221868,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -688221868,
+      "field_1": 1015001,
+      "field_2": 342,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -942948654,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -942948654,
+      "field_1": 1015001,
+      "field_2": 343,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 947662497,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 947662497,
+      "field_1": 1015001,
+      "field_2": 344,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 645898109,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 645898109,
+      "field_1": 1015001,
+      "field_2": 345,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_Combat_CameraShakeRange_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -227897475,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -227897475,
+      "field_1": 1015001,
+      "field_2": 346,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1900191812,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1900191812,
+      "field_1": 1015001,
+      "field_2": 347,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1938608135,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1938608135,
+      "field_1": 1015001,
+      "field_2": 348,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_ConditionTask_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1670854038,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1670854038,
+      "field_1": 1015001,
+      "field_2": 349,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -916573053,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -916573053,
+      "field_1": 1015001,
+      "field_2": 350,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1724404191,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1724404191,
+      "field_1": 1015001,
+      "field_2": 351,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1306724505,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1306724505,
+      "field_1": 1015001,
+      "field_2": 352,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -506867069,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -506867069,
+      "field_1": 1015001,
+      "field_2": 353,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1293122417,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1293122417,
+      "field_1": 1015001,
+      "field_2": 354,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:AN_EffectNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1155696117,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1155696117,
+      "field_1": 1015001,
+      "field_2": 355,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_AddNormalHitBox_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2133737421,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2133737421,
+      "field_1": 1015001,
+      "field_2": 356,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 740414648,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 740414648,
+      "field_1": 1015001,
+      "field_2": 357,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Combat_CameraShakeRange_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -324890466,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -324890466,
+      "field_1": 1015001,
+      "field_2": 358,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Combat_CameraShakeRange_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 680265933,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 680265933,
+      "field_1": 1015001,
+      "field_2": 359,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 551528680,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 551528680,
+      "field_1": 1015001,
+      "field_2": 360,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Combat_Turn_Pitch_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1384301328,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1384301328,
+      "field_1": 1015001,
+      "field_2": 361,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2085111578,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2085111578,
+      "field_1": 1015001,
+      "field_2": 362,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Combat_Turn_Yaw_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2052197158,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2052197158,
+      "field_1": 1015001,
+      "field_2": 363,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1363232559,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1363232559,
+      "field_1": 1015001,
+      "field_2": 364,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 263800480,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 263800480,
+      "field_1": 1015001,
+      "field_2": 365,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NANS_MoveToLoc_C_4",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1027517387,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1027517387,
+      "field_1": 1015001,
+      "field_2": 366,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NAN_Ability_EndMoveRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2124829254,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2124829254,
+      "field_1": 1015001,
+      "field_2": 367,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1682670665,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1682670665,
+      "field_1": 1015001,
+      "field_2": 368,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk01.NAtk01:NAN_PostCastDelay_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1487477819,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1487477819,
+      "field_1": 1015001,
+      "field_2": 369,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1012132895,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1012132895,
+      "field_1": 1015001,
+      "field_2": 370,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2020778031,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2020778031,
+      "field_1": 1015001,
+      "field_2": 371,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NANS_AddNormalHitBox_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1871596108,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1871596108,
+      "field_1": 1015001,
+      "field_2": 372,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NANS_Combat_CameraShakeRange_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1269163533,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1269163533,
+      "field_1": 1015001,
+      "field_2": 373,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NANS_Combat_Turn_Yaw_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1688929125,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1688929125,
+      "field_1": 1015001,
+      "field_2": 374,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NANS_Combat_Turn_Yaw_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -758444121,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -758444121,
+      "field_1": 1015001,
+      "field_2": 375,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -709820335,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -709820335,
+      "field_1": 1015001,
+      "field_2": 376,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NANS_MoveToLoc_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -2092770560,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2092770560,
+      "field_1": 1015001,
+      "field_2": 377,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 782725303,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 782725303,
+      "field_1": 1015001,
+      "field_2": 378,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NAN_Ability_EndSkillRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 882118978,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 882118978,
+      "field_1": 1015001,
+      "field_2": 379,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NAN_Loco_ResetPitchMesh_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 310058930,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 310058930,
+      "field_1": 1015001,
+      "field_2": 380,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk02.NAtk02:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1406398477,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1406398477,
+      "field_1": 1015001,
+      "field_2": 381,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1125411144,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1125411144,
+      "field_1": 1015001,
+      "field_2": 382,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1990698632,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1990698632,
+      "field_1": 1015001,
+      "field_2": 383,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1334275510,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1334275510,
+      "field_1": 1015001,
+      "field_2": 384,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 264070322,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 264070322,
+      "field_1": 1015001,
+      "field_2": 385,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_Combat_CameraShakeRange_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1917051290,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1917051290,
+      "field_1": 1015001,
+      "field_2": 386,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_Combat_CameraShakeRange_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 116821420,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 116821420,
+      "field_1": 1015001,
+      "field_2": 387,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -359989250,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -359989250,
+      "field_1": 1015001,
+      "field_2": 388,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_Combat_Turn_Yaw_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 957251542,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 957251542,
+      "field_1": 1015001,
+      "field_2": 389,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 385883704,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 385883704,
+      "field_1": 1015001,
+      "field_2": 390,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1568385809,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1568385809,
+      "field_1": 1015001,
+      "field_2": 391,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NAN_Ability_EndMoveRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1558516974,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1558516974,
+      "field_1": 1015001,
+      "field_2": 392,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1780474068,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1780474068,
+      "field_1": 1015001,
+      "field_2": 393,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NAN_Loco_ResetPitchMesh_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1505845480,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1505845480,
+      "field_1": 1015001,
+      "field_2": 394,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk03.NAtk03:NAN_PostCastDelay_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1712500495,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1712500495,
+      "field_1": 1015001,
+      "field_2": 395,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1779874019,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1779874019,
+      "field_1": 1015001,
+      "field_2": 396,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -870407264,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -870407264,
+      "field_1": 1015001,
+      "field_2": 397,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1146403868,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1146403868,
+      "field_1": 1015001,
+      "field_2": 398,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_Combat_CameraShakeRange_C_3",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1951574004,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1951574004,
+      "field_1": 1015001,
+      "field_2": 399,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_Combat_Turn_Pitch_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2057514316,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2057514316,
+      "field_1": 1015001,
+      "field_2": 400,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_Combat_Turn_Pitch_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 2068601993,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2068601993,
+      "field_1": 1015001,
+      "field_2": 401,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_Combat_Turn_Yaw_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 422717547,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 422717547,
+      "field_1": 1015001,
+      "field_2": 402,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_Combat_Turn_Yaw_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1131729971,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1131729971,
+      "field_1": 1015001,
+      "field_2": 403,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 259283614,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 259283614,
+      "field_1": 1015001,
+      "field_2": 404,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_MoveToLoc_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1677649082,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1677649082,
+      "field_1": 1015001,
+      "field_2": 405,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NANS_MoveToLoc_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1509183806,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1509183806,
+      "field_1": 1015001,
+      "field_2": 406,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NAN_Ability_EndMoveRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -810827917,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -810827917,
+      "field_1": 1015001,
+      "field_2": 407,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NAN_Ability_EndSkillRigid_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1948688389,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1948688389,
+      "field_1": 1015001,
+      "field_2": 408,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk04_Dash.NAtk04_Dash:NAN_PostCastDelay_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2127809222,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2127809222,
+      "field_1": 1015001,
+      "field_2": 409,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NANS_AddNormalHitBox_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1569412911,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1569412911,
+      "field_1": 1015001,
+      "field_2": 410,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NANS_Combat_Turn_Yaw_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1826844088,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1826844088,
+      "field_1": 1015001,
+      "field_2": 411,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -2071607616,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2071607616,
+      "field_1": 1015001,
+      "field_2": 412,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1489411215,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1489411215,
+      "field_1": 1015001,
+      "field_2": 413,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NAN_Ability_EndSkillRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1876920622,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1876920622,
+      "field_1": 1015001,
+      "field_2": 414,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NAN_Loco_ResetPitchMesh_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -196136835,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -196136835,
+      "field_1": 1015001,
+      "field_2": 415,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 221937774,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 221937774,
+      "field_1": 1015001,
+      "field_2": 416,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk05_Teleport.NAtk05_Teleport:NAN_TeleportSummon_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -440923328,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -440923328,
+      "field_1": 1015001,
+      "field_2": 417,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NANS_Combat_Turn_Yaw_C_2",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -74827121,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -74827121,
+      "field_1": 1015001,
+      "field_2": 418,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NANS_Loco_ResetPitchMesh_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 74762413,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 74762413,
+      "field_1": 1015001,
+      "field_2": 419,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NAN_Ability_EndMoveRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -347112985,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -347112985,
+      "field_1": 1015001,
+      "field_2": 420,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NAN_Ability_EndSkillRigid_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -253784930,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -253784930,
+      "field_1": 1015001,
+      "field_2": 421,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NAN_Loco_ResetPitchMesh_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1146482051,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1146482051,
+      "field_1": 1015001,
+      "field_2": 422,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NAN_PostCastDelay_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -885209074,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -885209074,
+      "field_1": 1015001,
+      "field_2": 423,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/Summon/NAtk06_Teleport.NAtk06_Teleport:NAN_TeleportSummon_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 632748278,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 632748278,
+      "field_1": 1015001,
+      "field_2": 424,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_NAtk01_Audio.DA_NAtk01_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1329825669,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1329825669,
+      "field_1": 1015001,
+      "field_2": 425,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_NAtk02_Audio.DA_NAtk02_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1339499152,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1339499152,
+      "field_1": 1015001,
+      "field_2": 426,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_NAtk03_Audio.DA_NAtk03_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1070355597,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1070355597,
+      "field_1": 1015001,
+      "field_2": 427,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_NAtk04_Dash_Audio.DA_NAtk04_Dash_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1840350710,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1840350710,
+      "field_1": 1015001,
+      "field_2": 428,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_NAtk05_Teleport_Audio.DA_NAtk05_Teleport_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1883931753,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1883931753,
+      "field_1": 1015001,
+      "field_2": 429,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_NAtk_Appear_Audio.DA_NAtk_Appear_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -1778901373,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1778901373,
+      "field_1": 1015001,
+      "field_2": 430,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06EndA_Audio.DA_SAtk06EndA_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 561918444,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 561918444,
+      "field_1": 1015001,
+      "field_2": 431,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06EndB_Audio.DA_SAtk06EndB_Audio:ANS_AudioNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 845312271,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 845312271,
+      "field_1": 1015001,
+      "field_2": 432,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -309378685,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -309378685,
+      "field_1": 1015001,
+      "field_2": 433,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_10",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1396277444,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1396277444,
+      "field_1": 1015001,
+      "field_2": 434,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_12",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -781550926,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -781550926,
+      "field_1": 1015001,
+      "field_2": 435,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1194766828,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1194766828,
+      "field_1": 1015001,
+      "field_2": 436,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 216158938,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 216158938,
+      "field_1": 1015001,
+      "field_2": 437,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 899086416,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 899086416,
+      "field_1": 1015001,
+      "field_2": 438,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_7",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -824810558,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -824810558,
+      "field_1": 1015001,
+      "field_2": 439,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_8",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1084838005,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1084838005,
+      "field_1": 1015001,
+      "field_2": 440,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartA_Audio.DA_SAtk06StartA_Audio:AN_AudioNotify_C_9",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -419627003,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -419627003,
+      "field_1": 1015001,
+      "field_2": 441,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1962397039,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1962397039,
+      "field_1": 1015001,
+      "field_2": 442,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -487102215,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -487102215,
+      "field_1": 1015001,
+      "field_2": 443,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1775086639,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1775086639,
+      "field_1": 1015001,
+      "field_2": 444,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1288231683,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1288231683,
+      "field_1": 1015001,
+      "field_2": 445,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 905546679,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 905546679,
+      "field_1": 1015001,
+      "field_2": 446,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1271952041,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1271952041,
+      "field_1": 1015001,
+      "field_2": 447,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1934255063,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1934255063,
+      "field_1": 1015001,
+      "field_2": 448,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_7",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -240551403,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -240551403,
+      "field_1": 1015001,
+      "field_2": 449,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Audio/DA_SAtk06StartB_Audio.DA_SAtk06StartB_Audio:AN_AudioNotify_C_8",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1081681883,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1081681883,
+      "field_1": 1015001,
+      "field_2": 450,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 810490239,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 810490239,
+      "field_1": 1015001,
+      "field_2": 451,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 1324417915,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1324417915,
+      "field_1": 1015001,
+      "field_2": 452,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 162315551,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 162315551,
+      "field_1": 1015001,
+      "field_2": 453,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -101465569,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -101465569,
+      "field_1": 1015001,
+      "field_2": 454,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 24782763,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 24782763,
+      "field_1": 1015001,
+      "field_2": 455,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1142994379,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1142994379,
+      "field_1": 1015001,
+      "field_2": 456,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 120335847,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 120335847,
+      "field_1": 1015001,
+      "field_2": 457,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 486568023,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 486568023,
+      "field_1": 1015001,
+      "field_2": 458,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01A_Effect.DA_EAtk01A_Effect:AN_EffectNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1340091752,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1340091752,
+      "field_1": 1015001,
+      "field_2": 459,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 699246431,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 699246431,
+      "field_1": 1015001,
+      "field_2": 460,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -924502059,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -924502059,
+      "field_1": 1015001,
+      "field_2": 461,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -345566533,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -345566533,
+      "field_1": 1015001,
+      "field_2": 462,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1119058761,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1119058761,
+      "field_1": 1015001,
+      "field_2": 463,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1530803339,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1530803339,
+      "field_1": 1015001,
+      "field_2": 464,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1364344739,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1364344739,
+      "field_1": 1015001,
+      "field_2": 465,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1408264843,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1408264843,
+      "field_1": 1015001,
+      "field_2": 466,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2031302103,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2031302103,
+      "field_1": 1015001,
+      "field_2": 467,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk01B_Effect.DA_EAtk01B_Effect:AN_EffectNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 2002793604,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2002793604,
+      "field_1": 1015001,
+      "field_2": 468,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -198369496,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -198369496,
+      "field_1": 1015001,
+      "field_2": 469,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -891023417,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -891023417,
+      "field_1": 1015001,
+      "field_2": 470,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -266243257,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -266243257,
+      "field_1": 1015001,
+      "field_2": 471,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -2024598158,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2024598158,
+      "field_1": 1015001,
+      "field_2": 472,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_10",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1331766642,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1331766642,
+      "field_1": 1015001,
+      "field_2": 473,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_11",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 623006521,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 623006521,
+      "field_1": 1015001,
+      "field_2": 474,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 752506257,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 752506257,
+      "field_1": 1015001,
+      "field_2": 475,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1864027517,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1864027517,
+      "field_1": 1015001,
+      "field_2": 476,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 160912669,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 160912669,
+      "field_1": 1015001,
+      "field_2": 477,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -387378959,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -387378959,
+      "field_1": 1015001,
+      "field_2": 478,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -311480951,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -311480951,
+      "field_1": 1015001,
+      "field_2": 479,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_7",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 655017560,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 655017560,
+      "field_1": 1015001,
+      "field_2": 480,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_8",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -728305064,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -728305064,
+      "field_1": 1015001,
+      "field_2": 481,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02A_Effect.DA_EAtk02A_Effect:AN_EffectNotify_C_9",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 715034856,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 715034856,
+      "field_1": 1015001,
+      "field_2": 482,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:ANS_EffectNotifyState_C_0",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": 551809056,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 551809056,
+      "field_1": 1015001,
+      "field_2": 483,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:ANS_EffectNotifyState_C_1",
+      "field_4": 106
+    }
+  },
+  {
+    "Id": -690470696,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -690470696,
+      "field_1": 1015001,
+      "field_2": 484,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_0",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1867422312,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1867422312,
+      "field_1": 1015001,
+      "field_2": 485,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_1",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1499274303,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1499274303,
+      "field_1": 1015001,
+      "field_2": 486,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_10",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -507905343,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -507905343,
+      "field_1": 1015001,
+      "field_2": 487,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_11",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -239318546,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -239318546,
+      "field_1": 1015001,
+      "field_2": 488,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_2",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1986735126,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1986735126,
+      "field_1": 1015001,
+      "field_2": 489,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_3",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1264301137,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1264301137,
+      "field_1": 1015001,
+      "field_2": 490,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_4",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -101509211,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -101509211,
+      "field_1": 1015001,
+      "field_2": 491,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_5",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 200172345,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 200172345,
+      "field_1": 1015001,
+      "field_2": 492,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_6",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 196142677,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 196142677,
+      "field_1": 1015001,
+      "field_2": 493,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_7",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": 1741425929,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1741425929,
+      "field_1": 1015001,
+      "field_2": 494,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_8",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1925509803,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1925509803,
+      "field_1": 1015001,
+      "field_2": 495,
+      "field_3": "/Game/Aki/Character/Role/R1015/DA_Notify/Effect/DA_EAtk02B_Effect.DA_EAtk02B_Effect:AN_EffectNotify_C_9",
+      "field_4": 105
+    }
+  },
+  {
+    "Id": -1724278149,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1724278149,
+      "field_1": 1015001,
+      "field_2": 496,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/BP_R101501A_Summon01.BP_R101501A_Summon01_C"
+    }
+  },
+  {
+    "Id": -176758288,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -176758288,
+      "field_1": 1015001,
+      "field_2": 497,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/01/001/SK_R1015WeaponB01001A_Lod0.SK_R1015WeaponB01001A_Lod0"
+    }
+  },
+  {
+    "Id": -332933568,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -332933568,
+      "field_1": 1015001,
+      "field_2": 498,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/EAtk01.EAtk01",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -180952107,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -180952107,
+      "field_1": 1015001,
+      "field_2": 499,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/EAtk02.EAtk02",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": 846184028,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 846184028,
+      "field_1": 1015001,
+      "field_2": 500,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/NAtk01.NAtk01",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -474167383,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -474167383,
+      "field_1": 1015001,
+      "field_2": 501,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/NAtk02.NAtk02",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": 1213649922,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1213649922,
+      "field_1": 1015001,
+      "field_2": 502,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/NAtk03.NAtk03",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": 1882409223,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1882409223,
+      "field_1": 1015001,
+      "field_2": 503,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/NAtk04.NAtk04",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -1214784280,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1214784280,
+      "field_1": 1015001,
+      "field_2": 504,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/NAtk05.NAtk05",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -17173931,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -17173931,
+      "field_1": 1015001,
+      "field_2": 505,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/QAtk01End.QAtk01End",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": 1776505868,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1776505868,
+      "field_1": 1015001,
+      "field_2": 506,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/QAtk01Loop.QAtk01Loop",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -2021348309,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2021348309,
+      "field_1": 1015001,
+      "field_2": 507,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/QAtk01Start.QAtk01Start",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": 646955254,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 646955254,
+      "field_1": 1015001,
+      "field_2": 508,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/SAtk05.SAtk05",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": 1748129057,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1748129057,
+      "field_1": 1015001,
+      "field_2": 509,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/SAtk06End.SAtk06End",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -1289853895,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1289853895,
+      "field_1": 1015001,
+      "field_2": 510,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/SAtk06Loop.SAtk06Loop",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -1873358964,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1873358964,
+      "field_1": 1015001,
+      "field_2": 511,
+      "field_3": "/Game/Aki/Character/Role/R1015/Skin/WeaponB/Common/Anim/Combat/SAtk06Start.SAtk06Start",
+      "field_4": 401
+    }
+  },
+  {
+    "Id": -2051068176,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2051068176,
+      "field_1": 1015001,
+      "field_2": 512,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/Temp/DA_FX_NS_SAtk05_Bullet_02_M_Loop_R100501A.DA_FX_NS_SAtk05_Bullet_02_M_Loop_R100501A"
+    }
+  },
+  {
+    "Id": 1569278573,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1569278573,
+      "field_1": 1015001,
+      "field_2": 513,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/DA_FX_NS_B0000_FreeLock.DA_FX_NS_B0000_FreeLock"
+    }
+  },
+  {
+    "Id": -1163522054,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1163522054,
+      "field_1": 1015001,
+      "field_2": 514,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/DA_Fx_NS_SuoDingBiaoJi_ForceLock.DA_Fx_NS_SuoDingBiaoJi_ForceLock"
+    }
+  },
+  {
+    "Id": -814392153,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -814392153,
+      "field_1": 1015001,
+      "field_2": 515,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/DA_Fx_NS_ZhuiJiBiaoJi_PursueEnable.DA_Fx_NS_ZhuiJiBiaoJi_PursueEnable"
+    }
+  },
+  {
+    "Id": 870601295,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 870601295,
+      "field_1": 1015001,
+      "field_2": 516,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartA.SAtk06StartA:NANS_ConditionTask_C_0.CtConditionTaskANSItem_0"
+    }
+  },
+  {
+    "Id": 983651214,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 983651214,
+      "field_1": 1015001,
+      "field_2": 517,
+      "field_3": "/Game/Aki/Character/Role/R1015/Common/Montage/Comabt/S/SAtk06/Summon/SAtk06StartB.SAtk06StartB:NANS_ConditionTask_C_0.CtConditionTaskANSItem_0"
+    }
+  },
+  {
+    "Id": -607372756,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -607372756,
+      "field_1": 1015001,
+      "field_2": 518,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/DT_CameraShake_R101501A.DT_CameraShake_R101501A"
+    }
+  },
+  {
+    "Id": -32809621,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -32809621,
+      "field_1": 1015001,
+      "field_2": 519,
+      "field_3": "/Game/Aki/Character/Role/R1015/Logic/Summon/ABP_R101501A_Summon01.ABP_R101501A_Summon01_C",
+      "field_4": 103
+    }
+  },
+  {
+    "Id": 2094200845,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2094200845,
+      "field_1": 1015001,
+      "field_2": 520,
+      "field_3": "/Game/Aki/Core/Camera/BP_CameraShakeBase.BP_CameraShakeBase_C"
+    }
+  },
+  {
+    "Id": 651814246,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 651814246,
+      "field_1": 1015001,
+      "field_2": 521,
+      "field_3": "/Game/Aki/Core/Camera/CameraShake/CameraShake_Light_20.CameraShake_Light_20_C"
+    }
+  },
+  {
+    "Id": 1534399394,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1534399394,
+      "field_1": 1015001,
+      "field_2": 522,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/Anbi/DA_Fx_EX_Down_ATT_001xishou_3.DA_Fx_EX_Down_ATT_001xishou_3"
+    }
+  },
+  {
+    "Id": 922800121,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 922800121,
+      "field_1": 1015001,
+      "field_2": 523,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1005/01/DA_Fx_NS_Hatk01Hold_ChargeBody02_Warn_R100501A.DA_Fx_NS_Hatk01Hold_ChargeBody02_Warn_R100501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1294794631,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1294794631,
+      "field_1": 1015001,
+      "field_2": 524,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk01_Decal_Summon_R101501A.DA_FX_NS_EAtk01_Decal_Summon_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1816195320,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1816195320,
+      "field_1": 1015001,
+      "field_2": 525,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk01_Summon_B_R101501A.DA_FX_NS_EAtk01_Summon_B_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1960389663,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1960389663,
+      "field_1": 1015001,
+      "field_2": 526,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk01_Summon_R101501A.DA_FX_NS_EAtk01_Summon_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1408179708,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1408179708,
+      "field_1": 1015001,
+      "field_2": 527,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk01_Summon_Trails_R101501A.DA_FX_NS_EAtk01_Summon_Trails_R101501A"
+    }
+  },
+  {
+    "Id": 1653320363,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1653320363,
+      "field_1": 1015001,
+      "field_2": 528,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk02_A_Summon_R101501A.DA_FX_NS_EAtk02_A_Summon_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1563841296,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1563841296,
+      "field_1": 1015001,
+      "field_2": 529,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk02_B_Summon_R101501A.DA_FX_NS_EAtk02_B_Summon_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 816099666,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 816099666,
+      "field_1": 1015001,
+      "field_2": 530,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_EAtk02_Decal_Summon_R101501A.DA_FX_NS_EAtk02_Decal_Summon_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -502119947,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -502119947,
+      "field_1": 1015001,
+      "field_2": 531,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_NAtk01_Summon_Hit01_R101501A.DA_FX_NS_NAtk01_Summon_Hit01_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 258308748,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 258308748,
+      "field_1": 1015001,
+      "field_2": 532,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_NAtk02_Summon_Hit01_R101501A.DA_FX_NS_NAtk02_Summon_Hit01_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 57482321,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 57482321,
+      "field_1": 1015001,
+      "field_2": 533,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_NAtk03_Summon_Hit01_Ground_R101501A.DA_FX_NS_NAtk03_Summon_Hit01_Ground_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1989984638,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1989984638,
+      "field_1": 1015001,
+      "field_2": 534,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_NAtk03_Summon_Impact01_R101501A.DA_FX_NS_NAtk03_Summon_Impact01_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1865942015,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1865942015,
+      "field_1": 1015001,
+      "field_2": 535,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_NAtk04_Summon_Impact01_R101501A.DA_FX_NS_NAtk04_Summon_Impact01_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -178514104,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -178514104,
+      "field_1": 1015001,
+      "field_2": 536,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_NAtk05_Summon_Teleport02_R101501A.DA_FX_NS_NAtk05_Summon_Teleport02_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1440390503,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1440390503,
+      "field_1": 1015001,
+      "field_2": 537,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_QAtk01_Summon_Shock01_R101501A.DA_FX_NS_QAtk01_Summon_Shock01_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1798407836,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1798407836,
+      "field_1": 1015001,
+      "field_2": 538,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_QAtk01_Summon_Shock02_Loop_R101501A.DA_FX_NS_QAtk01_Summon_Shock02_Loop_R101501A"
+    }
+  },
+  {
+    "Id": -396294047,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -396294047,
+      "field_1": 1015001,
+      "field_2": 539,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_QAtk01_Summon_Shock03_R101501A.DA_FX_NS_QAtk01_Summon_Shock03_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1996808897,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1996808897,
+      "field_1": 1015001,
+      "field_2": 540,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05A_Summon_Atk_R101501A.DA_FX_NS_SAtk05A_Summon_Atk_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1837956798,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1837956798,
+      "field_1": 1015001,
+      "field_2": 541,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05A_Summon_Charge_R101501A.DA_FX_NS_SAtk05A_Summon_Charge_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1374983151,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1374983151,
+      "field_1": 1015001,
+      "field_2": 542,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05A_Summon_Fallen_R101501A.DA_FX_NS_SAtk05A_Summon_Fallen_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 1237247618,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1237247618,
+      "field_1": 1015001,
+      "field_2": 543,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05B_Summon_AOE_R101501A.DA_FX_NS_SAtk05B_Summon_AOE_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1275220103,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1275220103,
+      "field_1": 1015001,
+      "field_2": 544,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05B_Summon_Atk_R101501A.DA_FX_NS_SAtk05B_Summon_Atk_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -436349638,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -436349638,
+      "field_1": 1015001,
+      "field_2": 545,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05B_Summon_Charge_R101501A.DA_FX_NS_SAtk05B_Summon_Charge_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 788819387,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 788819387,
+      "field_1": 1015001,
+      "field_2": 546,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05B_Summon_Fallen_R101501A.DA_FX_NS_SAtk05B_Summon_Fallen_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 169662824,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 169662824,
+      "field_1": 1015001,
+      "field_2": 547,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk05_Summon_Smoke_R101501A.DA_FX_NS_SAtk05_Summon_Smoke_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -2037996563,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2037996563,
+      "field_1": 1015001,
+      "field_2": 548,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06A_End_Summon_Atk_R101501A.DA_FX_NS_SAtk06A_End_Summon_Atk_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1132271102,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1132271102,
+      "field_1": 1015001,
+      "field_2": 549,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06A_End_Summon_BigPunch_R101501A.DA_FX_NS_SAtk06A_End_Summon_BigPunch_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -488398252,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -488398252,
+      "field_1": 1015001,
+      "field_2": 550,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06A_Summon_Punch_Loop_R101501A.DA_FX_NS_SAtk06A_Summon_Punch_Loop_R101501A"
+    }
+  },
+  {
+    "Id": 1985099717,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1985099717,
+      "field_1": 1015001,
+      "field_2": 551,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06B_End_Summon_Atk_R101501A.DA_FX_NS_SAtk06B_End_Summon_Atk_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -2123100682,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2123100682,
+      "field_1": 1015001,
+      "field_2": 552,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06B_End_Summon_BigPunch_R101501A.DA_FX_NS_SAtk06B_End_Summon_BigPunch_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -1952271219,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1952271219,
+      "field_1": 1015001,
+      "field_2": 553,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06B_Summon_Charge_R101501A.DA_FX_NS_SAtk06B_Summon_Charge_R101501A",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": 573573032,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 573573032,
+      "field_1": 1015001,
+      "field_2": 554,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06B_Summon_Punch_Loop_R101501A.DA_FX_NS_SAtk06B_Summon_Punch_Loop_R101501A"
+    }
+  },
+  {
+    "Id": -1533988917,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1533988917,
+      "field_1": 1015001,
+      "field_2": 555,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06_Summon_Hand_L_Loop_R101501A.DA_FX_NS_SAtk06_Summon_Hand_L_Loop_R101501A"
+    }
+  },
+  {
+    "Id": 40629582,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 40629582,
+      "field_1": 1015001,
+      "field_2": 556,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1015/Summon/DA_FX_NS_SAtk06_Summon_Hand_R_Loop_R101501A.DA_FX_NS_SAtk06_Summon_Hand_R_Loop_R101501A"
+    }
+  },
+  {
+    "Id": 1330360752,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1330360752,
+      "field_1": 1015001,
+      "field_2": 557,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Char/R1Kaja/Base/DA_Fx_Niagara_Caja_Land_SpAttack_006.DA_Fx_Niagara_Caja_Land_SpAttack_006",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -2028716060,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2028716060,
+      "field_1": 1015001,
+      "field_2": 558,
+      "field_3": "/Game/Aki/Effect/DataAsset/Niagara/Combat/DA_Fx_NS_Combat_Blown_B01.DA_Fx_NS_Combat_Blown_B01",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -228023896,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -228023896,
+      "field_1": 1015001,
+      "field_2": 559,
+      "field_3": "/Game/Aki/Effect/DataAsset/PostProcess/Common/DA_Fx_Post_RadialBlur_0_5.DA_Fx_Post_RadialBlur_0_5",
+      "field_4": 501
+    }
+  },
+  {
+    "Id": -575107318,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -575107318,
+      "field_1": 1015001,
+      "field_2": 560,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/EAtk/Play_1P_Effect_1015001_EAtk01_A.Play_1P_Effect_1015001_EAtk01_A"
+    }
+  },
+  {
+    "Id": -1893396667,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1893396667,
+      "field_1": 1015001,
+      "field_2": 561,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/EAtk/Play_1P_Effect_1015001_EAtk01_B.Play_1P_Effect_1015001_EAtk01_B"
+    }
+  },
+  {
+    "Id": -883088068,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -883088068,
+      "field_1": 1015001,
+      "field_2": 562,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/EAtk/Play_1P_Effect_1015001_EAtk02_A.Play_1P_Effect_1015001_EAtk02_A"
+    }
+  },
+  {
+    "Id": 1316997071,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1316997071,
+      "field_1": 1015001,
+      "field_2": 563,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/EAtk/Play_1P_Effect_1015001_EAtk02_B.Play_1P_Effect_1015001_EAtk02_B"
+    }
+  },
+  {
+    "Id": 825201337,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 825201337,
+      "field_1": 1015001,
+      "field_2": 564,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/NAtk/Effect/Play_1P_Effect_1015001_NAtk01_A.Play_1P_Effect_1015001_NAtk01_A"
+    }
+  },
+  {
+    "Id": -670727366,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -670727366,
+      "field_1": 1015001,
+      "field_2": 565,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/NAtk/Effect/Play_1P_Effect_1015001_NAtk02_A.Play_1P_Effect_1015001_NAtk02_A"
+    }
+  },
+  {
+    "Id": -1166642709,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1166642709,
+      "field_1": 1015001,
+      "field_2": 566,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/NAtk/Effect/Play_1P_Effect_1015001_NAtk03_A.Play_1P_Effect_1015001_NAtk03_A"
+    }
+  },
+  {
+    "Id": 2034730132,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2034730132,
+      "field_1": 1015001,
+      "field_2": 567,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/NAtk/Effect/Play_1P_Effect_1015001_NAtk04_A.Play_1P_Effect_1015001_NAtk04_A"
+    }
+  },
+  {
+    "Id": -1240896067,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1240896067,
+      "field_1": 1015001,
+      "field_2": 568,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/NAtk/Effect/Play_1P_Effect_1015001_NAtk05_A.Play_1P_Effect_1015001_NAtk05_A"
+    }
+  },
+  {
+    "Id": 100531912,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 100531912,
+      "field_1": 1015001,
+      "field_2": 569,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/NAtk/Effect/Play_1P_Effect_1015001_NAtkApear_A.Play_1P_Effect_1015001_NAtkApear_A"
+    }
+  },
+  {
+    "Id": -303613637,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -303613637,
+      "field_1": 1015001,
+      "field_2": 570,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_1015001_SAtk06_EndA.Play_1P_Effect_1015001_SAtk06_EndA"
+    }
+  },
+  {
+    "Id": -1542108002,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1542108002,
+      "field_1": 1015001,
+      "field_2": 571,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_1015001_SAtk06_EndB.Play_1P_Effect_1015001_SAtk06_EndB"
+    }
+  },
+  {
+    "Id": 1824275443,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1824275443,
+      "field_1": 1015001,
+      "field_2": 572,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_1015001_SAtk06_StartA.Play_1P_Effect_1015001_SAtk06_StartA"
+    }
+  },
+  {
+    "Id": 740489818,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 740489818,
+      "field_1": 1015001,
+      "field_2": 573,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_1015001_SAtk06_StartB.Play_1P_Effect_1015001_SAtk06_StartB"
+    }
+  },
+  {
+    "Id": -257559983,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -257559983,
+      "field_1": 1015001,
+      "field_2": 574,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_1015001_SAtk06_StartGeneric.Play_1P_Effect_1015001_SAtk06_StartGeneric"
+    }
+  },
+  {
+    "Id": -1393218462,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1393218462,
+      "field_1": 1015001,
+      "field_2": 575,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_B.Play_1P_Effect_101501_SAtk05_B"
+    }
+  },
+  {
+    "Id": -1330132407,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1330132407,
+      "field_1": 1015001,
+      "field_2": 576,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_C.Play_1P_Effect_101501_SAtk05_C"
+    }
+  },
+  {
+    "Id": 78776590,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 78776590,
+      "field_1": 1015001,
+      "field_2": 577,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_E.Play_1P_Effect_101501_SAtk05_E"
+    }
+  },
+  {
+    "Id": -310499575,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -310499575,
+      "field_1": 1015001,
+      "field_2": 578,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_F.Play_1P_Effect_101501_SAtk05_F"
+    }
+  },
+  {
+    "Id": -877472988,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -877472988,
+      "field_1": 1015001,
+      "field_2": 579,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_G.Play_1P_Effect_101501_SAtk05_G"
+    }
+  },
+  {
+    "Id": -785389702,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -785389702,
+      "field_1": 1015001,
+      "field_2": 580,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_H.Play_1P_Effect_101501_SAtk05_H"
+    }
+  },
+  {
+    "Id": 686274483,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 686274483,
+      "field_1": 1015001,
+      "field_2": 581,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/1P_101501/SAtk/Effect/Play_1P_Effect_101501_SAtk05_I.Play_1P_Effect_101501_SAtk05_I"
+    }
+  },
+  {
+    "Id": 331579837,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 331579837,
+      "field_1": 1015001,
+      "field_2": 582,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/EAtk/Play_2P_Effect_1015001_EAtk01_A.Play_2P_Effect_1015001_EAtk01_A"
+    }
+  },
+  {
+    "Id": -822478338,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -822478338,
+      "field_1": 1015001,
+      "field_2": 583,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/EAtk/Play_2P_Effect_1015001_EAtk01_B.Play_2P_Effect_1015001_EAtk01_B"
+    }
+  },
+  {
+    "Id": -2050655433,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2050655433,
+      "field_1": 1015001,
+      "field_2": 584,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/EAtk/Play_2P_Effect_1015001_EAtk02_A.Play_2P_Effect_1015001_EAtk02_A"
+    }
+  },
+  {
+    "Id": -1591815312,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1591815312,
+      "field_1": 1015001,
+      "field_2": 585,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/EAtk/Play_2P_Effect_1015001_EAtk02_B.Play_2P_Effect_1015001_EAtk02_B"
+    }
+  },
+  {
+    "Id": -19546160,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -19546160,
+      "field_1": 1015001,
+      "field_2": 586,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/NAtk/Effect/Play_2P_Effect_1015001_NAtk01_A.Play_2P_Effect_1015001_NAtk01_A"
+    }
+  },
+  {
+    "Id": -1580525749,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1580525749,
+      "field_1": 1015001,
+      "field_2": 587,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/NAtk/Effect/Play_2P_Effect_1015001_NAtk02_A.Play_2P_Effect_1015001_NAtk02_A"
+    }
+  },
+  {
+    "Id": -821670658,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -821670658,
+      "field_1": 1015001,
+      "field_2": 588,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/NAtk/Effect/Play_2P_Effect_1015001_NAtk03_A.Play_2P_Effect_1015001_NAtk03_A"
+    }
+  },
+  {
+    "Id": -46862911,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -46862911,
+      "field_1": 1015001,
+      "field_2": 589,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/NAtk/Effect/Play_2P_Effect_1015001_NAtk04_A.Play_2P_Effect_1015001_NAtk04_A"
+    }
+  },
+  {
+    "Id": -505883925,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -505883925,
+      "field_1": 1015001,
+      "field_2": 590,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/NAtk/Effect/Play_2P_Effect_1015001_NAtk05_A.Play_2P_Effect_1015001_NAtk05_A"
+    }
+  },
+  {
+    "Id": 1525543964,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1525543964,
+      "field_1": 1015001,
+      "field_2": 591,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/NAtk/Effect/Play_2P_Effect_1015001_NAtkApear_A.Play_2P_Effect_1015001_NAtkApear_A"
+    }
+  },
+  {
+    "Id": 227128776,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 227128776,
+      "field_1": 1015001,
+      "field_2": 592,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_1015001_SAtk06_EndA.Play_2P_Effect_1015001_SAtk06_EndA"
+    }
+  },
+  {
+    "Id": 793491397,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 793491397,
+      "field_1": 1015001,
+      "field_2": 593,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_1015001_SAtk06_EndB.Play_2P_Effect_1015001_SAtk06_EndB"
+    }
+  },
+  {
+    "Id": -1857227252,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1857227252,
+      "field_1": 1015001,
+      "field_2": 594,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_1015001_SAtk06_StartA.Play_2P_Effect_1015001_SAtk06_StartA"
+    }
+  },
+  {
+    "Id": -833132371,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -833132371,
+      "field_1": 1015001,
+      "field_2": 595,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_1015001_SAtk06_StartB.Play_2P_Effect_1015001_SAtk06_StartB"
+    }
+  },
+  {
+    "Id": 2105210958,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2105210958,
+      "field_1": 1015001,
+      "field_2": 596,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_1015001_SAtk06_StartGeneric.Play_2P_Effect_1015001_SAtk06_StartGeneric"
+    }
+  },
+  {
+    "Id": -2065601203,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -2065601203,
+      "field_1": 1015001,
+      "field_2": 597,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_B.Play_2P_Effect_101501_SAtk05_B"
+    }
+  },
+  {
+    "Id": 1450129750,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 1450129750,
+      "field_1": 1015001,
+      "field_2": 598,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_C.Play_2P_Effect_101501_SAtk05_C"
+    }
+  },
+  {
+    "Id": 709637849,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 709637849,
+      "field_1": 1015001,
+      "field_2": 599,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_E.Play_2P_Effect_101501_SAtk05_E"
+    }
+  },
+  {
+    "Id": -1349389760,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1349389760,
+      "field_1": 1015001,
+      "field_2": 600,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_F.Play_2P_Effect_101501_SAtk05_F"
+    }
+  },
+  {
+    "Id": 673125669,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 673125669,
+      "field_1": 1015001,
+      "field_2": 601,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_G.Play_2P_Effect_101501_SAtk05_G"
+    }
+  },
+  {
+    "Id": 2007546642,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": 2007546642,
+      "field_1": 1015001,
+      "field_2": 602,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_H.Play_2P_Effect_101501_SAtk05_H"
+    }
+  },
+  {
+    "Id": -1577682801,
+    "SpecId": 1015001,
+    "BinData": {
+      "field_0": -1577682801,
+      "field_1": 1015001,
+      "field_2": 603,
+      "field_3": "/Game/Aki/WwiseAudio/Events/SFX_Player/1015/2P_101501/SAtk/Effect/Play_2P_Effect_101501_SAtk05_I.Play_2P_Effect_101501_SAtk05_I"
+    }
+  }
+]

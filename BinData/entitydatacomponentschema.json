@@ -1,0 +1,485 @@
+[
+  {
+    "SchemaName": "AbnormalStateComponent",
+    "BinData": {
+      "field_0": "AbnormalStateComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "AiBhtBlackboardComponent",
+    "BinData": {
+      "field_0": "AiBhtBlackboardComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "AiBlackboardComponent",
+    "BinData": {
+      "field_0": "AiBlackboardComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "AiGroupMemberComponent",
+    "BinData": {
+      "field_0": "AiGroupMemberComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "AiMoverAbilityComponent",
+    "BinData": {
+      "field_0": "AiMoverAbilityComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "AiSkillComboComponent",
+    "BinData": {
+      "field_0": "AiSkillComboComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "AiStateMachineComponent",
+    "BinData": {
+      "field_0": "AiStateMachineComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "BaseTagComponent",
+    "BinData": {
+      "field_0": "BaseTagComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "BlendMoveComponent",
+    "BinData": {
+      "field_0": "BlendMoveComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CatchComponent",
+    "BinData": {
+      "field_0": "CatchComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterAbilityComponent",
+    "BinData": {
+      "field_0": "CharacterAbilityComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterActorComponent",
+    "BinData": {
+      "field_0": "CharacterActorComponent",
+      "field_1": "{\"fields\":[{\"key\":\"characterConfigId\",\"type\":\"int32\",\"required\":true,\"default\":1,\"min\":1}]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterAiComponent",
+    "BinData": {
+      "field_0": "CharacterAiComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterAnimSyncComponent",
+    "BinData": {
+      "field_0": "CharacterAnimSyncComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterAttributeComponent",
+    "BinData": {
+      "field_0": "CharacterAttributeComponent",
+      "field_1": "{\"fields\":[{\"key\":\"attributeId\",\"type\":\"int32\",\"required\":true,\"default\":1,\"min\":1}]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterAttributeDisplayComponent",
+    "BinData": {
+      "field_0": "CharacterAttributeDisplayComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterBuffComponent",
+    "BinData": {
+      "field_0": "CharacterBuffComponent",
+      "field_1": "{\"fields\":[{\"key\":\"initialBuffs\",\"type\":\"array\",\"item\":{\"key\":\"buff\",\"type\":\"object\",\"fields\":[{\"key\":\"buffId\",\"type\":\"int32\",\"required\":true,\"default\":0,\"min\":0},{\"key\":\"level\",\"type\":\"int32\",\"default\":1,\"min\":1},{\"key\":\"stackCount\",\"type\":\"int32\",\"default\":1,\"min\":1},{\"key\":\"duration\",\"type\":\"float32\",\"default\":-1},{\"key\":\"isActive\",\"type\":\"boolean\",\"default\":true}]}}]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterCombatMessageComponent",
+    "BinData": {
+      "field_0": "CharacterCombatMessageComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterDamageSettleComponent",
+    "BinData": {
+      "field_0": "CharacterDamageSettleComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterFactionComponent",
+    "BinData": {
+      "field_0": "CharacterFactionComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterGasDebugComponent",
+    "BinData": {
+      "field_0": "CharacterGasDebugComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterMoveComponent",
+    "BinData": {
+      "field_0": "CharacterMoveComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterMoveControlComponent",
+    "BinData": {
+      "field_0": "CharacterMoveControlComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterMoveSyncComponent",
+    "BinData": {
+      "field_0": "CharacterMoveSyncComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterNavMoveComponent",
+    "BinData": {
+      "field_0": "CharacterNavMoveComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterPoiseComponent",
+    "BinData": {
+      "field_0": "CharacterPoiseComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterPreloadComponent",
+    "BinData": {
+      "field_0": "CharacterPreloadComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterRenderLogicComponent",
+    "BinData": {
+      "field_0": "CharacterRenderLogicComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterRenderingProxyComponent",
+    "BinData": {
+      "field_0": "CharacterRenderingProxyComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterRotateComponent",
+    "BinData": {
+      "field_0": "CharacterRotateComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterSearchSocketComponent",
+    "BinData": {
+      "field_0": "CharacterSearchSocketComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterSkillComponent",
+    "BinData": {
+      "field_0": "CharacterSkillComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterTagComponent",
+    "BinData": {
+      "field_0": "CharacterTagComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterUnifiedStateComponent",
+    "BinData": {
+      "field_0": "CharacterUnifiedStateComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CharacterWeaponComponent",
+    "BinData": {
+      "field_0": "CharacterWeaponComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "ComplexMoveSyncComponent",
+    "BinData": {
+      "field_0": "ComplexMoveSyncComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "ControlStateComponent",
+    "BinData": {
+      "field_0": "ControlStateComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "CreatureDataComponent",
+    "BinData": {
+      "field_0": "CreatureDataComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "EtMonsterCarryTransferComponent",
+    "BinData": {
+      "field_0": "EtMonsterCarryTransferComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "FloatingComponent",
+    "BinData": {
+      "field_0": "FloatingComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "ForceMoveComponent",
+    "BinData": {
+      "field_0": "ForceMoveComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "HeadInfo",
+    "BinData": {
+      "field_0": "HeadInfo",
+      "field_1": "{\"fields\":[{\"key\":\"tidName\",\"type\":\"string\",\"default\":\"\"},{\"key\":\"isShowNameOnHead\",\"type\":\"boolean\",\"default\":false},{\"key\":\"headInfo\",\"type\":\"int32\",\"default\":0,\"min\":0}]}"
+    }
+  },
+  {
+    "SchemaName": "HitBackComponent",
+    "BinData": {
+      "field_0": "HitBackComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "HitProcessComponent",
+    "BinData": {
+      "field_0": "HitProcessComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "HurtAnimStateMachineComponent",
+    "BinData": {
+      "field_0": "HurtAnimStateMachineComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "HurtFxComponent",
+    "BinData": {
+      "field_0": "HurtFxComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "LogicRangeNotifierComponent",
+    "BinData": {
+      "field_0": "LogicRangeNotifierComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "ModelAttachmentComponent",
+    "BinData": {
+      "field_0": "ModelAttachmentComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterActorComponent",
+    "BinData": {
+      "field_0": "MonsterActorComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterAnimationComponent",
+    "BinData": {
+      "field_0": "MonsterAnimationComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterBehaviorStateComponent",
+    "BinData": {
+      "field_0": "MonsterBehaviorStateComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterBreakPeriodComponent",
+    "BinData": {
+      "field_0": "MonsterBreakPeriodComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterDeathComponent",
+    "BinData": {
+      "field_0": "MonsterDeathComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterEcoComponent",
+    "BinData": {
+      "field_0": "MonsterEcoComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterFightStateComponent",
+    "BinData": {
+      "field_0": "MonsterFightStateComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterHatredComponent",
+    "BinData": {
+      "field_0": "MonsterHatredComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterPartComponent",
+    "BinData": {
+      "field_0": "MonsterPartComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterPartHatredComponent",
+    "BinData": {
+      "field_0": "MonsterPartHatredComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterPartOwnerComponent",
+    "BinData": {
+      "field_0": "MonsterPartOwnerComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterStumpComponent",
+    "BinData": {
+      "field_0": "MonsterStumpComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "MonsterTargetComponent",
+    "BinData": {
+      "field_0": "MonsterTargetComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "NonRoleInteractionTargetComponent",
+    "BinData": {
+      "field_0": "NonRoleInteractionTargetComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "NpcHeadInfoComponent",
+    "BinData": {
+      "field_0": "NpcHeadInfoComponent",
+      "field_1": "{\"fields\":[{\"key\":\"tidName\",\"type\":\"string\",\"default\":\"\"},{\"key\":\"isShowNameOnHead\",\"type\":\"boolean\",\"default\":false},{\"key\":\"headInfo\",\"type\":\"int32\",\"default\":0,\"min\":0}]}"
+    }
+  },
+  {
+    "SchemaName": "ParalyzedComponent",
+    "BinData": {
+      "field_0": "ParalyzedComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "PawnPerceptionComponent",
+    "BinData": {
+      "field_0": "PawnPerceptionComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "ReboundComponent",
+    "BinData": {
+      "field_0": "ReboundComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "ThrowComponent",
+    "BinData": {
+      "field_0": "ThrowComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "TimeDilationComponent",
+    "BinData": {
+      "field_0": "TimeDilationComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  },
+  {
+    "SchemaName": "VisibleConditionComponent",
+    "BinData": {
+      "field_0": "VisibleConditionComponent",
+      "field_1": "{\"fields\":[]}"
+    }
+  }
+]

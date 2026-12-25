@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "LoginFailEmptyAccount",
+    "BinData": {
+      "field_0": "LoginFailEmptyAccount",
+      "field_1": "Text_LoginFailEmptyAccount_Text"
+    }
+  },
+  {
+    "Id": "ReconnectingInfo",
+    "BinData": {
+      "field_0": "ReconnectingInfo",
+      "field_1": "Text_ReconnectingInfo_Text"
+    }
+  }
+]

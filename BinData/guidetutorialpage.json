@@ -1,0 +1,1041 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_20_1_Title",
+      "field_4": "GuideText_20_1_SubTitle",
+      "field_5": "GuideText_20_1_Dec"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_20_2_Title",
+      "field_4": "GuideText_20_2_SubTitle",
+      "field_5": "GuideText_20_2_Dec"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_30_1_Title",
+      "field_4": "GuideText_30_1_SubTitle",
+      "field_5": "GuideText_30_1_Dec"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "GuideText_27_1_Dec",
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_27_1_Title",
+      "field_4": "GuideText_27_1_SubTitle",
+      "field_5": "GuideText_27_1_Dec"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_31_1_Title",
+      "field_4": "GuideText_31_1_SubTitle",
+      "field_5": "GuideText_31_1_Dec"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_48_1_Title",
+      "field_4": "GuideText_48_1_SubTitle",
+      "field_5": "GuideText_48_1_Dec"
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_56_1_Title",
+      "field_4": "GuideText_56_1_SubTitle",
+      "field_5": "GuideText_56_1_Dec"
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_57_1_Title",
+      "field_4": "GuideText_57_1_SubTitle",
+      "field_5": "GuideText_57_1_Dec"
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_58_1_Title",
+      "field_4": "GuideText_58_1_SubTitle",
+      "field_5": "GuideText_58_1_Dec"
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_59_1_Title",
+      "field_4": "GuideText_59_1_SubTitle",
+      "field_5": "GuideText_59_1_Dec"
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_60_1_Title",
+      "field_4": "GuideText_60_1_SubTitle",
+      "field_5": "GuideText_60_1_Dec"
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_62_1_Title",
+      "field_4": "GuideText_62_1_SubTitle",
+      "field_5": "GuideText_62_1_Dec"
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_63_1_Title",
+      "field_4": "GuideText_63_1_SubTitle",
+      "field_5": "GuideText_63_1_Dec"
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_63_2_Title",
+      "field_4": "GuideText_63_2_SubTitle",
+      "field_5": "GuideText_63_2_Dec"
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_64_1_Title",
+      "field_4": "GuideText_64_1_SubTitle",
+      "field_5": "GuideText_64_1_Dec"
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_65_1_Title",
+      "field_4": "GuideText_65_1_SubTitle",
+      "field_5": "GuideText_65_1_Dec"
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_66_1_Title",
+      "field_4": "GuideText_66_1_SubTitle",
+      "field_5": "GuideText_66_1_Dec"
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_67_1_Title",
+      "field_4": "GuideText_67_1_SubTitle",
+      "field_5": "GuideText_67_1_Dec"
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_68_1_Title",
+      "field_4": "GuideText_68_1_SubTitle",
+      "field_5": "GuideText_68_1_Dec"
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/DropItemRoll/T_TutorialDropItemRoll01_UI.T_TutorialDropItemRoll01_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_20",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_20"
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/DropItemRoll/T_TutorialDropItemRoll02_UI.T_TutorialDropItemRoll02_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_21",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_21"
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_22",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_22"
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": [],
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_23",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_23"
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole96_UI.T_TutorialRole96_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_24",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_24"
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole97_UI.T_TutorialRole97_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_25",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_25"
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole98_UI.T_TutorialRole98_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_26",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_26"
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole99_UI.T_TutorialRole99_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_27",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_27"
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": "GuideText_56_1_SubTitle",
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "GuideText_56_1_Title",
+      "field_4": "GuideText_56_1_SubTitle",
+      "field_5": "GuideText_56_1_Dec"
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole73_UI.T_TutorialRole73_UI",
+      "field_2": [],
+      "field_3": "GuideText_57_1_Title",
+      "field_4": "GuideText_57_1_SubTitle",
+      "field_5": "GuideText_57_1_Dec"
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole69_UI.T_TutorialRole69_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_30",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_30"
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole70_UI.T_TutorialRole70_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_31",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_31"
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole71_UI.T_TutorialRole71_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_32",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_32"
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole72_UI.T_TutorialRole72_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_33",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_33"
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole75_UI.T_TutorialRole75_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_34",
+      "field_5": "GuideText_TutorialPage_Content_34"
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole82_UI.T_TutorialRole82_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_34",
+      "field_5": "GuideText_TutorialPage_Content_35"
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole76_UI.T_TutorialRole76_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_34",
+      "field_5": "GuideText_TutorialPage_Content_36"
+    }
+  },
+  {
+    "Id": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole84_UI.T_TutorialRole84_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_37",
+      "field_5": "GuideText_TutorialPage_Content_37"
+    }
+  },
+  {
+    "Id": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": [],
+      "field_2": "/Game/Aki/Movies/Tutorial/Tutorial_001.Tutorial_001",
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_37",
+      "field_5": "GuideText_TutorialPage_Content_39"
+    }
+  },
+  {
+    "Id": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": [],
+      "field_2": "/Game/Aki/Movies/Tutorial/Tutorial_002.Tutorial_002",
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_37",
+      "field_5": "GuideText_TutorialPage_Content_38"
+    }
+  },
+  {
+    "Id": 40,
+    "BinData": {
+      "field_0": [
+        34,
+        0,
+        0,
+        0,
+        71,
+        117,
+        105,
+        100,
+        101,
+        84,
+        101,
+        120,
+        116,
+        95,
+        84,
+        117,
+        116,
+        111,
+        114,
+        105,
+        97,
+        108,
+        80,
+        97,
+        103,
+        101,
+        95,
+        83,
+        117,
+        98,
+        84,
+        105,
+        116,
+        108,
+        101,
+        95,
+        52,
+        48,
+        0,
+        0,
+        31,
+        0,
+        0,
+        0,
+        71,
+        117,
+        105,
+        100
+      ],
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole79_UI.T_TutorialRole79_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_30",
+      "field_4": "GuideText_TutorialPage_SubTitle_40",
+      "field_5": "GuideText_TutorialPage_Content_40"
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole78_UI.T_TutorialRole78_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_30",
+      "field_4": "GuideText_TutorialPage_SubTitle_40",
+      "field_5": "GuideText_TutorialPage_Content_41"
+    }
+  },
+  {
+    "Id": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole77_UI.T_TutorialRole77_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_30",
+      "field_4": "GuideText_TutorialPage_SubTitle_40",
+      "field_5": "GuideText_TutorialPage_Content_42"
+    }
+  },
+  {
+    "Id": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole80_UI.T_TutorialRole80_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_43",
+      "field_5": "GuideText_TutorialPage_Content_43"
+    }
+  },
+  {
+    "Id": 44,
+    "BinData": {
+      "field_0": "GuideText_TutorialPage_SubTitle_43",
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole81_UI.T_TutorialRole81_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_43",
+      "field_5": "GuideText_TutorialPage_Content_44"
+    }
+  },
+  {
+    "Id": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole83_UI.T_TutorialRole83_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title",
+      "field_4": "GuideText_TutorialPage_SubTitle_43",
+      "field_5": "GuideText_TutorialPage_Content_45"
+    }
+  },
+  {
+    "Id": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole85_UI.T_TutorialRole85_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_46",
+      "field_5": "GuideText_TutorialPage_Content_46"
+    }
+  },
+  {
+    "Id": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole86_UI.T_TutorialRole86_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_46",
+      "field_5": "GuideText_TutorialPage_Content_47"
+    }
+  },
+  {
+    "Id": 48,
+    "BinData": {
+      "field_0": 48,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole87_UI.T_TutorialRole87_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_48",
+      "field_5": "GuideText_TutorialPage_Content_48"
+    }
+  },
+  {
+    "Id": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole88_UI.T_TutorialRole88_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_48",
+      "field_5": "GuideText_TutorialPage_Content_48"
+    }
+  },
+  {
+    "Id": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole89_UI.T_TutorialRole89_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_50",
+      "field_5": "GuideText_TutorialPage_Content_50"
+    }
+  },
+  {
+    "Id": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole90_UI.T_TutorialRole90_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_50",
+      "field_5": "GuideText_TutorialPage_Content_50"
+    }
+  },
+  {
+    "Id": 52,
+    "BinData": {
+      "field_0": 52,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole91_UI.T_TutorialRole91_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_52",
+      "field_5": "GuideText_TutorialPage_Content_52"
+    }
+  },
+  {
+    "Id": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole92_UI.T_TutorialRole92_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_53",
+      "field_5": "GuideText_TutorialPage_Content_53"
+    }
+  },
+  {
+    "Id": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole93_UI.T_TutorialRole93_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_54",
+      "field_5": "GuideText_TutorialPage_Content_54"
+    }
+  },
+  {
+    "Id": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole94_UI.T_TutorialRole94_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_54",
+      "field_5": "GuideText_TutorialPage_Content_54"
+    }
+  },
+  {
+    "Id": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole95_UI.T_TutorialRole95_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_46",
+      "field_4": "GuideText_TutorialPage_SubTitle_56",
+      "field_5": "GuideText_TutorialPage_Content_55"
+    }
+  },
+  {
+    "Id": 57,
+    "BinData": {
+      "field_0": 57,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole97_UI.T_TutorialRole97_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_57",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_57"
+    }
+  },
+  {
+    "Id": 58,
+    "BinData": {
+      "field_0": 58,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole96_UI.T_TutorialRole96_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_58",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_58"
+    }
+  },
+  {
+    "Id": 59,
+    "BinData": {
+      "field_0": 59,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole103_UI.T_TutorialRole103_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_59",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_59"
+    }
+  },
+  {
+    "Id": 60,
+    "BinData": {
+      "field_0": 60,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole100_UI.T_TutorialRole100_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_60",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_60"
+    }
+  },
+  {
+    "Id": 61,
+    "BinData": {
+      "field_0": 61,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole101_UI.T_TutorialRole101_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_61",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_61"
+    }
+  },
+  {
+    "Id": 62,
+    "BinData": {
+      "field_0": 62,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole102_UI.T_TutorialRole102_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_62",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_62"
+    }
+  },
+  {
+    "Id": 63,
+    "BinData": {
+      "field_0": 63,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Equipment/T_TutorialEquipment01_UI.T_TutorialEquipment01_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_63",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_63"
+    }
+  },
+  {
+    "Id": 64,
+    "BinData": {
+      "field_0": 64,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Equipment/T_TutorialEquipment02_UI.T_TutorialEquipment02_UI",
+      "field_2": [],
+      "field_3": "GuideText_TutorialPage_Title_64",
+      "field_4": [],
+      "field_5": "GuideText_TutorialPage_Content_64"
+    }
+  },
+  {
+    "Id": 65,
+    "BinData": {
+      "field_0": 65,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole104_UI.T_TutorialRole104_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_65_1_Title",
+      "field_4": "TeachingGuideText_65_1_SubTitle",
+      "field_5": "TeachingGuideText_65_1_Dec"
+    }
+  },
+  {
+    "Id": 66,
+    "BinData": {
+      "field_0": 66,
+      "field_1": [],
+      "field_2": "/Game/Aki/Movies/Tutorial/Tutorial_003.Tutorial_003",
+      "field_3": "TeachingGuideText_66_1_Title",
+      "field_4": "TeachingGuideText_66_1_SubTitle",
+      "field_5": "TeachingGuideText_66_1_Dec"
+    }
+  },
+  {
+    "Id": 67,
+    "BinData": {
+      "field_0": 67,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_67_1_Title",
+      "field_4": "TeachingGuideText_67_1_SubTitle",
+      "field_5": "TeachingGuideText_67_1_Dec"
+    }
+  },
+  {
+    "Id": 68,
+    "BinData": {
+      "field_0": 68,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_68_1_Title",
+      "field_4": "TeachingGuideText_68_1_SubTitle",
+      "field_5": "TeachingGuideText_68_1_Dec"
+    }
+  },
+  {
+    "Id": 69,
+    "BinData": {
+      "field_0": 69,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_69_1_Title",
+      "field_4": "TeachingGuideText_69_1_SubTitle",
+      "field_5": "TeachingGuideText_69_1_Dec"
+    }
+  },
+  {
+    "Id": 70,
+    "BinData": {
+      "field_0": 70,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_70_1_Title",
+      "field_4": "TeachingGuideText_70_1_SubTitle",
+      "field_5": "TeachingGuideText_70_1_Dec"
+    }
+  },
+  {
+    "Id": 71,
+    "BinData": {
+      "field_0": 71,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_71_1_Title",
+      "field_4": "TeachingGuideText_71_1_SubTitle",
+      "field_5": "TeachingGuideText_71_1_Dec"
+    }
+  },
+  {
+    "Id": 72,
+    "BinData": {
+      "field_0": "TeachingGuideText_72_1_Title",
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_72_1_Title",
+      "field_4": "TeachingGuideText_72_1_SubTitle",
+      "field_5": "TeachingGuideText_72_1_Dec"
+    }
+  },
+  {
+    "Id": 73,
+    "BinData": {
+      "field_0": 73,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole75_UI.T_TutorialRole75_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_73_1_Title",
+      "field_4": "TeachingGuideText_73_1_SubTitle",
+      "field_5": "TeachingGuideText_73_1_Dec"
+    }
+  },
+  {
+    "Id": 74,
+    "BinData": {
+      "field_0": 74,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole82_UI.T_TutorialRole82_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_74_1_Title",
+      "field_4": "TeachingGuideText_74_1_SubTitle",
+      "field_5": "TeachingGuideText_74_1_Dec"
+    }
+  },
+  {
+    "Id": 75,
+    "BinData": {
+      "field_0": 75,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole76_UI.T_TutorialRole76_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_75_1_Title",
+      "field_4": "TeachingGuideText_75_1_SubTitle",
+      "field_5": "TeachingGuideText_75_1_Dec"
+    }
+  },
+  {
+    "Id": 76,
+    "BinData": {
+      "field_0": 76,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole75_UI.T_TutorialRole75_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_76_1_Title",
+      "field_4": "TeachingGuideText_76_1_SubTitle",
+      "field_5": "TeachingGuideText_76_1_Dec"
+    }
+  },
+  {
+    "Id": 77,
+    "BinData": {
+      "field_0": 77,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole82_UI.T_TutorialRole82_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_77_1_Title",
+      "field_4": "TeachingGuideText_77_1_SubTitle",
+      "field_5": "TeachingGuideText_77_1_Dec"
+    }
+  },
+  {
+    "Id": 78,
+    "BinData": {
+      "field_0": 78,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole76_UI.T_TutorialRole76_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_78_1_Title",
+      "field_4": "TeachingGuideText_78_1_SubTitle",
+      "field_5": "TeachingGuideText_78_1_Dec"
+    }
+  },
+  {
+    "Id": 79,
+    "BinData": {
+      "field_0": 79,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole75_UI.T_TutorialRole75_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_79_1_Title",
+      "field_4": "TeachingGuideText_79_1_SubTitle",
+      "field_5": "TeachingGuideText_79_1_Dec"
+    }
+  },
+  {
+    "Id": 80,
+    "BinData": {
+      "field_0": 80,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole82_UI.T_TutorialRole82_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_80_1_Title",
+      "field_4": "TeachingGuideText_80_1_SubTitle",
+      "field_5": "TeachingGuideText_80_1_Dec"
+    }
+  },
+  {
+    "Id": 81,
+    "BinData": {
+      "field_0": 81,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole76_UI.T_TutorialRole76_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_81_1_Title",
+      "field_4": "TeachingGuideText_81_1_SubTitle",
+      "field_5": "TeachingGuideText_81_1_Dec"
+    }
+  },
+  {
+    "Id": 82,
+    "BinData": {
+      "field_0": 82,
+      "field_1": [],
+      "field_2": "/Game/Aki/Movies/Tutorial/Tutorial_004.Tutorial_004",
+      "field_3": "TeachingGuideText_82_1_Title",
+      "field_4": "TeachingGuideText_82_1_SubTitle",
+      "field_5": "TeachingGuideText_82_1_Dec"
+    }
+  },
+  {
+    "Id": 83,
+    "BinData": {
+      "field_0": 83,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole75_UI.T_TutorialRole75_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_83_1_Title",
+      "field_4": "TeachingGuideText_83_1_SubTitle",
+      "field_5": "TeachingGuideText_83_1_Dec"
+    }
+  },
+  {
+    "Id": 84,
+    "BinData": {
+      "field_0": 84,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole82_UI.T_TutorialRole82_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_84_1_Title",
+      "field_4": "TeachingGuideText_84_1_SubTitle",
+      "field_5": "TeachingGuideText_84_1_Dec"
+    }
+  },
+  {
+    "Id": 85,
+    "BinData": {
+      "field_0": 85,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole76_UI.T_TutorialRole76_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_85_1_Title",
+      "field_4": "TeachingGuideText_85_1_SubTitle",
+      "field_5": "TeachingGuideText_85_1_Dec"
+    }
+  },
+  {
+    "Id": 86,
+    "BinData": {
+      "field_0": 86,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole105_UI.T_TutorialRole105_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_86_1_Title",
+      "field_4": "TeachingGuideText_86_1_SubTitle",
+      "field_5": "TeachingGuideText_86_1_Dec"
+    }
+  },
+  {
+    "Id": 87,
+    "BinData": {
+      "field_0": 87,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_87_1_Title",
+      "field_4": "TeachingGuideText_87_1_SubTitle",
+      "field_5": "TeachingGuideText_87_1_Dec"
+    }
+  },
+  {
+    "Id": 88,
+    "BinData": {
+      "field_0": 88,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_88_1_Title",
+      "field_4": "TeachingGuideText_88_1_SubTitle",
+      "field_5": "TeachingGuideText_88_1_Dec"
+    }
+  },
+  {
+    "Id": 89,
+    "BinData": {
+      "field_0": 89,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRole74_UI.T_TutorialRole74_UI",
+      "field_2": [],
+      "field_3": "TeachingGuideText_89_1_Title",
+      "field_4": "TeachingGuideText_89_1_SubTitle",
+      "field_5": "TeachingGuideText_89_1_Dec"
+    }
+  },
+  {
+    "Id": 90,
+    "BinData": {
+      "field_0": 90,
+      "field_1": "/Game/Aki/UI/UIResources/UiTutorial/Image/ImgHelp/Role/T_TutorialRoleHate01_UI.T_TutorialRoleHate01_UI",
+      "field_2": [],
+      "field_3": "GuideText_HateGuide_Tutorial_Title",
+      "field_4": "GuideText_HateGuide_Tutorial_SubTitle",
+      "field_5": "GuideText_HateGuide_Tutorial_Content"
+    }
+  }
+]

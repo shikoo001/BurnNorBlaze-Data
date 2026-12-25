@@ -1,0 +1,2368 @@
+[
+  {
+    "Index": 1,
+    "LevelId": 9999,
+    "BinData": {
+      "field_0": [],
+      "field_1": 9999,
+      "field_2": [],
+      "field_3": 116000042,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 2,
+    "LevelId": 9999,
+    "BinData": {
+      "field_0": [],
+      "field_1": 9999,
+      "field_2": [],
+      "field_3": 116000043,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 3,
+    "LevelId": 9999,
+    "BinData": {
+      "field_0": [],
+      "field_1": 9999,
+      "field_2": "测试",
+      "field_3": 514002301,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 4,
+    "LevelId": 9999,
+    "BinData": {
+      "field_0": [],
+      "field_1": 9999,
+      "field_2": [],
+      "field_3": 540000927,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 5,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": "主城宝箱01",
+      "field_3": 552000000,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 6,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": "主城宝箱02",
+      "field_3": 552000001,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 7,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": "主城宝箱03",
+      "field_3": 552000002,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 8,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": [],
+      "field_1": 10100101,
+      "field_2": "主城宝箱04",
+      "field_3": 552000003,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 9,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 10100101,
+      "field_2": "主城宝箱05",
+      "field_3": 552000004,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 10,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10100101,
+      "field_2": "主城宝箱06",
+      "field_3": 552000005,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 11,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 10100101,
+      "field_2": "主城宝箱07",
+      "field_3": 552000006,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 12,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": "主城宝箱08",
+      "field_1": 10100101,
+      "field_2": "主城宝箱08",
+      "field_3": 552000007,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 13,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 10100101,
+      "field_2": "主城宝箱09",
+      "field_3": 552000008,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 14,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 10100101,
+      "field_2": "主城宝箱10",
+      "field_3": 552000009,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 15,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 10100101,
+      "field_2": "主城宝箱11",
+      "field_3": 552000010,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 16,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 10100101,
+      "field_2": "主城宝箱12",
+      "field_3": 552000011,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 17,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 10100101,
+      "field_2": "主城宝箱13",
+      "field_3": 552000012,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 18,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 10100101,
+      "field_2": "主城宝箱14",
+      "field_3": 552000013,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 19,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 10100101,
+      "field_2": "主城宝箱15",
+      "field_3": 552000014,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 20,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 10100101,
+      "field_2": "主城宝箱16",
+      "field_3": 552000015,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 21,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 10100101,
+      "field_2": "主城宝箱17",
+      "field_3": 552000016,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 22,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 10100101,
+      "field_2": "主城宝箱18",
+      "field_3": 552000017,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 23,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 10100101,
+      "field_2": "主城宝箱19",
+      "field_3": 552000018,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 24,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 10100101,
+      "field_2": "主城宝箱20",
+      "field_3": 552000019,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 25,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 10100101,
+      "field_2": "主城宝箱21",
+      "field_3": 552000020,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 26,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 10100101,
+      "field_2": "主城宝箱22",
+      "field_3": 552000021,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 27,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 10100101,
+      "field_2": "主城宝箱23",
+      "field_3": 552000022,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 28,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 10100101,
+      "field_2": "主城宝箱24",
+      "field_3": 552000023,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 29,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 10100101,
+      "field_2": "主城宝箱25",
+      "field_3": 552000024,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 30,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 10100101,
+      "field_2": "主城宝箱26",
+      "field_3": 552000025,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 31,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 10100101,
+      "field_2": "主城宝箱27",
+      "field_3": 552000026,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 32,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 10100101,
+      "field_2": "主城宝箱28",
+      "field_3": 552000027,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 33,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 10100101,
+      "field_2": "主城宝箱29",
+      "field_3": 552000028,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 34,
+    "LevelId": 10100101,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 10100101,
+      "field_2": "主城宝箱30",
+      "field_3": 552000029,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2601
+    }
+  },
+  {
+    "Index": 35,
+    "LevelId": 10100111,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 10100111,
+      "field_2": "B区野外上锁宝箱",
+      "field_3": 544000449,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 5214
+    }
+  },
+  {
+    "Index": 36,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 20005211,
+      "field_2": "宝箱1",
+      "field_3": 519001778,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 37,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 20005211,
+      "field_2": "宝箱2",
+      "field_3": 519001779,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 38,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 20005211,
+      "field_2": "宝箱3",
+      "field_3": 519001780,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 39,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 20005211,
+      "field_2": "宝箱4",
+      "field_3": 519001781,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 40,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 20005211,
+      "field_2": "宝箱5",
+      "field_3": 519001782,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 41,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 20005211,
+      "field_2": "宝箱6",
+      "field_3": 519001783,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 42,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 20005211,
+      "field_2": "宝箱7",
+      "field_3": 519001784,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 43,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 20005211,
+      "field_2": "宝箱8",
+      "field_3": 519001785,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 44,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 20005211,
+      "field_2": "宝箱9",
+      "field_3": 519001786,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 45,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 20005211,
+      "field_2": "宝箱10",
+      "field_3": 519001787,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 46,
+    "LevelId": 20005211,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 20005211,
+      "field_2": "测试宝箱",
+      "field_3": 519001789,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 47,
+    "LevelId": 20006401,
+    "BinData": {
+      "field_0": 47,
+      "field_1": 20006401,
+      "field_2": [],
+      "field_3": 501004168,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 48,
+    "LevelId": 20006402,
+    "BinData": {
+      "field_0": 48,
+      "field_1": 20006402,
+      "field_2": [],
+      "field_3": 501004167,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 49,
+    "LevelId": 20006403,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 20006403,
+      "field_2": [],
+      "field_3": 501004169,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 50,
+    "LevelId": 20006404,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 20006404,
+      "field_2": [],
+      "field_3": 501004170,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 51,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002488,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 52,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002489,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 53,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002490,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 54,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002491,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 55,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002492,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 56,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002513,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 57,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002514,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 58,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002515,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 59,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002521,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 60,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002522,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 61,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002523,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 62,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 62,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002529,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 63,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 63,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002533,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 64,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 64,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002543,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 65,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 65,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002548,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 66,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002553,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 67,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002556,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 68,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 68,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002559,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 69,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 69,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002567,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 70,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 70,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002569,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 71,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 71,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002586,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 72,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 72,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002589,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 73,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002593,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 74,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002597,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 75,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 75,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002598,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 76,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 76,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002621,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 77,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 77,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002623,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 78,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 78,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002624,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 79,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 79,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002663,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 80,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 80,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002664,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 81,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 81,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002665,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 82,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 82,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002666,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 83,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 83,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002667,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 84,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 84,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002668,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 85,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 85,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002671,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 86,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 86,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002672,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 87,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 87,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002673,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 88,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 88,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002674,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 89,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 89,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002675,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 90,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 90,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002676,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 91,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 91,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002677,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 92,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 92,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002678,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 93,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 93,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002679,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 94,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 94,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002680,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 95,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 95,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002681,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 96,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 96,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002682,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 97,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 97,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002683,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 98,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 98,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002684,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 99,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 99,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002685,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 100,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 100,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002686,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 101,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 101,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002687,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 102,
+    "LevelId": 30100111,
+    "BinData": {
+      "field_0": 102,
+      "field_1": 30100111,
+      "field_2": [],
+      "field_3": 507002688,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 103,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 103,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001949,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 104,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 104,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001950,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 105,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 105,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001951,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 106,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 106,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001953,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 107,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 107,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001954,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 108,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 108,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001955,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 109,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 109,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001956,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 110,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 110,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001957,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 111,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 111,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001958,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 112,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 112,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001959,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 113,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 113,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001960,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 114,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 114,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001961,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 115,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 115,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001963,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 116,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 116,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001964,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 117,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 117,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001965,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 118,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 118,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001967,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 119,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 119,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001968,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 120,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 120,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001969,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 121,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 121,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001970,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 122,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 122,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001971,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 123,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 123,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001972,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 124,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 124,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001973,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 125,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 125,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001974,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 126,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 126,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001975,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 127,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 127,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001976,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 128,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 128,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001977,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 129,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 129,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001978,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 130,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 130,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001979,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 131,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 131,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001980,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 132,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 132,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001981,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 133,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 133,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001984,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 134,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 134,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001985,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 135,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 135,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001987,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 136,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 136,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001991,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 137,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 137,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001992,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 138,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 138,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001993,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 139,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 139,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001994,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 140,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 140,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514001998,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 141,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 141,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002004,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 142,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 142,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002005,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 143,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 143,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002006,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 144,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 144,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002010,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 145,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 145,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002011,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 146,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 146,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002013,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 147,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 147,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002014,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 148,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 148,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002015,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 149,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 149,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002075,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 150,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 150,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002076,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 151,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 151,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002077,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 152,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 152,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002078,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 153,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 153,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002085,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 154,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 154,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002088,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 155,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 155,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002089,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 156,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 156,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002588,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 157,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 157,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002592,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 158,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 158,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002606,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 159,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 159,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002607,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 160,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 160,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002608,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 161,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 161,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002609,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 162,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 162,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002610,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 163,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 163,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002611,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 164,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 164,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002612,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 165,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 165,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002613,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 166,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 166,
+      "field_1": 30100112,
+      "field_2": "B区野外小宝箱",
+      "field_3": 514002614,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 167,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 167,
+      "field_1": 30100112,
+      "field_2": "B区野外上锁宝箱",
+      "field_3": 544000115,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 5214
+    }
+  },
+  {
+    "Index": 168,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 168,
+      "field_1": 30100112,
+      "field_2": "B区野外上锁宝箱",
+      "field_3": 544000117,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 5214
+    }
+  },
+  {
+    "Index": 169,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 169,
+      "field_1": 30100112,
+      "field_2": "B区野外上锁宝箱",
+      "field_3": 544000119,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 5214
+    }
+  },
+  {
+    "Index": 170,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 170,
+      "field_1": 30100112,
+      "field_2": "B区野外上锁宝箱",
+      "field_3": 544000120,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 5214
+    }
+  },
+  {
+    "Index": 171,
+    "LevelId": 30100112,
+    "BinData": {
+      "field_0": 171,
+      "field_1": 30100112,
+      "field_2": "B区野外上锁宝箱",
+      "field_3": 544000121,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 5214
+    }
+  },
+  {
+    "Index": 172,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 172,
+      "field_1": 40100101,
+      "field_2": "1001宝箱",
+      "field_3": 519001938,
+      "field_4": 1009,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 173,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 173,
+      "field_1": 40100101,
+      "field_2": "1002宝箱",
+      "field_3": 519001939,
+      "field_4": 1002,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 174,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 174,
+      "field_1": 40100101,
+      "field_2": "1003宝箱",
+      "field_3": 519001940,
+      "field_4": 1010,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 175,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 175,
+      "field_1": 40100101,
+      "field_2": "1005宝箱",
+      "field_3": 519001942,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 176,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 176,
+      "field_1": 40100101,
+      "field_2": "1005宝箱",
+      "field_3": 519002041,
+      "field_4": 1006,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 177,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 177,
+      "field_1": 40100101,
+      "field_2": "1005宝箱",
+      "field_3": 519002042,
+      "field_4": 1007,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 178,
+    "LevelId": 40100101,
+    "BinData": {
+      "field_0": 178,
+      "field_1": 40100101,
+      "field_2": "金色传说宝箱",
+      "field_3": 519002044,
+      "field_4": 1008,
+      "field_5": 1,
+      "field_6": 2003
+    }
+  },
+  {
+    "Index": 179,
+    "LevelId": 90071001,
+    "BinData": {
+      "field_0": 179,
+      "field_1": 90071001,
+      "field_2": [],
+      "field_3": 553000022,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 180,
+    "LevelId": 90071001,
+    "BinData": {
+      "field_0": 180,
+      "field_1": 90071001,
+      "field_2": [],
+      "field_3": 553000033,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 181,
+    "LevelId": 90071001,
+    "BinData": {
+      "field_0": 181,
+      "field_1": 90071001,
+      "field_2": [],
+      "field_3": 553000043,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  },
+  {
+    "Index": 182,
+    "LevelId": 90071001,
+    "BinData": {
+      "field_0": 182,
+      "field_1": 90071001,
+      "field_2": [],
+      "field_3": 553000045,
+      "field_4": 1001,
+      "field_5": 1,
+      "field_6": 3014
+    }
+  }
+]

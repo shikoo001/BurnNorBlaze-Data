@@ -1,0 +1,2006 @@
+[
+  {
+    "Id": 101,
+    "Name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "MatchKey": "RTXPRO6000BLACKWELLWORKSTATION",
+    "BinData": {
+      "field_0": 101,
+      "field_1": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "field_2": "RTXPRO6000BLACKWELLWORKSTATION",
+      "field_3": 15797,
+      "field_4": 1120403456
+    }
+  },
+  {
+    "Id": 102,
+    "Name": "NVIDIA GeForce RTX 5090",
+    "MatchKey": "RTX5090",
+    "BinData": {
+      "field_0": 102,
+      "field_1": "NVIDIA GeForce RTX 5090",
+      "field_2": "RTX5090",
+      "field_3": 14636,
+      "field_4": 1119440077
+    }
+  },
+  {
+    "Id": 103,
+    "Name": "NVIDIA GeForce RTX 5090 D",
+    "MatchKey": "RTX5090D",
+    "BinData": {
+      "field_0": 103,
+      "field_1": "NVIDIA GeForce RTX 5090 D",
+      "field_2": "RTX5090D",
+      "field_3": 14602,
+      "field_4": 1119412552
+    }
+  },
+  {
+    "Id": 104,
+    "Name": "NVIDIA GeForce RTX 5090 D v2",
+    "MatchKey": "RTX5090DV2",
+    "BinData": {
+      "field_0": 104,
+      "field_1": "NVIDIA GeForce RTX 5090 D v2",
+      "field_2": "RTX5090DV2",
+      "field_3": 14348,
+      "field_4": 1119201526
+    }
+  },
+  {
+    "Id": 105,
+    "Name": "NVIDIA GeForce RTX 4090",
+    "MatchKey": "RTX4090",
+    "BinData": {
+      "field_0": 105,
+      "field_1": "NVIDIA GeForce RTX 4090",
+      "field_2": "RTX4090",
+      "field_3": 9225,
+      "field_4": 1114216858
+    }
+  },
+  {
+    "Id": 106,
+    "Name": "NVIDIA GeForce RTX 5080",
+    "MatchKey": "RTX5080",
+    "BinData": {
+      "field_0": 106,
+      "field_1": "NVIDIA GeForce RTX 5080",
+      "field_2": "RTX5080",
+      "field_3": 8938,
+      "field_4": 1113739756
+    }
+  },
+  {
+    "Id": 107,
+    "Name": "NVIDIA GeForce RTX 4090 D",
+    "MatchKey": "RTX4090D",
+    "BinData": {
+      "field_0": 107,
+      "field_1": "NVIDIA GeForce RTX 4090 D",
+      "field_2": "RTX4090D",
+      "field_3": 8607,
+      "field_4": 1113191875
+    }
+  },
+  {
+    "Id": 109,
+    "Name": "AMD Radeon RX 9070 XT",
+    "MatchKey": "RADEONRX9070XT",
+    "BinData": {
+      "field_0": 109,
+      "field_1": "AMD Radeon RX 9070 XT",
+      "field_2": "RADEONRX9070XT",
+      "field_3": 7273,
+      "field_4": 1110976758
+    }
+  },
+  {
+    "Id": 110,
+    "Name": "AMD Radeon AI PRO R9700",
+    "MatchKey": "RADEONAIPROR9700",
+    "BinData": {
+      "field_0": 110,
+      "field_1": "AMD Radeon AI PRO R9700",
+      "field_2": "RADEONAIPROR9700",
+      "field_3": 7008,
+      "field_4": 1110536356
+    }
+  },
+  {
+    "Id": 111,
+    "Name": "NVIDIA GeForce RTX 5070 Ti",
+    "MatchKey": "RTX5070TI",
+    "BinData": {
+      "field_0": 111,
+      "field_1": "NVIDIA GeForce RTX 5070 Ti",
+      "field_2": "RTX5070TI",
+      "field_3": 6967,
+      "field_4": 1110468198
+    }
+  },
+  {
+    "Id": 112,
+    "Name": "AMD Radeon RX 7900 XTX",
+    "MatchKey": "RADEONRX7900XTX",
+    "BinData": {
+      "field_0": 112,
+      "field_1": "AMD Radeon RX 7900 XTX",
+      "field_2": "RADEONRX7900XTX",
+      "field_3": 6866,
+      "field_4": 1110300426
+    }
+  },
+  {
+    "Id": 113,
+    "Name": "NVIDIA GeForce RTX 4080 SUPER",
+    "MatchKey": "RTX4080SUPER",
+    "BinData": {
+      "field_0": 113,
+      "field_1": "NVIDIA GeForce RTX 4080 SUPER",
+      "field_2": "RTX4080SUPER",
+      "field_3": 6621,
+      "field_4": 1109894103
+    }
+  },
+  {
+    "Id": 114,
+    "Name": "NVIDIA GeForce RTX 4080",
+    "MatchKey": "RTX4080",
+    "BinData": {
+      "field_0": 114,
+      "field_1": "NVIDIA GeForce RTX 4080",
+      "field_2": "RTX4080",
+      "field_3": 6585,
+      "field_4": 1109836431
+    }
+  },
+  {
+    "Id": 115,
+    "Name": "AMD Radeon RX 9070",
+    "MatchKey": "RADEONRX9070",
+    "BinData": {
+      "field_0": 115,
+      "field_1": "AMD Radeon RX 9070",
+      "field_2": "RADEONRX9070",
+      "field_3": 6312,
+      "field_4": 1109382922
+    }
+  },
+  {
+    "Id": 116,
+    "Name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "MatchKey": "RTX5090LAPTOP",
+    "BinData": {
+      "field_0": 116,
+      "field_1": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "field_2": "RTX5090LAPTOP",
+      "field_3": 6223,
+      "field_4": 1109233500
+    }
+  },
+  {
+    "Id": 117,
+    "Name": "NVIDIA GeForce RTX 3090 Ti",
+    "MatchKey": "RTX3090TI",
+    "BinData": {
+      "field_0": 117,
+      "field_1": "NVIDIA GeForce RTX 3090 Ti",
+      "field_2": "RTX3090TI",
+      "field_3": 5763,
+      "field_4": 1108470661
+    }
+  },
+  {
+    "Id": 118,
+    "Name": "AMD Radeon RX 7900 XT",
+    "MatchKey": "RADEONRX7900XT",
+    "BinData": {
+      "field_0": 118,
+      "field_1": "AMD Radeon RX 7900 XT",
+      "field_2": "RADEONRX7900XT",
+      "field_3": 5635,
+      "field_4": 1108258324
+    }
+  },
+  {
+    "Id": 119,
+    "Name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "MatchKey": "RTX4070TISUPER",
+    "BinData": {
+      "field_0": 119,
+      "field_1": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "field_2": "RTX4070TISUPER",
+      "field_3": 5588,
+      "field_4": 1108179681
+    }
+  },
+  {
+    "Id": 121,
+    "Name": "NVIDIA GeForce RTX 5070",
+    "MatchKey": "RTX5070",
+    "BinData": {
+      "field_0": 121,
+      "field_1": "NVIDIA GeForce RTX 5070",
+      "field_2": "RTX5070",
+      "field_3": 5340,
+      "field_4": 1107768115
+    }
+  },
+  {
+    "Id": 122,
+    "Name": "AMD Radeon RX 9070 GRE",
+    "MatchKey": "RADEONRX9070GRE",
+    "BinData": {
+      "field_0": 122,
+      "field_1": "AMD Radeon RX 9070 GRE",
+      "field_2": "RADEONRX9070GRE",
+      "field_3": 5239,
+      "field_4": 1107600343
+    }
+  },
+  {
+    "Id": 123,
+    "Name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "MatchKey": "RTX5080LAPTOP",
+    "BinData": {
+      "field_0": 123,
+      "field_1": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "field_2": "RTX5080LAPTOP",
+      "field_3": 5236,
+      "field_4": 1107597722
+    }
+  },
+  {
+    "Id": 124,
+    "Name": "NVIDIA GeForce RTX 3090",
+    "MatchKey": "RTX3090",
+    "BinData": {
+      "field_0": 124,
+      "field_1": "NVIDIA GeForce RTX 3090",
+      "field_2": "RTX3090",
+      "field_3": 5112,
+      "field_4": 1107390628
+    }
+  },
+  {
+    "Id": 125,
+    "Name": "NVIDIA GeForce RTX 3080 Ti",
+    "MatchKey": "RTX3080TI",
+    "BinData": {
+      "field_0": 125,
+      "field_1": "NVIDIA GeForce RTX 3080 Ti",
+      "field_2": "RTX3080TI",
+      "field_3": 5092,
+      "field_4": 1107356549
+    }
+  },
+  {
+    "Id": 126,
+    "Name": "NVIDIA GeForce RTX 4070 Ti",
+    "MatchKey": "RTX4070TI",
+    "BinData": {
+      "field_0": 126,
+      "field_1": "NVIDIA GeForce RTX 4070 Ti",
+      "field_2": "RTX4070TI",
+      "field_3": 5040,
+      "field_4": 1107243827
+    }
+  },
+  {
+    "Id": 127,
+    "Name": "NVIDIA RTX A6000",
+    "MatchKey": "RTXA6000",
+    "BinData": {
+      "field_0": 127,
+      "field_1": "NVIDIA RTX A6000",
+      "field_2": "RTXA6000",
+      "field_3": 4869,
+      "field_4": 1106677596
+    }
+  },
+  {
+    "Id": 128,
+    "Name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "MatchKey": "RTX4090LAPTOP",
+    "BinData": {
+      "field_0": 128,
+      "field_1": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "field_2": "RTX4090LAPTOP",
+      "field_3": 4843,
+      "field_4": 1106593710
+    }
+  },
+  {
+    "Id": 129,
+    "Name": "AMD Radeon RX 7900 GRE",
+    "MatchKey": "RADEONRX7900GRE",
+    "BinData": {
+      "field_0": 129,
+      "field_1": "AMD Radeon RX 7900 GRE",
+      "field_2": "RADEONRX7900GRE",
+      "field_3": 4805,
+      "field_4": 1106467881
+    }
+  },
+  {
+    "Id": 130,
+    "Name": "NVIDIA GeForce RTX 3080",
+    "MatchKey": "RTX3080",
+    "BinData": {
+      "field_0": 130,
+      "field_1": "NVIDIA GeForce RTX 3080",
+      "field_2": "RTX3080",
+      "field_3": 4797,
+      "field_4": 1106441667
+    }
+  },
+  {
+    "Id": 131,
+    "Name": "NVIDIA GeForce RTX 4070 SUPER",
+    "MatchKey": "RTX4070SUPER",
+    "BinData": {
+      "field_0": 131,
+      "field_1": "NVIDIA GeForce RTX 4070 SUPER",
+      "field_2": "RTX4070SUPER",
+      "field_3": 4650,
+      "field_4": 1105954079
+    }
+  },
+  {
+    "Id": 136,
+    "Name": "AMD Radeon RX 6950 XT",
+    "MatchKey": "RADEONRX6950XT",
+    "BinData": {
+      "field_0": 136,
+      "field_1": "AMD Radeon RX 6950 XT",
+      "field_2": "RADEONRX6950XT",
+      "field_3": 4217,
+      "field_4": 1104512287
+    }
+  },
+  {
+    "Id": 138,
+    "Name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "MatchKey": "RTX4080LAPTOP",
+    "BinData": {
+      "field_0": 138,
+      "field_1": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "field_2": "RTX4080LAPTOP",
+      "field_3": 4178,
+      "field_4": 1104386458
+    }
+  },
+  {
+    "Id": 139,
+    "Name": "AMD Radeon RX 7800 XT",
+    "MatchKey": "RADEONRX7800XT",
+    "BinData": {
+      "field_0": 139,
+      "field_1": "AMD Radeon RX 7800 XT",
+      "field_2": "RADEONRX7800XT",
+      "field_3": 4152,
+      "field_4": 1104297329
+    }
+  },
+  {
+    "Id": 140,
+    "Name": "AMD Radeon RX 6900 XT",
+    "MatchKey": "RADEONRX6900XT",
+    "BinData": {
+      "field_0": 140,
+      "field_1": "AMD Radeon RX 6900 XT",
+      "field_2": "RADEONRX6900XT",
+      "field_3": 4055,
+      "field_4": 1103977513
+    }
+  },
+  {
+    "Id": 142,
+    "Name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "MatchKey": "RTX5070TILAPTOP",
+    "BinData": {
+      "field_0": 142,
+      "field_1": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "field_2": "RTX5070TILAPTOP",
+      "field_3": 3847,
+      "field_4": 1103285453
+    }
+  },
+  {
+    "Id": 143,
+    "Name": "NVIDIA GeForce RTX 4070",
+    "MatchKey": "RTX4070",
+    "BinData": {
+      "field_0": 143,
+      "field_1": "NVIDIA GeForce RTX 4070",
+      "field_2": "RTX4070",
+      "field_3": 3845,
+      "field_4": 1103280210
+    }
+  },
+  {
+    "Id": 144,
+    "Name": "NVIDIA TITAN RTX",
+    "MatchKey": "TITANRTX",
+    "BinData": {
+      "field_0": 144,
+      "field_1": "NVIDIA TITAN RTX",
+      "field_2": "TITANRTX",
+      "field_3": 3829,
+      "field_4": 1103227781
+    }
+  },
+  {
+    "Id": 145,
+    "Name": "AMD Radeon RX 9060 XT",
+    "MatchKey": "RADEONRX9060XT",
+    "BinData": {
+      "field_0": 145,
+      "field_1": "AMD Radeon RX 9060 XT",
+      "field_2": "RADEONRX9060XT",
+      "field_3": 3820,
+      "field_4": 1103196324
+    }
+  },
+  {
+    "Id": 146,
+    "Name": "NVIDIA RTX A5000",
+    "MatchKey": "RTXA5000",
+    "BinData": {
+      "field_0": 146,
+      "field_1": "NVIDIA RTX A5000",
+      "field_2": "RTXA5000",
+      "field_3": 3796,
+      "field_4": 1103117681
+    }
+  },
+  {
+    "Id": 149,
+    "Name": "AMD Radeon RX 6800 XT",
+    "MatchKey": "RADEONRX6800XT",
+    "BinData": {
+      "field_0": 149,
+      "field_1": "AMD Radeon RX 6800 XT",
+      "field_2": "RADEONRX6800XT",
+      "field_3": 3669,
+      "field_4": 1102698250
+    }
+  },
+  {
+    "Id": 150,
+    "Name": "NVIDIA GeForce RTX 5060 Ti",
+    "MatchKey": "RTX5060TI",
+    "BinData": {
+      "field_0": 150,
+      "field_1": "NVIDIA GeForce RTX 5060 Ti",
+      "field_2": "RTX5060TI",
+      "field_3": 3622,
+      "field_4": 1102540964
+    }
+  },
+  {
+    "Id": 155,
+    "Name": "NVIDIA TITAN V",
+    "MatchKey": "TITANV",
+    "BinData": {
+      "field_0": 155,
+      "field_1": "NVIDIA TITAN V",
+      "field_2": "TITANV",
+      "field_3": 3525,
+      "field_4": 1102215905
+    }
+  },
+  {
+    "Id": 156,
+    "Name": "NVIDIA GeForce RTX 3070 Ti",
+    "MatchKey": "RTX3070TI",
+    "BinData": {
+      "field_0": 156,
+      "field_1": "NVIDIA GeForce RTX 3070 Ti",
+      "field_2": "RTX3070TI",
+      "field_3": 3501,
+      "field_4": 1102137262
+    }
+  },
+  {
+    "Id": 157,
+    "Name": "NVIDIA GeForce RTX 2080 Ti",
+    "MatchKey": "RTX2080TI",
+    "BinData": {
+      "field_0": 157,
+      "field_1": "NVIDIA GeForce RTX 2080 Ti",
+      "field_2": "RTX2080TI",
+      "field_3": 3497,
+      "field_4": 1102126776
+    }
+  },
+  {
+    "Id": 159,
+    "Name": "AMD Radeon RX 7700 XT",
+    "MatchKey": "RADEONRX7700XT",
+    "BinData": {
+      "field_0": 159,
+      "field_1": "AMD Radeon RX 7700 XT",
+      "field_2": "RADEONRX7700XT",
+      "field_3": 3322,
+      "field_4": 1101544817
+    }
+  },
+  {
+    "Id": 160,
+    "Name": "AMD Radeon RX 9060",
+    "MatchKey": "RADEONRX9060",
+    "BinData": {
+      "field_0": 160,
+      "field_1": "AMD Radeon RX 9060",
+      "field_2": "RADEONRX9060",
+      "field_3": 3294,
+      "field_4": 1101450445
+    }
+  },
+  {
+    "Id": 162,
+    "Name": "NVIDIA RTX A4500",
+    "MatchKey": "RTXA4500",
+    "BinData": {
+      "field_0": 162,
+      "field_1": "NVIDIA RTX A4500",
+      "field_2": "RTXA4500",
+      "field_3": 3207,
+      "field_4": 1101162086
+    }
+  },
+  {
+    "Id": 163,
+    "Name": "NVIDIA GeForce RTX 3070",
+    "MatchKey": "RTX3070",
+    "BinData": {
+      "field_0": 163,
+      "field_1": "NVIDIA GeForce RTX 3070",
+      "field_2": "RTX3070",
+      "field_3": 3182,
+      "field_4": 1101078200
+    }
+  },
+  {
+    "Id": 164,
+    "Name": "AMD Radeon RX 6800",
+    "MatchKey": "RADEONRX6800",
+    "BinData": {
+      "field_0": 164,
+      "field_1": "AMD Radeon RX 6800",
+      "field_2": "RADEONRX6800",
+      "field_3": 3181,
+      "field_4": 1101078200
+    }
+  },
+  {
+    "Id": 165,
+    "Name": "NVIDIA GeForce RTX 5060",
+    "MatchKey": "RTX5060",
+    "BinData": {
+      "field_0": 165,
+      "field_1": "NVIDIA GeForce RTX 5060",
+      "field_2": "RTX5060",
+      "field_3": 3178,
+      "field_4": 1101067715
+    }
+  },
+  {
+    "Id": 168,
+    "Name": "Intel(R) Arc(TM) B580 Graphics",
+    "MatchKey": "INTELARCB580",
+    "BinData": {
+      "field_0": 168,
+      "field_1": "Intel(R) Arc(TM) B580 Graphics",
+      "field_2": "INTELARCB580",
+      "field_3": 3055,
+      "field_4": 1100658770
+    }
+  },
+  {
+    "Id": 169,
+    "Name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "MatchKey": "RTX5070LAPTOP",
+    "BinData": {
+      "field_0": 169,
+      "field_1": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "field_2": "RTX5070LAPTOP",
+      "field_3": 3012,
+      "field_4": 1100517212
+    }
+  },
+  {
+    "Id": 171,
+    "Name": "Intel(R) Arc(TM) A770 Graphics",
+    "MatchKey": "INTELARCA770",
+    "BinData": {
+      "field_0": 171,
+      "field_1": "Intel(R) Arc(TM) A770 Graphics",
+      "field_2": "INTELARCA770",
+      "field_3": 2972,
+      "field_4": 1100380897
+    }
+  },
+  {
+    "Id": 172,
+    "Name": "AMD Radeon RX 7800M",
+    "MatchKey": "RADEONRX7800M",
+    "BinData": {
+      "field_0": 172,
+      "field_1": "AMD Radeon RX 7800M",
+      "field_2": "RADEONRX7800M",
+      "field_3": 2950,
+      "field_4": 1100307497
+    }
+  },
+  {
+    "Id": 175,
+    "Name": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+    "MatchKey": "RTX3080TILAPTOP",
+    "BinData": {
+      "field_0": 175,
+      "field_1": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+      "field_2": "RTX3080TILAPTOP",
+      "field_3": 2914,
+      "field_4": 1100192154
+    }
+  },
+  {
+    "Id": 176,
+    "Name": "NVIDIA GeForce RTX 4060 Ti",
+    "MatchKey": "RTX4060TI",
+    "BinData": {
+      "field_0": 176,
+      "field_1": "NVIDIA GeForce RTX 4060 Ti",
+      "field_2": "RTX4060TI",
+      "field_3": 2907,
+      "field_4": 1100165939
+    }
+  },
+  {
+    "Id": 178,
+    "Name": "AMD Radeon RX 7700",
+    "MatchKey": "RADEONRX7700",
+    "BinData": {
+      "field_0": 178,
+      "field_1": "AMD Radeon RX 7700",
+      "field_2": "RADEONRX7700",
+      "field_3": 2857,
+      "field_4": 1100003410
+    }
+  },
+  {
+    "Id": 179,
+    "Name": "NVIDIA GeForce RTX 3060 Ti",
+    "MatchKey": "RTX3060TI",
+    "BinData": {
+      "field_0": 179,
+      "field_1": "NVIDIA GeForce RTX 3060 Ti",
+      "field_2": "RTX3060TI",
+      "field_3": 2806,
+      "field_4": 1099830395
+    }
+  },
+  {
+    "Id": 182,
+    "Name": "NVIDIA GeForce RTX 2080 SUPER",
+    "MatchKey": "RTX2080SUPER",
+    "BinData": {
+      "field_0": 182,
+      "field_1": "NVIDIA GeForce RTX 2080 SUPER",
+      "field_2": "RTX2080SUPER",
+      "field_3": 2727,
+      "field_4": 1099568251
+    }
+  },
+  {
+    "Id": 183,
+    "Name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "MatchKey": "RTX4070LAPTOP",
+    "BinData": {
+      "field_0": 183,
+      "field_1": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "field_2": "RTX4070LAPTOP",
+      "field_3": 2702,
+      "field_4": 1099484365
+    }
+  },
+  {
+    "Id": 185,
+    "Name": "Intel(R) Arc(TM) B570 Graphics",
+    "MatchKey": "INTELARCB570",
+    "BinData": {
+      "field_0": 185,
+      "field_1": "Intel(R) Arc(TM) B570 Graphics",
+      "field_2": "INTELARCB570",
+      "field_3": 2647,
+      "field_4": 1099306107
+    }
+  },
+  {
+    "Id": 186,
+    "Name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "MatchKey": "RTX5060LAPTOP",
+    "BinData": {
+      "field_0": 186,
+      "field_1": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "field_2": "RTX5060LAPTOP",
+      "field_3": 2639,
+      "field_4": 1099279892
+    }
+  },
+  {
+    "Id": 188,
+    "Name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+    "MatchKey": "RTX3080LAPTOP",
+    "BinData": {
+      "field_0": 188,
+      "field_1": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "field_2": "RTX3080LAPTOP",
+      "field_3": 2617,
+      "field_4": 1099206492
+    }
+  },
+  {
+    "Id": 189,
+    "Name": "NVIDIA RTX A4000",
+    "MatchKey": "RTXA4000",
+    "BinData": {
+      "field_0": 189,
+      "field_1": "NVIDIA RTX A4000",
+      "field_2": "RTXA4000",
+      "field_3": 2608,
+      "field_4": 1099175035
+    }
+  },
+  {
+    "Id": 190,
+    "Name": "Intel(R) Arc(TM) A750 Graphics",
+    "MatchKey": "INTELARCA750",
+    "BinData": {
+      "field_0": 190,
+      "field_1": "Intel(R) Arc(TM) A750 Graphics",
+      "field_2": "INTELARCA750",
+      "field_3": 2600,
+      "field_4": 1099148820
+    }
+  },
+  {
+    "Id": 191,
+    "Name": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "MatchKey": "RTX3070TILAPTOP",
+    "BinData": {
+      "field_0": 191,
+      "field_1": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "field_2": "RTX3070TILAPTOP",
+      "field_3": 2566,
+      "field_4": 1099033477
+    }
+  },
+  {
+    "Id": 193,
+    "Name": "NVIDIA GeForce RTX 2080",
+    "MatchKey": "RTX2080",
+    "BinData": {
+      "field_0": 193,
+      "field_1": "NVIDIA GeForce RTX 2080",
+      "field_2": "RTX2080",
+      "field_3": 2558,
+      "field_4": 1099007263
+    }
+  },
+  {
+    "Id": 194,
+    "Name": "AMD Radeon RX 6750 XT",
+    "MatchKey": "RADEONRX6750XT",
+    "BinData": {
+      "field_0": 194,
+      "field_1": "AMD Radeon RX 6750 XT",
+      "field_2": "RADEONRX6750XT",
+      "field_3": 2539,
+      "field_4": 1098944348
+    }
+  },
+  {
+    "Id": 195,
+    "Name": "AMD Radeon RX 6700 XT",
+    "MatchKey": "RADEONRX6700XT",
+    "BinData": {
+      "field_0": 195,
+      "field_1": "AMD Radeon RX 6700 XT",
+      "field_2": "RADEONRX6700XT",
+      "field_3": 2424,
+      "field_4": 1098215588
+    }
+  },
+  {
+    "Id": 196,
+    "Name": "NVIDIA TITAN Xp",
+    "MatchKey": "TITANXP",
+    "BinData": {
+      "field_0": 196,
+      "field_1": "NVIDIA TITAN Xp",
+      "field_2": "TITANXP",
+      "field_3": 2403,
+      "field_4": 1098079273
+    }
+  },
+  {
+    "Id": 197,
+    "Name": "AMD Radeon RX 6750 GRE 12GB",
+    "MatchKey": "RADEONRX6750GRE",
+    "BinData": {
+      "field_0": 197,
+      "field_1": "AMD Radeon RX 6750 GRE 12GB",
+      "field_2": "RADEONRX6750GRE",
+      "field_3": 2394,
+      "field_4": 1098016358
+    }
+  },
+  {
+    "Id": 198,
+    "Name": "NVIDIA GeForce RTX 2070 SUPER",
+    "MatchKey": "RTX2070SUPER",
+    "BinData": {
+      "field_0": 198,
+      "field_1": "NVIDIA GeForce RTX 2070 SUPER",
+      "field_2": "RTX2070SUPER",
+      "field_3": 2383,
+      "field_4": 1097953444
+    }
+  },
+  {
+    "Id": 199,
+    "Name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "MatchKey": "RTX3070LAPTOP",
+    "BinData": {
+      "field_0": 199,
+      "field_1": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "field_2": "RTX3070LAPTOP",
+      "field_3": 2375,
+      "field_4": 1097890529
+    }
+  },
+  {
+    "Id": 201,
+    "Name": "AMD Radeon RX 7600 XT",
+    "MatchKey": "RADEONRX7600XT",
+    "BinData": {
+      "field_0": 201,
+      "field_1": "AMD Radeon RX 7600 XT",
+      "field_2": "RADEONRX7600XT",
+      "field_3": 2355,
+      "field_4": 1097764700
+    }
+  },
+  {
+    "Id": 202,
+    "Name": "NVIDIA TITAN Xp COLLECTORS EDITION",
+    "MatchKey": "TITANXPCOLLECTORS",
+    "BinData": {
+      "field_0": 202,
+      "field_1": "NVIDIA TITAN Xp COLLECTORS EDITION",
+      "field_2": "TITANXPCOLLECTORS",
+      "field_3": 2351,
+      "field_4": 1097733243
+    }
+  },
+  {
+    "Id": 205,
+    "Name": "NVIDIA GeForce RTX 5050",
+    "MatchKey": "RTX5050",
+    "BinData": {
+      "field_0": 205,
+      "field_1": "NVIDIA GeForce RTX 5050",
+      "field_2": "RTX5050",
+      "field_3": 2323,
+      "field_4": 1097554985
+    }
+  },
+  {
+    "Id": 208,
+    "Name": "AMD Radeon VII",
+    "MatchKey": "RADEONVII",
+    "BinData": {
+      "field_0": 208,
+      "field_1": "AMD Radeon VII",
+      "field_2": "RADEONVII",
+      "field_3": 2318,
+      "field_4": 1097513042
+    }
+  },
+  {
+    "Id": 209,
+    "Name": "AMD Radeon RX 7600",
+    "MatchKey": "RADEONRX7600",
+    "BinData": {
+      "field_0": 209,
+      "field_1": "AMD Radeon RX 7600",
+      "field_2": "RADEONRX7600",
+      "field_3": 2312,
+      "field_4": 1097481585
+    }
+  },
+  {
+    "Id": 210,
+    "Name": "NVIDIA GeForce RTX 4060",
+    "MatchKey": "RTX4060",
+    "BinData": {
+      "field_0": 210,
+      "field_1": "NVIDIA GeForce RTX 4060",
+      "field_2": "RTX4060",
+      "field_3": 2309,
+      "field_4": 1097460613
+    }
+  },
+  {
+    "Id": 211,
+    "Name": "AMD Radeon RX 7650 GRE",
+    "MatchKey": "RADEONRX7650GRE",
+    "BinData": {
+      "field_0": 211,
+      "field_1": "AMD Radeon RX 7650 GRE",
+      "field_2": "RADEONRX7650GRE",
+      "field_3": 2304,
+      "field_4": 1097429156
+    }
+  },
+  {
+    "Id": 214,
+    "Name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "MatchKey": "RTX4060LAPTOP",
+    "BinData": {
+      "field_0": 214,
+      "field_1": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "field_2": "RTX4060LAPTOP",
+      "field_3": 2267,
+      "field_4": 1097177498
+    }
+  },
+  {
+    "Id": 215,
+    "Name": "Intel(R) Arc(TM) A770M Graphics",
+    "MatchKey": "INTELARCA770M",
+    "BinData": {
+      "field_0": 215,
+      "field_1": "Intel(R) Arc(TM) A770M Graphics",
+      "field_2": "INTELARCA770M",
+      "field_3": 2265,
+      "field_4": 1097167012
+    }
+  },
+  {
+    "Id": 217,
+    "Name": "NVIDIA TITAN X (Pascal)",
+    "MatchKey": "TITANX",
+    "BinData": {
+      "field_0": 217,
+      "field_1": "NVIDIA TITAN X (Pascal)",
+      "field_2": "TITANX",
+      "field_3": 2231,
+      "field_4": 1096936325
+    }
+  },
+  {
+    "Id": 218,
+    "Name": "NVIDIA GeForce GTX 1080 Ti",
+    "MatchKey": "GTX1080TI",
+    "BinData": {
+      "field_0": 218,
+      "field_1": "NVIDIA GeForce GTX 1080 Ti",
+      "field_2": "GTX1080TI",
+      "field_3": 2225,
+      "field_4": 1096894382
+    }
+  },
+  {
+    "Id": 219,
+    "Name": "AMD Radeon RX 6800M",
+    "MatchKey": "RADEONRX6800M",
+    "BinData": {
+      "field_0": 219,
+      "field_1": "AMD Radeon RX 6800M",
+      "field_2": "RADEONRX6800M",
+      "field_3": 2206,
+      "field_4": 1096768553
+    }
+  },
+  {
+    "Id": 220,
+    "Name": "Intel(R) Arc(TM) A580 Graphics",
+    "MatchKey": "INTELARCA580",
+    "BinData": {
+      "field_0": 220,
+      "field_1": "Intel(R) Arc(TM) A580 Graphics",
+      "field_2": "INTELARCA580",
+      "field_3": 2187,
+      "field_4": 1096642724
+    }
+  },
+  {
+    "Id": 221,
+    "Name": "AMD Radeon Pro VII",
+    "MatchKey": "RADEONPROVII",
+    "BinData": {
+      "field_0": 221,
+      "field_1": "AMD Radeon Pro VII",
+      "field_2": "RADEONPROVII",
+      "field_3": 2164,
+      "field_4": 1096495923
+    }
+  },
+  {
+    "Id": 222,
+    "Name": "AMD Radeon RX 7700S",
+    "MatchKey": "RADEONRX7700S",
+    "BinData": {
+      "field_0": 222,
+      "field_1": "AMD Radeon RX 7700S",
+      "field_2": "RADEONRX7700S",
+      "field_3": 2161,
+      "field_4": 1096474952
+    }
+  },
+  {
+    "Id": 223,
+    "Name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "MatchKey": "RTX5050LAPTOP",
+    "BinData": {
+      "field_0": 223,
+      "field_1": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "field_2": "RTX5050LAPTOP",
+      "field_3": 2130,
+      "field_4": 1096265236
+    }
+  },
+  {
+    "Id": 224,
+    "Name": "AMD Radeon RX 5700 XT",
+    "MatchKey": "RADEONRX5700XT",
+    "BinData": {
+      "field_0": 224,
+      "field_1": "AMD Radeon RX 5700 XT",
+      "field_2": "RADEONRX5700XT",
+      "field_3": 2114,
+      "field_4": 1096160379
+    }
+  },
+  {
+    "Id": 225,
+    "Name": "NVIDIA GeForce RTX 2070",
+    "MatchKey": "RTX2070",
+    "BinData": {
+      "field_0": 225,
+      "field_1": "NVIDIA GeForce RTX 2070",
+      "field_2": "RTX2070",
+      "field_3": 2094,
+      "field_4": 1096034550
+    }
+  },
+  {
+    "Id": 226,
+    "Name": "AMD Radeon RX 7600M XT",
+    "MatchKey": "RADEONRX7600MXT",
+    "BinData": {
+      "field_0": 226,
+      "field_1": "AMD Radeon RX 7600M XT",
+      "field_2": "RADEONRX7600MXT",
+      "field_3": 2086,
+      "field_4": 1095982121
+    }
+  },
+  {
+    "Id": 227,
+    "Name": "AMD Radeon 8060S Graphics",
+    "MatchKey": "RADEON8060S",
+    "BinData": {
+      "field_0": 227,
+      "field_1": "AMD Radeon 8060S Graphics",
+      "field_2": "RADEON8060S",
+      "field_3": 2027,
+      "field_4": 1095583662
+    }
+  },
+  {
+    "Id": 229,
+    "Name": "AMD Radeon RX 6700",
+    "MatchKey": "RADEONRX6700",
+    "BinData": {
+      "field_0": 229,
+      "field_1": "AMD Radeon RX 6700",
+      "field_2": "RADEONRX6700",
+      "field_3": 2002,
+      "field_4": 1095415890
+    }
+  },
+  {
+    "Id": 231,
+    "Name": "AMD Radeon RX 6750 GRE 10GB",
+    "MatchKey": "RADEONRX6750GRE",
+    "BinData": {
+      "field_0": 231,
+      "field_1": "AMD Radeon RX 6750 GRE 10GB",
+      "field_2": "RADEONRX6750GRE",
+      "field_3": 1987,
+      "field_4": 1095321518
+    }
+  },
+  {
+    "Id": 232,
+    "Name": "NVIDIA GeForce RTX 2060 SUPER",
+    "MatchKey": "RTX2060SUPER",
+    "BinData": {
+      "field_0": 232,
+      "field_1": "NVIDIA GeForce RTX 2060 SUPER",
+      "field_2": "RTX2060SUPER",
+      "field_3": 1984,
+      "field_4": 1095300547
+    }
+  },
+  {
+    "Id": 233,
+    "Name": "NVIDIA GeForce RTX 3060",
+    "MatchKey": "RTX3060",
+    "BinData": {
+      "field_0": 233,
+      "field_1": "NVIDIA GeForce RTX 3060",
+      "field_2": "RTX3060",
+      "field_3": 1978,
+      "field_4": 1095258604
+    }
+  },
+  {
+    "Id": 235,
+    "Name": "AMD Radeon RX 7600S",
+    "MatchKey": "RADEONRX7600S",
+    "BinData": {
+      "field_0": 235,
+      "field_1": "AMD Radeon RX 7600S",
+      "field_2": "RADEONRX7600S",
+      "field_3": 1909,
+      "field_4": 1094797230
+    }
+  },
+  {
+    "Id": 241,
+    "Name": "AMD Radeon RX 6650 XT",
+    "MatchKey": "RADEONRX6650XT",
+    "BinData": {
+      "field_0": 241,
+      "field_1": "AMD Radeon RX 6650 XT",
+      "field_2": "RADEONRX6650XT",
+      "field_3": 1853,
+      "field_4": 1094430228
+    }
+  },
+  {
+    "Id": 242,
+    "Name": "AMD Radeon RX 5700",
+    "MatchKey": "RADEONRX5700",
+    "BinData": {
+      "field_0": 242,
+      "field_1": "AMD Radeon RX 5700",
+      "field_2": "RADEONRX5700",
+      "field_3": 1852,
+      "field_4": 1094419743
+    }
+  },
+  {
+    "Id": 245,
+    "Name": "NVIDIA Quadro RTX 4000",
+    "MatchKey": "QUADRORTX4000",
+    "BinData": {
+      "field_0": 245,
+      "field_1": "NVIDIA Quadro RTX 4000",
+      "field_2": "QUADRORTX4000",
+      "field_3": 1847,
+      "field_4": 1094388285
+    }
+  },
+  {
+    "Id": 247,
+    "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "MatchKey": "RTX3060LAPTOP",
+    "BinData": {
+      "field_0": 247,
+      "field_1": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "field_2": "RTX3060LAPTOP",
+      "field_3": 1801,
+      "field_4": 1094084198
+    }
+  },
+  {
+    "Id": 248,
+    "Name": "AMD Radeon RX 6600 XT",
+    "MatchKey": "RADEONRX6600XT",
+    "BinData": {
+      "field_0": 248,
+      "field_1": "AMD Radeon RX 6600 XT",
+      "field_2": "RADEONRX6600XT",
+      "field_3": 1792,
+      "field_4": 1094021284
+    }
+  },
+  {
+    "Id": 249,
+    "Name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "MatchKey": "RTX4050LAPTOP",
+    "BinData": {
+      "field_0": 249,
+      "field_1": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "field_2": "RTX4050LAPTOP",
+      "field_3": 1786,
+      "field_4": 1093989827
+    }
+  },
+  {
+    "Id": 251,
+    "Name": "NVIDIA GeForce RTX 2060 12 GB",
+    "MatchKey": "RTX2060",
+    "BinData": {
+      "field_0": 251,
+      "field_1": "NVIDIA GeForce RTX 2060 12 GB",
+      "field_2": "RTX2060",
+      "field_3": 1770,
+      "field_4": 1093874483
+    }
+  },
+  {
+    "Id": 257,
+    "Name": "NVIDIA GeForce RTX 2060",
+    "MatchKey": "RTX2060",
+    "BinData": {
+      "field_0": 257,
+      "field_1": "NVIDIA GeForce RTX 2060",
+      "field_2": "RTX2060",
+      "field_3": 1703,
+      "field_4": 1093434081
+    }
+  },
+  {
+    "Id": 258,
+    "Name": "AMD Radeon RX Vega",
+    "MatchKey": "RADEONRXVEGA",
+    "BinData": {
+      "field_0": 258,
+      "field_1": "AMD Radeon RX Vega",
+      "field_2": "RADEONRXVEGA",
+      "field_3": 1675,
+      "field_4": 1093245338
+    }
+  },
+  {
+    "Id": 259,
+    "Name": "AMD Radeon RX 6800S",
+    "MatchKey": "RADEONRX6800S",
+    "BinData": {
+      "field_0": 259,
+      "field_1": "AMD Radeon RX 6800S",
+      "field_2": "RADEONRX6800S",
+      "field_3": 1675,
+      "field_4": 1093245338
+    }
+  },
+  {
+    "Id": 261,
+    "Name": "AMD Radeon RX 5600 XT",
+    "MatchKey": "RADEONRX5600XT",
+    "BinData": {
+      "field_0": 261,
+      "field_1": "AMD Radeon RX 5600 XT",
+      "field_2": "RADEONRX5600XT",
+      "field_3": 1663,
+      "field_4": 1093171937
+    }
+  },
+  {
+    "Id": 262,
+    "Name": "NVIDIA GeForce GTX 1080",
+    "MatchKey": "GTX1080",
+    "BinData": {
+      "field_0": 262,
+      "field_1": "NVIDIA GeForce GTX 1080",
+      "field_2": "GTX1080",
+      "field_3": 1631,
+      "field_4": 1092951736
+    }
+  },
+  {
+    "Id": 263,
+    "Name": "Intel(R) Arc(TM) Pro B50 Graphics",
+    "MatchKey": "INTELARCPROB50",
+    "BinData": {
+      "field_0": 263,
+      "field_1": "Intel(R) Arc(TM) Pro B50 Graphics",
+      "field_2": "INTELARCPROB50",
+      "field_3": 1604,
+      "field_4": 1092773478
+    }
+  },
+  {
+    "Id": 266,
+    "Name": "NVIDIA GeForce RTX 3060 8 GB",
+    "MatchKey": "RTX3060",
+    "BinData": {
+      "field_0": 266,
+      "field_1": "NVIDIA GeForce RTX 3060 8 GB",
+      "field_2": "RTX3060",
+      "field_3": 1588,
+      "field_4": 1092668621
+    }
+  },
+  {
+    "Id": 273,
+    "Name": "Intel(R) Arc(TM) B390",
+    "MatchKey": "INTELARCB390",
+    "BinData": {
+      "field_0": 273,
+      "field_1": "Intel(R) Arc(TM) B390",
+      "field_2": "INTELARCB390",
+      "field_3": 1494,
+      "field_4": 1092049961
+    }
+  },
+  {
+    "Id": 274,
+    "Name": "AMD Radeon RX 5600 OEM",
+    "MatchKey": "RADEONRX5600",
+    "BinData": {
+      "field_0": 274,
+      "field_1": "AMD Radeon RX 5600 OEM",
+      "field_2": "RADEONRX5600",
+      "field_3": 1491,
+      "field_4": 1092028989
+    }
+  },
+  {
+    "Id": 275,
+    "Name": "AMD Radeon RX 6600",
+    "MatchKey": "RADEONRX6600",
+    "BinData": {
+      "field_0": 275,
+      "field_1": "AMD Radeon RX 6600",
+      "field_2": "RADEONRX6600",
+      "field_3": 1486,
+      "field_4": 1091997532
+    }
+  },
+  {
+    "Id": 276,
+    "Name": "AMD Radeon RX 6600M",
+    "MatchKey": "RADEONRX6600M",
+    "BinData": {
+      "field_0": 276,
+      "field_1": "AMD Radeon RX 6600M",
+      "field_2": "RADEONRX6600M",
+      "field_3": 1479,
+      "field_4": 1091945103
+    }
+  },
+  {
+    "Id": 277,
+    "Name": "NVIDIA GeForce GTX 1070 Ti",
+    "MatchKey": "GTX1070TI",
+    "BinData": {
+      "field_0": 277,
+      "field_1": "NVIDIA GeForce GTX 1070 Ti",
+      "field_2": "GTX1070TI",
+      "field_3": 1467,
+      "field_4": 1091871703
+    }
+  },
+  {
+    "Id": 278,
+    "Name": "AMD Radeon RX 6700S",
+    "MatchKey": "RADEONRX6700S",
+    "BinData": {
+      "field_0": 278,
+      "field_1": "AMD Radeon RX 6700S",
+      "field_2": "RADEONRX6700S",
+      "field_3": 1425,
+      "field_4": 1091588588
+    }
+  },
+  {
+    "Id": 280,
+    "Name": "AMD Radeon RX 6600 LE",
+    "MatchKey": "RADEONRX6600LE",
+    "BinData": {
+      "field_0": 280,
+      "field_1": "AMD Radeon RX 6600 LE",
+      "field_2": "RADEONRX6600LE",
+      "field_3": 1407,
+      "field_4": 1091473244
+    }
+  },
+  {
+    "Id": 285,
+    "Name": "NVIDIA RTX A2000",
+    "MatchKey": "RTXA2000",
+    "BinData": {
+      "field_0": 285,
+      "field_1": "NVIDIA RTX A2000",
+      "field_2": "RTXA2000",
+      "field_3": 1363,
+      "field_4": 1091179643
+    }
+  },
+  {
+    "Id": 288,
+    "Name": "NVIDIA GeForce GTX 1070",
+    "MatchKey": "GTX1070",
+    "BinData": {
+      "field_0": 288,
+      "field_1": "NVIDIA GeForce GTX 1070",
+      "field_2": "GTX1070",
+      "field_3": 1339,
+      "field_4": 1091022356
+    }
+  },
+  {
+    "Id": 289,
+    "Name": "NVIDIA GeForce RTX 3050",
+    "MatchKey": "RTX3050",
+    "BinData": {
+      "field_0": 289,
+      "field_1": "NVIDIA GeForce RTX 3050",
+      "field_2": "RTX3050",
+      "field_3": 1338,
+      "field_4": 1091011871
+    }
+  },
+  {
+    "Id": 290,
+    "Name": "NVIDIA RTX A2000 12GB",
+    "MatchKey": "RTXA2000",
+    "BinData": {
+      "field_0": 290,
+      "field_1": "NVIDIA RTX A2000 12GB",
+      "field_2": "RTXA2000",
+      "field_3": 1328,
+      "field_4": 1090948956
+    }
+  },
+  {
+    "Id": 291,
+    "Name": "NVIDIA GeForce GTX 980 Ti",
+    "MatchKey": "GTX980TI",
+    "BinData": {
+      "field_0": 291,
+      "field_1": "NVIDIA GeForce GTX 980 Ti",
+      "field_2": "GTX980TI",
+      "field_3": 1319,
+      "field_4": 1090886042
+    }
+  },
+  {
+    "Id": 292,
+    "Name": "NVIDIA GeForce GTX 1660 Ti",
+    "MatchKey": "GTX1660TI",
+    "BinData": {
+      "field_0": 292,
+      "field_1": "NVIDIA GeForce GTX 1660 Ti",
+      "field_2": "GTX1660TI",
+      "field_3": 1307,
+      "field_4": 1090802156
+    }
+  },
+  {
+    "Id": 293,
+    "Name": "NVIDIA Quadro RTX 3000",
+    "MatchKey": "QUADRORTX3000",
+    "BinData": {
+      "field_0": 293,
+      "field_1": "NVIDIA Quadro RTX 3000",
+      "field_2": "QUADRORTX3000",
+      "field_3": 1283,
+      "field_4": 1090644869
+    }
+  },
+  {
+    "Id": 294,
+    "Name": "NVIDIA GeForce GTX TITAN X",
+    "MatchKey": "GTXTITANX",
+    "BinData": {
+      "field_0": 294,
+      "field_1": "NVIDIA GeForce GTX TITAN X",
+      "field_2": "GTXTITANX",
+      "field_3": 1249,
+      "field_4": 1090330296
+    }
+  },
+  {
+    "Id": 295,
+    "Name": "NVIDIA GeForce GTX 1660 SUPER",
+    "MatchKey": "GTX1660SUPER",
+    "BinData": {
+      "field_0": 295,
+      "field_1": "NVIDIA GeForce GTX 1660 SUPER",
+      "field_2": "GTX1660SUPER",
+      "field_3": 1246,
+      "field_4": 1090288353
+    }
+  },
+  {
+    "Id": 304,
+    "Name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "MatchKey": "RTX3050LAPTOP",
+    "BinData": {
+      "field_0": 304,
+      "field_1": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "field_2": "RTX3050LAPTOP",
+      "field_3": 1088,
+      "field_4": 1088191201
+    }
+  },
+  {
+    "Id": 305,
+    "Name": "AMD Radeon RX 590 Series",
+    "MatchKey": "RADEONRX590",
+    "BinData": {
+      "field_0": 305,
+      "field_1": "AMD Radeon RX 590 Series",
+      "field_2": "RADEONRX590",
+      "field_3": 1079,
+      "field_4": 1088065372
+    }
+  },
+  {
+    "Id": 308,
+    "Name": "NVIDIA GeForce GTX 1660",
+    "MatchKey": "GTX1660",
+    "BinData": {
+      "field_0": 308,
+      "field_1": "NVIDIA GeForce GTX 1660",
+      "field_2": "GTX1660",
+      "field_3": 1046,
+      "field_4": 1087624970
+    }
+  },
+  {
+    "Id": 310,
+    "Name": "AMD Radeon RX 5500 XT",
+    "MatchKey": "RADEONRX5500XT",
+    "BinData": {
+      "field_0": 310,
+      "field_1": "AMD Radeon RX 5500 XT",
+      "field_2": "RADEONRX5500XT",
+      "field_3": 1023,
+      "field_4": 1087331369
+    }
+  },
+  {
+    "Id": 313,
+    "Name": "AMD Radeon RX 580 Series",
+    "MatchKey": "RADEONRX580",
+    "BinData": {
+      "field_0": 313,
+      "field_1": "AMD Radeon RX 580 Series",
+      "field_2": "RADEONRX580",
+      "field_3": 1004,
+      "field_4": 1087079711
+    }
+  },
+  {
+    "Id": 314,
+    "Name": "NVIDIA GeForce RTX 3050 6 GB",
+    "MatchKey": "RTX3050",
+    "BinData": {
+      "field_0": 314,
+      "field_1": "NVIDIA GeForce RTX 3050 6 GB",
+      "field_2": "RTX3050",
+      "field_3": 1003,
+      "field_4": 1087058739
+    }
+  },
+  {
+    "Id": 315,
+    "Name": "AMD Radeon RX 590 GME",
+    "MatchKey": "RADEONRX590GME",
+    "BinData": {
+      "field_0": 315,
+      "field_1": "AMD Radeon RX 590 GME",
+      "field_2": "RADEONRX590GME",
+      "field_3": 994,
+      "field_4": 1086932910
+    }
+  },
+  {
+    "Id": 316,
+    "Name": "AMD Radeon RX 480 Graphics",
+    "MatchKey": "RADEONRX480",
+    "BinData": {
+      "field_0": 316,
+      "field_1": "AMD Radeon RX 480 Graphics",
+      "field_2": "RADEONRX480",
+      "field_3": 962,
+      "field_4": 1086513480
+    }
+  },
+  {
+    "Id": 317,
+    "Name": "AMD Radeon R9 390 Series",
+    "MatchKey": "RADEONR9390",
+    "BinData": {
+      "field_0": 317,
+      "field_1": "AMD Radeon R9 390 Series",
+      "field_2": "RADEONR9390",
+      "field_3": 954,
+      "field_4": 1086408622
+    }
+  },
+  {
+    "Id": 321,
+    "Name": "NVIDIA GeForce GTX 1060 6GB",
+    "MatchKey": "GTX1060",
+    "BinData": {
+      "field_0": 321,
+      "field_1": "NVIDIA GeForce GTX 1060 6GB",
+      "field_2": "GTX1060",
+      "field_3": 905,
+      "field_4": 1085758505
+    }
+  },
+  {
+    "Id": 323,
+    "Name": "NVIDIA P106-100",
+    "MatchKey": "P106100",
+    "BinData": {
+      "field_0": 323,
+      "field_1": "NVIDIA P106-100",
+      "field_2": "P106100",
+      "field_3": 896,
+      "field_4": 1085632676
+    }
+  },
+  {
+    "Id": 325,
+    "Name": "AMD Radeon RX 570 Series",
+    "MatchKey": "RADEONRX570",
+    "BinData": {
+      "field_0": 325,
+      "field_1": "AMD Radeon RX 570 Series",
+      "field_2": "RADEONRX570",
+      "field_3": 883,
+      "field_4": 1085464904
+    }
+  },
+  {
+    "Id": 328,
+    "Name": "AMD Radeon RX 470 Graphics",
+    "MatchKey": "RADEONRX470",
+    "BinData": {
+      "field_0": 328,
+      "field_1": "AMD Radeon RX 470 Graphics",
+      "field_2": "RADEONRX470",
+      "field_3": 845,
+      "field_4": 1084961587
+    }
+  },
+  {
+    "Id": 329,
+    "Name": "AMD Radeon RX 580 2048SP",
+    "MatchKey": "RADEONRX5802048SP",
+    "BinData": {
+      "field_0": 329,
+      "field_1": "AMD Radeon RX 580 2048SP",
+      "field_2": "RADEONRX5802048SP",
+      "field_3": 836,
+      "field_4": 1084835758
+    }
+  },
+  {
+    "Id": 333,
+    "Name": "Intel(R) Arc(TM) 140T GPU",
+    "MatchKey": "INTELARC140T",
+    "BinData": {
+      "field_0": 333,
+      "field_1": "Intel(R) Arc(TM) 140T GPU",
+      "field_2": "INTELARC140T",
+      "field_3": 796,
+      "field_4": 1084311470
+    }
+  },
+  {
+    "Id": 334,
+    "Name": "Intel(R) Arc(TM) A380 Graphics",
+    "MatchKey": "INTELARCA380",
+    "BinData": {
+      "field_0": 334,
+      "field_1": "Intel(R) Arc(TM) A380 Graphics",
+      "field_2": "INTELARCA380",
+      "field_3": 786,
+      "field_4": 1084185641
+    }
+  },
+  {
+    "Id": 341,
+    "Name": "Intel(R) Arc(TM) 140V GPU",
+    "MatchKey": "INTELARC140V",
+    "BinData": {
+      "field_0": 341,
+      "field_1": "Intel(R) Arc(TM) 140V GPU",
+      "field_2": "INTELARC140V",
+      "field_3": 727,
+      "field_4": 1083388723
+    }
+  },
+  {
+    "Id": 342,
+    "Name": "Intel(R) Arc(TM) Graphics",
+    "MatchKey": "INTELARC",
+    "BinData": {
+      "field_0": 342,
+      "field_1": "Intel(R) Arc(TM) Graphics",
+      "field_2": "INTELARC",
+      "field_3": 653,
+      "field_4": 1082403062
+    }
+  },
+  {
+    "Id": 349,
+    "Name": "AMD Radeon 890M Graphics",
+    "MatchKey": "RADEON890M",
+    "BinData": {
+      "field_0": 349,
+      "field_1": "AMD Radeon 890M Graphics",
+      "field_2": "RADEON890M",
+      "field_3": 565,
+      "field_4": 1080368824
+    }
+  },
+  {
+    "Id": 350,
+    "Name": "NVIDIA GeForce GTX 980",
+    "MatchKey": "GTX980",
+    "BinData": {
+      "field_0": 350,
+      "field_1": "NVIDIA GeForce GTX 980",
+      "field_2": "GTX980",
+      "field_3": 546,
+      "field_4": 1079865508
+    }
+  },
+  {
+    "Id": 352,
+    "Name": "AMD Radeon 780M Graphics",
+    "MatchKey": "RADEON780M",
+    "BinData": {
+      "field_0": 352,
+      "field_1": "AMD Radeon 780M Graphics",
+      "field_2": "RADEON780M",
+      "field_3": 501,
+      "field_4": 1078649160
+    }
+  },
+  {
+    "Id": 353,
+    "Name": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+    "MatchKey": "ADRENOX185",
+    "BinData": {
+      "field_0": 353,
+      "field_1": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+      "field_2": "ADRENOX185",
+      "field_3": 495,
+      "field_4": 1078481388
+    }
+  },
+  {
+    "Id": 354,
+    "Name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "MatchKey": "RTX3050TILAPTOP",
+    "BinData": {
+      "field_0": 354,
+      "field_1": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+      "field_2": "RTX3050TILAPTOP",
+      "field_3": 489,
+      "field_4": 1078355558
+    }
+  },
+  {
+    "Id": 357,
+    "Name": "Intel(R) Graphics",
+    "MatchKey": "INTEL",
+    "BinData": {
+      "field_0": 357,
+      "field_1": "Intel(R) Graphics",
+      "field_2": "INTEL",
+      "field_3": 425,
+      "field_4": 1076635894
+    }
+  },
+  {
+    "Id": 362,
+    "Name": "NVIDIA GeForce RTX 2050",
+    "MatchKey": "RTX2050LAPTOP",
+    "BinData": {
+      "field_0": 362,
+      "field_1": "NVIDIA GeForce RTX 2050",
+      "field_2": "RTX2050LAPTOP",
+      "field_3": 402,
+      "field_4": 1076006748
+    }
+  },
+  {
+    "Id": 363,
+    "Name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "MatchKey": "RTX3050LAPTOP",
+    "BinData": {
+      "field_0": 363,
+      "field_1": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "field_2": "RTX3050LAPTOP",
+      "field_3": 386,
+      "field_4": 1075587318
+    }
+  },
+  {
+    "Id": 366,
+    "Name": "AMD Radeon 680M",
+    "MatchKey": "RADEON680M",
+    "BinData": {
+      "field_0": 366,
+      "field_1": "AMD Radeon 680M",
+      "field_2": "RADEON680M",
+      "field_3": 368,
+      "field_4": 1075125944
+    }
+  },
+  {
+    "Id": 367,
+    "Name": "AMD Radeon RX 6500 XT",
+    "MatchKey": "RADEONRX6500XT",
+    "BinData": {
+      "field_0": 367,
+      "field_1": "AMD Radeon RX 6500 XT",
+      "field_2": "RADEONRX6500XT",
+      "field_3": 343,
+      "field_4": 1074454856
+    }
+  },
+  {
+    "Id": 368,
+    "Name": "NVIDIA GeForce GTX 970",
+    "MatchKey": "GTX970",
+    "BinData": {
+      "field_0": 368,
+      "field_1": "NVIDIA GeForce GTX 970",
+      "field_2": "GTX970",
+      "field_3": 338,
+      "field_4": 1074329027
+    }
+  },
+  {
+    "Id": 369,
+    "Name": "NVIDIA GeForce GTX 1650 SUPER",
+    "MatchKey": "GTX1650SUPER",
+    "BinData": {
+      "field_0": 369,
+      "field_1": "NVIDIA GeForce GTX 1650 SUPER",
+      "field_2": "GTX1650SUPER",
+      "field_3": 323,
+      "field_4": 1073909596
+    }
+  },
+  {
+    "Id": 370,
+    "Name": "NVIDIA GeForce GTX 1650",
+    "MatchKey": "GTX1650",
+    "BinData": {
+      "field_0": 370,
+      "field_1": "NVIDIA GeForce GTX 1650",
+      "field_2": "GTX1650",
+      "field_3": 320,
+      "field_4": 1073867653
+    }
+  },
+  {
+    "Id": 372,
+    "Name": "NVIDIA GeForce GTX 1050 Ti",
+    "MatchKey": "GTX1050TI",
+    "BinData": {
+      "field_0": 372,
+      "field_1": "NVIDIA GeForce GTX 1050 Ti",
+      "field_2": "GTX1050TI",
+      "field_3": 297,
+      "field_4": 1072735191
+    }
+  },
+  {
+    "Id": 374,
+    "Name": "NVIDIA GeForce GTX 1650 Ti",
+    "MatchKey": "GTX1650TI",
+    "BinData": {
+      "field_0": 374,
+      "field_1": "NVIDIA GeForce GTX 1650 Ti",
+      "field_2": "GTX1650TI",
+      "field_3": 251,
+      "field_4": 1070302495
+    }
+  },
+  {
+    "Id": 375,
+    "Name": "AMD Radeon Vega 7 Graphics",
+    "MatchKey": "RADEONVEGA7",
+    "BinData": {
+      "field_0": 375,
+      "field_1": "AMD Radeon Vega 7 Graphics",
+      "field_2": "RADEONVEGA7",
+      "field_3": 233,
+      "field_4": 1069295862
+    }
+  },
+  {
+    "Id": 376,
+    "Name": "AMD Radeon Vega 8 Graphics",
+    "MatchKey": "RADEONVEGA8",
+    "BinData": {
+      "field_0": 376,
+      "field_1": "AMD Radeon Vega 8 Graphics",
+      "field_2": "RADEONVEGA8",
+      "field_3": 225,
+      "field_4": 1068876431
+    }
+  },
+  {
+    "Id": 377,
+    "Name": "NVIDIA GeForce GTX 1060 3GB",
+    "MatchKey": "GTX1060",
+    "BinData": {
+      "field_0": 377,
+      "field_1": "NVIDIA GeForce GTX 1060 3GB",
+      "field_2": "GTX1060",
+      "field_3": 156,
+      "field_4": 1065185444
+    }
+  },
+  {
+    "Id": 378,
+    "Name": "NVIDIA GeForce GTX 960",
+    "MatchKey": "GTX960",
+    "BinData": {
+      "field_0": 378,
+      "field_1": "NVIDIA GeForce GTX 960",
+      "field_2": "GTX960",
+      "field_3": 155,
+      "field_4": 1065017672
+    }
+  },
+  {
+    "Id": 379,
+    "Name": "Intel(R) Iris(R) Xe Graphics",
+    "MatchKey": "INTELIRISXE",
+    "BinData": {
+      "field_0": 379,
+      "field_1": "Intel(R) Iris(R) Xe Graphics",
+      "field_2": "INTELIRISXE",
+      "field_3": 139,
+      "field_4": 1063339950
+    }
+  },
+  {
+    "Id": 380,
+    "Name": "AMD Radeon(TM) Graphics",
+    "MatchKey": "RADEON",
+    "BinData": {
+      "field_0": 380,
+      "field_1": "AMD Radeon(TM) Graphics",
+      "field_2": "RADEON",
+      "field_3": 126,
+      "field_4": 1061997773
+    }
+  },
+  {
+    "Id": 382,
+    "Name": "NVIDIA GeForce GTX 1050",
+    "MatchKey": "GTX1050",
+    "BinData": {
+      "field_0": 382,
+      "field_1": "NVIDIA GeForce GTX 1050",
+      "field_2": "GTX1050",
+      "field_3": 113,
+      "field_4": 1060655596
+    }
+  }
+]

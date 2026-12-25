@@ -1,0 +1,268 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 5,
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_CommonIconTask03.SP_CommonIconTask03",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 99,
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_CommonIconTask04.SP_CommonIconTask04",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/FuelPort/DA_FX_NS_Scene_PortIn_FuelPort.DA_FX_NS_Scene_PortIn_FuelPort",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1001,
+    "BinData": {
+      "field_0": 1001,
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_CommonIconTask05.SP_CommonIconTask05",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1002,
+    "BinData": {
+      "field_0": 1002,
+      "field_1": 3,
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_CommonIconTask05.SP_CommonIconTask05",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1003,
+    "BinData": {
+      "field_0": 1003,
+      "field_1": 30,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1004,
+    "BinData": {
+      "field_0": 1004,
+      "field_1": 10,
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_CommonIconTask05.SP_CommonIconTask05",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/FuelPort/DA_FX_NS_Scene_PortIn_FuelPort.DA_FX_NS_Scene_PortIn_FuelPort",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1005,
+    "BinData": {
+      "field_0": 1005,
+      "field_1": 30,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1006,
+    "BinData": {
+      "field_0": 1006,
+      "field_1": 10,
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_CommonIconTask05.SP_CommonIconTask05",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/FuelPort/DA_FX_NS_Scene_PortIn_FuelPort.DA_FX_NS_Scene_PortIn_FuelPort",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1007,
+    "BinData": {
+      "field_0": 1007,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1008,
+    "BinData": {
+      "field_0": 1008,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/FuelPort/DA_FX_NS_Scene_PortIn_FuelPort.DA_FX_NS_Scene_PortIn_FuelPort",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1010,
+    "BinData": {
+      "field_0": 1010,
+      "field_2": 514000067,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Cart/DA_FX_NS_Scene_Fire_0001_Cart.DA_FX_NS_Scene_Fire_0001_Cart",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1011,
+    "BinData": {
+      "field_0": 1011,
+      "field_2": 514000067,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Cart/DA_FX_NS_Scene_Control_Diffuse_0001_Cart.DA_FX_NS_Scene_Control_Diffuse_0001_Cart",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1012,
+    "BinData": {
+      "field_0": 1012,
+      "field_2": 514000067,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Cart/DA_FX_NS_Scene_Fire_0001_Cart.DA_FX_NS_Scene_Fire_0001_Cart",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1013,
+    "BinData": {
+      "field_0": 1013,
+      "field_2": 514000073,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/FuelPort/DA_FX_NS_Scene_PortIn_FuelPort.DA_FX_NS_Scene_PortIn_FuelPort",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1014,
+    "BinData": {
+      "field_0": 1014,
+      "field_2": 514000075,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/EnergyHub/DA_FX_NS_Scene_Boom_EnergyHub.DA_FX_NS_Scene_Boom_EnergyHub",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1015,
+    "BinData": {
+      "field_0": 1015,
+      "field_2": 514000075,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Scene/CBT1/Island001/Interactables/Temp/FuelPort/DA_FX_NS_Scene_PortIn_FuelPort.DA_FX_NS_Scene_PortIn_FuelPort",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1016,
+    "BinData": {
+      "field_0": 1016,
+      "field_2": 514000085,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Common/Deflagration01/DA_FX_NS_FireStatus_B0003_Deflagration01.DA_FX_NS_FireStatus_B0003_Deflagration01",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  },
+  {
+    "Id": 1017,
+    "BinData": {
+      "field_0": 1017,
+      "field_5": "/Game/Aki/UI/UIResources/UiGamePlay/Atlas/SP_GamePlayTransferIcon.SP_GamePlayTransferIcon",
+      "field_6": "/Game/Aki/Effect/DataAsset/Niagara/Common/Deflagration01/DA_FX_NS_FireStatus_B0003_Deflagration01.DA_FX_NS_FireStatus_B0003_Deflagration01",
+      "field_8": "/Game/Aki/Scene/SceneItem/CarryItem/BP_TestCarryItem.BP_TestCarryItem_C",
+      "field_9": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_TestCarryItemEffect.DA_TestCarryItemEffect",
+      "field_10": "/Game/Aki/Data/SceneItemConfig/CarryItem/DA_DefaultCarryItemNiagaraEffect.DA_DefaultCarryItemNiagaraEffect",
+      "field_11": [],
+      "field_12": [],
+      "field_13": "LevelFollowingObject"
+    }
+  }
+]

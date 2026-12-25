@@ -1,0 +1,53 @@
+[
+  {
+    "BattleMarkerId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1,
+      "field_2": 404,
+      "field_3": 1084227584,
+      "field_4": "BattleMarkerTips_Static_Location",
+      "field_5": "BattleMarkerTips_Character_Location",
+      "field_6": "BattleMarkerTips_Part_Location",
+      "field_7": 1084227584,
+      "field_8": "/Game/Aki/UI/UIResources/UiRoulette/Atlas/SP_RouletteIconLocation.SP_RouletteIconLocation",
+      "field_9": "D24035FF",
+      "field_10": "MoveHere",
+      "field_11": "/Game/Aki/Effect/DataAsset/Niagara/Common/MapMark/Social/DA_FX_NS_FX_MapMark_Battle_Loop_Gather.DA_FX_NS_FX_MapMark_Battle_Loop_Gather"
+    }
+  },
+  {
+    "BattleMarkerId": 2,
+    "BinData": {
+      "field_0": [],
+      "field_1": 2,
+      "field_2": 264,
+      "field_3": 1084227584,
+      "field_4": "BattleMarkerTips_Static_Treat",
+      "field_5": "BattleMarkerTips_Character_Treat",
+      "field_6": "BattleMarkerTips_Part_Treat",
+      "field_7": 1084227584,
+      "field_8": "/Game/Aki/UI/UIResources/UiRoulette/Atlas/SP_RouletteIconTreatment.SP_RouletteIconTreatment",
+      "field_9": "2B9772FF",
+      "field_10": "NeedHealing",
+      "field_11": []
+    }
+  },
+  {
+    "BattleMarkerId": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 3,
+      "field_2": 400,
+      "field_3": 1084227584,
+      "field_4": "BattleMarkerTips_Static_Attack",
+      "field_5": "BattleMarkerTips_Character_Attack",
+      "field_6": "BattleMarkerTips_Part_Attack",
+      "field_7": 1084227584,
+      "field_8": "/Game/Aki/UI/UIResources/UiRoulette/Atlas/SP_RouletteIconAttack.SP_RouletteIconAttack",
+      "field_9": "D24035FF",
+      "field_10": "FocusFire",
+      "field_11": "/Game/Aki/Effect/DataAsset/Niagara/Common/MapMark/Social/DA_FX_NS_FX_MapMark_Battle_Loop_Focus.DA_FX_NS_FX_MapMark_Battle_Loop_Focus"
+    }
+  }
+]

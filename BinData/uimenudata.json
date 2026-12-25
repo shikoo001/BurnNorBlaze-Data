@@ -1,0 +1,82 @@
+[
+  {
+    "ViewName": "RoleEquipView",
+    "BinData": {
+      "field_0": "RoleEquipView",
+      "field_1": "UiView_RoleEquip",
+      "field_2": 1,
+      "field_3": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_SelectRole/UI_UIMap_SelectRole.UI_UIMap_SelectRole",
+      "field_4": "装备",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComTogIconRole.SP_ComTogIconRole",
+      "field_6": "BottomMenuRoleEquip"
+    }
+  },
+  {
+    "ViewName": "TalentTreeView",
+    "BinData": {
+      "field_0": "TalentTreeView",
+      "field_1": "UiView_TalentTree",
+      "field_3": [],
+      "field_4": "天赋",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconRole.SP_ComIconRole",
+      "field_6": "BottomMenuTalent"
+    }
+  },
+  {
+    "ViewName": "RoleSkillView",
+    "BinData": {
+      "field_0": "RoleSkillView",
+      "field_1": "UiView_RoleSkill",
+      "field_2": 1,
+      "field_3": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_SelectRole/UI_UIMap_SelectRole.UI_UIMap_SelectRole",
+      "field_4": "技能",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconTeam.SP_ComIconTeam",
+      "field_6": "BottomMenuSkill"
+    }
+  },
+  {
+    "ViewName": "LevelMapView",
+    "BinData": {
+      "field_0": "LevelMapView",
+      "field_1": "UiView_LevelMap",
+      "field_3": [],
+      "field_4": "地图",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComTogIconMap.SP_ComTogIconMap",
+      "field_6": []
+    }
+  },
+  {
+    "ViewName": "InventoryView",
+    "BinData": {
+      "field_0": "InventoryView",
+      "field_1": "UiView_Inventory",
+      "field_3": [],
+      "field_4": "背包",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComTogIconInventory.SP_ComTogIconInventory",
+      "field_6": []
+    }
+  },
+  {
+    "ViewName": "RoleSwitchView",
+    "BinData": {
+      "field_0": "RoleSwitchView",
+      "field_1": "UiView_RoleSwitch",
+      "field_2": 1,
+      "field_3": "/Game/Aki/Map/UISceneLevel/UI_Scene/UIMap_SelectRole/UI_UIMap_SelectRole.UI_UIMap_SelectRole",
+      "field_4": "共火者",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/SP_ComTogIconRoleSwitch.SP_ComTogIconRoleSwitch",
+      "field_6": []
+    }
+  },
+  {
+    "ViewName": "TutorialBook",
+    "BinData": {
+      "field_0": "TutorialBook",
+      "field_1": "UiView_TutorialBook",
+      "field_3": [],
+      "field_4": "教学",
+      "field_5": "/Game/Aki/UI/UIResources/Common/Atlas/NamiCommon/SP_ComIconTutorial.SP_ComIconTutorial",
+      "field_6": []
+    }
+  }
+]

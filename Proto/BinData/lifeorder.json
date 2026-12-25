@@ -1,0 +1,1649 @@
+[
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "LifeOrder_Blacksmith_DailyLv1",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "LifeOrder_Blacksmith_DailyLv2a",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "101:1:10",
+        "104:1:10",
+        "105:1:10",
+        "107:1:10",
+        "108:1:10",
+        "113:1:10",
+        "115:1:10",
+        "116:1:10",
+        "117:1:10",
+        "118:1:10"
+      ],
+      "field_7": [
+        "101:1:10",
+        "104:1:10",
+        "105:1:10",
+        "107:1:10",
+        "108:1:10",
+        "113:1:10",
+        "115:1:10",
+        "116:1:10",
+        "117:1:10",
+        "118:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "LifeOrder_Blacksmith_DailyLv2b",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "101:1:10",
+        "104:1:10",
+        "105:1:10",
+        "107:1:10",
+        "108:1:10",
+        "113:1:10",
+        "115:1:10",
+        "116:1:10",
+        "117:1:10",
+        "118:1:10"
+      ],
+      "field_7": [
+        "101:1:10",
+        "104:1:10",
+        "105:1:10",
+        "107:1:10",
+        "108:1:10",
+        "113:1:10",
+        "115:1:10",
+        "116:1:10",
+        "117:1:10",
+        "118:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": [],
+      "field_4": "LifeOrder_Blacksmith_DailyLv2c",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "101:1:10",
+        "104:1:10",
+        "105:1:10",
+        "107:1:10",
+        "108:1:10",
+        "113:1:10",
+        "115:1:10",
+        "116:1:10",
+        "117:1:10",
+        "118:1:10"
+      ],
+      "field_7": [
+        "101:1:10",
+        "104:1:10",
+        "105:1:10",
+        "107:1:10",
+        "108:1:10",
+        "113:1:10",
+        "115:1:10",
+        "116:1:10",
+        "117:1:10",
+        "118:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": [
+        72,
+        84,
+        8,
+        976367665,
+        808532529,
+        0,
+        8,
+        976629809,
+        808532529,
+        0,
+        8,
+        976826417,
+        808532529,
+        0,
+        8,
+        976236849,
+        808532529,
+        0,
+        8,
+        976367921,
+        808532529,
+        0,
+        8,
+        976498993,
+        808532529,
+        0,
+        6,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        8,
+        976367665,
+        808532529,
+        0,
+        8,
+        976629809,
+        808532529,
+        0,
+        8,
+        976826417,
+        808532529,
+        0,
+        8,
+        976236849,
+        808532529,
+        0,
+        8,
+        976367921,
+        808532529,
+        0,
+        8,
+        976498993,
+        808532529,
+        0,
+        24,
+        1701210444,
+        1701081679
+      ],
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 3,
+      "field_4": "LifeOrder_Blacksmith_DailyLv3a",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ],
+      "field_7": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 3,
+      "field_4": "LifeOrder_Blacksmith_DailyLv3b",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ],
+      "field_7": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 3,
+      "field_4": "LifeOrder_Blacksmith_DailyLv3c",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ],
+      "field_7": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 3,
+      "field_4": "LifeOrder_Blacksmith_DailyLv3d",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ],
+      "field_7": [
+        "102:1:10",
+        "106:1:10",
+        "109:1:10",
+        "110:1:10",
+        "112:1:10",
+        "114:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": [
+        72,
+        80,
+        88,
+        6,
+        976304689,
+        12337,
+        6,
+        976304690,
+        12337,
+        6,
+        976304693,
+        12337,
+        6,
+        976304694,
+        12337,
+        7,
+        825897009,
+        3158330,
+        7,
+        825897777,
+        3158330,
+        7,
+        825898033,
+        3158330,
+        7,
+        825898289,
+        3158330,
+        8,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        6,
+        976304689,
+        12337,
+        6,
+        976304690,
+        12337,
+        6,
+        976304693,
+        12337,
+        6,
+        976304694,
+        12337,
+        7,
+        825897009,
+        3158330,
+        7,
+        825897777,
+        3158330,
+        7,
+        825898033,
+        3158330,
+        7,
+        825898289,
+        3158330,
+        24,
+        1701210444,
+        1701081679,
+        1816289138
+      ],
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 4,
+      "field_4": "LifeOrder_Blacksmith_DailyLv4a",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ],
+      "field_7": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 4,
+      "field_4": "LifeOrder_Blacksmith_DailyLv4b",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ],
+      "field_7": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 4,
+      "field_4": "LifeOrder_Blacksmith_DailyLv4c",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ],
+      "field_7": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 4,
+      "field_4": "LifeOrder_Blacksmith_DailyLv4d",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ],
+      "field_7": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": [
+        80,
+        88,
+        6,
+        976304689,
+        12337,
+        6,
+        976304690,
+        12337,
+        6,
+        976304693,
+        12337,
+        6,
+        976304694,
+        12337,
+        7,
+        825897009,
+        3158330,
+        7,
+        825897777,
+        3158330,
+        7,
+        825898033,
+        3158330,
+        7,
+        825898289,
+        3158330,
+        8,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        6,
+        976304689,
+        12337,
+        6,
+        976304690,
+        12337,
+        6,
+        976304693,
+        12337,
+        6,
+        976304694,
+        12337,
+        7,
+        825897009,
+        3158330,
+        7,
+        825897777,
+        3158330,
+        7,
+        825898033,
+        3158330,
+        7,
+        825898289,
+        3158330,
+        24,
+        1701210444,
+        1701081679,
+        1816289138,
+        1936417633,
+        1752459629,
+        1886930271,
+        0,
+        30,
+        1701210444,
+        1701081679,
+        1816289138,
+        1936417633
+      ],
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 4,
+      "field_4": "LifeOrder_Blacksmith_DailyLv4e",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ],
+      "field_7": [
+        "1:1:10",
+        "2:1:10",
+        "5:1:10",
+        "6:1:10",
+        "10:1:10",
+        "13:1:10",
+        "14:1:10",
+        "15:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 5,
+      "field_4": "LifeOrder_Blacksmith_DailyLv5a",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 5,
+      "field_4": "LifeOrder_Blacksmith_DailyLv5b",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 5,
+      "field_4": "LifeOrder_Blacksmith_DailyLv5c",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": [
+        96,
+        104,
+        112,
+        6,
+        976304691,
+        12337,
+        6,
+        976304692,
+        12337,
+        6,
+        976304695,
+        12337,
+        6,
+        976304696,
+        12337,
+        6,
+        976304697,
+        12337,
+        7,
+        825897265,
+        3158330,
+        7,
+        825897521,
+        3158330,
+        7,
+        825898545,
+        3158330,
+        7,
+        825898801,
+        3158330,
+        7,
+        825899057,
+        3158330,
+        10,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        6,
+        976304691,
+        12337,
+        6,
+        976304692,
+        12337,
+        6,
+        976304695,
+        12337,
+        6,
+        976304696,
+        12337,
+        6,
+        976304697,
+        12337,
+        7,
+        825897265,
+        3158330,
+        7,
+        825897521,
+        3158330,
+        7,
+        825898545,
+        3158330,
+        7,
+        825898801,
+        3158330,
+        7,
+        825899057,
+        3158330,
+        24,
+        1701210444,
+        1701081679,
+        1816289138,
+        1936417633,
+        1752459629,
+        1886930271,
+        0,
+        30,
+        1701210444,
+        1701081679,
+        1816289138,
+        1936417633,
+        1752459629
+      ],
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 5,
+      "field_4": "LifeOrder_Blacksmith_DailyLv5d",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 6,
+      "field_4": "LifeOrder_Blacksmith_DailyLv6a",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 6,
+      "field_4": "LifeOrder_Blacksmith_DailyLv6b",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": 6,
+      "field_4": "LifeOrder_Blacksmith_DailyLv6b",
+      "field_5": "LifeOrder_Blacksmith_Exp",
+      "field_6": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ],
+      "field_7": [
+        "3:1:10",
+        "4:1:10",
+        "7:1:10",
+        "8:1:10",
+        "9:1:10",
+        "11:1:10",
+        "12:1:10",
+        "16:1:10",
+        "17:1:10",
+        "18:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": "111:1:10",
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": "LifeOrder_Engraver_DailyLv1",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": "LifeOrder_Engraver_DailyLv2a",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": "LifeOrder_Engraver_DailyLv2b",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": [],
+      "field_4": "LifeOrder_Engraver_DailyLv2c",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 3,
+      "field_4": "LifeOrder_Engraver_DailyLv3a",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 3,
+      "field_4": "LifeOrder_Engraver_DailyLv3b",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 3,
+      "field_4": "LifeOrder_Engraver_DailyLv3c",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 3,
+      "field_4": "LifeOrder_Engraver_DailyLv3d",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 44,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 4,
+      "field_4": "LifeOrder_Engraver_DailyLv4a",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 4,
+      "field_4": "LifeOrder_Engraver_DailyLv4b",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 4,
+      "field_4": "LifeOrder_Engraver_DailyLv4c",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 47,
+    "BinData": {
+      "field_0": [
+        0,
+        22,
+        0,
+        0,
+        0,
+        76,
+        105,
+        102,
+        101,
+        79,
+        114,
+        100,
+        101,
+        114,
+        95,
+        69,
+        110,
+        103,
+        114,
+        97,
+        118,
+        101,
+        114,
+        95,
+        69,
+        120,
+        112,
+        0,
+        0,
+        28,
+        0,
+        0,
+        0,
+        76,
+        105,
+        102,
+        101,
+        79,
+        114,
+        100,
+        101,
+        114,
+        95,
+        69,
+        110,
+        103,
+        114,
+        97
+      ],
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 4,
+      "field_4": "LifeOrder_Engraver_DailyLv4d",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 48,
+    "BinData": {
+      "field_0": [],
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 4,
+      "field_4": "LifeOrder_Engraver_DailyLv4e",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 5,
+      "field_4": "LifeOrder_Engraver_DailyLv5a",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 5,
+      "field_4": "LifeOrder_Engraver_DailyLv5b",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 51,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 5,
+      "field_4": "LifeOrder_Engraver_DailyLv5c",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 52,
+    "BinData": {
+      "field_0": "LifeOrder_Engraver_Exp",
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 5,
+      "field_4": "LifeOrder_Engraver_DailyLv5d",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 6,
+      "field_4": "LifeOrder_Engraver_DailyLv6a",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 6,
+      "field_4": "LifeOrder_Engraver_DailyLv6b",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": 6,
+      "field_4": "LifeOrder_Engraver_DailyLv6b",
+      "field_5": "LifeOrder_Engraver_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": "LifeOrder_Chef_DailyLv1",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 57,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": "LifeOrder_Chef_DailyLv2a",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 58,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": "LifeOrder_Chef_DailyLv2b",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 59,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": [],
+      "field_4": "LifeOrder_Chef_DailyLv2c",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 60,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "LifeOrder_Chef_DailyLv3a",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 61,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "LifeOrder_Chef_DailyLv3b",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 62,
+    "BinData": {
+      "field_0": 62,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "LifeOrder_Chef_DailyLv3c",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 63,
+    "BinData": {
+      "field_0": 63,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 3,
+      "field_4": "LifeOrder_Chef_DailyLv3d",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 64,
+    "BinData": {
+      "field_0": 64,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 4,
+      "field_4": "LifeOrder_Chef_DailyLv4a",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 65,
+    "BinData": {
+      "field_0": 65,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 4,
+      "field_4": "LifeOrder_Chef_DailyLv4b",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 66,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 4,
+      "field_4": "LifeOrder_Chef_DailyLv4c",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 67,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 4,
+      "field_4": "LifeOrder_Chef_DailyLv4d",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 68,
+    "BinData": {
+      "field_0": 68,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 4,
+      "field_4": "LifeOrder_Chef_DailyLv4e",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 69,
+    "BinData": {
+      "field_0": 69,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 5,
+      "field_4": "LifeOrder_Chef_DailyLv5a",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 70,
+    "BinData": {
+      "field_0": 70,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 5,
+      "field_4": "LifeOrder_Chef_DailyLv5b",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 71,
+    "BinData": {
+      "field_0": 71,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 5,
+      "field_4": "LifeOrder_Chef_DailyLv5c",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 72,
+    "BinData": {
+      "field_0": 72,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 5,
+      "field_4": "LifeOrder_Chef_DailyLv5d",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 73,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 6,
+      "field_4": "LifeOrder_Chef_DailyLv6a",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 74,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 6,
+      "field_4": "LifeOrder_Chef_DailyLv6b",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  },
+  {
+    "Id": 75,
+    "BinData": {
+      "field_0": 75,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": 6,
+      "field_4": "LifeOrder_Chef_DailyLv6b",
+      "field_5": "LifeOrder_Chef_Exp",
+      "field_6": [
+        "111:1:10"
+      ],
+      "field_7": [
+        "111:1:10"
+      ]
+    }
+  }
+]

@@ -1,0 +1,2222 @@
+[
+  {
+    "Key": 1,
+    "SkillId": 10040101,
+    "Level": 2,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 10040101,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 2,
+    "SkillId": 10040101,
+    "Level": 3,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 10040101,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 3,
+    "SkillId": 10040201,
+    "Level": 2,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 10040201,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 4,
+    "SkillId": 10040201,
+    "Level": 3,
+    "BinData": {
+      "field_0": [
+        12
+      ],
+      "field_1": 10040201,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 5,
+    "SkillId": 10040301,
+    "Level": 2,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 10040301,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 6,
+    "SkillId": 10040301,
+    "Level": 3,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 10040301,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 7,
+    "SkillId": 10040401,
+    "Level": 2,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 10040401,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 8,
+    "SkillId": 10040401,
+    "Level": 3,
+    "BinData": {
+      "field_0": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_1": 10040401,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 9,
+    "SkillId": 10040501,
+    "Level": 2,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 10040501,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 10,
+    "SkillId": 10040501,
+    "Level": 3,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10040501,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 11,
+    "SkillId": 10040502,
+    "Level": 2,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 10040502,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 12,
+    "SkillId": 10040502,
+    "Level": 3,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 10040502,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 13,
+    "SkillId": 10040503,
+    "Level": 2,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 10040503,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 14,
+    "SkillId": 10040503,
+    "Level": 3,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 10040503,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 15,
+    "SkillId": 10040504,
+    "Level": 2,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 10040504,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 16,
+    "SkillId": 10040504,
+    "Level": 3,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 10040504,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 17,
+    "SkillId": 10040505,
+    "Level": 2,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 10040505,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 18,
+    "SkillId": 10040505,
+    "Level": 3,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 10040505,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 19,
+    "SkillId": 10040506,
+    "Level": 2,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 10040506,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 20,
+    "SkillId": 10040506,
+    "Level": 3,
+    "BinData": {
+      "field_0": [
+        15,
+        39,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "field_1": 10040506,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 21,
+    "SkillId": 10050101,
+    "Level": 2,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 10050101,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 22,
+    "SkillId": 10050101,
+    "Level": 3,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 10050101,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 23,
+    "SkillId": 10050201,
+    "Level": 2,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 10050201,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 24,
+    "SkillId": 10050201,
+    "Level": 3,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 10050201,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 25,
+    "SkillId": 10050301,
+    "Level": 2,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 10050301,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 26,
+    "SkillId": 10050301,
+    "Level": 3,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 10050301,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 27,
+    "SkillId": 10050401,
+    "Level": 2,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 10050401,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 28,
+    "SkillId": 10050401,
+    "Level": 3,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 10050401,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 29,
+    "SkillId": 10050501,
+    "Level": 2,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 10050501,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 30,
+    "SkillId": 10050501,
+    "Level": 3,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 10050501,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 31,
+    "SkillId": 10050502,
+    "Level": 2,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 10050502,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 32,
+    "SkillId": 10050502,
+    "Level": 3,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 10050502,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 33,
+    "SkillId": 10050503,
+    "Level": 2,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 10050503,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 34,
+    "SkillId": 10050503,
+    "Level": 3,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 10050503,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 35,
+    "SkillId": 10050504,
+    "Level": 2,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 10050504,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 36,
+    "SkillId": 10050504,
+    "Level": 3,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 10050504,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 37,
+    "SkillId": 10050505,
+    "Level": 2,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 10050505,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 38,
+    "SkillId": 10050505,
+    "Level": 3,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 10050505,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 39,
+    "SkillId": 10050506,
+    "Level": 2,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 10050506,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 40,
+    "SkillId": 10050506,
+    "Level": 3,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 10050506,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 41,
+    "SkillId": 10050507,
+    "Level": 1,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 10050507,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 42,
+    "SkillId": 10050508,
+    "Level": 1,
+    "BinData": {
+      "field_0": 42,
+      "field_1": 10050508,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 43,
+    "SkillId": 10040507,
+    "Level": 1,
+    "BinData": {
+      "field_0": 43,
+      "field_1": 10040507,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 44,
+    "SkillId": 10040508,
+    "Level": 1,
+    "BinData": {
+      "field_0": 44,
+      "field_1": 10040508,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 45,
+    "SkillId": 10130101,
+    "Level": 2,
+    "BinData": {
+      "field_0": 45,
+      "field_1": 10130101,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 46,
+    "SkillId": 10130101,
+    "Level": 3,
+    "BinData": {
+      "field_0": 46,
+      "field_1": 10130101,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 47,
+    "SkillId": 10130101,
+    "Level": 4,
+    "BinData": {
+      "field_0": 47,
+      "field_1": 10130101,
+      "field_2": 4,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 48,
+    "SkillId": 10130101,
+    "Level": 5,
+    "BinData": {
+      "field_0": 48,
+      "field_1": 10130101,
+      "field_2": 5,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 49,
+    "SkillId": 10130101,
+    "Level": 6,
+    "BinData": {
+      "field_0": 49,
+      "field_1": 10130101,
+      "field_2": 6,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 50,
+    "SkillId": 10130101,
+    "Level": 7,
+    "BinData": {
+      "field_0": 50,
+      "field_1": 10130101,
+      "field_2": 7,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 51,
+    "SkillId": 10130101,
+    "Level": 8,
+    "BinData": {
+      "field_0": 51,
+      "field_1": 10130101,
+      "field_2": 8,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 52,
+    "SkillId": 10130101,
+    "Level": 9,
+    "BinData": {
+      "field_0": 52,
+      "field_1": 10130101,
+      "field_2": 9,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 53,
+    "SkillId": 10130101,
+    "Level": 10,
+    "BinData": {
+      "field_0": 53,
+      "field_1": 10130101,
+      "field_2": 10,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 54,
+    "SkillId": 10130101,
+    "Level": 11,
+    "BinData": {
+      "field_0": 54,
+      "field_1": 10130101,
+      "field_2": 11,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 55,
+    "SkillId": 10130101,
+    "Level": 12,
+    "BinData": {
+      "field_0": 55,
+      "field_1": 10130101,
+      "field_2": [
+        12
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 56,
+    "SkillId": 10130101,
+    "Level": 13,
+    "BinData": {
+      "field_0": 56,
+      "field_1": 10130101,
+      "field_2": 13,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 57,
+    "SkillId": 10130101,
+    "Level": 14,
+    "BinData": {
+      "field_0": 57,
+      "field_1": 10130101,
+      "field_2": 14,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 58,
+    "SkillId": 10130101,
+    "Level": 15,
+    "BinData": {
+      "field_0": 58,
+      "field_1": 10130101,
+      "field_2": 15,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 59,
+    "SkillId": 10130101,
+    "Level": 16,
+    "BinData": {
+      "field_0": 59,
+      "field_1": 10130101,
+      "field_2": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 60,
+    "SkillId": 10130101,
+    "Level": 17,
+    "BinData": {
+      "field_0": 60,
+      "field_1": 10130101,
+      "field_2": 17,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 61,
+    "SkillId": 10130101,
+    "Level": 18,
+    "BinData": {
+      "field_0": 61,
+      "field_1": 10130101,
+      "field_2": 18,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 62,
+    "SkillId": 10130101,
+    "Level": 19,
+    "BinData": {
+      "field_0": 62,
+      "field_1": 10130101,
+      "field_2": 19,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 63,
+    "SkillId": 10130101,
+    "Level": 20,
+    "BinData": {
+      "field_0": 63,
+      "field_1": 10130101,
+      "field_2": 20,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 64,
+    "SkillId": 10130505,
+    "Level": 1,
+    "BinData": {
+      "field_0": 64,
+      "field_1": 10130505,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 65,
+    "SkillId": 10130505,
+    "Level": 2,
+    "BinData": {
+      "field_0": 65,
+      "field_1": 10130505,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 66,
+    "SkillId": 10130505,
+    "Level": 3,
+    "BinData": {
+      "field_0": 66,
+      "field_1": 10130505,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 67,
+    "SkillId": 10130505,
+    "Level": 4,
+    "BinData": {
+      "field_0": 67,
+      "field_1": 10130505,
+      "field_2": 4,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 68,
+    "SkillId": 10130505,
+    "Level": 5,
+    "BinData": {
+      "field_0": 68,
+      "field_1": 10130505,
+      "field_2": 5,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 69,
+    "SkillId": 10130505,
+    "Level": 6,
+    "BinData": {
+      "field_0": 69,
+      "field_1": 10130505,
+      "field_2": 6,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 70,
+    "SkillId": 10130505,
+    "Level": 7,
+    "BinData": {
+      "field_0": 70,
+      "field_1": 10130505,
+      "field_2": 7,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 71,
+    "SkillId": 10130505,
+    "Level": 8,
+    "BinData": {
+      "field_0": 71,
+      "field_1": 10130505,
+      "field_2": 8,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 72,
+    "SkillId": 10130505,
+    "Level": 9,
+    "BinData": {
+      "field_0": 72,
+      "field_1": 10130505,
+      "field_2": 9,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 73,
+    "SkillId": 10130505,
+    "Level": 10,
+    "BinData": {
+      "field_0": 73,
+      "field_1": 10130505,
+      "field_2": 10,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 74,
+    "SkillId": 10130505,
+    "Level": 11,
+    "BinData": {
+      "field_0": 74,
+      "field_1": 10130505,
+      "field_2": 11,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 75,
+    "SkillId": 10130505,
+    "Level": 12,
+    "BinData": {
+      "field_0": 75,
+      "field_1": 10130505,
+      "field_2": [
+        12
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 76,
+    "SkillId": 10130505,
+    "Level": 13,
+    "BinData": {
+      "field_0": 76,
+      "field_1": 10130505,
+      "field_2": 13,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 77,
+    "SkillId": 10130505,
+    "Level": 14,
+    "BinData": {
+      "field_0": 77,
+      "field_1": 10130505,
+      "field_2": 14,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 78,
+    "SkillId": 10130505,
+    "Level": 15,
+    "BinData": {
+      "field_0": 78,
+      "field_1": 10130505,
+      "field_2": 15,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 79,
+    "SkillId": 10130505,
+    "Level": 16,
+    "BinData": {
+      "field_0": 79,
+      "field_1": 10130505,
+      "field_2": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 80,
+    "SkillId": 10130505,
+    "Level": 17,
+    "BinData": {
+      "field_0": 80,
+      "field_1": 10130505,
+      "field_2": 17,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 81,
+    "SkillId": 10130505,
+    "Level": 18,
+    "BinData": {
+      "field_0": 81,
+      "field_1": 10130505,
+      "field_2": 18,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 82,
+    "SkillId": 10130505,
+    "Level": 19,
+    "BinData": {
+      "field_0": 82,
+      "field_1": 10130505,
+      "field_2": 19,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 83,
+    "SkillId": 10130505,
+    "Level": 20,
+    "BinData": {
+      "field_0": 83,
+      "field_1": 10130505,
+      "field_2": 20,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 84,
+    "SkillId": 10130502,
+    "Level": 1,
+    "BinData": {
+      "field_0": 84,
+      "field_1": 10130502,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 85,
+    "SkillId": 10130502,
+    "Level": 2,
+    "BinData": {
+      "field_0": 85,
+      "field_1": 10130502,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 86,
+    "SkillId": 10130502,
+    "Level": 3,
+    "BinData": {
+      "field_0": 86,
+      "field_1": 10130502,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 87,
+    "SkillId": 10130502,
+    "Level": 4,
+    "BinData": {
+      "field_0": 87,
+      "field_1": 10130502,
+      "field_2": 4,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 88,
+    "SkillId": 10130502,
+    "Level": 5,
+    "BinData": {
+      "field_0": 88,
+      "field_1": 10130502,
+      "field_2": 5,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 89,
+    "SkillId": 10130502,
+    "Level": 6,
+    "BinData": {
+      "field_0": 89,
+      "field_1": 10130502,
+      "field_2": 6,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 90,
+    "SkillId": 10130502,
+    "Level": 7,
+    "BinData": {
+      "field_0": 90,
+      "field_1": 10130502,
+      "field_2": 7,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 91,
+    "SkillId": 10130502,
+    "Level": 8,
+    "BinData": {
+      "field_0": 91,
+      "field_1": 10130502,
+      "field_2": 8,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 92,
+    "SkillId": 10130502,
+    "Level": 9,
+    "BinData": {
+      "field_0": 92,
+      "field_1": 10130502,
+      "field_2": 9,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 93,
+    "SkillId": 10130502,
+    "Level": 10,
+    "BinData": {
+      "field_0": 93,
+      "field_1": 10130502,
+      "field_2": 10,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 94,
+    "SkillId": 10130502,
+    "Level": 11,
+    "BinData": {
+      "field_0": 94,
+      "field_1": 10130502,
+      "field_2": 11,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 95,
+    "SkillId": 10130502,
+    "Level": 12,
+    "BinData": {
+      "field_0": 95,
+      "field_1": 10130502,
+      "field_2": [
+        12
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 96,
+    "SkillId": 10130502,
+    "Level": 13,
+    "BinData": {
+      "field_0": 96,
+      "field_1": 10130502,
+      "field_2": 13,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 97,
+    "SkillId": 10130502,
+    "Level": 14,
+    "BinData": {
+      "field_0": 97,
+      "field_1": 10130502,
+      "field_2": 14,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 98,
+    "SkillId": 10130502,
+    "Level": 15,
+    "BinData": {
+      "field_0": 98,
+      "field_1": 10130502,
+      "field_2": 15,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 99,
+    "SkillId": 10130502,
+    "Level": 16,
+    "BinData": {
+      "field_0": 99,
+      "field_1": 10130502,
+      "field_2": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 100,
+    "SkillId": 10130502,
+    "Level": 17,
+    "BinData": {
+      "field_0": 100,
+      "field_1": 10130502,
+      "field_2": 17,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 101,
+    "SkillId": 10130502,
+    "Level": 18,
+    "BinData": {
+      "field_0": 101,
+      "field_1": 10130502,
+      "field_2": 18,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 102,
+    "SkillId": 10130502,
+    "Level": 19,
+    "BinData": {
+      "field_0": 102,
+      "field_1": 10130502,
+      "field_2": 19,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 103,
+    "SkillId": 10130502,
+    "Level": 20,
+    "BinData": {
+      "field_0": 103,
+      "field_1": 10130502,
+      "field_2": 20,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 104,
+    "SkillId": 10160101,
+    "Level": 2,
+    "BinData": {
+      "field_0": 104,
+      "field_1": 10160101,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 105,
+    "SkillId": 10160101,
+    "Level": 3,
+    "BinData": {
+      "field_0": 105,
+      "field_1": 10160101,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 106,
+    "SkillId": 10160101,
+    "Level": 4,
+    "BinData": {
+      "field_0": 106,
+      "field_1": 10160101,
+      "field_2": 4,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 107,
+    "SkillId": 10160101,
+    "Level": 5,
+    "BinData": {
+      "field_0": 107,
+      "field_1": 10160101,
+      "field_2": 5,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 108,
+    "SkillId": 10160101,
+    "Level": 6,
+    "BinData": {
+      "field_0": 108,
+      "field_1": 10160101,
+      "field_2": 6,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 109,
+    "SkillId": 10160101,
+    "Level": 7,
+    "BinData": {
+      "field_0": 109,
+      "field_1": 10160101,
+      "field_2": 7,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 110,
+    "SkillId": 10160101,
+    "Level": 8,
+    "BinData": {
+      "field_0": 110,
+      "field_1": 10160101,
+      "field_2": 8,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 111,
+    "SkillId": 10160101,
+    "Level": 9,
+    "BinData": {
+      "field_0": 111,
+      "field_1": 10160101,
+      "field_2": 9,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 112,
+    "SkillId": 10160101,
+    "Level": 10,
+    "BinData": {
+      "field_0": 112,
+      "field_1": 10160101,
+      "field_2": 10,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 113,
+    "SkillId": 10160101,
+    "Level": 11,
+    "BinData": {
+      "field_0": 113,
+      "field_1": 10160101,
+      "field_2": 11,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 114,
+    "SkillId": 10160101,
+    "Level": 12,
+    "BinData": {
+      "field_0": 114,
+      "field_1": 10160101,
+      "field_2": [
+        12
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 115,
+    "SkillId": 10160101,
+    "Level": 13,
+    "BinData": {
+      "field_0": 115,
+      "field_1": 10160101,
+      "field_2": 13,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 116,
+    "SkillId": 10160101,
+    "Level": 14,
+    "BinData": {
+      "field_0": 116,
+      "field_1": 10160101,
+      "field_2": 14,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 117,
+    "SkillId": 10160101,
+    "Level": 15,
+    "BinData": {
+      "field_0": 117,
+      "field_1": 10160101,
+      "field_2": 15,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 118,
+    "SkillId": 10160101,
+    "Level": 16,
+    "BinData": {
+      "field_0": 118,
+      "field_1": 10160101,
+      "field_2": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 119,
+    "SkillId": 10160101,
+    "Level": 17,
+    "BinData": {
+      "field_0": 119,
+      "field_1": 10160101,
+      "field_2": 17,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 120,
+    "SkillId": 10160101,
+    "Level": 18,
+    "BinData": {
+      "field_0": 120,
+      "field_1": 10160101,
+      "field_2": 18,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 121,
+    "SkillId": 10160101,
+    "Level": 19,
+    "BinData": {
+      "field_0": 121,
+      "field_1": 10160101,
+      "field_2": 19,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 122,
+    "SkillId": 10160101,
+    "Level": 20,
+    "BinData": {
+      "field_0": 122,
+      "field_1": 10160101,
+      "field_2": 20,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 123,
+    "SkillId": 10160505,
+    "Level": 1,
+    "BinData": {
+      "field_0": 123,
+      "field_1": 10160505,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 124,
+    "SkillId": 10160505,
+    "Level": 2,
+    "BinData": {
+      "field_0": 124,
+      "field_1": 10160505,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 125,
+    "SkillId": 10160505,
+    "Level": 3,
+    "BinData": {
+      "field_0": 125,
+      "field_1": 10160505,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 126,
+    "SkillId": 10160505,
+    "Level": 4,
+    "BinData": {
+      "field_0": 126,
+      "field_1": 10160505,
+      "field_2": 4,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 127,
+    "SkillId": 10160505,
+    "Level": 5,
+    "BinData": {
+      "field_0": 127,
+      "field_1": 10160505,
+      "field_2": 5,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 128,
+    "SkillId": 10160505,
+    "Level": 6,
+    "BinData": {
+      "field_0": 128,
+      "field_1": 10160505,
+      "field_2": 6,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 129,
+    "SkillId": 10160505,
+    "Level": 7,
+    "BinData": {
+      "field_0": 129,
+      "field_1": 10160505,
+      "field_2": 7,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 130,
+    "SkillId": 10160505,
+    "Level": 8,
+    "BinData": {
+      "field_0": 130,
+      "field_1": 10160505,
+      "field_2": 8,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 131,
+    "SkillId": 10160505,
+    "Level": 9,
+    "BinData": {
+      "field_0": 131,
+      "field_1": 10160505,
+      "field_2": 9,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 132,
+    "SkillId": 10160505,
+    "Level": 10,
+    "BinData": {
+      "field_0": 132,
+      "field_1": 10160505,
+      "field_2": 10,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 133,
+    "SkillId": 10160505,
+    "Level": 11,
+    "BinData": {
+      "field_0": 133,
+      "field_1": 10160505,
+      "field_2": 11,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 134,
+    "SkillId": 10160505,
+    "Level": 12,
+    "BinData": {
+      "field_0": 134,
+      "field_1": 10160505,
+      "field_2": [
+        12
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 135,
+    "SkillId": 10160505,
+    "Level": 13,
+    "BinData": {
+      "field_0": 135,
+      "field_1": 10160505,
+      "field_2": 13,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 136,
+    "SkillId": 10160505,
+    "Level": 14,
+    "BinData": {
+      "field_0": 136,
+      "field_1": 10160505,
+      "field_2": 14,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 137,
+    "SkillId": 10160505,
+    "Level": 15,
+    "BinData": {
+      "field_0": 137,
+      "field_1": 10160505,
+      "field_2": 15,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 138,
+    "SkillId": 10160505,
+    "Level": 16,
+    "BinData": {
+      "field_0": 138,
+      "field_1": 10160505,
+      "field_2": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 139,
+    "SkillId": 10160505,
+    "Level": 17,
+    "BinData": {
+      "field_0": 139,
+      "field_1": 10160505,
+      "field_2": 17,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 140,
+    "SkillId": 10160505,
+    "Level": 18,
+    "BinData": {
+      "field_0": 140,
+      "field_1": 10160505,
+      "field_2": 18,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 141,
+    "SkillId": 10160505,
+    "Level": 19,
+    "BinData": {
+      "field_0": 141,
+      "field_1": 10160505,
+      "field_2": 19,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 142,
+    "SkillId": 10160505,
+    "Level": 20,
+    "BinData": {
+      "field_0": 142,
+      "field_1": 10160505,
+      "field_2": 20,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 143,
+    "SkillId": 10160502,
+    "Level": 1,
+    "BinData": {
+      "field_0": 143,
+      "field_1": 10160502,
+      "field_2": 1,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 144,
+    "SkillId": 10160502,
+    "Level": 2,
+    "BinData": {
+      "field_0": 144,
+      "field_1": 10160502,
+      "field_2": 2,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 145,
+    "SkillId": 10160502,
+    "Level": 3,
+    "BinData": {
+      "field_0": 145,
+      "field_1": 10160502,
+      "field_2": 3,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 146,
+    "SkillId": 10160502,
+    "Level": 4,
+    "BinData": {
+      "field_0": 146,
+      "field_1": 10160502,
+      "field_2": 4,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 147,
+    "SkillId": 10160502,
+    "Level": 5,
+    "BinData": {
+      "field_0": 147,
+      "field_1": 10160502,
+      "field_2": 5,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 148,
+    "SkillId": 10160502,
+    "Level": 6,
+    "BinData": {
+      "field_0": 148,
+      "field_1": 10160502,
+      "field_2": 6,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 149,
+    "SkillId": 10160502,
+    "Level": 7,
+    "BinData": {
+      "field_0": 149,
+      "field_1": 10160502,
+      "field_2": 7,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 150,
+    "SkillId": 10160502,
+    "Level": 8,
+    "BinData": {
+      "field_0": 150,
+      "field_1": 10160502,
+      "field_2": 8,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 151,
+    "SkillId": 10160502,
+    "Level": 9,
+    "BinData": {
+      "field_0": 151,
+      "field_1": 10160502,
+      "field_2": 9,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 152,
+    "SkillId": 10160502,
+    "Level": 10,
+    "BinData": {
+      "field_0": 152,
+      "field_1": 10160502,
+      "field_2": 10,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 153,
+    "SkillId": 10160502,
+    "Level": 11,
+    "BinData": {
+      "field_0": 153,
+      "field_1": 10160502,
+      "field_2": 11,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 154,
+    "SkillId": 10160502,
+    "Level": 12,
+    "BinData": {
+      "field_0": 154,
+      "field_1": 10160502,
+      "field_2": [
+        12
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 155,
+    "SkillId": 10160502,
+    "Level": 13,
+    "BinData": {
+      "field_0": 155,
+      "field_1": 10160502,
+      "field_2": 13,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 156,
+    "SkillId": 10160502,
+    "Level": 14,
+    "BinData": {
+      "field_0": 156,
+      "field_1": 10160502,
+      "field_2": 14,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 157,
+    "SkillId": 10160502,
+    "Level": 15,
+    "BinData": {
+      "field_0": 157,
+      "field_1": 10160502,
+      "field_2": 15,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 158,
+    "SkillId": 10160502,
+    "Level": 16,
+    "BinData": {
+      "field_0": 158,
+      "field_1": 10160502,
+      "field_2": [
+        8,
+        0,
+        12,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 159,
+    "SkillId": 10160502,
+    "Level": 17,
+    "BinData": {
+      "field_0": 159,
+      "field_1": 10160502,
+      "field_2": 17,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 160,
+    "SkillId": 10160502,
+    "Level": 18,
+    "BinData": {
+      "field_0": 160,
+      "field_1": 10160502,
+      "field_2": 18,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 161,
+    "SkillId": 10160502,
+    "Level": 19,
+    "BinData": {
+      "field_0": 161,
+      "field_1": 10160502,
+      "field_2": 19,
+      "field_3": [
+        12
+      ]
+    }
+  },
+  {
+    "Key": 162,
+    "SkillId": 10160502,
+    "Level": 20,
+    "BinData": {
+      "field_0": 162,
+      "field_1": 10160502,
+      "field_2": 20,
+      "field_3": [
+        12
+      ]
+    }
+  }
+]

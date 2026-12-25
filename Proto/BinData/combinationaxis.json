@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 1,
+    "AxisName": "Zoom",
+    "AxisType": 1,
+    "BinData": {
+      "field_0": [],
+      "field_1": "Zoom",
+      "field_2": 1,
+      "field_4": [
+        8,
+        80
+      ],
+      "field_5": [
+        16,
+        32,
+        52,
+        88
+      ],
+      "field_6": [],
+      "field_7": []
+    }
+  }
+]

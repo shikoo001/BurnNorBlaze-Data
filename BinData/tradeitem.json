@@ -1,0 +1,754 @@
+[
+  {
+    "Id": 80000110,
+    "TypeId": 3,
+    "CategoryId": 30000001,
+    "BinData": {
+      "field_0": 80000110,
+      "field_1": 3,
+      "field_2": 30000001,
+      "field_3": 20,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 60,
+      "field_7": 80000110,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000112,
+    "TypeId": 3,
+    "CategoryId": 30000002,
+    "BinData": {
+      "field_0": 80000112,
+      "field_1": 3,
+      "field_2": 30000002,
+      "field_3": 20,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 60,
+      "field_7": 80000112,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000114,
+    "TypeId": 3,
+    "CategoryId": 30000003,
+    "BinData": {
+      "field_0": 80000114,
+      "field_1": 3,
+      "field_2": 30000003,
+      "field_3": 20,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 60,
+      "field_7": 80000114,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000116,
+    "TypeId": 3,
+    "CategoryId": 30000004,
+    "BinData": {
+      "field_0": 80000116,
+      "field_1": 3,
+      "field_2": 30000004,
+      "field_3": 20,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 60,
+      "field_7": 80000116,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000017,
+    "TypeId": 3,
+    "CategoryId": 30000005,
+    "BinData": {
+      "field_0": 80000017,
+      "field_1": 3,
+      "field_2": 30000005,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000017,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000018,
+    "TypeId": 3,
+    "CategoryId": 30000006,
+    "BinData": {
+      "field_0": 80000018,
+      "field_1": 3,
+      "field_2": 30000006,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000018,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000019,
+    "TypeId": 3,
+    "CategoryId": 30000007,
+    "BinData": {
+      "field_0": 80000019,
+      "field_1": 3,
+      "field_2": 30000007,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000019,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000020,
+    "TypeId": 3,
+    "CategoryId": 30000008,
+    "BinData": {
+      "field_0": 80000020,
+      "field_1": 3,
+      "field_2": 30000008,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000020,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000021,
+    "TypeId": 3,
+    "CategoryId": 30000009,
+    "BinData": {
+      "field_0": 80000021,
+      "field_1": 3,
+      "field_2": 30000009,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000021,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000022,
+    "TypeId": 3,
+    "CategoryId": 30000010,
+    "BinData": {
+      "field_0": 80000022,
+      "field_1": 3,
+      "field_2": 30000010,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000022,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000023,
+    "TypeId": 3,
+    "CategoryId": 30000011,
+    "BinData": {
+      "field_0": 80000023,
+      "field_1": 3,
+      "field_2": 30000011,
+      "field_3": 80,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 240,
+      "field_7": 80000023,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000037,
+    "TypeId": 3,
+    "CategoryId": 30000012,
+    "BinData": {
+      "field_0": 80000037,
+      "field_1": 3,
+      "field_2": 30000012,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000037,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000038,
+    "TypeId": 3,
+    "CategoryId": 30000013,
+    "BinData": {
+      "field_0": 80000038,
+      "field_1": 3,
+      "field_2": 30000013,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000038,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000039,
+    "TypeId": 3,
+    "CategoryId": 30000014,
+    "BinData": {
+      "field_0": 80000039,
+      "field_1": 3,
+      "field_2": 30000014,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000039,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000040,
+    "TypeId": 3,
+    "CategoryId": 30000015,
+    "BinData": {
+      "field_0": 80000040,
+      "field_1": 3,
+      "field_2": 30000015,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000040,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000041,
+    "TypeId": 3,
+    "CategoryId": 30000016,
+    "BinData": {
+      "field_0": 80000041,
+      "field_1": 3,
+      "field_2": 30000016,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000041,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000042,
+    "TypeId": 3,
+    "CategoryId": 30000017,
+    "BinData": {
+      "field_0": 80000042,
+      "field_1": 3,
+      "field_2": 30000017,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000042,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 80000043,
+    "TypeId": 3,
+    "CategoryId": 30000018,
+    "BinData": {
+      "field_0": 80000043,
+      "field_1": 3,
+      "field_2": 30000018,
+      "field_3": 60,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 180,
+      "field_7": 80000043,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110101440101,
+    "TypeId": 1,
+    "CategoryId": 20000001,
+    "BinData": {
+      "field_0": -251574683,
+      "field_1": 1,
+      "field_2": 20000001,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -251574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110102440101,
+    "TypeId": 1,
+    "CategoryId": 20000002,
+    "BinData": {
+      "field_0": -250574683,
+      "field_1": 1,
+      "field_2": 20000002,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -250574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110103440101,
+    "TypeId": 1,
+    "CategoryId": 20000003,
+    "BinData": {
+      "field_0": -249574683,
+      "field_1": 1,
+      "field_2": 20000003,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -249574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110104440101,
+    "TypeId": 1,
+    "CategoryId": 20000004,
+    "BinData": {
+      "field_0": -248574683,
+      "field_1": 1,
+      "field_2": 20000004,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -248574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110205440101,
+    "TypeId": 2,
+    "CategoryId": 10000001,
+    "BinData": {
+      "field_0": -147574683,
+      "field_1": 2,
+      "field_2": 10000001,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -147574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110206440101,
+    "TypeId": 2,
+    "CategoryId": 10000002,
+    "BinData": {
+      "field_0": -146574683,
+      "field_1": 2,
+      "field_2": 10000002,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -146574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110207440101,
+    "TypeId": 2,
+    "CategoryId": 10000003,
+    "BinData": {
+      "field_0": -145574683,
+      "field_1": 2,
+      "field_2": 10000003,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -145574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110208440101,
+    "TypeId": 2,
+    "CategoryId": 10000004,
+    "BinData": {
+      "field_0": -144574683,
+      "field_1": 2,
+      "field_2": 10000004,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -144574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110305440101,
+    "TypeId": 2,
+    "CategoryId": 10000005,
+    "BinData": {
+      "field_0": -47574683,
+      "field_1": 2,
+      "field_2": 10000005,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -47574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110306440101,
+    "TypeId": 2,
+    "CategoryId": 10000006,
+    "BinData": {
+      "field_0": -46574683,
+      "field_1": 2,
+      "field_2": 10000006,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -46574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110307440101,
+    "TypeId": 2,
+    "CategoryId": 10000007,
+    "BinData": {
+      "field_0": -45574683,
+      "field_1": 2,
+      "field_2": 10000007,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -45574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110308440101,
+    "TypeId": 2,
+    "CategoryId": 10000008,
+    "BinData": {
+      "field_0": -44574683,
+      "field_1": 2,
+      "field_2": 10000008,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": -44574683,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110405440101,
+    "TypeId": 2,
+    "CategoryId": 10000009,
+    "BinData": {
+      "field_0": 52425317,
+      "field_1": 2,
+      "field_2": 10000009,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 52425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110406440101,
+    "TypeId": 2,
+    "CategoryId": 10000010,
+    "BinData": {
+      "field_0": 53425317,
+      "field_1": 2,
+      "field_2": 10000010,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 53425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110407440101,
+    "TypeId": 2,
+    "CategoryId": 10000011,
+    "BinData": {
+      "field_0": 54425317,
+      "field_1": 2,
+      "field_2": 10000011,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 54425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110408440101,
+    "TypeId": 2,
+    "CategoryId": 10000012,
+    "BinData": {
+      "field_0": 55425317,
+      "field_1": 2,
+      "field_2": 10000012,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 55425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110805440101,
+    "TypeId": 2,
+    "CategoryId": 10000013,
+    "BinData": {
+      "field_0": 452425317,
+      "field_1": 2,
+      "field_2": 10000013,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 452425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110806440101,
+    "TypeId": 2,
+    "CategoryId": 10000014,
+    "BinData": {
+      "field_0": 453425317,
+      "field_1": 2,
+      "field_2": 10000014,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 453425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110807440101,
+    "TypeId": 2,
+    "CategoryId": 10000015,
+    "BinData": {
+      "field_0": 454425317,
+      "field_1": 2,
+      "field_2": 10000015,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 454425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110808440101,
+    "TypeId": 2,
+    "CategoryId": 10000016,
+    "BinData": {
+      "field_0": 455425317,
+      "field_1": 2,
+      "field_2": 10000016,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 455425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110905440101,
+    "TypeId": 2,
+    "CategoryId": 10000017,
+    "BinData": {
+      "field_0": 552425317,
+      "field_1": 2,
+      "field_2": 10000017,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 552425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110906440101,
+    "TypeId": 2,
+    "CategoryId": 10000018,
+    "BinData": {
+      "field_0": 553425317,
+      "field_1": 2,
+      "field_2": 10000018,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 553425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110907440101,
+    "TypeId": 2,
+    "CategoryId": 10000019,
+    "BinData": {
+      "field_0": 554425317,
+      "field_1": 2,
+      "field_2": 10000019,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 554425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110908440101,
+    "TypeId": 2,
+    "CategoryId": 10000020,
+    "BinData": {
+      "field_0": 555425317,
+      "field_1": 2,
+      "field_2": 10000020,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 555425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110500440101,
+    "TypeId": 2,
+    "CategoryId": 10000021,
+    "BinData": {
+      "field_0": 147425317,
+      "field_1": 2,
+      "field_2": 10000021,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 147425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110700440101,
+    "TypeId": 2,
+    "CategoryId": 10000022,
+    "BinData": {
+      "field_0": 347425317,
+      "field_1": 2,
+      "field_2": 10000022,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 347425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10110600440101,
+    "TypeId": 2,
+    "CategoryId": 10000023,
+    "BinData": {
+      "field_0": 247425317,
+      "field_1": 2,
+      "field_2": 10000023,
+      "field_3": 120,
+      "field_4": 2000,
+      "field_5": 1,
+      "field_6": 360,
+      "field_7": 247425317,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10000023,
+    "TypeId": 4,
+    "CategoryId": 40000001,
+    "BinData": {
+      "field_0": 10000023,
+      "field_1": 4,
+      "field_2": 40000001,
+      "field_3": 20,
+      "field_4": 100,
+      "field_5": 1,
+      "field_6": 60,
+      "field_7": 10000023,
+      "field_8": 2
+    }
+  },
+  {
+    "Id": 10000019,
+    "TypeId": 4,
+    "CategoryId": 40000002,
+    "BinData": {
+      "field_0": 10000019,
+      "field_1": 4,
+      "field_2": 40000002,
+      "field_3": 20,
+      "field_4": 100,
+      "field_5": 1,
+      "field_6": 60,
+      "field_7": 10000019,
+      "field_8": 2
+    }
+  }
+]

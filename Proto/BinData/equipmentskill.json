@@ -1,0 +1,674 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 10140201,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140201",
+      "field_4": "Equip_Aspect_BgDescription_10140201",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9901_UI.T_1014_9901_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 10140202,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140202",
+      "field_4": "Equip_Aspect_BgDescription_10140202",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9902_UI.T_1014_9902_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 10140203,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140203",
+      "field_4": "Equip_Aspect_BgDescription_10140203",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9903_UI.T_1014_9903_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9905_UI.T_1014_9905_UI",
+      "field_1": 10140204,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140204",
+      "field_4": "Equip_Aspect_BgDescription_10140204",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9905_UI.T_1014_9905_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 10140205,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140205",
+      "field_4": "Equip_Aspect_BgDescription_10140205",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9906_UI.T_1014_9906_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": 10140206,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140206",
+      "field_4": "Equip_Aspect_BgDescription_10140206",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9907_UI.T_1014_9907_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": 10140207,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140207",
+      "field_4": "Equip_Aspect_BgDescription_10140207",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9908_UI.T_1014_9908_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 10140208,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140208",
+      "field_4": "Equip_Aspect_BgDescription_10140208",
+      "field_5": 3,
+      "field_6": [
+        8,
+        28
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9909_UI.T_1014_9909_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": 10140209,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10140209",
+      "field_4": "Equip_Aspect_BgDescription_10140209",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1014/T_1014_9910_UI.T_1014_9910_UI",
+      "field_11": 1014
+    }
+  },
+  {
+    "Id": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": 10120011,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120011",
+      "field_4": "Equip_Aspect_BgDescription_10120011",
+      "field_5": 3,
+      "field_6": [
+        12,
+        24,
+        44
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9901_UI.T_1012_9901_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": 10120021,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120021",
+      "field_4": "Equip_Aspect_BgDescription_10120021",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9902_UI.T_1012_9902_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": 10120031,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120031",
+      "field_4": "Equip_Aspect_BgDescription_10120031",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9903_UI.T_1012_9903_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": 10120041,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120041",
+      "field_4": "Equip_Aspect_BgDescription_10120041",
+      "field_5": 2,
+      "field_6": [
+        12,
+        24,
+        44
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9904_UI.T_1012_9904_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": 10120051,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120051",
+      "field_4": "Equip_Aspect_BgDescription_10120051",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9905_UI.T_1012_9905_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": 10120061,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120061",
+      "field_4": "Equip_Aspect_BgDescription_10120061",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9906_UI.T_1012_9906_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": 10120071,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120071",
+      "field_4": "Equip_Aspect_BgDescription_10120071",
+      "field_5": 2,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9907_UI.T_1012_9907_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": 10120081,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120081",
+      "field_4": "Equip_Aspect_BgDescription_10120081",
+      "field_5": 2,
+      "field_6": [
+        12,
+        24,
+        44
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9908_UI.T_1012_9908_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": 10120091,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10120091",
+      "field_4": "Equip_Aspect_BgDescription_10120091",
+      "field_5": 2,
+      "field_6": [
+        16,
+        28,
+        40,
+        60
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1012/T_1012_9909_UI.T_1012_9909_UI",
+      "field_11": 1012
+    }
+  },
+  {
+    "Id": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": 10150011,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150011",
+      "field_4": "Equip_Aspect_BgDescription_10150011",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9901_UI.T_1015_9901_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": 10150021,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150021",
+      "field_4": "Equip_Aspect_BgDescription_10150021",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9902_UI.T_1015_9902_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": 10150031,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150031",
+      "field_4": "Equip_Aspect_BgDescription_10150031",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9903_UI.T_1015_9903_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": 10150041,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150041",
+      "field_4": "Equip_Aspect_BgDescription_10150041",
+      "field_5": 2,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9905_UI.T_1015_9905_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": 10150051,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150051",
+      "field_4": "Equip_Aspect_BgDescription_10150051",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9906_UI.T_1015_9906_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": 10150061,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150061",
+      "field_4": "Equip_Aspect_BgDescription_10150061",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9907_UI.T_1015_9907_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": 10150071,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150071",
+      "field_4": "Equip_Aspect_BgDescription_10150071",
+      "field_5": 2,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9908_UI.T_1015_9908_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": 10150081,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150081",
+      "field_4": "Equip_Aspect_BgDescription_10150081",
+      "field_5": 2,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9909_UI.T_1015_9909_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": 10150091,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10150091",
+      "field_4": "Equip_Aspect_BgDescription_10150091",
+      "field_5": 2,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1015/T_1015_9911_UI.T_1015_9911_UI",
+      "field_11": 1015
+    }
+  },
+  {
+    "Id": 28,
+    "BinData": {
+      "field_0": 28,
+      "field_1": 10160011,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160011",
+      "field_4": "Equip_Aspect_BgDescription_10160011",
+      "field_5": 3,
+      "field_6": [
+        8,
+        28
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9901_UI.T_1016_9901_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": 10160021,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160021",
+      "field_4": "Equip_Aspect_BgDescription_10160021",
+      "field_5": 3,
+      "field_6": [
+        8,
+        28
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9902_UI.T_1016_9902_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": 10160031,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160031",
+      "field_4": "Equip_Aspect_BgDescription_10160031",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9903_UI.T_1016_9903_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": 10160041,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160041",
+      "field_4": "Equip_Aspect_BgDescription_10160041",
+      "field_5": 3,
+      "field_6": [
+        8,
+        28
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9904_UI.T_1016_9904_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 32,
+    "BinData": {
+      "field_0": 32,
+      "field_1": 10160051,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160051",
+      "field_4": "Equip_Aspect_BgDescription_10160051",
+      "field_5": 3,
+      "field_6": [
+        8,
+        28
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9905_UI.T_1016_9905_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": 10160061,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160061",
+      "field_4": "Equip_Aspect_BgDescription_10160061",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9906_UI.T_1016_9906_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": 10160071,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160071",
+      "field_4": "Equip_Aspect_BgDescription_10160071",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9907_UI.T_1016_9907_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": 10160081,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160081",
+      "field_4": "Equip_Aspect_BgDescription_10160081",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9909_UI.T_1016_9909_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 36,
+    "BinData": {
+      "field_0": 36,
+      "field_1": 10160091,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_10160091",
+      "field_4": "Equip_Aspect_BgDescription_10160091",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/R1016/T_1016_9911_UI.T_1016_9911_UI",
+      "field_11": 1016
+    }
+  },
+  {
+    "Id": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": 30010000,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_30010000",
+      "field_4": "Equip_Aspect_BgDescription_30010000",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/Monster/T_Icon_MKS_64.T_Icon_MKS_64",
+      "field_8": 1
+    }
+  },
+  {
+    "Id": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": 30020000,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_30020000",
+      "field_4": "Equip_Aspect_BgDescription_30020000",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/Monster/T_Icon_P40_64.T_Icon_P40_64",
+      "field_8": 1
+    }
+  },
+  {
+    "Id": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": 30030000,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_30030000",
+      "field_4": "Equip_Aspect_BgDescription_30030000",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/Monster/T_Icon_Butcher_64.T_Icon_Butcher_64",
+      "field_8": 1
+    }
+  },
+  {
+    "Id": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": 30040000,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_30040000",
+      "field_4": "Equip_Aspect_BgDescription_30040000",
+      "field_5": 3,
+      "field_6": [
+        12,
+        24,
+        44
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/Monster/T_Icon_Minotaur_64.T_Icon_Minotaur_64",
+      "field_8": 1
+    }
+  },
+  {
+    "Id": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": 30050000,
+      "field_2": 1,
+      "field_3": "Equip_Aspect_Name_30050000",
+      "field_4": "Equip_Aspect_BgDescription_30050000",
+      "field_5": 3,
+      "field_6": [
+        12
+      ],
+      "field_7": "/Game/Aki/UI/UIResources/Common/Image/Com/Aspect/Monster/T_Icon_Minotaur_64png.T_Icon_Minotaur_64png",
+      "field_8": 1
+    }
+  }
+]

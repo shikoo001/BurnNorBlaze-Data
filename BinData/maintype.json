@@ -1,0 +1,205 @@
+[
+  {
+    "Id": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": 1,
+      "field_2": 1,
+      "field_3": "SettingTab_1_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_7": 1,
+      "field_8": "Setting_Small_Title_Audio",
+      "field_9": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingAudio_UI.T_SettingAudio_UI"
+    }
+  },
+  {
+    "Id": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": 1,
+      "field_2": 2,
+      "field_3": "SettingTab_2_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_7": 1,
+      "field_8": "Setting_Small_Title_Image",
+      "field_9": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingDisplay_UI.T_SettingDisplay_UI"
+    }
+  },
+  {
+    "Id": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": 1,
+      "field_2": [
+        3
+      ],
+      "field_3": "SettingTab_3_Name",
+      "field_4": [],
+      "field_5": 2,
+      "field_6": [],
+      "field_7": 1,
+      "field_8": "Setting_Small_Title_Keyboard",
+      "field_9": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingLan_UI.T_SettingLan_UI"
+    }
+  },
+  {
+    "Id": 4,
+    "BinData": {
+      "field_0": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingLan_UI.T_SettingLan_UI",
+      "field_1": 1,
+      "field_2": 5,
+      "field_3": "SettingTab_4_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_7": 1,
+      "field_8": "Setting_Small_Title_Language",
+      "field_9": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingLan_UI.T_SettingLan_UI"
+    }
+  },
+  {
+    "Id": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": 1,
+      "field_2": 6,
+      "field_3": "SettingTab_5_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_7": 1,
+      "field_8": "Setting_Small_Title_Gameplay",
+      "field_9": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingLan_UI.T_SettingLan_UI"
+    }
+  },
+  {
+    "Id": 6,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": 3,
+      "field_3": "MainType_6_MainName",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 7,
+    "BinData": {
+      "field_0": [],
+      "field_1": 1,
+      "field_2": 7,
+      "field_3": "MainType_7_MainName",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 101,
+    "BinData": {
+      "field_0": 101,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": "MenuConfig_3_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 102,
+    "BinData": {
+      "field_0": 102,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": "MenuConfig_2_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 103,
+    "BinData": {
+      "field_0": 103,
+      "field_1": 2,
+      "field_2": 3,
+      "field_3": "MenuConfig_1_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 104,
+    "BinData": {
+      "field_0": 104,
+      "field_1": 2,
+      "field_2": [
+        104,
+        0
+      ],
+      "field_3": "Config_1",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 201,
+    "BinData": {
+      "field_0": 201,
+      "field_1": 2,
+      "field_2": 1,
+      "field_3": "Config_3",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 202,
+    "BinData": {
+      "field_0": 202,
+      "field_1": 2,
+      "field_2": 2,
+      "field_3": "Config_4",
+      "field_4": [],
+      "field_6": [],
+      "field_8": [],
+      "field_9": []
+    }
+  },
+  {
+    "Id": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": 1,
+      "field_2": [
+        72,
+        1835091759,
+        1799434085,
+        1230319465,
+        1380537647,
+        1970238309,
+        1936024434,
+        1399412015
+      ],
+      "field_3": "SettingTab_8_Name",
+      "field_4": [],
+      "field_6": [],
+      "field_7": 1,
+      "field_8": [],
+      "field_9": "/Game/Aki/UI/UIResources/UiSetting/Image/T_SettingLan_UI.T_SettingLan_UI"
+    }
+  }
+]

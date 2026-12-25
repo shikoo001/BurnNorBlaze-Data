@@ -1,0 +1,902 @@
+[
+  {
+    "TaskId": 1,
+    "BinData": {
+      "field_0": 1,
+      "field_1": "PATA_M1",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_4": 1,
+      "field_6": 1000022,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 2,
+    "BinData": {
+      "field_0": 2,
+      "field_1": "PATA_M2",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_6": 1000023,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 3,
+    "BinData": {
+      "field_0": 3,
+      "field_1": "PATA_M3",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_6": 1000024,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 4,
+    "BinData": {
+      "field_0": "TowerClimbEntryView",
+      "field_1": "PATA_M4",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_6": 1000025,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 5,
+    "BinData": {
+      "field_0": 5,
+      "field_1": "PATA_M5",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_6": 1000026,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 6,
+    "BinData": {
+      "field_0": 6,
+      "field_1": "PATA_M6",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_6": 1000027,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 7,
+    "BinData": {
+      "field_0": 7,
+      "field_1": "PATA_M7",
+      "field_2": 10,
+      "field_3": 1001,
+      "field_6": 1000028,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 8,
+    "BinData": {
+      "field_0": 8,
+      "field_1": "PATA_M8",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1000029,
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 9,
+    "BinData": {
+      "field_0": 9,
+      "field_1": "PATA_M9",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1000030,
+      "field_7": [
+        16,
+        36
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 10,
+    "BinData": {
+      "field_0": 10,
+      "field_1": "PATA_M10",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1000031,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 11,
+    "BinData": {
+      "field_0": 11,
+      "field_1": "PATA_M11",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1000032,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 12,
+    "BinData": {
+      "field_0": 12,
+      "field_1": "PATA_M12",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1000033,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 13,
+    "BinData": {
+      "field_0": 13,
+      "field_1": "PATA_M13",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1000034,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 14,
+    "BinData": {
+      "field_0": 14,
+      "field_1": "PATA_M14",
+      "field_2": 10,
+      "field_3": 1002,
+      "field_6": 1077,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 15,
+    "BinData": {
+      "field_0": 15,
+      "field_1": "PATA_M15",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1000035,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 16,
+    "BinData": {
+      "field_0": 16,
+      "field_1": "PATA_M16",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1000036,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 17,
+    "BinData": {
+      "field_0": 17,
+      "field_1": "PATA_M17",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1000037,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 18,
+    "BinData": {
+      "field_0": 18,
+      "field_1": "PATA_M18",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1000038,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 19,
+    "BinData": {
+      "field_0": 19,
+      "field_1": "PATA_M19",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1000039,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 20,
+    "BinData": {
+      "field_0": 20,
+      "field_1": "PATA_M20",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1000040,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 21,
+    "BinData": {
+      "field_0": 21,
+      "field_1": "PATA_M21",
+      "field_2": 10,
+      "field_3": 1003,
+      "field_6": 1078,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 22,
+    "BinData": {
+      "field_0": 22,
+      "field_1": "PATA_M22",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1000041,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 23,
+    "BinData": {
+      "field_0": 23,
+      "field_1": "PATA_M23",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1000042,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 24,
+    "BinData": {
+      "field_0": 24,
+      "field_1": "PATA_M24",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1000043,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 25,
+    "BinData": {
+      "field_0": 25,
+      "field_1": "PATA_M25",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1000044,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 26,
+    "BinData": {
+      "field_0": 26,
+      "field_1": "PATA_M26",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1000045,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 27,
+    "BinData": {
+      "field_0": 27,
+      "field_1": "PATA_M27",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1000046,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 28,
+    "BinData": {
+      "field_0": [
+        12
+      ],
+      "field_1": "PATA_M28",
+      "field_2": 10,
+      "field_3": 1004,
+      "field_6": 1079,
+      "field_7": [
+        12
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 29,
+    "BinData": {
+      "field_0": 29,
+      "field_1": "PATA_M29",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1000047,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 30,
+    "BinData": {
+      "field_0": 30,
+      "field_1": "PATA_M30",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1000048,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 31,
+    "BinData": {
+      "field_0": 31,
+      "field_1": "PATA_M31",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1000049,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 32,
+    "BinData": {
+      "field_0": [
+        28,
+        -16,
+        15,
+        10000011,
+        0,
+        1048584,
+        262152,
+        8
+      ],
+      "field_1": "PATA_M32",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1000050,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 33,
+    "BinData": {
+      "field_0": 33,
+      "field_1": "PATA_M33",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1000051,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 34,
+    "BinData": {
+      "field_0": 34,
+      "field_1": "PATA_M34",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1000052,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 35,
+    "BinData": {
+      "field_0": 35,
+      "field_1": "PATA_M35",
+      "field_2": 20,
+      "field_3": 2001,
+      "field_4": 2,
+      "field_6": 1083,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 36,
+    "BinData": {
+      "field_0": [
+        240,
+        255,
+        255,
+        255,
+        3,
+        0,
+        0,
+        0,
+        139,
+        150,
+        152,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        16,
+        0,
+        8,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "field_1": "PATA_M36",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1000053,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 37,
+    "BinData": {
+      "field_0": 37,
+      "field_1": "PATA_M37",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1000054,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 38,
+    "BinData": {
+      "field_0": 38,
+      "field_1": "PATA_M38",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1000055,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 39,
+    "BinData": {
+      "field_0": 39,
+      "field_1": "PATA_M39",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1000056,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 40,
+    "BinData": {
+      "field_0": 40,
+      "field_1": "PATA_M40",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1000057,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 41,
+    "BinData": {
+      "field_0": 41,
+      "field_1": "PATA_M41",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1000058,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 42,
+    "BinData": {
+      "field_0": 42,
+      "field_1": "PATA_M42",
+      "field_2": 20,
+      "field_3": 2002,
+      "field_4": 2,
+      "field_6": 1084,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 43,
+    "BinData": {
+      "field_0": 43,
+      "field_1": "PATA_M43",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1000059,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 44,
+    "BinData": {
+      "field_0": [
+        10000011,
+        0,
+        1048584,
+        262152,
+        8,
+        1
+      ],
+      "field_1": "PATA_M44",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1000060,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 45,
+    "BinData": {
+      "field_0": 45,
+      "field_1": "PATA_M45",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1000061,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 46,
+    "BinData": {
+      "field_0": 46,
+      "field_1": "PATA_M46",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1000062,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 47,
+    "BinData": {
+      "field_0": 47,
+      "field_1": "PATA_M47",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1000063,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 48,
+    "BinData": {
+      "field_0": 48,
+      "field_1": "PATA_M48",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1000064,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 49,
+    "BinData": {
+      "field_0": 49,
+      "field_1": "PATA_M49",
+      "field_2": 20,
+      "field_3": 2003,
+      "field_4": 2,
+      "field_6": 1085,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 50,
+    "BinData": {
+      "field_0": 50,
+      "field_1": "PATA_M50",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1000065,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 51,
+    "BinData": {
+      "field_0": [],
+      "field_1": "PATA_M51",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1000066,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 52,
+    "BinData": {
+      "field_0": [],
+      "field_1": "PATA_M52",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1000067,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 53,
+    "BinData": {
+      "field_0": 53,
+      "field_1": "PATA_M53",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1000068,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 54,
+    "BinData": {
+      "field_0": 54,
+      "field_1": "PATA_M54",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1000069,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 55,
+    "BinData": {
+      "field_0": 55,
+      "field_1": "PATA_M55",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1000070,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  },
+  {
+    "TaskId": 56,
+    "BinData": {
+      "field_0": 56,
+      "field_1": "PATA_M56",
+      "field_2": 20,
+      "field_3": 2004,
+      "field_4": 2,
+      "field_6": 1086,
+      "field_7": [
+        8,
+        28
+      ],
+      "field_8": "TowerClimbEntryView"
+    }
+  }
+]
